@@ -236,17 +236,17 @@
     },
     {
       "source": "/media-and-press/",
-      "destination": "/about-us/",
+      "destination": "/meet-doctors/",
       "permanent": true
     },
     {
       "source": "/technology-and-medical-standards/",
-      "destination": "/about-us/",
+      "destination": "/meet-doctors/",
       "permanent": true
     },
     {
       "source": "/patient-photography-consent/",
-      "destination": "/about-us/",
+      "destination": "/meet-doctors/",
       "permanent": true
     },
     {
@@ -280,8 +280,8 @@
       "permanent": true
     },
     {
-      "source": "/meet-doctors/",
-      "destination": "/doctors/dr-vikas-singh/",
+      "source": "/about-us/",
+      "destination": "/meet-doctors/",
       "permanent": true
     },
     {
@@ -291,7 +291,7 @@
     },
     {
       "source": "/leadership/dr-sunitha-devaraj/",
-      "destination": "/about-us/#leadership",
+      "destination": "/meet-doctors/#leadership",
       "permanent": true
     },
     {
