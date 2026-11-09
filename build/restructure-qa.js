@@ -10,19 +10,19 @@ const html = (url) => fs.readFileSync(path.join(dist, url.replace(/^\//, ''), 'i
 assert.equal(pages.size, allPages.length, 'Canonical routes must be unique');
 assert.equal(surgical.length, 9);
 assert.equal(nonsurgical.length, 10);
-assert.deepEqual(site.nav.map((n) => n.label), ['Home', 'Surgical Breast Enlargement', 'Non-Surgical Breast Enlargement', 'Blogs', 'Locations', 'Dr. Vikas Singh', 'About', 'Contact us']);
+assert.deepEqual(site.nav.map((n) => n.label), ['Home', 'Surgical Breast Enlargement', 'Non-Surgical Breast Enlargement', 'Blogs', 'Locations', 'Dr. Vikas Singh', 'Meet Doctors', 'Contact us']);
 const doctorsNav = site.nav.find((n) => n.label === 'Dr. Vikas Singh');
 assert(doctorsNav && doctorsNav.href === '/doctors/dr-vikas-singh/', 'Primary navigation must link to the Dr. Vikas Singh profile page');
 assert(!site.nav.some((n) => n.href === '/education-research/'), 'Education & Research must not remain in the primary navigation');
-assert(!pages.has('/doctors/') && !pages.has('/leadership/dr-sunitha-devaraj/') && !pages.has('/meet-doctors/'), 'Doctor directory must live at /doctors/dr-vikas-singh/ and leadership must be consolidated into About');
+assert(!pages.has('/doctors/') && !pages.has('/leadership/dr-sunitha-devaraj/'), 'Doctor directory must live at /doctors/dr-vikas-singh/ and leadership must be consolidated into Meet Doctors');
 assert(redirects.some((r) => r.from === '/doctors/' && r.to === '/doctors/dr-vikas-singh/'));
-assert(redirects.some((r) => r.from === '/meet-doctors/' && r.to === '/doctors/dr-vikas-singh/'));
-assert(redirects.some((r) => r.from === '/leadership/dr-sunitha-devaraj/' && r.to === '/about-us/#leadership'));
-const aboutHtml = html('/about-us/');
-assert(aboutHtml.includes('id="our-doctors"'), 'About must contain the doctors directory');
-assert(aboutHtml.includes('id="leadership"'), 'About must contain the leadership reference');
-assert(aboutHtml.includes('id="contact"') && aboutHtml.includes('href="/contact/">Contact us</a>'), 'About must end with a website-contact CTA');
-assert.equal((aboutHtml.match(/class="qh-card qh-doctor-card"/g) || []).length, 10, 'About must retain all doctor cards');
+assert(redirects.some((r) => r.from === '/about-us/' && r.to === '/meet-doctors/'));
+assert(redirects.some((r) => r.from === '/leadership/dr-sunitha-devaraj/' && r.to === '/meet-doctors/#leadership'));
+const aboutHtml = html('/meet-doctors/');
+assert(aboutHtml.includes('id="our-doctors"'), 'Meet Doctors must contain the doctors directory');
+assert(aboutHtml.includes('id="leadership"'), 'Meet Doctors must contain the leadership reference');
+assert(aboutHtml.includes('id="contact"') && aboutHtml.includes('href="/contact/">Contact us</a>'), 'Meet Doctors must end with a website-contact CTA');
+assert.equal((aboutHtml.match(/class="qh-card qh-doctor-card"/g) || []).length, 10, 'Meet Doctors must retain all doctor cards');
 assert.equal((aboutHtml.match(/<h4>Profile-listed expertise<\/h4>/g) || []).length, 10, 'Each doctor card must label supplied expertise');
 assert.equal((aboutHtml.match(/<h4>Profile-listed qualifications<\/h4>/g) || []).length, 10, 'Each doctor card must label supplied qualifications');
 const { doctors } = require('./quantum-health');
@@ -43,8 +43,8 @@ for (const phrase of [
   '38 Years Experience', 'Over 10 Years', 'BOOK CONSULTATION',
   'QUANTUM HEALTH STEMCELL RESORT', 'Approved professional portrait pending',
   'verification pending'
-]) assert(!aboutHtml.includes(phrase), 'Unapproved About-page material remains: ' + phrase);
-assert(aboutHtml.includes('does not provide treatment or medical consultations'), 'About must align with the educational-site purpose');
+]) assert(!aboutHtml.includes(phrase), 'Unapproved Meet-Doctors material remains: ' + phrase);
+assert(aboutHtml.includes('does not provide treatment or medical consultations'), 'Meet Doctors must align with the educational-site purpose');
 assert(aboutHtml.includes('not been independently verified'), 'Profile-listed details must not be presented as verified facts');
 assert(aboutHtml.includes('does not represent or endorse the clinicians listed'), 'Doctor links must be framed as non-endorsing references');
 const nanditaHtml = html('/doctors/dr-nandita/');
@@ -97,8 +97,8 @@ for (const p of allPages) {
   titles.add(p.seoTitle);
   const doc = html(p.url);
   const main = doc.match(/<main[^>]*>([\s\S]*?)<\/main>/)[1];
-  if (!p.url.startsWith('/doctors/') && p.url !== '/about-us/') assert(main.replace(/<[^>]+>/g, '').trim().length > 100, 'Empty page: ' + p.url);
-  if (p.url !== '/about-us/' && !p.url.startsWith('/doctors/')) {
+  if (!p.url.startsWith('/doctors/') && p.url !== '/meet-doctors/') assert(main.replace(/<[^>]+>/g, '').trim().length > 100, 'Empty page: ' + p.url);
+  if (p.url !== '/meet-doctors/' && !p.url.startsWith('/doctors/')) {
     assert(!/MedicHorizon|Dr\.\s*Vikas|\bour clinic\b|editorial draft/i.test(main), 'Unrelated branding or placeholder: ' + p.url);
   }
   const ids = [...doc.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);

@@ -253,9 +253,6 @@
       var h = col.querySelector('h3'); if (!h) return;
       var title = h.textContent.trim().toLowerCase();
       if (title === 'explore') fillFooterUl(col, f.explore);
-      else if (title === 'contact' || title === 'get in touch') fillFooterUl(col, (site.footerContact || []).concat([
-        site.contacts && site.contacts.email ? { label: site.contacts.email, href: 'mailto:' + site.contacts.email } : null
-      ].filter(Boolean)));
       else if (title.indexOf('patient education') > -1) fillFooterUl(col, f.patient);
     });
     var legalBar = document.querySelector('.footer-legal');
@@ -279,18 +276,7 @@
       if (h.indexOf('https://wa.me/') === 0 && c.whatsappNumber) a.setAttribute('href', waUrl(c.whatsappNumber, msg));
     });
     var footDetails = document.querySelector('.footer-contact-details');
-    if (footDetails) {
-      var lis = [];
-      if (c.numbers && c.numbers.length) c.numbers.forEach(function (n) {
-        lis.push('<li><a href="tel:' + n.tel + '">' + escapeText(n.display) + '</a>' + (n.whatsapp ? ' <a class="location-card__wa" href="' + waUrl(n.whatsapp, msg) + '" target="_blank" rel="noopener" aria-label="WhatsApp enquiry on ' + escapeText(n.display) + '"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20.4 11.7a8.4 8.4 0 0 1-12.4 7.4L3.6 20.4l1.3-4.3a8.4 8.4 0 1 1 15.5-4.4Z"/><path d="M9 8.4h2l.8 2-1 .8a6 6 0 0 0 2.9 2.9l.8-1 2 .8v2a1 1 0 0 1-1 1 7.6 6.5 0 0 1-6.6-6.5 1 1 0 0 1 1-1Z"/></svg></a>' : '') + '</li>');
-      });
-      else {
-        if (c.phoneTel) lis.push('<li><a href="tel:' + c.phoneTel + '">' + escapeText(c.phoneDisplay || c.phoneTel) + '</a></li>');
-        if (c.whatsappNumber) lis.push('<li><a href="' + waUrl(c.whatsappNumber, msg) + '" target="_blank" rel="noopener">WhatsApp ' + escapeText(c.whatsappDisplay || '') + '</a></li>');
-      }
-      if (c.email) lis.push('<li><a href="mailto:' + escapeText(c.email) + '">' + escapeText(c.email) + '</a></li>');
-      footDetails.innerHTML = lis.join('');
-    }
+    if (footDetails) footDetails.innerHTML = '';
   }
   function applyLocations(site) {
     if (!site || !Array.isArray(site.locations) || !site.locations.length) return;

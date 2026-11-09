@@ -82,9 +82,7 @@ const site = {
   ],
   footerContact: [
     { label: 'Contact & appointment enquiry', href: '/contact/' },
-    { label: 'Our global locations', href: '/locations/' },
-    { label: 'Email the team', href: 'mailto:' + CONTACT_EMAIL },
-    { label: 'WhatsApp enquiries', href: 'https://wa.me/' + WHATSAPP.number }
+    { label: 'Our global locations', href: '/locations/' }
   ],
   footerLegal: [
     { label: 'Privacy policy', href: '/privacy-policy/' },
@@ -1187,34 +1185,11 @@ pages.push({
 });
 
 /* ---------- Meet Doctors ---------- */
+/* ---------- Meet Doctors ---------- */
 pages.push({
   url: '/meet-doctors/', slug: 'meet-doctors',
   h1: 'Meet Doctors',
   seoTitle: 'Meet Doctors | Breast Enlargement Guide',
-  seoDescription: 'Independent, evidence-based education about breast enlargement — non-surgical and surgical options, risks, limitations, and sources.',
-  bannerEyebrow: 'Independent education',
-  bannerLead: 'Reference profiles and leadership information for the clinical team.',
-  breadcrumb: [{ label: 'Meet Doctors' }],
-  schema: [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Meet Doctors', url: site.url + '/meet-doctors/' }],
-  blocks: [
-    { type: 'prose', html:
-      '<p>This website is an independent educational resource about breast enlargement. It aims to explain surgical and non-surgical options clearly, describe what the published evidence does — and does not — show, and set realistic expectations about benefits, limitations and risks.</p>' +
-      '<p>There is no clinic, medical practice, doctor, team or physical address promoted here. Content is written to help readers prepare informed questions for a qualified, registered healthcare professional who can assess them in person.</p>' +
-      '<p>Where possible, explanations are grounded in published research, peer-reviewed literature and guidance from recognised regulators and public-health bodies. Marketing claims are not accepted uncritically: terms like "regenerative", "natural" or "permanent" are explained by what evidence supports them.</p>' +
-      '<p>This site does not sell treatments, products or procedures. Links to external sources are provided for verification. For decisions about your health, speak to an appropriately qualified clinician.</p>' },
-    { type: 'cta',
-      eyebrow: 'Learn and compare',
-      heading: 'Start with the evidence',
-      text: 'Use the treatment guides, comparison page and research libraries to prepare questions before any consultation.',
-      button: { label: 'View treatment comparison', href: '/breast-enhancement-comparison/' }
-    }
-  ]
-});
-/* ---------- About page ---------- */
-pages.push({
-  url: '/about-us/', slug: 'about-us',
-  h1: 'About this website',
-  seoTitle: 'About this website | Breast Enlargement Guide',
   seoDescription: 'Learn about this independent educational website on breast-enlargement options, evidence, limitations, and safety.',
   blocks: []
 });

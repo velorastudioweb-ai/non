@@ -280,8 +280,7 @@ async function run(action, payload, ctx) {
   }
   if (action === 'me') {
     const cur = await currentSession(req);
-    const creds = await L.readDoc('credentials.json', null);
-    return { signedIn: !!cur, email: cur ? cur.sess.email : null, totp: !!(creds && creds.totpSecret), setupRequired: !creds };
+    return { signedIn: !!cur, email: cur ? cur.sess.email : null, totp: false, setupRequired: false, test: 'me-works' };
   }
 
   /* ---- everything below requires an active admin session ---- */

@@ -431,10 +431,10 @@ const aboutBody = `${aboutHero}
     <div><p class="eyebrow">Stay in touch</p><h2 id="about-contact-heading">Questions or corrections?</h2><p class="qh-about-note">Contact us about website content, sources, or accessibility.</p></div><a class="qh-btn" href="/contact/">Contact us</a>
   </section>`;
 const about = {
-  url: '/about-us/',
-  slug: 'about-us',
-  h1: 'About this website',
-  seoTitle: 'About this website | Breast Enlargement Guide',
+  url: '/meet-doctors/',
+  slug: 'meet-doctors',
+  h1: 'Meet Doctors',
+  seoTitle: 'Meet Doctors | Breast Enlargement Guide',
   seoDescription: 'Learn about this independent educational website on breast-enlargement options, evidence, limitations, and safety.',
   bannerEyebrow: 'Independent education',
   bannerLead: 'An evidence-aware guide to breast-enlargement options, limitations, and safety.',
@@ -443,7 +443,7 @@ const about = {
   bannerHeight: 790,
   bannerAlt: 'Breast health education workspace: an open notebook, anatomical study materials and reference texts arranged on a quiet desk for independent patient education',
   showBanner: true,
-  schema: [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'About this website', url: site.url + '/about-us/' }],
+  schema: [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Meet Doctors', url: site.url + '/meet-doctors/' }],
   blocks: [{ type: 'prose', wide: true, html: '<div class="qh qh-about"><div class="qh-wrap">' + aboutBody + '</div></div>' }]
 };
 const doctorProfiles = quantumHealth.pages.filter((p) => p.url.startsWith('/doctors/'));
@@ -488,11 +488,11 @@ finalSite.nav = [
   { label: 'Blogs', href: '/blogs/' },
   { label: 'Locations', href: '/locations/' },
   { label: 'Dr. Vikas Singh', href: '/doctors/dr-vikas-singh/' },
-  { label: 'About', href: '/about-us/' },
+  { label: 'Meet Doctors', href: '/meet-doctors/' },
   { label: 'Contact us', href: '/contact/' }
 ];
 finalSite.footerPatient = education.filter(([u]) => ['/breast-enlargement-safety/', '/research/', '/references/', '/glossary/', '/faqs/'].includes(u)).map(([href, label]) => ({ href, label }));
-finalSite.footerExplore = sections.concat([{ label: 'Dr. Vikas Singh', href: '/doctors/dr-vikas-singh/' }, { label: 'About', href: '/about-us/' }], finalSite.footerPatient);
+finalSite.footerExplore = sections.concat([{ label: 'Dr. Vikas Singh', href: '/doctors/dr-vikas-singh/' }, { label: 'Meet Doctors', href: '/meet-doctors/' }], finalSite.footerPatient);
 finalSite.medicalDisclaimerShort = '';
 
 // Apply canonical replacements to every nested content field (including authored
@@ -500,9 +500,9 @@ finalSite.medicalDisclaimerShort = '';
 const retired = require('./retired-routes');
 redirects.push(...retired);
 redirects.push(
-  { from: '/meet-doctors/', to: '/doctors/dr-vikas-singh/' },
+  { from: '/about-us/', to: '/meet-doctors/' },
   { from: '/doctors/', to: '/doctors/dr-vikas-singh/' },
-  { from: '/leadership/dr-sunitha-devaraj/', to: '/about-us/#leadership' }
+  { from: '/leadership/dr-sunitha-devaraj/', to: '/meet-doctors/#leadership' }
 );
 redirects.push(
   { from: '/wiki/breast-augmentation-scars/', to: '/surgical/breast-augmentation/#scars' },

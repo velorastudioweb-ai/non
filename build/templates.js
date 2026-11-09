@@ -35,7 +35,7 @@ function head(page, site) {
   const collect = blocks => blocks.forEach(b => { types.add(b.type); if (b.blocks) collect(b.blocks); });
   collect(page.blocks || []);
   const isBlog = page.url === '/blogs/' || page.url.startsWith('/blogs/');
-  const isProfile = page.url === '/about-us/' || page.url.startsWith('/doctors/');
+  const isProfile = page.url === '/meet-doctors/' || page.url.startsWith('/doctors/');
   const componentStyles = ['form', 'gallery', ...(page.url === '/research/' ? ['research'] : []), ...(isBlog ? ['blog'] : []), ...(isProfile ? ['profiles'] : [])]
     .filter(name => name === 'form' ? (types.has('form') || types.has('appointment')) : (['research', 'blog', 'profiles'].includes(name) || types.has(name)))
     .map(name => `<link rel="stylesheet" href="${assets.href(name + '.css')}">`).join('\n');
@@ -144,9 +144,8 @@ ${items.map((i) => `<li><a href="${i.href}"${/^https?:/.test(i.href) ? ' target=
 </ul></div>`;
   const locationItems = (site.contact.locations || []).map((location) => `<li class="footer-location">
 <a href="${site.base}locations/#${location.id}">${esc(location.shortName)}</a>
-<span>${esc(location.role)}${location.phones.length ? ' · ' + esc(location.phones[0].display) : ''}</span>
+<span>${esc(location.role)}</span>
 </li>`).join('\n      ');
-  const contactLinks = (site.footerContact || []).map((i) => `<li><a href="${i.href}"${/^https?:/.test(i.href) ? ' target="_blank" rel="noopener"' : ''}>${esc(i.label)}</a></li>`).join('\n      ');
   return `<footer class="site-footer">
   <div class="container">
 <div class="footer-top">
@@ -165,17 +164,6 @@ ${col('Explore', site.footerExplore)}
 ${locationItems}
 </ul>
 <a class="footer-locations__all" href="${site.base}locations/">All locations &amp; directions ${icon('arrow')}</a>
-</div>
-<div class="footer-col footer-col--contact">
-<h3>Contact</h3>
-<ul class="footer-links">
-${contactLinks}
-</ul>
-<ul class="footer-contact-details">
-<li><a href="${telHref(site.contact.phoneTel || site.contact.phone)}">${esc(site.contact.phoneDisplay || site.contact.phone)}</a></li>
-<li><a href="https://wa.me/${esc(site.contact.whatsapp)}" target="_blank" rel="noopener">WhatsApp ${esc(site.contact.whatsappDisplay || '')}</a></li>
-<li><a href="mailto:${esc(site.contact.email)}">${esc(site.contact.email)}</a></li>
-</ul>
 </div>
 </div>
 ${site.medicalDisclaimerShort ? `<div class="footer-disclaimer">
