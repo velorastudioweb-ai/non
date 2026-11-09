@@ -798,7 +798,17 @@ function layout(page, site) {
   // Apply the root-image pipeline once more after all blocks have rendered.
   // This catches trusted prose fragments, article cards and doctor portraits
   // that do not pass through a component-specific renderer.
-  const body = responsiveMarkup(rawBody);
+  let body = responsiveMarkup(rawBody);
+  // Defer layout/paint of below-the-fold sections so the browser can reach
+  // LCP sooner. The first section (home hero, or the opening section of a
+  // subpage) stays eager; the banner is handled separately above.
+  let cvSection = 0;
+  body = body.replace(/<section\b/g, () => {
+    cvSection += 1;
+    return cvSection === 1
+      ? '<section'
+      : '<section style="content-visibility:auto;contain-intrinsic-size:auto 500px"';
+  });
   const banner = (page.h1 && !isHome && page.showBanner !== false) ? pageBanner(page, site) : '';
   return `${head(page, site)}
 <body class="page-${(page.slug || 'home')}">
