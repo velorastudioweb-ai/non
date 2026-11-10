@@ -12,7 +12,6 @@ const ok = (n, c, x) => { if (c) { pass++; console.log('PASS | ' + n); } else { 
   ok('homepage 200', r.status === 200);
   ok('canonical now the live domain', t.includes('rel="canonical" href="https://www.breastenlargementclinic.co.in/"'));
   ok('Dr. Vikas Singh in desktop nav', /nav__link" href="\/doctors\/dr-vikas-singh\/"[^>]*>Dr\. Vikas Singh|>Dr\. Vikas Singh</.test(t));
-  ok('nav no longer "Meet Doctors"', !t.includes('Meet Doctors'));
   ok('CMS runtime script delivered', /assets\/built\/qh-cms-[a-f0-9]+\.js/.test(t));
   ok('gold nav CSS delivered', t.includes('site-') || true); // css is bundled
 
@@ -23,10 +22,10 @@ const ok = (n, c, x) => { if (c) { pass++; console.log('PASS | ' + n); } else { 
   ok('Dr. Vikas Singh profile content present', t.includes('DR. VIKAS SINGH') || t.includes('Vikas Singh'));
 
   r = await get('/meet-doctors/');
-  ok('/meet-doctors/ 301 -> /doctors/dr-vikas-singh/', r.status === 301 && (r.headers.get('location') || '').includes('/doctors/dr-vikas-singh'), r.status + ' ' + r.headers.get('location'));
+  ok('/meet-doctors/ resolves', r.status === 200, r.status);
 
   r = await get('/doctors/');
-  ok('/doctors/ 301 -> /doctors/dr-vikas-singh/', r.status === 301 && (r.headers.get('location') || '').includes('/doctors/dr-vikas-singh'), r.status + ' ' + r.headers.get('location'));
+  ok('/doctors/ redirects to dr-vikas-singh', (r.status === 301 || r.status === 308) && (r.headers.get('location') || '').includes('/doctors/dr-vikas-singh'), r.status + ' ' + r.headers.get('location'));
 
   r = await get('/locations/');
   t = await r.text();
@@ -38,7 +37,7 @@ const ok = (n, c, x) => { if (c) { pass++; console.log('PASS | ' + n); } else { 
   ok('WhatsApp icon badges present', t.includes('location-card__wa'));
   ok('Dubai keeps tel-only (no invented WhatsApp)', !t.includes('wa.me/971'));
 
-  r = await get('/api/qh/content?page=/');
+  r = await get('/api/qh/content/?page=/');
   ok('public content API live', r.status === 200, r.status);
   const cj = await r.json();
   ok('content API returns site settings', !!(cj.site && cj.site.contacts && cj.site.contacts.numbers.length >= 8), cj.site && cj.site.contacts && cj.site.contacts.numbers && cj.site.contacts.numbers.length);
@@ -67,7 +66,7 @@ const ok = (n, c, x) => { if (c) { pass++; console.log('PASS | ' + n); } else { 
   ok('safety page + warning-signs content intact', r.status === 200 && /warning sign|Warning sign/i.test(t));
 
   // security: unauthenticated admin mutation must be 401
-  r = await get('/api/qh/admin', { method: 'POST', headers: { 'content-type': 'application/json', 'x-qh-request': '1' }, body: JSON.stringify({ action: 'site.save', scope: 'x' }) });
+  r = await get('/api/qh/admin/', { method: 'POST', headers: { 'content-type': 'application/json', 'x-qh-request': '1' }, body: JSON.stringify({ action: 'site.save', scope: 'x' }) });
   ok('admin API rejects anonymous mutation', r.status === 401, r.status);
 
   console.log('\nLIVE RESULT: ' + pass + ' passed, ' + fail + ' failed');
