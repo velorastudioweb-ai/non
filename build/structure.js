@@ -227,6 +227,7 @@ function cards(entries, heading, lead) {
       '/surgical/breast-augmentation-procedure/': 'breastAugmentationJourney',
       '/breast-implant-safety/': 'breastImplantSafety',
       '/surgical/fat-transfer-breast-augmentation/': 'fatTransferGuide',
+      '/surgical/breast-lift/': 'elegantPinkBeautyLiftBanner',
       '/surgical/breast-revision/': 'breastRevision',
       '/surgical/mastectomy-chest-surgery/': 'mastectomyChestSurgery',
       '/surgical/breast-filler-removal/': 'breastFillerRemoval',
