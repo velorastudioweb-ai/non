@@ -34,14 +34,14 @@ const ok = (name, cond, extra) => { if (cond) { pass++; console.log('PASS | ' + 
     const login = await fetch(base + '/api/qh/admin', { method: 'POST', headers: hdr, credentials: 'include', body: JSON.stringify({ action: 'login', email: 'rjagadeeswara66@gmail.com', password: PW }) }).then((r) => r.json());
     // s0.f1 = the h1 inside the page hero (f0 is the eyebrow paragraph)
     const doc = { seo: null, sections: { s0: { fields: { f1: { text: 'ABOUT QUANTUM HEALTH INDEPENDENT EDUCATION' } } } }, order: null, added: [] };
-    await fetch(base + '/api/qh/admin', { method: 'POST', headers: hdr, credentials: 'include', body: JSON.stringify({ action: 'page.saveDraft', slug: 'about-us', doc }) });
-    const pub = await fetch(base + '/api/qh/admin', { method: 'POST', headers: hdr, credentials: 'include', body: JSON.stringify({ action: 'page.publish', slug: 'about-us' }) }).then((r) => r.status);
+    await fetch(base + '/api/qh/admin', { method: 'POST', headers: hdr, credentials: 'include', body: JSON.stringify({ action: 'page.saveDraft', slug: 'meet-doctors', doc }) });
+    const pub = await fetch(base + '/api/qh/admin', { method: 'POST', headers: hdr, credentials: 'include', body: JSON.stringify({ action: 'page.publish', slug: 'meet-doctors' }) }).then((r) => r.status);
     return { loginOk: !!login.ok, pub };
   }, BASE).catch((e) => ({ error: String(e) }));
   ok('browser-side publish workflow', result.loginOk === true && result.pub === 200, JSON.stringify(result));
   await pubPage.close();
 
-  await page.goto(BASE + '/about-us/', { waitUntil: 'networkidle' });
+  await page.goto(BASE + '/meet-doctors/', { waitUntil: 'networkidle' });
   const heading = await page.$eval('h1', (n) => n.textContent.trim()).catch(() => null);
   ok('published text overlay renders in browser', heading && /ABOUT QUANTUM HEALTH INDEPENDENT EDUCATION/i.test(heading), heading);
 
@@ -50,7 +50,7 @@ const ok = (name, cond, extra) => { if (cond) { pass++; console.log('PASS | ' + 
 
   const meetNav = await page.$$eval('.nav__link', (links) => links.map((l) => l.textContent.trim()));
   ok('nav shows Dr. Vikas Singh', meetNav.some((t) => /Dr\. Vikas Singh/i.test(t)), meetNav.join(','));
-  ok('nav keeps separate About link', meetNav.some((t) => /About/i.test(t)) && meetNav.some((t) => /Dr\. Vikas Singh/i.test(t)), meetNav.join(','));
+  ok('nav shows Meet Doctors link', meetNav.some((t) => /Meet Doctors/i.test(t)) && meetNav.some((t) => /Dr\. Vikas Singh/i.test(t)), meetNav.join(','));
 
   // gold token applied
   const goldVar = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--nav-gold').trim());

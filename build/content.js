@@ -532,7 +532,7 @@ pages.push({
       items: [
         { title: 'Breast revision', text: 'Implant exchange, removal or repair when a previous operation needs attention.', href: '/surgical/breast-revision/', slot: 'Revision surgery imagery' },
         { title: 'Breast reduction', text: 'Reducing breast size and weight to relieve physical symptoms and restore proportion.', href: '/surgical/breast-reduction/', slot: 'Breast reduction imagery' },
-        { title: 'Breast lift (mastopexy)', text: 'Reshaping and raising sagging breasts without adding volume.', href: '/surgical/breast-lift/', slot: 'Mastopexy planning imagery' },
+        { title: 'Breast Lift Surgery (Mastopexy): Shape, Scars & Longevity', text: 'Breast lift (mastopexy): what it changes — sagging skin, nipple position and breast shape — how it differs from augmentation, scarring, longevity and combination options.', href: '/surgical/breast-lift/', media: topicImage('elegantPinkBeautyLiftBanner', { alt: 'Elegant pink beauty lift banner artwork for breast lift surgery' }) },
         { title: 'Mastectomy & chest surgery', text: 'Removal of breast tissue for chest contouring, risk reduction or treatment.', href: '/surgical/mastectomy-chest-surgery/', slot: 'Chest surgery imagery' },
         { title: 'Breast filler removal', text: 'Corrective surgery for injected fillers and liquid silicone that have caused problems.', href: '/surgical/breast-filler-removal/', slot: 'Corrective surgery imagery' }
       ]

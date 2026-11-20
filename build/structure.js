@@ -224,11 +224,13 @@ function cards(entries, heading, lead) {
       '/breast-implants/': 'breastImplants',
       '/surgical/breast-augmentation/': 'breastAugmentation',
       '/surgical/breast-augmentation-candidacy/': 'breastAugmentationCandidacy',
+      '/surgical/breast-augmentation-procedure/': 'breastAugmentationJourney',
       '/breast-implant-safety/': 'breastImplantSafety',
       '/surgical/fat-transfer-breast-augmentation/': 'fatTransferGuide',
       '/surgical/breast-revision/': 'breastRevision',
       '/surgical/mastectomy-chest-surgery/': 'mastectomyChestSurgery',
       '/surgical/breast-filler-removal/': 'breastFillerRemoval',
+      '/surgical/breast-reduction/': 'breastReduction',
       '/non-surgical/': 'nonSurgicalSafety',
       '/non-surgical/dermal-fillers/': 'dermalFillers'
     }[href];

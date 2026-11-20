@@ -167,6 +167,46 @@ function validateSite(doc) {
       headerCta: { label: L.clean(s.settings && s.settings.headerCta && s.settings.headerCta.label, 40), href: L.safeUrl(s.settings && s.settings.headerCta && s.settings.headerCta.href) }
     }
   };
+  /* ---- redirects (validated, loop-safe, no unsafe destinations) ---- */
+  const rawRedirects = Array.isArray(s.redirects) ? s.redirects : [];
+  const seen = new Set();
+  const candidates = rawRedirects.map((r) => {
+    const from = String((r && r.from) || '').trim();
+    const to = String((r && r.to) || '').trim();
+    if (!from || !to) return null;
+    if (!from.startsWith('/') || from.includes('..') || from.includes('\\')) return null;
+    let safeTo = '';
+    if (to.startsWith('/')) {
+      if (to.includes('..') || to.includes('\\')) return null;
+      safeTo = to;
+    } else {
+      try {
+        const u = new URL(to);
+        if (u.protocol !== 'http:' && u.protocol !== 'https:') return null;
+        safeTo = u.toString();
+      } catch { return null; }
+    }
+    if (from === safeTo) return null; // no self-redirect / loop of length 1
+    if (seen.has(from)) return null; // duplicate source dropped
+    seen.add(from);
+    return { from, to: safeTo, permanent: r.permanent !== false };
+  }).filter(Boolean).slice(0, 300);
+  // Drop entries that participate in an internal redirect cycle.
+  const byFrom = new Map(candidates.map((r) => [r.from, r.to]));
+  const inCycle = new Set();
+  candidates.forEach((r) => {
+    const visited = new Set();
+    let cur = r.from;
+    while (cur && byFrom.has(cur)) {
+      if (visited.has(cur)) break;
+      visited.add(cur);
+      const next = byFrom.get(cur);
+      if (!next || !next.startsWith('/')) break;
+      if (next === r.from) { visited.forEach((v) => inCycle.add(v)); break; }
+      cur = next;
+    }
+  });
+  out.redirects = candidates.filter((r) => !inCycle.has(r.from));
   if (!out.contacts.email) delete out.contacts.email;
   return out;
 }
@@ -280,7 +320,8 @@ async function run(action, payload, ctx) {
   }
   if (action === 'me') {
     const cur = await currentSession(req);
-    return { signedIn: !!cur, email: cur ? cur.sess.email : null, totp: false, setupRequired: false, test: 'me-works' };
+    const creds = await L.readDoc('credentials.json', null);
+    return { signedIn: !!cur, email: cur ? cur.sess.email : null, totp: !!(creds && creds.totpSecret), setupRequired: !creds };
   }
 
   /* ---- everything below requires an active admin session ---- */
@@ -388,6 +429,7 @@ async function run(action, payload, ctx) {
     }
     case 'site.save': {
       const previous = await L.readDoc('site.json', null);
+      if (previous && payload && payload.redirects === undefined) payload.redirects = previous.redirects;
       const doc = validateSite(payload);
       if (previous) {
         const revs = await L.readDoc('site-revisions.json', { list: [] });

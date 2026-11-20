@@ -1,4 +1,56 @@
 {
+  "/123213.png": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "cc9fb2df1f6070c5bd1e8fa8f018b63a30a562f2fc825548b07b2cadc4d498fc",
+    "bytes": 1671174,
+    "format": "webp",
+    "src": "/assets/responsive/123213-cc9fb2df1f60-1536.webp",
+    "variants": [
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 4430
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 7552
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 11224
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 14202
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-1024.webp",
+        "width": 1024,
+        "height": 683,
+        "bytes": 21430
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-1280.webp",
+        "width": 1280,
+        "height": 853,
+        "bytes": 29996
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 39732
+      }
+    ]
+  },
   "/before-after-breast-enhancement.webp": {
     "width": 1536,
     "height": 1024,
@@ -204,6 +256,58 @@
         "width": 1600,
         "height": 600,
         "bytes": 65008
+      }
+    ]
+  },
+  "/Breast Augmentation Journey Infographic.png": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0ee6c0914b60c4f65a703b86f1d1b746d7891f7396cf69b11c31364108d2dc5d",
+    "bytes": 1954359,
+    "format": "webp",
+    "src": "/assets/responsive/breast-augmentation-journey-infographic-0ee6c0914b60-1536.webp",
+    "variants": [
+      {
+        "src": "/assets/responsive/breast-augmentation-journey-infographic-0ee6c0914b60-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 11196
+      },
+      {
+        "src": "/assets/responsive/breast-augmentation-journey-infographic-0ee6c0914b60-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 19098
+      },
+      {
+        "src": "/assets/responsive/breast-augmentation-journey-infographic-0ee6c0914b60-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 28556
+      },
+      {
+        "src": "/assets/responsive/breast-augmentation-journey-infographic-0ee6c0914b60-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 37282
+      },
+      {
+        "src": "/assets/responsive/breast-augmentation-journey-infographic-0ee6c0914b60-1024.webp",
+        "width": 1024,
+        "height": 683,
+        "bytes": 53922
+      },
+      {
+        "src": "/assets/responsive/breast-augmentation-journey-infographic-0ee6c0914b60-1280.webp",
+        "width": 1280,
+        "height": 853,
+        "bytes": 75812
+      },
+      {
+        "src": "/assets/responsive/breast-augmentation-journey-infographic-0ee6c0914b60-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 99488
       }
     ]
   },
@@ -886,6 +990,58 @@
         "width": 1254,
         "height": 1254,
         "bytes": 163142
+      }
+    ]
+  },
+  "/Breast Implant Placement Comparison.png": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "94d31d8e2a831239ef9da60c7dcb1a93fa3958309c40ac63e0f1afd5e2aa2a68",
+    "bytes": 2067159,
+    "format": "webp",
+    "src": "/assets/responsive/breast-implant-placement-comparison-94d31d8e2a83-1536.webp",
+    "variants": [
+      {
+        "src": "/assets/responsive/breast-implant-placement-comparison-94d31d8e2a83-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 11098
+      },
+      {
+        "src": "/assets/responsive/breast-implant-placement-comparison-94d31d8e2a83-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 20258
+      },
+      {
+        "src": "/assets/responsive/breast-implant-placement-comparison-94d31d8e2a83-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 31070
+      },
+      {
+        "src": "/assets/responsive/breast-implant-placement-comparison-94d31d8e2a83-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 41068
+      },
+      {
+        "src": "/assets/responsive/breast-implant-placement-comparison-94d31d8e2a83-1024.webp",
+        "width": 1024,
+        "height": 683,
+        "bytes": 62782
+      },
+      {
+        "src": "/assets/responsive/breast-implant-placement-comparison-94d31d8e2a83-1280.webp",
+        "width": 1280,
+        "height": 853,
+        "bytes": 88280
+      },
+      {
+        "src": "/assets/responsive/breast-implant-placement-comparison-94d31d8e2a83-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 118768
       }
     ]
   },
@@ -1948,6 +2104,59 @@
         "bytes": 121038
       }
     ]
+  },
+  "/Elegant Pink Beauty Lift Banner.png": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "cc9fb2df1f6070c5bd1e8fa8f018b63a30a562f2fc825548b07b2cadc4d498fc",
+    "bytes": 1671174,
+    "format": "webp",
+    "src": "/assets/responsive/123213-cc9fb2df1f60-1536.webp",
+    "variants": [
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 4430
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 7552
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 11224
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 14202
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-1024.webp",
+        "width": 1024,
+        "height": 683,
+        "bytes": 21430
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-1280.webp",
+        "width": 1280,
+        "height": 853,
+        "bytes": 29996
+      },
+      {
+        "src": "/assets/responsive/123213-cc9fb2df1f60-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 39732
+      }
+    ],
+    "canonicalSource": "/123213.png"
   },
   "/fat-transfer.webp": {
     "width": 1254,

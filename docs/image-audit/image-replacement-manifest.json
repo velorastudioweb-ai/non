@@ -1,0 +1,47 @@
+[
+  {
+    "page": "Home",
+    "route": "/",
+    "existingImagePath": "/assets/img/qh-independent-patient-education-portrait.svg (rendered as WebP derivatives)",
+    "recommendedReplacementFilename": "breast-enhancement-consultation-hero.png",
+    "recommendedDimensions": "1600x1200",
+    "description": "Photorealistic, non-patient-specific editorial consultation scene for the homepage hero; must be clearly labelled as illustration, not a treatment result.",
+    "adminCmsMapping": "page overlay field s0.f1 or site media library; update alt text and dimensions in admin Media Library"
+  },
+  {
+    "page": "Meet Doctors / independent education",
+    "route": "/meet-doctors/",
+    "existingImagePath": "/assets/img/qh-independent-patient-education-card-*.webp",
+    "recommendedReplacementFilename": "independent-patient-education-consultation.png",
+    "recommendedDimensions": "960x660",
+    "description": "Photorealistic consultation-planning scene without patient outcome claims.",
+    "adminCmsMapping": "media library asset; referenced by visual-plan key qh-independent-patient-education"
+  },
+  {
+    "page": "Breast Augmentation",
+    "route": "/surgical/breast-augmentation/",
+    "existingImagePath": "/assets/img/qh-augmentation-planning-banner-*.webp",
+    "recommendedReplacementFilename": "breast-augmentation-procedure-step-by-step.png",
+    "recommendedDimensions": "1600x640",
+    "description": "Educational procedural illustration showing planning concepts, not a surgical result.",
+    "adminCmsMapping": "visual-plan key qh-augmentation-planning; requires rebuild after replacement"
+  },
+  {
+    "page": "Breast Reduction",
+    "route": "/surgical/breast-reduction/",
+    "existingImagePath": "/assets/img/qh-reduction-planning-card-*.webp",
+    "recommendedReplacementFilename": "breast-reduction-surgery-card.png",
+    "recommendedDimensions": "960x660",
+    "description": "Educational card image for reduction planning and symptoms; no patient result.",
+    "adminCmsMapping": "visual-plan key qh-reduction-planning"
+  },
+  {
+    "page": "Breast Lift",
+    "route": "/surgical/breast-lift/",
+    "existingImagePath": "/assets/img/qh-mastopexy-planning-card-*.webp",
+    "recommendedReplacementFilename": "breast-lift-mastopexy-card.png",
+    "recommendedDimensions": "960x660",
+    "description": "Educational card image for mastopexy planning; no patient result.",
+    "adminCmsMapping": "visual-plan key qh-mastopexy-planning"
+  }
+]

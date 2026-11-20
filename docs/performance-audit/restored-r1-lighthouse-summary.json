@@ -1,0 +1,1071 @@
+[
+  {
+    "url": "http://localhost:8099/",
+    "lighthouseVersion": "13.5.0",
+    "time": "2026-11-09T02:03:35.497Z",
+    "mode": "mobile",
+    "scores": {
+      "performance": 82,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 4265.427,
+    "cls": 0.03856415620654556,
+    "tbt": 22,
+    "fcp": 2315.4269999999997,
+    "bytes": 631512,
+    "findings": [
+      {
+        "id": "first-contentful-paint",
+        "score": 0.74,
+        "title": "First Contentful Paint",
+        "value": "2.3 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "score": 0.43,
+        "title": "Largest Contentful Paint",
+        "value": "4.3 s"
+      },
+      {
+        "id": "speed-index",
+        "score": 0.91,
+        "title": "Speed Index",
+        "value": "3.3 s"
+      },
+      {
+        "id": "max-potential-fid",
+        "score": 0.99,
+        "title": "Max Potential First Input Delay",
+        "value": "70 ms"
+      },
+      {
+        "id": "interactive",
+        "score": 0.84,
+        "title": "Time to Interactive",
+        "value": "4.3 s"
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "score": 0.5,
+        "title": "Minimize main-thread work",
+        "value": "3.0 s",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "groupLabel",
+              "valueType": "text",
+              "label": "Category"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "granularity": 1,
+              "label": "Time Spent"
+            }
+          ],
+          "items": [
+            {
+              "group": "styleLayout",
+              "groupLabel": "Style & Layout",
+              "duration": 1768.628
+            },
+            {
+              "group": "other",
+              "groupLabel": "Other",
+              "duration": 798.6479999999979
+            },
+            {
+              "group": "scriptEvaluation",
+              "groupLabel": "Script Evaluation",
+              "duration": 189.28400000000005
+            },
+            {
+              "group": "paintCompositeRender",
+              "groupLabel": "Rendering",
+              "duration": 134.96800000000007
+            },
+            {
+              "group": "parseHTML",
+              "groupLabel": "Parse HTML & CSS",
+              "duration": 89.508
+            },
+            {
+              "group": "scriptParseCompile",
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 17.208
+            }
+          ],
+          "sortedBy": [
+            "duration"
+          ]
+        }
+      },
+      {
+        "id": "link-name",
+        "score": 0,
+        "title": "Links do not have a discernible name",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "subItemsHeading": {
+                "key": "relatedNode",
+                "valueType": "node"
+              },
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-0-A",
+                "path": "1,HTML,1,BODY,3,NAV,0,A",
+                "selector": "body.page-home > nav.mobile-quickbar > a",
+                "boundingRect": {
+                  "top": 769,
+                  "bottom": 817,
+                  "left": 24,
+                  "right": 115,
+                  "width": 91,
+                  "height": 48
+                },
+                "snippet": "<a href=\"tel:+919148717036\">",
+                "nodeLabel": "body.page-home > nav.mobile-quickbar > a",
+                "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-1-A",
+                "path": "1,HTML,1,BODY,3,NAV,1,A",
+                "selector": "body.page-home > nav.mobile-quickbar > a",
+                "boundingRect": {
+                  "top": 769,
+                  "bottom": 817,
+                  "left": 115,
+                  "right": 206,
+                  "width": 91,
+                  "height": 48
+                },
+                "snippet": "<a href=\"https://wa.me/919148717036?text=Hello%20Quantum%20Health%2C%20I%20would%20…\" target=\"_blank\" rel=\"noopener\">",
+                "nodeLabel": "body.page-home > nav.mobile-quickbar > a",
+                "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-2-A",
+                "path": "1,HTML,1,BODY,3,NAV,2,A",
+                "selector": "body.page-home > nav.mobile-quickbar > a",
+                "boundingRect": {
+                  "top": 769,
+                  "bottom": 817,
+                  "left": 206,
+                  "right": 297,
+                  "width": 91,
+                  "height": 48
+                },
+                "snippet": "<a href=\"/locations/\">",
+                "nodeLabel": "body.page-home > nav.mobile-quickbar > a",
+                "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-3-A",
+                "path": "1,HTML,1,BODY,3,NAV,3,A",
+                "selector": "body.page-home > nav.mobile-quickbar > a",
+                "boundingRect": {
+                  "top": 769,
+                  "bottom": 817,
+                  "left": 297,
+                  "right": 388,
+                  "width": 91,
+                  "height": 48
+                },
+                "snippet": "<a href=\"/contact/#appointment\">",
+                "nodeLabel": "body.page-home > nav.mobile-quickbar > a",
+                "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": [
+              "cat.name-role-value",
+              "wcag2a",
+              "wcag244",
+              "wcag412",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT6.a",
+              "EN-301-549",
+              "EN-9.2.4.4",
+              "EN-9.4.1.2",
+              "ACT",
+              "RGAAv4",
+              "RGAA-6.2.1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "unused-css-rules",
+        "score": 0,
+        "title": "Reduce unused CSS",
+        "value": "Est savings of 66 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://localhost:8099/assets/built/site-bded49d56bd3.css",
+              "wastedBytes": 68040,
+              "wastedPercent": 69.66172495699894,
+              "totalBytes": 97672
+            }
+          ],
+          "overallSavingsMs": 600,
+          "overallSavingsBytes": 68040,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 450,
+              "LCP": 600
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "score": 0.5,
+        "title": "Document request latency",
+        "value": "Est savings of 40 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 60 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 60,
+            "uncompressedResponseBytes": 40623,
+            "wastedBytes": 40623
+          }
+        }
+      },
+      {
+        "id": "forced-reflow-insight",
+        "score": 0,
+        "title": "Forced reflow",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "source",
+                  "valueType": "source-location",
+                  "label": "Source"
+                },
+                {
+                  "key": "reflowTime",
+                  "valueType": "ms",
+                  "granularity": 1,
+                  "label": "Total reflow time"
+                }
+              ],
+              "items": [
+                {
+                  "source": {
+                    "type": "text",
+                    "value": "[unattributed]"
+                  },
+                  "reflowTime": 346.194
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "image-delivery-insight",
+        "score": 0,
+        "title": "Improve image delivery",
+        "value": "Est savings of 104 KiB",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,0,DIV,1,DIV,1,ARTICLE,0,DIV,0,IMG",
+                "selector": "div.grid > article.card > div.card__media > img",
+                "boundingRect": {
+                  "top": 1516,
+                  "bottom": 1765,
+                  "left": 25,
+                  "right": 387,
+                  "width": 362,
+                  "height": 249
+                },
+                "snippet": "<img alt=\"Non-Surgical Breast Enlargement\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8099/assets/responsive/non-surgical-bf9edbf01ebb-768.webp\" width=\"1254\" height=\"1254\" srcset=\"/assets/responsive/non-surgical-bf9edbf01ebb-320.webp 320w, /assets/respon…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f7\">",
+                "nodeLabel": "Non-Surgical Breast Enlargement"
+              },
+              "url": "http://localhost:8099/assets/responsive/non-surgical-bf9edbf01ebb-768.webp",
+              "totalBytes": 61400,
+              "wastedBytes": 41654,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (768x768) for its displayed dimensions (436x436). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 41654
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-1-IMG",
+                "path": "1,HTML,1,BODY,1,HEADER,0,DIV,0,A,0,SPAN,0,IMG",
+                "selector": "div.container > a.brand > span.brand__ico > img.brand__logo",
+                "boundingRect": {
+                  "top": 14,
+                  "bottom": 56,
+                  "left": 24,
+                  "right": 66,
+                  "width": 42,
+                  "height": 42
+                },
+                "snippet": "<img class=\"brand__logo\" src=\"/assets/img/quantum-health-logo-mark.webp\" width=\"320\" height=\"320\" alt=\"\" loading=\"eager\" decoding=\"async\">",
+                "nodeLabel": "div.container > a.brand > span.brand__ico > img.brand__logo"
+              },
+              "url": "http://localhost:8099/assets/img/quantum-health-logo-mark.webp",
+              "totalBytes": 21330,
+              "wastedBytes": 20430,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image's download size.",
+                    "wastedBytes": 4263
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (320x320) for its displayed dimensions (74x74). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 20205
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-2-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,0,DIV,1,DIV,2,ARTICLE,0,DIV,0,IMG",
+                "selector": "div.grid > article.card > div.card__media > img",
+                "boundingRect": {
+                  "top": 2075,
+                  "bottom": 2324,
+                  "left": 25,
+                  "right": 387,
+                  "width": 362,
+                  "height": 249
+                },
+                "snippet": "<img alt=\"Education and Research\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8099/assets/responsive/education-research-49452734319e-76…\" width=\"1536\" height=\"1024\" srcset=\"/assets/responsive/education-research-49452734319e-320.webp 320w, /assets/…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f11\">",
+                "nodeLabel": "Education and Research"
+              },
+              "url": "http://localhost:8099/assets/responsive/education-research-49452734319e-768.webp",
+              "totalBytes": 53642,
+              "wastedBytes": 17144,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (768x512) for its displayed dimensions (634x422). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 17144
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-3-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,0,DIV,1,DIV,0,ARTICLE,0,DIV,0,IMG",
+                "selector": "div.grid > article.card > div.card__media > img",
+                "boundingRect": {
+                  "top": 986,
+                  "bottom": 1235,
+                  "left": 25,
+                  "right": 387,
+                  "width": 362,
+                  "height": 249
+                },
+                "snippet": "<img alt=\"Surgical Breast Enlargement\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8099/assets/responsive/surgical-e0e94529e38c-768.webp\" width=\"1254\" height=\"1254\" srcset=\"/assets/responsive/surgical-e0e94529e38c-320.webp 320w, /assets/responsive…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f3\">",
+                "nodeLabel": "Surgical Breast Enlargement"
+              },
+              "url": "http://localhost:8099/assets/responsive/surgical-e0e94529e38c-768.webp",
+              "totalBytes": 24080,
+              "wastedBytes": 16336,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (768x768) for its displayed dimensions (436x436). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 16336
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-4-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,0,SECTION,3,DIV,0,IMG",
+                "selector": "main#main > section.hero > div.hero__bg > img.hero__image",
+                "boundingRect": {
+                  "top": 71,
+                  "bottom": 730,
+                  "left": 0,
+                  "right": 412,
+                  "width": 412,
+                  "height": 658
+                },
+                "snippet": "<img class=\"hero__image\" alt=\"\" loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" style=\"position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover;\" src=\"http://localhost:8099/assets/responsive/hero-banner-7879e6996dde-768.webp\" width=\"1599\" height=\"893\" srcset=\"/assets/responsive/hero-banner-7879e6996dde-320.webp 320w, /assets/respons…\" sizes=\"100vw\" data-qh-f=\"s0.f0\">",
+                "nodeLabel": "main#main > section.hero > div.hero__bg > img.hero__image"
+              },
+              "url": "http://localhost:8099/assets/responsive/hero-banner-7879e6996dde-768.webp",
+              "totalBytes": 30052,
+              "wastedBytes": 10863,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image's download size.",
+                    "wastedBytes": 10863
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 106427
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "score": 0,
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "2B993FC1D803A2916B7560DBE064E7E6": {
+                    "url": "http://localhost:8099/",
+                    "navStartToEndTime": 136,
+                    "transferSize": 60840,
+                    "isLongest": true,
+                    "children": {
+                      "2452.5": {
+                        "url": "http://localhost:8099/assets/built/site-bded49d56bd3.css",
+                        "navStartToEndTime": 323,
+                        "transferSize": 97889,
+                        "isLongest": true,
+                        "children": {
+                          "2452.59": {
+                            "url": "http://localhost:8099/assets/fonts/pinyon-script-v24-normal-latin.woff2",
+                            "navStartToEndTime": 1067,
+                            "transferSize": 39239,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "2452.46": {
+                            "url": "http://localhost:8099/assets/fonts/cormorant-garamond-v21-italic-latin.woff2",
+                            "navStartToEndTime": 1033,
+                            "transferSize": 39455,
+                            "children": {}
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 1067
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "no origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "score": 0,
+        "title": "Render-blocking requests",
+        "value": "Est savings of 560 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://localhost:8099/assets/built/site-bded49d56bd3.css",
+              "totalBytes": 97889,
+              "wastedMs": 672
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "http://localhost:8099/",
+    "lighthouseVersion": "13.5.0",
+    "time": "2026-11-09T02:04:03.253Z",
+    "mode": "desktop",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 1026.096404115964,
+    "cls": 0.027711853006225615,
+    "tbt": 18,
+    "fcp": 606.0964041159641,
+    "bytes": 596667,
+    "findings": [
+      {
+        "id": "first-contentful-paint",
+        "score": 0.99,
+        "title": "First Contentful Paint",
+        "value": "0.6 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "score": 0.94,
+        "title": "Largest Contentful Paint",
+        "value": "1.0 s"
+      },
+      {
+        "id": "speed-index",
+        "score": 0.94,
+        "title": "Speed Index",
+        "value": "1.1 s"
+      },
+      {
+        "id": "max-potential-fid",
+        "score": 0.99,
+        "title": "Max Potential First Input Delay",
+        "value": "70 ms"
+      },
+      {
+        "id": "unused-css-rules",
+        "score": 0,
+        "title": "Reduce unused CSS",
+        "value": "Est savings of 58 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://localhost:8099/assets/built/site-bded49d56bd3.css",
+              "wastedBytes": 59257,
+              "wastedPercent": 60.669383241870754,
+              "totalBytes": 97672
+            }
+          ],
+          "overallSavingsMs": 120,
+          "overallSavingsBytes": 59257,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 40,
+              "LCP": 120
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "score": 0.5,
+        "title": "Document request latency",
+        "value": "Est savings of 40 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 6 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 6,
+            "uncompressedResponseBytes": 40623,
+            "wastedBytes": 40623
+          }
+        }
+      },
+      {
+        "id": "forced-reflow-insight",
+        "score": 0,
+        "title": "Forced reflow",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "source",
+                  "valueType": "source-location",
+                  "label": "Top function call"
+                },
+                {
+                  "key": "reflowTime",
+                  "valueType": "ms",
+                  "granularity": 1,
+                  "label": "Total reflow time"
+                }
+              ],
+              "items": [
+                {
+                  "source": {
+                    "type": "source-location",
+                    "url": "http://localhost:8099/assets/built/motion-860271a88114.js",
+                    "urlProvider": "network",
+                    "line": 1,
+                    "column": 386
+                  },
+                  "reflowTime": 32.421
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "source",
+                  "valueType": "source-location",
+                  "label": "Source"
+                },
+                {
+                  "key": "reflowTime",
+                  "valueType": "ms",
+                  "granularity": 1,
+                  "label": "Total reflow time"
+                }
+              ],
+              "items": [
+                {
+                  "source": {
+                    "type": "source-location",
+                    "url": "http://localhost:8099/assets/built/motion-860271a88114.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 3406
+                  },
+                  "reflowTime": 11.866
+                },
+                {
+                  "source": {
+                    "type": "source-location",
+                    "url": "http://localhost:8099/assets/built/motion-860271a88114.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 3790
+                  },
+                  "reflowTime": 20.555
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "image-delivery-insight",
+        "score": 0.5,
+        "title": "Improve image delivery",
+        "value": "Est savings of 57 KiB",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-9-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,0,DIV,1,DIV,1,ARTICLE,0,DIV,0,IMG",
+                "selector": "div.grid > article.card > div.card__media > img",
+                "boundingRect": {
+                  "top": 1181,
+                  "bottom": 1451,
+                  "left": 474,
+                  "right": 866,
+                  "width": 392,
+                  "height": 270
+                },
+                "snippet": "<img alt=\"Non-Surgical Breast Enlargement\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8099/assets/responsive/non-surgical-bf9edbf01ebb-480.webp\" width=\"1254\" height=\"1254\" srcset=\"/assets/responsive/non-surgical-bf9edbf01ebb-320.webp 320w, /assets/respon…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f7\">",
+                "nodeLabel": "Non-Surgical Breast Enlargement"
+              },
+              "url": "http://localhost:8099/assets/responsive/non-surgical-bf9edbf01ebb-480.webp",
+              "totalBytes": 31730,
+              "wastedBytes": 22231,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (480x480) for its displayed dimensions (263x263). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 22231
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-10-IMG",
+                "path": "1,HTML,1,BODY,1,HEADER,0,DIV,0,A,0,SPAN,0,IMG",
+                "selector": "div.container > a.brand > span.brand__ico > img.brand__logo",
+                "boundingRect": {
+                  "top": 20,
+                  "bottom": 62,
+                  "left": 70,
+                  "right": 112,
+                  "width": 42,
+                  "height": 42
+                },
+                "snippet": "<img class=\"brand__logo\" src=\"/assets/img/quantum-health-logo-mark.webp\" width=\"320\" height=\"320\" alt=\"\" loading=\"eager\" decoding=\"async\">",
+                "nodeLabel": "div.container > a.brand > span.brand__ico > img.brand__logo"
+              },
+              "url": "http://localhost:8099/assets/img/quantum-health-logo-mark.webp",
+              "totalBytes": 21330,
+              "wastedBytes": 21036,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image's download size.",
+                    "wastedBytes": 4263
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (320x320) for its displayed dimensions (42x42). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 20963
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,0,SECTION,3,DIV,0,IMG",
+                "selector": "main#main > section.hero > div.hero__bg > img.hero__image",
+                "boundingRect": {
+                  "top": 78,
+                  "bottom": 830,
+                  "left": 0,
+                  "right": 1340,
+                  "width": 1340,
+                  "height": 752
+                },
+                "snippet": "<img class=\"hero__image\" alt=\"\" loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" style=\"position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover;\" src=\"http://localhost:8099/assets/responsive/hero-banner-7879e6996dde-1536.webp\" width=\"1599\" height=\"893\" srcset=\"/assets/responsive/hero-banner-7879e6996dde-320.webp 320w, /assets/respons…\" sizes=\"100vw\" data-qh-f=\"s0.f0\">",
+                "nodeLabel": "main#main > section.hero > div.hero__bg > img.hero__image"
+              },
+              "url": "http://localhost:8099/assets/responsive/hero-banner-7879e6996dde-1536.webp",
+              "totalBytes": 75034,
+              "wastedBytes": 15455,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (1515x858) for its displayed dimensions (1359x759). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 15455
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 58722
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "score": 0,
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "FE2F6ACACAA03CAFD6AA286761AE158A": {
+                    "url": "http://localhost:8099/",
+                    "navStartToEndTime": 46,
+                    "transferSize": 60840,
+                    "isLongest": true,
+                    "children": {
+                      "22684.5": {
+                        "url": "http://localhost:8099/assets/built/site-bded49d56bd3.css",
+                        "navStartToEndTime": 117,
+                        "transferSize": 97889,
+                        "isLongest": true,
+                        "children": {
+                          "22684.59": {
+                            "url": "http://localhost:8099/assets/fonts/pinyon-script-v24-normal-latin.woff2",
+                            "navStartToEndTime": 659,
+                            "transferSize": 39239,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "22684.46": {
+                            "url": "http://localhost:8099/assets/fonts/cormorant-garamond-v21-italic-latin.woff2",
+                            "navStartToEndTime": 657,
+                            "transferSize": 39455,
+                            "children": {}
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 659
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "no origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "score": 0,
+        "title": "Render-blocking requests",
+        "value": "Est savings of 150 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://localhost:8099/assets/built/site-bded49d56bd3.css",
+              "totalBytes": 97889,
+              "wastedMs": 135
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

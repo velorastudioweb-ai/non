@@ -583,6 +583,7 @@ function resizeToDataUrl(file) {
     img.onload = () => {
       const max = 1920;
       let w = img.width, h = img.height;
+      if (!w || !h) { URL.revokeObjectURL(url); reject(new Error('Invalid image dimensions.')); return; }
       if (w > max) { h = Math.round(h * max / w); w = max; }
       const c = document.createElement('canvas'); c.width = w; c.height = h;
       c.getContext('2d').drawImage(img, 0, 0, w, h);
@@ -592,7 +593,7 @@ function resizeToDataUrl(file) {
       if (!out || out.indexOf('data:image/webp') !== 0) out = c.toDataURL('image/jpeg', 0.88);
       resolve(out);
     };
-    img.onerror = reject;
+    img.onerror = () => reject(new Error('Could not read this image file.'));
     img.src = url;
   });
 }
@@ -606,7 +607,7 @@ VIEWS.doctors = async function () {
   let list = (data.list || []).slice().sort((a, b) => (a.order || 0) - (b.order || 0));
   const v = $('#view');
   tb.appendChild(el('button', { class: 'btn ghost small', onclick: async () => { try { await api('doctors.save', { list }); toast('Doctors saved'); } catch (e) { toast(e.message, true); } } }, 'Save'));
-  tb.appendChild(el('button', { class: 'btn primary small', onclick: async () => { try { await api('doctors.save', { list, publish: true }); toast('Doctors published to /about-us/'); } catch (e) { toast(e.message, true); } } }, 'Save & publish page'));
+  tb.appendChild(el('button', { class: 'btn primary small', onclick: async () => { try { await api('doctors.save', { list, publish: true }); toast('Doctors published to /meet-doctors/'); } catch (e) { toast(e.message, true); } } }, 'Save & publish page'));
   function draw() {
     v.innerHTML = '';
     const card = el('div', { class: 'card' });

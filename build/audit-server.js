@@ -31,6 +31,10 @@ async function startAuditServer(base) {
   const server = http.createServer((req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
     if (pathname === '/api/contact') return require('../api/contact')(req, res);
+    if (pathname === '/api/qh/content' || pathname === '/api/qh/content/') {
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      return res.end(JSON.stringify({ overlay: {}, site: {} }));
+    }
     const requested = path.resolve(snapshot, '.' + pathname);
     let file = requested;
     if (!file.startsWith(snapshot + path.sep) && file !== snapshot) { res.writeHead(400); return res.end(); }

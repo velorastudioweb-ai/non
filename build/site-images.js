@@ -21,9 +21,12 @@ const siteImages = Object.freeze({
   // conceptual artwork rather than presenting a new clinical image.
   fatTransferBanner: { src: '/assets/img/qh-fat-transfer-tissue-banner-1600.webp', width: 1600, height: 640, alt: 'Educational illustration of fat-tissue and cannula concepts for fat transfer' },
   breastLiftBanner: { src: '/assets/img/qh-mastopexy-planning-banner-1600.webp', width: 1600, height: 640, alt: 'Educational illustration of breast-lift incision-pattern concepts' },
+  // Supplied banner artwork (November 2026) for the breast-lift topic card.
+  elegantPinkBeautyLiftBanner: { src: '/Elegant Pink Beauty Lift Banner.png', width: 1536, height: 1024, alt: 'Elegant pink beauty lift banner artwork for breast lift surgery' },
   breastRevisionBanner: { src: '/assets/img/qh-implant-revision-banner-1600.webp', width: 1600, height: 640, alt: 'Educational illustration of implant review and revision planning' },
   breastFillerRemovalBanner: { src: '/assets/img/qh-filler-removal-assessment-banner-1600.webp', width: 1600, height: 640, alt: 'Educational illustration of assessment of previously injected materials' },
   breastReductionBanner: { src: '/assets/img/qh-reduction-planning-banner-1600.webp', width: 1600, height: 640, alt: 'Educational illustration of assessment before breast reduction' },
+  breastReduction: { src: '/123213.png', width: 1536, height: 1024, alt: 'Breast reduction surgery: benefits, techniques and recovery' },
   breastReductionBenefits: { src: '/Breast Reduction Benefits Infographic.png', width: 1536, height: 1024, alt: 'Infographic summarising the benefits of breast reduction surgery' },
   nonSurgicalOverview: { src: '/non surgical.webp', width: 1254, height: 1254, alt: 'Non-surgical breast enlargement evidence overview' },
   nonSurgicalHero: { src: '/Non-Surgical Breast Enhancement Infographic.png', width: 2048, height: 768, alt: 'Non-surgical breast enhancement evidence overview' },
@@ -38,7 +41,7 @@ const siteImages = Object.freeze({
   // infographic between implant and fat-transfer concepts.
   breastImplants: { src: '/Cosmetic Implant Infographic in Burgundy.png', width: 2048, height: 768, alt: 'Breast implants' },
   roundVsAnatomical: { src: '/Round vs. Anatomical Implants_ A Visual Guide.png', width: 1536, height: 1024, alt: 'Infographic comparing round and anatomical (teardrop) breast implants: shape, appearance, rotation risk and practical notes, covering symmetrical dome shape with more upper-pole fullness versus a teardrop shape with a more natural slope, rotation behaviour, and questions to ask your surgeon' },
-  breastImplantPlacement: { src: '/Breast Implant Placement Guide.png', width: 1536, height: 1024, alt: 'Infographic comparing breast implant placement options: subglandular over the muscle, submuscular under the muscle and dual plane, showing how each affects appearance, recovery, complications and final shape, with key takeaways and questions to ask your surgeon' },
+  breastImplantPlacement: { src: '/Breast Implant Placement Comparison.png', width: 1536, height: 1024, alt: 'Infographic comparing breast implant placement options: subglandular over the muscle, submuscular under the muscle and dual plane, showing how each affects appearance, recovery, complications and final shape, with key takeaways and questions to ask your surgeon' },
   fatTransfer: { src: '/Breast Fat Transfer Medical Infographic.png', width: 1254, height: 1254, alt: 'Fat transfer breast augmentation' },
   fatTransferGuide: { src: '/dfsjifl.png', width: 1254, height: 1254, alt: 'Illustration of fat-transfer breast augmentation from liposuction to transfer' },
   breastAugmentation: { src: '/Breast Augmentation Options Infographic.png', width: 1536, height: 1024, alt: 'Breast augmentation options' },
@@ -47,6 +50,8 @@ const siteImages = Object.freeze({
   breastAugmentationCandidacy: { src: '/Preparing for Breast Augmentation.png', width: 1536, height: 1024, alt: 'Illustration of a woman considering breast augmentation, surrounded by assessment and preparation themes: a clinician consultation, a health checklist with blood-sample tubes, medication, a no-smoking symbol, a breast outline on a planning card, recovery pillows and towels, and a support bra' },
   breastAugmentationPreparation: { src: '/Preparing for Breast Augmentation.png', width: 1536, height: 1024, alt: 'Illustration of breast augmentation preparation with a consultation, medical checks, medicines, no-smoking guidance, a recovery checklist and home arrangements' },
   breastAugmentationProcedure: { src: '/Breast Augmentation Procedure Journey.png', width: 1536, height: 1024, alt: 'Illustration of the breast augmentation journey from consultation and anaesthesia to surgery, recovery and follow-up' },
+  // Supplied infographic (November 2026) for the "procedure step by step" card.
+  breastAugmentationJourney: { src: '/Breast Augmentation Journey Infographic.png', width: 1536, height: 1024, alt: 'Infographic of the breast augmentation journey from consultation and anaesthesia to surgery, recovery and follow-up' },
   breastAugmentationPlanning: { src: '/Breast Augmentation Options Infographic.png', width: 1536, height: 1024, alt: 'Breast augmentation options and planning' },
   breastAugmentationResults: { src: '/Breast Augmentation Results Timeline.png', width: 1536, height: 1024, alt: 'Timeline illustration of breast augmentation results from the first one to two weeks through settling at one to three months, stabilisation at six to twelve months and the long term years later' },
   siliconeVsSaline: { src: '/Silicone vs Saline Implant Guide.png', width: 1536, height: 1024, alt: 'Infographic comparing silicone gel and saline breast implants, covering feel, appearance, rupture detection, monitoring and questions to ask your surgeon' },
