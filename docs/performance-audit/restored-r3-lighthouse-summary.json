@@ -350,10 +350,10 @@
                   "width": 42,
                   "height": 42
                 },
-                "snippet": "<img class=\"brand__logo\" src=\"/assets/img/quantum-health-logo-mark.webp\" width=\"320\" height=\"320\" alt=\"\" loading=\"eager\" decoding=\"async\">",
+                "snippet": "<img class=\"brand__logo\" src=\"/images/home/quantum-health-logo-mark.webp\" width=\"320\" height=\"320\" alt=\"\" loading=\"eager\" decoding=\"async\">",
                 "nodeLabel": "div.container > a.brand > span.brand__ico > img.brand__logo"
               },
-              "url": "http://localhost:8099/assets/img/quantum-health-logo-mark.webp",
+              "url": "http://localhost:8099/images/home/quantum-health-logo-mark.webp",
               "totalBytes": 21330,
               "wastedBytes": 20430,
               "subItems": {
@@ -861,10 +861,10 @@
                   "width": 42,
                   "height": 42
                 },
-                "snippet": "<img class=\"brand__logo\" src=\"/assets/img/quantum-health-logo-mark.webp\" width=\"320\" height=\"320\" alt=\"\" loading=\"eager\" decoding=\"async\">",
+                "snippet": "<img class=\"brand__logo\" src=\"/images/home/quantum-health-logo-mark.webp\" width=\"320\" height=\"320\" alt=\"\" loading=\"eager\" decoding=\"async\">",
                 "nodeLabel": "div.container > a.brand > span.brand__ico > img.brand__logo"
               },
-              "url": "http://localhost:8099/assets/img/quantum-health-logo-mark.webp",
+              "url": "http://localhost:8099/images/home/quantum-health-logo-mark.webp",
               "totalBytes": 21330,
               "wastedBytes": 21036,
               "subItems": {

@@ -88,7 +88,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-evidence-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -126,7 +126,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-education-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-education-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -164,7 +164,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-augmentation-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-augmentation-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -278,7 +278,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-fat-transfer-tissue-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-fat-transfer-tissue-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -316,7 +316,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-mastopexy-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-mastopexy-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -354,7 +354,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-implant-revision-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-implant-revision-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -392,7 +392,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-removal-assessment-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-removal-assessment-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -430,7 +430,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-reduction-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-reduction-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -468,7 +468,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-chest-contouring-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-chest-contouring-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -506,7 +506,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-without-surgery-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-without-surgery-evidence-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -544,7 +544,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-safety-review-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-safety-review-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -582,7 +582,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-product-caution-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-product-caution-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -620,7 +620,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-cog-suture-material-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-cog-suture-material-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -658,7 +658,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-smooth-suture-material-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-smooth-suture-material-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -696,7 +696,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-prp-preparation-tube-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-prp-preparation-tube-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -734,7 +734,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-biostimulator-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-biostimulator-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -772,7 +772,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-plla-material-concept-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-plla-material-concept-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -810,7 +810,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-regenerative-laboratory-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-regenerative-laboratory-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -848,7 +848,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-understanding-options-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-understanding-options-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -886,7 +886,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-breast-tissue-schematic-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-breast-tissue-schematic-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -924,7 +924,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-comparing-treatment-options-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-comparing-treatment-options-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -962,7 +962,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-safety-informed-choice-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-safety-informed-choice-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1000,7 +1000,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-scientific-source-references-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-scientific-source-references-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1038,7 +1038,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-medical-terms-reference-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-medical-terms-reference-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1076,7 +1076,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-shared-questions-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-shared-questions-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1114,7 +1114,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-external-research-library-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1152,7 +1152,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-independent-patient-education-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-independent-patient-education-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1190,7 +1190,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-website-enquiries-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-website-enquiries-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1469,7 +1469,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-evidence-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1507,7 +1507,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-education-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-education-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1545,7 +1545,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-augmentation-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-augmentation-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1659,7 +1659,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-fat-transfer-tissue-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-fat-transfer-tissue-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1697,7 +1697,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-mastopexy-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-mastopexy-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1735,7 +1735,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-implant-revision-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-implant-revision-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1773,7 +1773,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-removal-assessment-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-removal-assessment-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1811,7 +1811,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-reduction-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-reduction-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1849,7 +1849,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-chest-contouring-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-chest-contouring-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1887,7 +1887,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-without-surgery-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-without-surgery-evidence-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1925,7 +1925,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-safety-review-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-safety-review-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -1963,7 +1963,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-product-caution-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-product-caution-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2001,7 +2001,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-cog-suture-material-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-cog-suture-material-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2039,7 +2039,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-smooth-suture-material-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-smooth-suture-material-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2077,7 +2077,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-prp-preparation-tube-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-prp-preparation-tube-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2115,7 +2115,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-biostimulator-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-biostimulator-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2153,7 +2153,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-plla-material-concept-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-plla-material-concept-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2191,7 +2191,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-regenerative-laboratory-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-regenerative-laboratory-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2229,7 +2229,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-understanding-options-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-understanding-options-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2267,7 +2267,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-breast-tissue-schematic-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-breast-tissue-schematic-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2305,7 +2305,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-comparing-treatment-options-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-comparing-treatment-options-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2343,7 +2343,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-safety-informed-choice-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-safety-informed-choice-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2381,7 +2381,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-scientific-source-references-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-scientific-source-references-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2419,7 +2419,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-medical-terms-reference-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-medical-terms-reference-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2457,7 +2457,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-shared-questions-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-shared-questions-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2495,7 +2495,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-external-research-library-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2533,7 +2533,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-independent-patient-education-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-independent-patient-education-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2571,7 +2571,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-website-enquiries-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-website-enquiries-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2850,7 +2850,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-evidence-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2888,7 +2888,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-education-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-education-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -2926,7 +2926,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-augmentation-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-augmentation-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3040,7 +3040,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-fat-transfer-tissue-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-fat-transfer-tissue-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3078,7 +3078,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-mastopexy-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-mastopexy-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3116,7 +3116,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-implant-revision-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-implant-revision-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3154,7 +3154,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-removal-assessment-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-removal-assessment-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3192,7 +3192,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-reduction-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-reduction-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3230,7 +3230,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-chest-contouring-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-chest-contouring-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3268,7 +3268,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-without-surgery-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-without-surgery-evidence-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3306,7 +3306,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-safety-review-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-safety-review-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3344,7 +3344,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-product-caution-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-product-caution-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3382,7 +3382,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-cog-suture-material-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-cog-suture-material-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3420,7 +3420,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-smooth-suture-material-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-smooth-suture-material-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3458,7 +3458,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-prp-preparation-tube-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-prp-preparation-tube-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3496,7 +3496,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-biostimulator-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-biostimulator-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3534,7 +3534,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-plla-material-concept-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-plla-material-concept-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3572,7 +3572,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-regenerative-laboratory-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-regenerative-laboratory-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3610,7 +3610,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-understanding-options-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-understanding-options-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3648,7 +3648,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-breast-tissue-schematic-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-breast-tissue-schematic-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3686,7 +3686,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-comparing-treatment-options-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-comparing-treatment-options-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3724,7 +3724,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-safety-informed-choice-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-safety-informed-choice-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3762,7 +3762,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-scientific-source-references-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-scientific-source-references-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3800,7 +3800,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-medical-terms-reference-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-medical-terms-reference-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3838,7 +3838,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-shared-questions-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-shared-questions-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3876,7 +3876,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-external-research-library-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3914,7 +3914,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-independent-patient-education-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-independent-patient-education-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -3952,7 +3952,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-website-enquiries-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-website-enquiries-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4231,7 +4231,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-evidence-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4269,7 +4269,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-education-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-education-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4307,7 +4307,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-augmentation-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-augmentation-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4421,7 +4421,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-fat-transfer-tissue-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-fat-transfer-tissue-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4459,7 +4459,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-mastopexy-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-mastopexy-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4497,7 +4497,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-implant-revision-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-implant-revision-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4535,7 +4535,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-removal-assessment-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-removal-assessment-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4573,7 +4573,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-reduction-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-reduction-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4611,7 +4611,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-chest-contouring-planning-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-chest-contouring-planning-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4649,7 +4649,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-without-surgery-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-without-surgery-evidence-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4687,7 +4687,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-safety-review-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-safety-review-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4725,7 +4725,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-product-caution-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-product-caution-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4763,7 +4763,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-cog-suture-material-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-cog-suture-material-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4801,7 +4801,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-smooth-suture-material-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-smooth-suture-material-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4839,7 +4839,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-prp-preparation-tube-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-prp-preparation-tube-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4877,7 +4877,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-biostimulator-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-biostimulator-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4915,7 +4915,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-plla-material-concept-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-plla-material-concept-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4953,7 +4953,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-regenerative-laboratory-research-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-regenerative-laboratory-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -4991,7 +4991,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-understanding-options-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-understanding-options-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5029,7 +5029,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-breast-tissue-schematic-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-breast-tissue-schematic-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5067,7 +5067,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-comparing-treatment-options-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-comparing-treatment-options-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5105,7 +5105,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-safety-informed-choice-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-safety-informed-choice-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5143,7 +5143,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-scientific-source-references-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-scientific-source-references-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5181,7 +5181,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-medical-terms-reference-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-medical-terms-reference-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5219,7 +5219,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-shared-questions-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-shared-questions-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5257,7 +5257,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-external-research-library-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5295,7 +5295,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-independent-patient-education-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-independent-patient-education-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5333,7 +5333,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-website-enquiries-banner-640.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-website-enquiries-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5612,7 +5612,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-evidence-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-evidence-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5650,7 +5650,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-education-research-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-education-research-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5688,7 +5688,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-augmentation-planning-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-augmentation-planning-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5802,7 +5802,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-fat-transfer-tissue-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-fat-transfer-tissue-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5840,7 +5840,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-mastopexy-planning-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-mastopexy-planning-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5878,7 +5878,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-implant-revision-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-implant-revision-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5916,7 +5916,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-removal-assessment-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-removal-assessment-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5954,7 +5954,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-reduction-planning-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-reduction-planning-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -5992,7 +5992,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-chest-contouring-planning-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-chest-contouring-planning-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6030,7 +6030,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-without-surgery-evidence-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-without-surgery-evidence-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6068,7 +6068,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-safety-review-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-safety-review-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6106,7 +6106,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-product-caution-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-product-caution-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6144,7 +6144,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-cog-suture-material-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-cog-suture-material-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6182,7 +6182,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-smooth-suture-material-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-smooth-suture-material-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6220,7 +6220,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-prp-preparation-tube-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-prp-preparation-tube-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6258,7 +6258,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-biostimulator-research-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-biostimulator-research-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6296,7 +6296,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-plla-material-concept-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-plla-material-concept-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6334,7 +6334,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-regenerative-laboratory-research-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-regenerative-laboratory-research-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6372,7 +6372,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-understanding-options-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-understanding-options-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6410,7 +6410,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-breast-tissue-schematic-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-breast-tissue-schematic-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6448,7 +6448,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-comparing-treatment-options-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-comparing-treatment-options-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6486,7 +6486,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-safety-informed-choice-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-safety-informed-choice-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6524,7 +6524,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-scientific-source-references-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-scientific-source-references-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6562,7 +6562,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-medical-terms-reference-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-medical-terms-reference-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6600,7 +6600,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-shared-questions-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-shared-questions-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6638,7 +6638,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-external-research-library-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-external-research-library-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6676,7 +6676,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-independent-patient-education-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-independent-patient-education-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6714,7 +6714,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-website-enquiries-banner-960.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-website-enquiries-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -6993,7 +6993,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-evidence-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-evidence-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7031,7 +7031,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-education-research-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-education-research-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7069,7 +7069,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-augmentation-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-augmentation-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7183,7 +7183,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7221,7 +7221,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-mastopexy-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-mastopexy-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7259,7 +7259,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-implant-revision-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-implant-revision-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7297,7 +7297,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-removal-assessment-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7335,7 +7335,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-reduction-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-reduction-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7373,7 +7373,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-chest-contouring-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-chest-contouring-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7411,7 +7411,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-without-surgery-evidence-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-without-surgery-evidence-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7449,7 +7449,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-safety-review-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-safety-review-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7487,7 +7487,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-product-caution-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-product-caution-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7525,7 +7525,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-cog-suture-material-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-cog-suture-material-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7563,7 +7563,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-smooth-suture-material-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-smooth-suture-material-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7601,7 +7601,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-prp-preparation-tube-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-prp-preparation-tube-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7639,7 +7639,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-biostimulator-research-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-biostimulator-research-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7677,7 +7677,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-plla-material-concept-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-plla-material-concept-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7715,7 +7715,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-regenerative-laboratory-research-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-regenerative-laboratory-research-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7753,7 +7753,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-understanding-options-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-understanding-options-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7791,7 +7791,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-breast-tissue-schematic-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-breast-tissue-schematic-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7829,7 +7829,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-comparing-treatment-options-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-comparing-treatment-options-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7867,7 +7867,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-safety-informed-choice-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-safety-informed-choice-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7905,7 +7905,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-scientific-source-references-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-scientific-source-references-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7943,7 +7943,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-medical-terms-reference-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-medical-terms-reference-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -7981,7 +7981,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-shared-questions-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-shared-questions-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8019,7 +8019,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-external-research-library-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-external-research-library-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8057,7 +8057,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-independent-patient-education-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-independent-patient-education-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8095,7 +8095,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-website-enquiries-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-website-enquiries-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8298,7 +8298,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/hero-banner.webp",
+          "src": "http://127.0.0.1:58864/images/banners/hero-banner.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8336,7 +8336,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/Breast%20Augmentation%20Consultation%20Illustration.webp",
+          "src": "http://127.0.0.1:58864/images/surgical/breast-augmentation-consultation-illustration.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8374,7 +8374,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-evidence-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-evidence-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8412,7 +8412,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-education-research-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-education-research-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8450,7 +8450,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-augmentation-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-augmentation-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8488,7 +8488,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/implants.webp",
+          "src": "http://127.0.0.1:58864/images/surgical/implants.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8526,7 +8526,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/implants.webp",
+          "src": "http://127.0.0.1:58864/images/surgical/implants.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8564,7 +8564,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8602,7 +8602,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-mastopexy-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-mastopexy-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8640,7 +8640,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-implant-revision-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-implant-revision-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8678,7 +8678,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-removal-assessment-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8716,7 +8716,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-reduction-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-reduction-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8754,7 +8754,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-chest-contouring-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-chest-contouring-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8792,7 +8792,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-without-surgery-evidence-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-without-surgery-evidence-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8830,7 +8830,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-safety-review-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-safety-review-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8868,7 +8868,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-product-caution-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-product-caution-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8906,7 +8906,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-cog-suture-material-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-cog-suture-material-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8944,7 +8944,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-smooth-suture-material-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-smooth-suture-material-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -8982,7 +8982,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-prp-preparation-tube-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-prp-preparation-tube-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9020,7 +9020,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-biostimulator-research-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-biostimulator-research-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9058,7 +9058,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-plla-material-concept-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-plla-material-concept-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9096,7 +9096,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-regenerative-laboratory-research-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-regenerative-laboratory-research-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9134,7 +9134,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-understanding-options-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-understanding-options-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9172,7 +9172,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-breast-tissue-schematic-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-breast-tissue-schematic-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9210,7 +9210,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-comparing-treatment-options-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-comparing-treatment-options-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9248,7 +9248,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-safety-informed-choice-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-safety-informed-choice-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9286,7 +9286,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-scientific-source-references-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-scientific-source-references-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9324,7 +9324,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-medical-terms-reference-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-medical-terms-reference-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9362,7 +9362,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-shared-questions-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-shared-questions-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9400,7 +9400,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-external-research-library-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-external-research-library-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9438,7 +9438,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-independent-patient-education-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-independent-patient-education-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9476,7 +9476,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-website-enquiries-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-website-enquiries-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9679,7 +9679,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/hero-banner.webp",
+          "src": "http://127.0.0.1:58864/images/banners/hero-banner.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9717,7 +9717,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/Breast%20Augmentation%20Consultation%20Illustration.webp",
+          "src": "http://127.0.0.1:58864/images/surgical/breast-augmentation-consultation-illustration.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9755,7 +9755,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-evidence-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-evidence-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9793,7 +9793,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-education-research-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-education-research-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9831,7 +9831,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-augmentation-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-augmentation-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9869,7 +9869,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/implants.webp",
+          "src": "http://127.0.0.1:58864/images/surgical/implants.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9907,7 +9907,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/implants.webp",
+          "src": "http://127.0.0.1:58864/images/surgical/implants.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9945,7 +9945,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -9983,7 +9983,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-mastopexy-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-mastopexy-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10021,7 +10021,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-implant-revision-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-implant-revision-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10059,7 +10059,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-removal-assessment-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10097,7 +10097,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-reduction-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-reduction-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10135,7 +10135,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-chest-contouring-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-chest-contouring-planning-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10173,7 +10173,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-without-surgery-evidence-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-without-surgery-evidence-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10211,7 +10211,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-non-surgical-safety-review-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-non-surgical-safety-review-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10249,7 +10249,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-filler-product-caution-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-filler-product-caution-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10287,7 +10287,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-cog-suture-material-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-cog-suture-material-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10325,7 +10325,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-smooth-suture-material-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-smooth-suture-material-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10363,7 +10363,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-prp-preparation-tube-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-prp-preparation-tube-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10401,7 +10401,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-biostimulator-research-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-biostimulator-research-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10439,7 +10439,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-plla-material-concept-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-plla-material-concept-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10477,7 +10477,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-regenerative-laboratory-research-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-regenerative-laboratory-research-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10515,7 +10515,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-understanding-options-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-understanding-options-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10553,7 +10553,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-breast-tissue-schematic-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-breast-tissue-schematic-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10591,7 +10591,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-comparing-treatment-options-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-comparing-treatment-options-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10629,7 +10629,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-safety-informed-choice-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-safety-informed-choice-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10667,7 +10667,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-scientific-source-references-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-scientific-source-references-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10705,7 +10705,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-medical-terms-reference-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-medical-terms-reference-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10743,7 +10743,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-shared-questions-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-shared-questions-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10781,7 +10781,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-external-research-library-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-external-research-library-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10819,7 +10819,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-independent-patient-education-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-independent-patient-education-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -10857,7 +10857,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:58864/assets/img/qh-website-enquiries-banner-1600.webp",
+          "src": "http://127.0.0.1:58864/images/banners/qh-website-enquiries-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {

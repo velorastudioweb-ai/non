@@ -167,46 +167,41 @@ function validateSite(doc) {
       headerCta: { label: L.clean(s.settings && s.settings.headerCta && s.settings.headerCta.label, 40), href: L.safeUrl(s.settings && s.settings.headerCta && s.settings.headerCta.href) }
     }
   };
-  /* ---- redirects (validated, loop-safe, no unsafe destinations) ---- */
-  const rawRedirects = Array.isArray(s.redirects) ? s.redirects : [];
-  const seen = new Set();
-  const candidates = rawRedirects.map((r) => {
-    const from = String((r && r.from) || '').trim();
-    const to = String((r && r.to) || '').trim();
-    if (!from || !to) return null;
-    if (!from.startsWith('/') || from.includes('..') || from.includes('\\')) return null;
-    let safeTo = '';
-    if (to.startsWith('/')) {
-      if (to.includes('..') || to.includes('\\')) return null;
-      safeTo = to;
-    } else {
-      try {
-        const u = new URL(to);
-        if (u.protocol !== 'http:' && u.protocol !== 'https:') return null;
-        safeTo = u.toString();
-      } catch { return null; }
-    }
-    if (from === safeTo) return null; // no self-redirect / loop of length 1
-    if (seen.has(from)) return null; // duplicate source dropped
-    seen.add(from);
-    return { from, to: safeTo, permanent: r.permanent !== false };
-  }).filter(Boolean).slice(0, 300);
-  // Drop entries that participate in an internal redirect cycle.
-  const byFrom = new Map(candidates.map((r) => [r.from, r.to]));
-  const inCycle = new Set();
-  candidates.forEach((r) => {
-    const visited = new Set();
-    let cur = r.from;
-    while (cur && byFrom.has(cur)) {
-      if (visited.has(cur)) break;
-      visited.add(cur);
-      const next = byFrom.get(cur);
-      if (!next || !next.startsWith('/')) break;
-      if (next === r.from) { visited.forEach((v) => inCycle.add(v)); break; }
-      cur = next;
-    }
+  // Reject the entire save rather than silently dropping redirects.
+  const invalidRedirect = () => { throw Object.assign(new Error('Invalid or cyclic redirects. Use unique local paths without loops.'), { status: 422 }); };
+  if (s.redirects !== undefined && !Array.isArray(s.redirects)) invalidRedirect();
+  const rawRedirects = s.redirects || [];
+  if (rawRedirects.length > 300) invalidRedirect();
+  const key = (p) => (p.replace(/\/+$/, '') || '/');
+  const edges = new Map();
+  out.redirects = rawRedirects.map((r) => {
+    if (!r || typeof r.from !== 'string' || typeof r.to !== 'string') invalidRedirect();
+    const from = r.from.trim(), to = r.to.trim();
+    // Do not accept encodings or dot segments which can change interpretation downstream.
+    if (!/^\/(?!\/)[A-Za-z0-9_~/-]*$/.test(from) ||
+        !/^\/(?!\/)[A-Za-z0-9_~/-]*(?:#[A-Za-z0-9_~-]+)?$/.test(to)) invalidRedirect();
+    const source = key(from), target = key(to.split('#')[0]);
+    if (edges.has(source) || source === target) invalidRedirect();
+    edges.set(source, target);
+    return { from, to, permanent: r.permanent !== false };
   });
-  out.redirects = candidates.filter((r) => !inCycle.has(r.from));
+  // Vercel's static redirects take precedence over CMS entries.
+  const staticRedirects = require('../../vercel.json').redirects || [];
+  for (const r of staticRedirects) {
+    if (typeof r.source === 'string' && typeof r.destination === 'string' &&
+        r.source.startsWith('/') && r.destination.startsWith('/') && !r.destination.startsWith('//')) {
+      edges.set(key(r.source), key(r.destination.split(/[?#]/)[0]));
+    }
+  }
+  for (const source of edges.keys()) {
+    const visited = new Set();
+    let current = source;
+    while (edges.has(current)) {
+      if (visited.has(current)) invalidRedirect();
+      visited.add(current);
+      current = edges.get(current);
+    }
+  }
   if (!out.contacts.email) delete out.contacts.email;
   return out;
 }
@@ -446,6 +441,9 @@ async function run(action, payload, ctx) {
       const revs = await L.readDoc('site-revisions.json', { list: [] });
       const found = revs.list.find((x) => x.rev === L.clean(payload.rev, 30));
       if (!found) throw Object.assign(new Error('Site revision not found.'), { status: 404 });
+      // Reject unsafe historical redirects before writing, without rewriting
+      // or silently dropping any other historical site fields.
+      validateSite(found.doc);
       await L.writeDoc('site.json', found.doc);
       await audit({ action: 'site.restore', rev: found.rev });
       return { ok: true };

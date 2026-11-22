@@ -210,7 +210,19 @@ const ROUTES = {
 
 /* Editorial fallbacks, cycled for any slot/route we have not mapped. */
 const FALLBACK = ['qh-external-research-library', 'qh-scientific-source-references', 'qh-medical-terms-reference', 'qh-shared-questions', 'qh-safety-informed-choice', 'qh-understanding-options'];
-const BASE = '/assets/img/';
+const BASE = '/images/';
+function folderFor(key, variant) {
+  const lower = String(key || '').toLowerCase();
+  if (variant === 'banner') return 'banners';
+  if (/dr[-_ ]|doctor|portrait|vikas|surindher|amod|arivazhagan|sekhar|alisha|subramini|nandita|sunitha/.test(lower)) return 'doctors';
+  if (/banner|hero/.test(lower)) return 'banners';
+  if (/dubai|bengaluru|bangalore|city|location|clinic-panel|neon-cityscape|skyline/.test(lower)) return 'locations';
+  if (/blog/.test(lower)) return 'blogs';
+  if (/non[-_ ]?surg|filler|prp|thread|sculptra|biostim|regenerative|plla/.test(lower)) return 'nonsurgical';
+  if (/surg|augment|implant|lift|mastopexy|reduction|fat[-_ ]?transfer|revision|mastectomy|incision|complication|breast-anatomy|education-breast-anatomy/.test(lower)) return 'surgical';
+  return 'home';
+}
+function baseFor(key, variant) { return BASE + folderFor(key, variant) + '/'; }
 
 function hash(str) {
   let h = 0;
@@ -248,7 +260,7 @@ function picture(key, opts) {
     const variant = o.variant || 'card';
     const dims = variant === 'banner' ? [[640, 256], [960, 384], [1600, 640]] : variant === 'portrait' ? [[480, 600], [960, 1200]] : meta.dims;
     const largest = dims[dims.length - 1];
-    const prefix = BASE + key + '-' + variant;
+    const prefix = baseFor(key, variant) + key + '-' + variant;
     const srcset = dims.map(([w]) => prefix + '-' + w + '.webp ' + w + 'w').join(', ');
     const sizes = o.sizes || '100vw';
     return '<picture class="editorial-picture"><source type="image/webp" srcset="' + srcset + '" sizes="' + esc(sizes) + '">' +
@@ -257,8 +269,8 @@ function picture(key, opts) {
   }
   const dims = meta.dims;
   const largest = dims[dims.length - 1];
-  const src = BASE + key + '-' + largest[0] + '.jpg';
-  const srcset = dims.map((d) => BASE + key + '-' + d[0] + '.jpg ' + d[0] + 'w').join(', ');
+  const src = baseFor(key) + key + '-' + largest[0] + '.jpg';
+  const srcset = dims.map((d) => baseFor(key) + key + '-' + d[0] + '.jpg ' + d[0] + 'w').join(', ');
   const eager = o.eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy" decoding="async"';
   const cls = o.className ? ' class="' + esc(o.className) + '"' : '';
   const sizes = o.sizes ? ' sizes="' + esc(o.sizes) + '"' : '';
@@ -303,12 +315,12 @@ function srcFor(key) {
   if (!meta) return '';
   const d = meta.dims[meta.dims.length - 1];
   if (key === 'homepage-hero-photoreal') {
-    return BASE + key + '-' + d[0] + '.jpg';
+    return baseFor(key) + key + '-' + d[0] + '.jpg';
   }
   if (key === 'consultation-illustrative' || key === 'recovery-illustrative') {
-    return BASE + key + '-' + d[0] + '.jpg';
+    return baseFor(key) + key + '-' + d[0] + '.jpg';
   }
-  return BASE + key + '-' + d[0] + '.jpg';
+  return baseFor(key) + key + '-' + d[0] + '.jpg';
 }
 
 module.exports = { IMAGES, SLOTS, ROUTES, BANNERS, bannerFor, keyFor, picture, pictureFor, pendingFrame, srcFor, esc };

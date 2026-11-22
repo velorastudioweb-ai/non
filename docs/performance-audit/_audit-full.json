@@ -303,7 +303,7 @@
       "/non-surgical-breast-enlargement/",
       "/education-research/",
       "/education-research/",
-      "/before-after-breast-enhancement.webp",
+      "/images/home/before-after-breast-enhancement.webp",
       "/non-surgical/dermal-fillers/",
       "/non-surgical/prp/",
       "/non-surgical/breast-threads/",
@@ -419,7 +419,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-mastopexy-planning-card-480.webp",
         "alt": "Educational illustration: schematic areolar, vertical and fold incision-pattern concepts",
         "decorative": false,
         "nw": 349,
@@ -452,7 +452,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-reduction-planning-card-480.webp",
         "alt": "Educational illustration: back and shoulder symptoms to discuss before breast reduction",
         "decorative": false,
         "nw": 349,
@@ -474,7 +474,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -485,7 +485,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -496,7 +496,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -507,7 +507,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -518,7 +518,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -529,7 +529,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-scientific-source-references-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-scientific-source-references-card-480.webp",
         "alt": "Educational illustration: external scientific references",
         "decorative": false,
         "nw": 349,
@@ -540,7 +540,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -551,7 +551,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 349,
@@ -562,7 +562,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -573,7 +573,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -584,7 +584,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -595,7 +595,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -606,7 +606,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -617,7 +617,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -628,7 +628,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -639,7 +639,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -650,7 +650,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 349,
@@ -661,7 +661,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -672,7 +672,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -683,7 +683,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -694,7 +694,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 349,
@@ -705,7 +705,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -716,7 +716,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -727,7 +727,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -738,7 +738,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-scientific-source-references-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-scientific-source-references-card-480.webp",
         "alt": "Educational illustration: external scientific references",
         "decorative": false,
         "nw": 349,
@@ -749,7 +749,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -760,7 +760,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -771,7 +771,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -985,7 +985,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-cog-suture-material-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-cog-suture-material-card-480.webp",
         "alt": "Educational illustration: cog-suture material, not a placement guide",
         "decorative": false,
         "nw": 349,
@@ -996,7 +996,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-smooth-suture-material-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-smooth-suture-material-card-480.webp",
         "alt": "Educational illustration: smooth monofilament-suture material",
         "decorative": false,
         "nw": 349,
@@ -1007,7 +1007,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-prp-preparation-tube-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-prp-preparation-tube-card-480.webp",
         "alt": "Educational illustration: blood-preparation laboratory concept",
         "decorative": false,
         "nw": 349,
@@ -1018,7 +1018,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-biostimulator-research-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-biostimulator-research-card-480.webp",
         "alt": "Educational illustration: biostimulator material research concept",
         "decorative": false,
         "nw": 349,
@@ -1029,7 +1029,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-plla-material-concept-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-plla-material-concept-card-480.webp",
         "alt": "Educational illustration: plla material concept",
         "decorative": false,
         "nw": 349,
@@ -1040,7 +1040,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-regenerative-laboratory-research-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-regenerative-laboratory-research-card-480.webp",
         "alt": "Educational illustration: regenerative laboratory research",
         "decorative": false,
         "nw": 349,
@@ -1051,7 +1051,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -1062,7 +1062,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -1073,7 +1073,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -1207,7 +1207,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-education-research-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-education-research-banner-640.webp",
         "alt": "Educational illustration: breast education and research overview",
         "decorative": false,
         "nw": 390,
@@ -1218,7 +1218,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -1229,7 +1229,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-breast-tissue-schematic-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-breast-tissue-schematic-card-480.webp",
         "alt": "Educational illustration: simplified breast-tissue schematic",
         "decorative": false,
         "nw": 349,
@@ -1240,7 +1240,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-comparing-treatment-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-comparing-treatment-options-card-480.webp",
         "alt": "Educational illustration: comparing options without outcome guarantees",
         "decorative": false,
         "nw": 349,
@@ -1251,7 +1251,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -1262,7 +1262,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -1273,7 +1273,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-scientific-source-references-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-scientific-source-references-card-480.webp",
         "alt": "Educational illustration: external scientific references",
         "decorative": false,
         "nw": 349,
@@ -1284,7 +1284,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 349,
@@ -1295,7 +1295,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -1306,7 +1306,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 349,
@@ -1317,7 +1317,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -1328,7 +1328,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -1461,7 +1461,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-augmentation-planning-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-augmentation-planning-banner-640.webp",
         "alt": "Educational illustration: implants and fat-transfer planning",
         "decorative": false,
         "nw": 390,
@@ -1483,7 +1483,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -1494,7 +1494,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -1505,7 +1505,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -1516,7 +1516,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -1527,7 +1527,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -1614,7 +1614,7 @@
       "/contact/",
       "/",
       "/surgical-breast-enlargement/",
-      "/breast-enhancement-options-surgical.webp",
+      "/images/surgical/breast-enhancement-options-surgical.webp",
       "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation",
       "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/candidates",
       "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/implants",
@@ -1689,7 +1689,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-shell-profiles-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-implant-shell-profiles-card-480.webp",
         "alt": "Educational illustration: implant-device shapes and outer shells",
         "decorative": false,
         "nw": 389,
@@ -1700,7 +1700,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-monitoring-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-implant-monitoring-card-480.webp",
         "alt": "Educational illustration: implant monitoring and safety",
         "decorative": false,
         "nw": 349,
@@ -1711,7 +1711,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-augmentation-planning-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-augmentation-planning-card-480.webp",
         "alt": "Educational illustration: implants and fat-transfer planning",
         "decorative": false,
         "nw": 349,
@@ -1722,7 +1722,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -1733,7 +1733,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -1744,7 +1744,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -1755,7 +1755,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 349,
@@ -1766,7 +1766,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -1777,7 +1777,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -1936,7 +1936,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -1947,7 +1947,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 349,
@@ -1958,7 +1958,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -1969,7 +1969,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -1980,7 +1980,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -2125,7 +2125,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-640.webp",
         "alt": "Educational illustration: fat-tissue and cannula concepts",
         "decorative": false,
         "nw": 390,
@@ -2136,7 +2136,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-fat-transfer-tissue-card-480.webp",
         "alt": "Educational illustration: fat-tissue and cannula concepts",
         "decorative": false,
         "nw": 389,
@@ -2268,7 +2268,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-640.webp",
         "alt": "Educational illustration: schematic areolar, vertical and fold incision-pattern concepts",
         "decorative": false,
         "nw": 390,
@@ -2279,7 +2279,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-mastopexy-planning-card-480.webp",
         "alt": "Schematic areolar, vertical and inframammary-fold incision-pattern concepts for breast lift surgery",
         "decorative": false,
         "nw": 389,
@@ -2410,7 +2410,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-640.webp",
         "alt": "Educational illustration: implant review and revision planning",
         "decorative": false,
         "nw": 390,
@@ -2541,7 +2541,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-640.webp",
         "alt": "Educational illustration: assessment of previously injected materials",
         "decorative": false,
         "nw": 390,
@@ -2672,7 +2672,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-640.webp",
         "alt": "Educational illustration: back and shoulder symptoms to discuss before breast reduction",
         "decorative": false,
         "nw": 390,
@@ -2683,7 +2683,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-incisions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-reduction-incisions-card-480.webp",
         "alt": "Educational illustration: schematic incision patterns discussed before breast reduction",
         "decorative": false,
         "nw": 349,
@@ -2694,7 +2694,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-recovery-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-reduction-recovery-card-480.webp",
         "alt": "Educational illustration: recovery stages and aftercare concepts after breast reduction",
         "decorative": false,
         "nw": 349,
@@ -2781,8 +2781,8 @@
       "/contact/",
       "/",
       "/surgical-breast-enlargement/",
-      "/assets/img/qh-reduction-incisions-card.svg",
-      "/assets/img/qh-reduction-recovery-card.svg",
+      "/images/surgical/qh-reduction-incisions-card.svg",
+      "/images/surgical/qh-reduction-recovery-card.svg",
       "/surgical/breast-reduction/candidacy/",
       "/surgical/breast-reduction/techniques/",
       "/surgical/breast-reduction/recovery/",
@@ -2827,7 +2827,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-chest-contouring-planning-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-chest-contouring-planning-banner-640.webp",
         "alt": "Educational illustration: chest-surgery garment and follow-up concepts",
         "decorative": false,
         "nw": 390,
@@ -6638,7 +6638,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -6769,7 +6769,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -6899,7 +6899,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -7030,7 +7030,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -7160,7 +7160,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -7292,7 +7292,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -7424,7 +7424,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -7554,7 +7554,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -7686,7 +7686,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -7815,7 +7815,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -7946,7 +7946,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -8078,7 +8078,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -8209,7 +8209,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -8340,7 +8340,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -8470,7 +8470,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -8601,7 +8601,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -8733,7 +8733,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -8862,7 +8862,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -8992,7 +8992,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -9122,7 +9122,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -9252,7 +9252,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -9383,7 +9383,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -9513,7 +9513,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -9645,7 +9645,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -9774,7 +9774,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -10558,7 +10558,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-without-surgery-evidence-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-without-surgery-evidence-banner-640.webp",
         "alt": "Educational illustration: reading the evidence behind enlargement claims",
         "decorative": false,
         "nw": 390,
@@ -10692,7 +10692,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-non-surgical-safety-review-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-non-surgical-safety-review-banner-640.webp",
         "alt": "Educational illustration: reviewing non-surgical claims and safety",
         "decorative": false,
         "nw": 390,
@@ -10703,7 +10703,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -10803,7 +10803,7 @@
       "/non-surgical-breast-enlargement/",
       "/non-surgical-breast-enlargement/",
       "/breast-enhancement-comparison/",
-      "/breast-enhancement-options-non-surgical.webp",
+      "/images/nonsurgical/breast-enhancement-options-non-surgical.webp",
       "/breast-enlargement-without-surgery/",
       "/faqs/",
       "/non-surgical/treatments-at-a-glance/",
@@ -10850,7 +10850,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-product-caution-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-product-caution-banner-640.webp",
         "alt": "Educational illustration: injectable-product safety questions",
         "decorative": false,
         "nw": 390,
@@ -10981,7 +10981,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-cog-suture-material-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-cog-suture-material-banner-640.webp",
         "alt": "Educational illustration: cog-suture material, not a placement guide",
         "decorative": false,
         "nw": 390,
@@ -10992,7 +10992,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-cog-suture-material-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-cog-suture-material-card-480.webp",
         "alt": "Educational illustration: cog-suture material, not a placement guide",
         "decorative": false,
         "nw": 389,
@@ -11123,7 +11123,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-smooth-suture-material-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-smooth-suture-material-banner-640.webp",
         "alt": "Educational illustration: smooth monofilament-suture material",
         "decorative": false,
         "nw": 390,
@@ -11134,7 +11134,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-smooth-suture-material-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-smooth-suture-material-card-480.webp",
         "alt": "Educational illustration: smooth monofilament-suture material",
         "decorative": false,
         "nw": 389,
@@ -11265,7 +11265,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-prp-preparation-tube-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-prp-preparation-tube-banner-640.webp",
         "alt": "Educational illustration: blood-preparation laboratory concept",
         "decorative": false,
         "nw": 390,
@@ -11276,7 +11276,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-prp-preparation-tube-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-prp-preparation-tube-card-480.webp",
         "alt": "Educational illustration: blood-preparation laboratory concept",
         "decorative": false,
         "nw": 389,
@@ -11407,7 +11407,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-biostimulator-research-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-biostimulator-research-banner-640.webp",
         "alt": "Educational illustration: biostimulator material research concept",
         "decorative": false,
         "nw": 390,
@@ -11538,7 +11538,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-plla-material-concept-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-plla-material-concept-banner-640.webp",
         "alt": "Educational illustration: plla material concept",
         "decorative": false,
         "nw": 390,
@@ -11669,7 +11669,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-regenerative-laboratory-research-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-regenerative-laboratory-research-banner-640.webp",
         "alt": "Educational illustration: regenerative laboratory research",
         "decorative": false,
         "nw": 390,
@@ -11680,7 +11680,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-regenerative-laboratory-research-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-regenerative-laboratory-research-card-480.webp",
         "alt": "Educational illustration: regenerative laboratory research",
         "decorative": false,
         "nw": 389,
@@ -18129,7 +18129,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-understanding-options-banner-640.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 390,
@@ -18151,7 +18151,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -18239,7 +18239,7 @@
       "/",
       "/education-research/",
       "/breast-enlargement-without-surgery/",
-      "/breast-enhancement-treatment-grid.webp",
+      "/images/home/breast-enhancement-treatment-grid.webp",
       "/education-research/",
       "/breast-enlargement-safety/",
       "/research/",
@@ -18279,7 +18279,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-breast-tissue-schematic-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-breast-tissue-schematic-banner-640.webp",
         "alt": "Educational illustration: simplified breast-tissue schematic",
         "decorative": false,
         "nw": 390,
@@ -18290,7 +18290,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-breast-tissue-schematic-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-breast-tissue-schematic-card-480.webp",
         "alt": "Educational illustration: simplified breast-tissue schematic",
         "decorative": false,
         "nw": 389,
@@ -18418,7 +18418,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-comparing-treatment-options-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-comparing-treatment-options-banner-640.webp",
         "alt": "Educational illustration: comparing options without outcome guarantees",
         "decorative": false,
         "nw": 390,
@@ -18516,7 +18516,7 @@
       "/contact/",
       "/",
       "/education-research/",
-      "/breast-enhancement-treatment-infographic.webp",
+      "/images/home/breast-enhancement-treatment-infographic.webp",
       "/education-research/",
       "/breast-enlargement-safety/",
       "/research/",
@@ -18556,7 +18556,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-safety-informed-choice-banner-640.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 390,
@@ -18567,7 +18567,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-augmentation-planning-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-augmentation-planning-card-480.webp",
         "alt": "Educational illustration: implants and fat-transfer planning",
         "decorative": false,
         "nw": 349,
@@ -18715,7 +18715,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-scientific-source-references-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-scientific-source-references-banner-640.webp",
         "alt": "Educational illustration: external scientific references",
         "decorative": false,
         "nw": 390,
@@ -18957,7 +18957,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-medical-terms-reference-banner-640.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 390,
@@ -19083,7 +19083,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-shared-questions-banner-640.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 390,
@@ -19611,7 +19611,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-external-research-library-banner-640.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 390,
@@ -19622,7 +19622,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -19633,7 +19633,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -19644,7 +19644,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -19655,7 +19655,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -19666,7 +19666,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -19677,7 +19677,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 349,
@@ -19688,7 +19688,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -19699,7 +19699,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -19710,7 +19710,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -19721,7 +19721,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -19732,7 +19732,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 349,
@@ -19743,7 +19743,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 349,
@@ -19754,7 +19754,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 349,
@@ -19765,7 +19765,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 349,
@@ -19776,7 +19776,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-scientific-source-references-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-scientific-source-references-card-480.webp",
         "alt": "Educational illustration: external scientific references",
         "decorative": false,
         "nw": 349,
@@ -22426,7 +22426,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-website-enquiries-banner-640.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-website-enquiries-banner-640.webp",
         "alt": "Educational illustration: website correspondence",
         "decorative": false,
         "nw": 390,
@@ -22437,7 +22437,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-website-enquiries-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-website-enquiries-card-480.webp",
         "alt": "Educational illustration: website correspondence",
         "decorative": false,
         "nw": 389,
@@ -24254,7 +24254,7 @@
       "/non-surgical-breast-enlargement/",
       "/education-research/",
       "/education-research/",
-      "/before-after-breast-enhancement.webp",
+      "/images/home/before-after-breast-enhancement.webp",
       "/non-surgical/dermal-fillers/",
       "/non-surgical/prp/",
       "/non-surgical/breast-threads/",
@@ -24370,7 +24370,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-mastopexy-planning-card-480.webp",
         "alt": "Educational illustration: schematic areolar, vertical and fold incision-pattern concepts",
         "decorative": false,
         "nw": 413,
@@ -24403,7 +24403,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-reduction-planning-card-480.webp",
         "alt": "Educational illustration: back and shoulder symptoms to discuss before breast reduction",
         "decorative": false,
         "nw": 413,
@@ -24425,7 +24425,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -24436,7 +24436,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -24447,7 +24447,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -24458,7 +24458,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -24469,7 +24469,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -24480,7 +24480,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-scientific-source-references-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-scientific-source-references-card-480.webp",
         "alt": "Educational illustration: external scientific references",
         "decorative": false,
         "nw": 413,
@@ -24491,7 +24491,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -24502,7 +24502,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 413,
@@ -24513,7 +24513,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -24524,7 +24524,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -24535,7 +24535,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -24546,7 +24546,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -24557,7 +24557,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -24568,7 +24568,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -24579,7 +24579,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -24590,7 +24590,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -24601,7 +24601,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 413,
@@ -24612,7 +24612,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -24623,7 +24623,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -24634,7 +24634,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -24645,7 +24645,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 413,
@@ -24656,7 +24656,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -24667,7 +24667,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -24678,7 +24678,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -24689,7 +24689,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-scientific-source-references-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-scientific-source-references-card-480.webp",
         "alt": "Educational illustration: external scientific references",
         "decorative": false,
         "nw": 413,
@@ -24700,7 +24700,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -24711,7 +24711,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -24722,7 +24722,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -24936,7 +24936,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-cog-suture-material-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-cog-suture-material-card-480.webp",
         "alt": "Educational illustration: cog-suture material, not a placement guide",
         "decorative": false,
         "nw": 413,
@@ -24947,7 +24947,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-smooth-suture-material-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-smooth-suture-material-card-480.webp",
         "alt": "Educational illustration: smooth monofilament-suture material",
         "decorative": false,
         "nw": 413,
@@ -24958,7 +24958,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-prp-preparation-tube-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-prp-preparation-tube-card-480.webp",
         "alt": "Educational illustration: blood-preparation laboratory concept",
         "decorative": false,
         "nw": 413,
@@ -24969,7 +24969,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-biostimulator-research-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-biostimulator-research-card-480.webp",
         "alt": "Educational illustration: biostimulator material research concept",
         "decorative": false,
         "nw": 413,
@@ -24980,7 +24980,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-plla-material-concept-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-plla-material-concept-card-480.webp",
         "alt": "Educational illustration: plla material concept",
         "decorative": false,
         "nw": 413,
@@ -24991,7 +24991,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-regenerative-laboratory-research-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-regenerative-laboratory-research-card-480.webp",
         "alt": "Educational illustration: regenerative laboratory research",
         "decorative": false,
         "nw": 413,
@@ -25002,7 +25002,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -25013,7 +25013,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -25024,7 +25024,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -25158,7 +25158,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-education-research-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-education-research-banner-1600.webp",
         "alt": "Educational illustration: breast education and research overview",
         "decorative": false,
         "nw": 1440,
@@ -25169,7 +25169,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -25180,7 +25180,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-breast-tissue-schematic-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-breast-tissue-schematic-card-480.webp",
         "alt": "Educational illustration: simplified breast-tissue schematic",
         "decorative": false,
         "nw": 413,
@@ -25191,7 +25191,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-comparing-treatment-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-comparing-treatment-options-card-480.webp",
         "alt": "Educational illustration: comparing options without outcome guarantees",
         "decorative": false,
         "nw": 413,
@@ -25202,7 +25202,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -25213,7 +25213,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -25224,7 +25224,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-scientific-source-references-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-scientific-source-references-card-480.webp",
         "alt": "Educational illustration: external scientific references",
         "decorative": false,
         "nw": 413,
@@ -25235,7 +25235,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 413,
@@ -25246,7 +25246,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -25257,7 +25257,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 413,
@@ -25268,7 +25268,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -25279,7 +25279,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -25412,7 +25412,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-augmentation-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-augmentation-planning-banner-1600.webp",
         "alt": "Educational illustration: implants and fat-transfer planning",
         "decorative": false,
         "nw": 1440,
@@ -25434,7 +25434,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -25445,7 +25445,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -25456,7 +25456,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -25467,7 +25467,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -25478,7 +25478,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -25565,7 +25565,7 @@
       "/contact/",
       "/",
       "/surgical-breast-enlargement/",
-      "/breast-enhancement-options-surgical.webp",
+      "/images/surgical/breast-enhancement-options-surgical.webp",
       "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation",
       "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/candidates",
       "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/implants",
@@ -25640,7 +25640,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-shell-profiles-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-implant-shell-profiles-card-960.webp",
         "alt": "Educational illustration: implant-device shapes and outer shells",
         "decorative": false,
         "nw": 800,
@@ -25651,7 +25651,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-monitoring-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-implant-monitoring-card-480.webp",
         "alt": "Educational illustration: implant monitoring and safety",
         "decorative": false,
         "nw": 413,
@@ -25662,7 +25662,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-augmentation-planning-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-augmentation-planning-card-480.webp",
         "alt": "Educational illustration: implants and fat-transfer planning",
         "decorative": false,
         "nw": 413,
@@ -25673,7 +25673,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -25684,7 +25684,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -25695,7 +25695,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -25706,7 +25706,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 413,
@@ -25717,7 +25717,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -25728,7 +25728,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -25887,7 +25887,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -25898,7 +25898,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 413,
@@ -25909,7 +25909,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -25920,7 +25920,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -25931,7 +25931,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -26076,7 +26076,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Educational illustration: fat-tissue and cannula concepts",
         "decorative": false,
         "nw": 1440,
@@ -26087,7 +26087,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-fat-transfer-tissue-card-960.webp",
         "alt": "Educational illustration: fat-tissue and cannula concepts",
         "decorative": false,
         "nw": 800,
@@ -26219,7 +26219,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Educational illustration: schematic areolar, vertical and fold incision-pattern concepts",
         "decorative": false,
         "nw": 1440,
@@ -26230,7 +26230,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-mastopexy-planning-card-960.webp",
         "alt": "Schematic areolar, vertical and inframammary-fold incision-pattern concepts for breast lift surgery",
         "decorative": false,
         "nw": 662,
@@ -26361,7 +26361,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Educational illustration: implant review and revision planning",
         "decorative": false,
         "nw": 1440,
@@ -26492,7 +26492,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Educational illustration: assessment of previously injected materials",
         "decorative": false,
         "nw": 1440,
@@ -26623,7 +26623,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Educational illustration: back and shoulder symptoms to discuss before breast reduction",
         "decorative": false,
         "nw": 1440,
@@ -26634,7 +26634,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-incisions-card-1600.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-reduction-incisions-card-1600.webp",
         "alt": "Educational illustration: schematic incision patterns discussed before breast reduction",
         "decorative": false,
         "nw": 1100,
@@ -26645,7 +26645,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-recovery-card-1600.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-reduction-recovery-card-1600.webp",
         "alt": "Educational illustration: recovery stages and aftercare concepts after breast reduction",
         "decorative": false,
         "nw": 1100,
@@ -26732,8 +26732,8 @@
       "/contact/",
       "/",
       "/surgical-breast-enlargement/",
-      "/assets/img/qh-reduction-incisions-card.svg",
-      "/assets/img/qh-reduction-recovery-card.svg",
+      "/images/surgical/qh-reduction-incisions-card.svg",
+      "/images/surgical/qh-reduction-recovery-card.svg",
       "/surgical/breast-reduction/candidacy/",
       "/surgical/breast-reduction/techniques/",
       "/surgical/breast-reduction/recovery/",
@@ -26778,7 +26778,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-chest-contouring-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-chest-contouring-planning-banner-1600.webp",
         "alt": "Educational illustration: chest-surgery garment and follow-up concepts",
         "decorative": false,
         "nw": 1440,
@@ -30589,7 +30589,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -30720,7 +30720,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -30850,7 +30850,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -30981,7 +30981,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -31111,7 +31111,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -31243,7 +31243,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -31375,7 +31375,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -31505,7 +31505,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -31637,7 +31637,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -31766,7 +31766,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-mastopexy-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-mastopexy-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -31897,7 +31897,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -32029,7 +32029,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -32160,7 +32160,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -32291,7 +32291,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -32421,7 +32421,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-implant-revision-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-implant-revision-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -32552,7 +32552,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -32684,7 +32684,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -32813,7 +32813,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -32943,7 +32943,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -33073,7 +33073,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-removal-assessment-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -33203,7 +33203,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -33334,7 +33334,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -33464,7 +33464,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -33596,7 +33596,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -33725,7 +33725,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-reduction-planning-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-reduction-planning-banner-1600.webp",
         "alt": "Bold abstract breast-medical banner artwork with rose anatomy contours and champagne-gold highlights",
         "decorative": false,
         "nw": 1600,
@@ -34509,7 +34509,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-without-surgery-evidence-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-without-surgery-evidence-banner-1600.webp",
         "alt": "Educational illustration: reading the evidence behind enlargement claims",
         "decorative": false,
         "nw": 1440,
@@ -34643,7 +34643,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-non-surgical-safety-review-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-non-surgical-safety-review-banner-1600.webp",
         "alt": "Educational illustration: reviewing non-surgical claims and safety",
         "decorative": false,
         "nw": 1440,
@@ -34654,7 +34654,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-960.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 662,
@@ -34754,7 +34754,7 @@
       "/non-surgical-breast-enlargement/",
       "/non-surgical-breast-enlargement/",
       "/breast-enhancement-comparison/",
-      "/breast-enhancement-options-non-surgical.webp",
+      "/images/nonsurgical/breast-enhancement-options-non-surgical.webp",
       "/breast-enlargement-without-surgery/",
       "/faqs/",
       "/non-surgical/treatments-at-a-glance/",
@@ -34801,7 +34801,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-filler-product-caution-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-filler-product-caution-banner-1600.webp",
         "alt": "Educational illustration: injectable-product safety questions",
         "decorative": false,
         "nw": 1440,
@@ -34932,7 +34932,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-cog-suture-material-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-cog-suture-material-banner-1600.webp",
         "alt": "Educational illustration: cog-suture material, not a placement guide",
         "decorative": false,
         "nw": 1440,
@@ -34943,7 +34943,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-cog-suture-material-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-cog-suture-material-card-960.webp",
         "alt": "Educational illustration: cog-suture material, not a placement guide",
         "decorative": false,
         "nw": 800,
@@ -35074,7 +35074,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-smooth-suture-material-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-smooth-suture-material-banner-1600.webp",
         "alt": "Educational illustration: smooth monofilament-suture material",
         "decorative": false,
         "nw": 1440,
@@ -35085,7 +35085,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-smooth-suture-material-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-smooth-suture-material-card-960.webp",
         "alt": "Educational illustration: smooth monofilament-suture material",
         "decorative": false,
         "nw": 800,
@@ -35216,7 +35216,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-prp-preparation-tube-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-prp-preparation-tube-banner-1600.webp",
         "alt": "Educational illustration: blood-preparation laboratory concept",
         "decorative": false,
         "nw": 1440,
@@ -35227,7 +35227,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-prp-preparation-tube-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-prp-preparation-tube-card-960.webp",
         "alt": "Educational illustration: blood-preparation laboratory concept",
         "decorative": false,
         "nw": 800,
@@ -35358,7 +35358,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-biostimulator-research-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-biostimulator-research-banner-1600.webp",
         "alt": "Educational illustration: biostimulator material research concept",
         "decorative": false,
         "nw": 1440,
@@ -35489,7 +35489,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-plla-material-concept-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-plla-material-concept-banner-1600.webp",
         "alt": "Educational illustration: plla material concept",
         "decorative": false,
         "nw": 1440,
@@ -35620,7 +35620,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-regenerative-laboratory-research-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-regenerative-laboratory-research-banner-1600.webp",
         "alt": "Educational illustration: regenerative laboratory research",
         "decorative": false,
         "nw": 1440,
@@ -35631,7 +35631,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-regenerative-laboratory-research-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/nonsurgical/qh-regenerative-laboratory-research-card-960.webp",
         "alt": "Educational illustration: regenerative laboratory research",
         "decorative": false,
         "nw": 800,
@@ -42080,7 +42080,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-understanding-options-banner-1600.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 1440,
@@ -42102,7 +42102,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-960.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 662,
@@ -42190,7 +42190,7 @@
       "/",
       "/education-research/",
       "/breast-enlargement-without-surgery/",
-      "/breast-enhancement-treatment-grid.webp",
+      "/images/home/breast-enhancement-treatment-grid.webp",
       "/education-research/",
       "/breast-enlargement-safety/",
       "/research/",
@@ -42230,7 +42230,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-breast-tissue-schematic-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-breast-tissue-schematic-banner-1600.webp",
         "alt": "Educational illustration: simplified breast-tissue schematic",
         "decorative": false,
         "nw": 1440,
@@ -42241,7 +42241,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-breast-tissue-schematic-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-breast-tissue-schematic-card-960.webp",
         "alt": "Educational illustration: simplified breast-tissue schematic",
         "decorative": false,
         "nw": 800,
@@ -42369,7 +42369,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-comparing-treatment-options-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-comparing-treatment-options-banner-1600.webp",
         "alt": "Educational illustration: comparing options without outcome guarantees",
         "decorative": false,
         "nw": 1440,
@@ -42467,7 +42467,7 @@
       "/contact/",
       "/",
       "/education-research/",
-      "/breast-enhancement-treatment-infographic.webp",
+      "/images/home/breast-enhancement-treatment-infographic.webp",
       "/education-research/",
       "/breast-enlargement-safety/",
       "/research/",
@@ -42507,7 +42507,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-safety-informed-choice-banner-1600.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 1440,
@@ -42518,7 +42518,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-augmentation-planning-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/surgical/qh-augmentation-planning-card-960.webp",
         "alt": "Educational illustration: implants and fat-transfer planning",
         "decorative": false,
         "nw": 662,
@@ -42666,7 +42666,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-scientific-source-references-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-scientific-source-references-banner-1600.webp",
         "alt": "Educational illustration: external scientific references",
         "decorative": false,
         "nw": 1440,
@@ -42908,7 +42908,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-medical-terms-reference-banner-1600.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 1440,
@@ -43034,7 +43034,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-shared-questions-banner-1600.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 1440,
@@ -43562,7 +43562,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-external-research-library-banner-1600.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 1440,
@@ -43573,7 +43573,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -43584,7 +43584,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-960.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -43595,7 +43595,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -43606,7 +43606,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -43617,7 +43617,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -43628,7 +43628,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-safety-informed-choice-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-safety-informed-choice-card-480.webp",
         "alt": "Educational illustration: safety and informed choice",
         "decorative": false,
         "nw": 413,
@@ -43639,7 +43639,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -43650,7 +43650,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -43661,7 +43661,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -43672,7 +43672,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -43683,7 +43683,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-medical-terms-reference-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-medical-terms-reference-card-480.webp",
         "alt": "Educational illustration: plain-language medical terminology",
         "decorative": false,
         "nw": 413,
@@ -43694,7 +43694,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-shared-questions-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-shared-questions-card-480.webp",
         "alt": "Educational illustration: questions and informed discussion",
         "decorative": false,
         "nw": 413,
@@ -43705,7 +43705,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-external-research-library-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-external-research-library-card-480.webp",
         "alt": "Educational illustration: external research and scientific reading",
         "decorative": false,
         "nw": 413,
@@ -43716,7 +43716,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-understanding-options-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-understanding-options-card-480.webp",
         "alt": "Educational illustration: understanding options before deciding",
         "decorative": false,
         "nw": 413,
@@ -43727,7 +43727,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-scientific-source-references-card-480.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-scientific-source-references-card-480.webp",
         "alt": "Educational illustration: external scientific references",
         "decorative": false,
         "nw": 413,
@@ -46377,7 +46377,7 @@
     "whites": [],
     "images": [
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-website-enquiries-banner-1600.webp",
+        "src": "http://127.0.0.1:50617/images/banners/qh-website-enquiries-banner-1600.webp",
         "alt": "Educational illustration: website correspondence",
         "decorative": false,
         "nw": 1440,
@@ -46388,7 +46388,7 @@
         "inMain": true
       },
       {
-        "src": "http://127.0.0.1:50617/assets/img/qh-website-enquiries-card-960.webp",
+        "src": "http://127.0.0.1:50617/images/home/qh-website-enquiries-card-960.webp",
         "alt": "Educational illustration: website correspondence",
         "decorative": false,
         "nw": 662,

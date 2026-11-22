@@ -31,7 +31,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8143/assets/img/qh-independent-patient-education-banner-640.webp",
+          "src": "http://127.0.0.1:8143/images/banners/qh-independent-patient-education-banner-640.webp",
           "alt": "Educational illustration: independent patient education",
           "natural": [
             390,
@@ -245,7 +245,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8143/assets/img/qh-website-enquiries-banner-640.webp",
+          "src": "http://127.0.0.1:8143/images/banners/qh-website-enquiries-banner-640.webp",
           "alt": "Educational illustration: website correspondence",
           "natural": [
             390,

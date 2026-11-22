@@ -4,22 +4,22 @@
   "failures": [
     "/surgical-breast-enlargement/@390: page overflow 1218",
     "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/assets/responsive/breast-augmentation-consultation-illustration-ac5493578cf0-480.webp",
-    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/Breast%20Augmentation%20Options%20Infographic.png",
+    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/images/surgical/breast-augmentation-options-infographic.png",
     "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/assets/responsive/implants-5c45fc6a5a11-480.webp",
-    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/Breast%20Implant%20Safety%20Infographic.png",
-    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/Breast%20Fat%20Transfer%20Medical%20Infographic.png",
-    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/Breast%20Filler%20Removal%20Medical%20Infographic.png",
-    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/Breast%20Surgery%20Planning%20and%20Recovery%20Collage.png",
-    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/Personalized%20Breast%20Consultation%20Scene.png",
+    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/images/surgical/breast-implant-safety-infographic.png",
+    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/images/surgical/breast-fat-transfer-medical-infographic.png",
+    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/images/nonsurgical/breast-filler-removal-medical-infographic.png",
+    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/images/surgical/breast-surgery-planning-and-recovery-collage.png",
+    "/surgical-breast-enlargement/@390: broken image http://127.0.0.1:8142/images/home/personalized-breast-consultation-scene.png",
     "/surgical-breast-enlargement/@1440: page overflow 168",
-    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/Breast%20Augmentation%20Consultation%20Illustration.webp",
-    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/Breast%20Augmentation%20Options%20Infographic.png",
+    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/images/surgical/breast-augmentation-consultation-illustration.webp",
+    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/images/surgical/breast-augmentation-options-infographic.png",
     "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/assets/responsive/implants-5c45fc6a5a11-480.webp",
-    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/Breast%20Implant%20Safety%20Infographic.png",
-    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/Breast%20Fat%20Transfer%20Medical%20Infographic.png",
-    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/Breast%20Filler%20Removal%20Medical%20Infographic.png",
-    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/Breast%20Surgery%20Planning%20and%20Recovery%20Collage.png",
-    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/Personalized%20Breast%20Consultation%20Scene.png"
+    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/images/surgical/breast-implant-safety-infographic.png",
+    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/images/surgical/breast-fat-transfer-medical-infographic.png",
+    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/images/nonsurgical/breast-filler-removal-medical-infographic.png",
+    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/images/surgical/breast-surgery-planning-and-recovery-collage.png",
+    "/surgical-breast-enlargement/@1440: broken image http://127.0.0.1:8142/images/home/personalized-breast-consultation-scene.png"
   ],
   "results": [
     {
@@ -80,7 +80,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Options%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-options-infographic.png",
           "alt": "Breast augmentation options",
           "natural": [
             0,
@@ -116,7 +116,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Implant%20Safety%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-implant-safety-infographic.png",
           "alt": "Breast implant safety",
           "natural": [
             0,
@@ -134,7 +134,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Fat%20Transfer%20Medical%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-fat-transfer-medical-infographic.png",
           "alt": "Fat transfer breast augmentation",
           "natural": [
             0,
@@ -152,7 +152,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-mastopexy-planning-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-mastopexy-planning-card-480.webp",
           "alt": "Educational illustration: schematic areolar, vertical and fold incision-pattern concepts",
           "natural": [
             349,
@@ -170,7 +170,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-implant-revision-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-revision-card-480.webp",
           "alt": "Educational illustration: implant review and revision planning",
           "natural": [
             349,
@@ -188,7 +188,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Filler%20Removal%20Medical%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/breast-filler-removal-medical-infographic.png",
           "alt": "Breast filler removal medical infographic",
           "natural": [
             0,
@@ -206,7 +206,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-reduction-planning-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-reduction-planning-card-480.webp",
           "alt": "Educational illustration: back and shoulder symptoms to discuss before breast reduction",
           "natural": [
             349,
@@ -224,7 +224,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Surgery%20Planning%20and%20Recovery%20Collage.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-surgery-planning-and-recovery-collage.png",
           "alt": "Mastectomy and chest contouring surgery planning and recovery",
           "natural": [
             0,
@@ -242,7 +242,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Personalized%20Breast%20Consultation%20Scene.png",
+          "src": "http://127.0.0.1:8142/images/home/personalized-breast-consultation-scene.png",
           "alt": "Illustration of a patient preparing for a breast-surgery consultation",
           "natural": [
             0,
@@ -302,7 +302,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Consultation%20Illustration.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-consultation-illustration.webp",
           "alt": "Educational illustration: surgical options and informed planning",
           "natural": [
             0,
@@ -320,7 +320,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Options%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-options-infographic.png",
           "alt": "Breast augmentation options",
           "natural": [
             0,
@@ -356,7 +356,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Implant%20Safety%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-implant-safety-infographic.png",
           "alt": "Breast implant safety",
           "natural": [
             0,
@@ -374,7 +374,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Fat%20Transfer%20Medical%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-fat-transfer-medical-infographic.png",
           "alt": "Fat transfer breast augmentation",
           "natural": [
             0,
@@ -392,7 +392,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-mastopexy-planning-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-mastopexy-planning-card-480.webp",
           "alt": "Educational illustration: schematic areolar, vertical and fold incision-pattern concepts",
           "natural": [
             413,
@@ -410,7 +410,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-implant-revision-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-revision-card-480.webp",
           "alt": "Educational illustration: implant review and revision planning",
           "natural": [
             413,
@@ -428,7 +428,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Filler%20Removal%20Medical%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/breast-filler-removal-medical-infographic.png",
           "alt": "Breast filler removal medical infographic",
           "natural": [
             0,
@@ -446,7 +446,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-reduction-planning-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-reduction-planning-card-480.webp",
           "alt": "Educational illustration: back and shoulder symptoms to discuss before breast reduction",
           "natural": [
             413,
@@ -464,7 +464,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Surgery%20Planning%20and%20Recovery%20Collage.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-surgery-planning-and-recovery-collage.png",
           "alt": "Mastectomy and chest contouring surgery planning and recovery",
           "natural": [
             0,
@@ -482,7 +482,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Personalized%20Breast%20Consultation%20Scene.png",
+          "src": "http://127.0.0.1:8142/images/home/personalized-breast-consultation-scene.png",
           "alt": "Illustration of a patient preparing for a breast-surgery consultation",
           "natural": [
             0,

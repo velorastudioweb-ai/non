@@ -24,7 +24,7 @@ const site = {
   domain: SITE_URL.replace(/^https?:\/\//, ''),
   url: SITE_URL,
   base: '/',
-  defaultOg: '/assets/img/og-cover.svg',
+  defaultOg: '/images/banners/og-cover.png',
   contact: {
     // Central contact details. Global addresses and branch numbers live in
     // ./locations.js so the header, footer, contact page, locations page,
@@ -96,6 +96,7 @@ const site = {
 const stdCta = (over) => Object.assign({
   type: 'cta',
   eyebrow: 'Your journey starts with information',
+  id: 'journey-cta',
   heading: 'Keep exploring the evidence',
   text: 'Use the guides, comparisons and research libraries on this website to prepare your questions — then discuss them with a qualified, registered healthcare professional who can assess you in person.',
   button: { label: 'Make an appointment enquiry', href: '/contact/#appointment' }
@@ -787,12 +788,12 @@ pages.push(treatmentPage({
       note: 'Educational illustration; not a promise of outcome. Symptom relief and suitability are assessed individually.' },
     { type: 'figure', eyebrow: 'Techniques', heading: 'Incisions, tissue removal and reshaping',
       lead: 'Reduction removes glandular tissue, fat and skin, then reshapes the remaining breast and repositions the nipple–areola complex. The incision pattern depends on how much tissue is removed and how much lift is needed.',
-      art: 'qh-reduction-incisions', src: '/assets/img/qh-reduction-incisions-card.svg',
+      art: 'qh-reduction-incisions', src: '/images/surgical/qh-reduction-incisions-card.svg',
       caption: 'Schematic areolar, vertical and inframammary incision patterns. Scars are permanent, although they usually fade and flatten over time.',
       note: 'Conceptual educational illustration; not a patient, treatment result or clinical recommendation.' },
     { type: 'figure', alt: true, eyebrow: 'Recovery', heading: 'A gradual return to activity',
       lead: 'The first weeks focus on wound care, support and avoiding heavy lifting. Light daily activity usually resumes before strenuous exercise, and your surgeon’s aftercare instructions take priority over any general timeline.',
-      art: 'qh-reduction-recovery', src: '/assets/img/qh-reduction-recovery-card.svg',
+      art: 'qh-reduction-recovery', src: '/images/surgical/qh-reduction-recovery-card.svg',
       caption: 'Conceptual recovery stages: early support and rest, a gradual return to light activity, then a phased return to exercise.',
       note: 'Individual healing, follow-up and activity restrictions vary; discuss them with your surgeon.' },
     { type: 'faq', id: 'red', eyebrow: 'Questions', heading: 'Breast reduction FAQs',

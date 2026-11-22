@@ -55,6 +55,15 @@
       ]
     },
     {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=15768000"
+        }
+      ]
+    },
+    {
       "source": "/(.*).(webp)",
       "headers": [
         {

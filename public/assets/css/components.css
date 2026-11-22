@@ -1458,6 +1458,12 @@ button.gallery-item .gallery-item__cap {
 }
 
 /* ================================ cta band =============================== */
+#journey-cta.cta-band {
+  background: linear-gradient(160deg, #30271f, #191511);
+}
+#journey-cta.cta-band::before {
+  background: radial-gradient(ellipse at top right, rgba(214, 184, 117, 0.16), transparent 70%);
+}
 .cta-band {
   background: linear-gradient(160deg, var(--burgundy) 0%, var(--burgundy-deep) 100%);
   color: var(--ivory);
@@ -1474,6 +1480,12 @@ button.gallery-item .gallery-item__cap {
     radial-gradient(55% 55% at 100% 100%, rgba(201, 0, 75, 0.28), transparent 70%),
     radial-gradient(50% 50% at 62% 10%,  rgba(255, 215, 130, 0.12), transparent 72%);
   z-index: 0;
+}
+#locations-enquiry.cta-band {
+  background: linear-gradient(160deg, #30271f, #191511);
+}
+#locations-enquiry.cta-band::before {
+  background: radial-gradient(ellipse at top right, rgba(214, 184, 117, 0.16), transparent 70%);
 }
 .cta-band > * { position: relative; z-index: 1; }
 .cta-band .ornament--cta { color: var(--gold); }
@@ -2463,7 +2475,8 @@ body.nav-open .mobile-quickbar { display: none; }
   from { opacity: 0; transform: translateY(.85rem); }
   to { opacity: 1; transform: translateY(0); }
 }
-.blog-card > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: var(--burgundy-darker); }
+.blog-card__image { display: block; }
+.blog-card__image img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: var(--burgundy-darker); }
 .blog-card > div { display: flex; flex: 1; flex-direction: column; min-width: 0; padding: clamp(1rem, 2vw, 1.35rem); }
 .blog-card .eyebrow { color: var(--gold); }
 .blog-card h2 { margin: .45rem 0 .65rem; font-size: clamp(1.35rem, 2vw, 1.65rem); line-height: 1.13; }

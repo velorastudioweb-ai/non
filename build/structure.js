@@ -441,7 +441,7 @@ const about = {
   seoDescription: 'Learn about this independent educational website on breast-enlargement options, evidence, limitations, and safety.',
   bannerEyebrow: 'Independent education',
   bannerLead: 'An evidence-aware guide to breast-enlargement options, limitations, and safety.',
-  bannerImage: '/Breast Health Education Workspace.png',
+  bannerImage: '/images/home/breast-health-education-workspace.png',
   bannerWidth: 1991,
   bannerHeight: 790,
   bannerAlt: 'Breast health education workspace: an open notebook, anatomical study materials and reference texts arranged on a quiet desk for independent patient education',
@@ -450,7 +450,7 @@ const about = {
   blocks: [{ type: 'prose', wide: true, html: '<div class="qh qh-about"><div class="qh-wrap">' + aboutBody + '</div></div>' }]
 };
 const doctorProfiles = quantumHealth.pages.filter((p) => p.url.startsWith('/doctors/'));
-const blogCards = publishedBlogs.articles.map((a) => `<article class="blog-card" data-category="${a.category}" data-search="${(a.title+' '+a.category+' '+a.description+' '+a.keyword).toLowerCase()}"><img src="${a.image}" alt="${escapeAboutText('Editorial illustration for the article ' + a.title)}" width="${a.imageWidth}" height="${a.imageHeight}" loading="lazy" decoding="async"><div><p class="eyebrow">${a.category}</p><h2><a href="/blogs/${a.slug}/">${a.title}</a></h2><p>${a.description}</p><p class="blog-meta">${a.date} · ${a.readingMinutes} min read</p><a class="text-link" href="/blogs/${a.slug}/">Read article</a></div></article>`).join('');
+const blogCards = publishedBlogs.articles.map((a) => `<article class="blog-card" data-category="${a.category}" data-search="${(a.title+' '+a.category+' '+a.description+' '+a.keyword).toLowerCase()}"><a class="blog-card__image" href="/blogs/${a.slug}/" aria-label="${escapeAboutText('Read ' + a.title)}"><img src="${a.image}" alt="${escapeAboutText('Editorial illustration for the article ' + a.title)}" width="${a.imageWidth}" height="${a.imageHeight}" loading="lazy" decoding="async"></a><div><p class="eyebrow">${a.category}</p><h2><a href="/blogs/${a.slug}/">${a.title}</a></h2><p>${a.description}</p><p class="blog-meta">${a.date} · ${a.readingMinutes} min read</p><a class="text-link" href="/blogs/${a.slug}/">Read article</a></div></article>`).join('');
 const blogsIndex = { url: '/blogs/', slug: 'blogs', h1: 'Breast Enlargement Blogs', showBanner: false, seoTitle: 'Breast Enlargement Blogs | Quantum Health', seoDescription: 'Evidence-aware breast enlargement education and illustrative patient-perspective articles.', breadcrumb: [{ label: 'Blogs' }], schema: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Breast Enlargement Blogs', url: site.url + '/blogs/' }], blocks: [{ type: 'prose', wide: true, html: '' }] };
 finalHome.schema[0].name = site.name;
 // Keep the interactive listing semantic and theme-neutral. Styling is shared in
@@ -483,16 +483,16 @@ const menuLabel = (title) => title.split(':')[0];
 const primarySections = sections.slice(0, 2);
 finalSite.nav = [
   { label: 'Home', href: '/' },
+  { label: 'Blogs', href: '/blogs/' },
+  { label: 'Locations', href: '/locations/' },
+  { label: 'Contact us', href: '/contact/' },
   ...primarySections.map((s, i) => ({
     ...s,
     shortLabel: ['Surgical', 'Non-surgical'][i],
     children: [surgical, nonsurgical][i].map(([href, label]) => ({ href, label: menuLabel(label) }))
   })),
-  { label: 'Blogs', href: '/blogs/' },
-  { label: 'Locations', href: '/locations/' },
   { label: 'Dr. Vikas Singh', href: '/doctors/dr-vikas-singh/' },
-  { label: 'Meet Doctors', href: '/meet-doctors/' },
-  { label: 'Contact us', href: '/contact/' }
+  { label: 'Meet Doctors', href: '/meet-doctors/' }
 ];
 finalSite.footerPatient = education.filter(([u]) => ['/breast-enlargement-safety/', '/research/', '/references/', '/glossary/', '/faqs/'].includes(u)).map(([href, label]) => ({ href, label }));
 finalSite.footerExplore = sections.concat([{ label: 'Dr. Vikas Singh', href: '/doctors/dr-vikas-singh/' }, { label: 'Meet Doctors', href: '/meet-doctors/' }], finalSite.footerPatient);

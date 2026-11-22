@@ -30,7 +30,7 @@ function head(page, site) {
   const url = site.url + page.url;
   const og = page.og || site.defaultOg;
   const noindex = page.noindex ? '\n<meta name="robots" content="noindex, nofollow">' : '';
-  const hero = page.url === '/' ? imageInfo('/hero-banner.webp') : null;
+  const hero = page.url === '/' ? imageInfo('/images/banners/hero-banner.webp') : null;
   const types = new Set();
   const collect = blocks => blocks.forEach(b => { types.add(b.type); if (b.blocks) collect(b.blocks); });
   collect(page.blocks || []);
@@ -56,7 +56,7 @@ function head(page, site) {
 <meta property="og:title" content="${esc(page.seoTitle)}">
 <meta property="og:description" content="${esc(page.seoDescription)}">
 <meta property="og:url" content="${url}">
-  <meta property="og:image" content="${site.url}/assets/img/og-cover.png">
+  <meta property="og:image" content="${site.url}/images/banners/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Quantum Health — independent patient education">
@@ -96,7 +96,7 @@ return `<li class="mobile-nav__item"><a class="mobile-nav__link" href="${i.href}
 <header class="site-header">
   <div class="container header-inner">
 <a class="brand" href="${site.base}" aria-label="${esc(site.name)} Independent patient education — home">
-<span class="brand__ico" aria-hidden="true"><img class="brand__logo" src="/assets/img/quantum-health-logo-mark.webp" width="320" height="320" alt="" loading="eager" decoding="async"></span>
+<span class="brand__ico" aria-hidden="true"><img class="brand__logo" src="/images/home/quantum-health-logo-mark.webp" width="320" height="320" alt="" loading="eager" decoding="async"></span>
 <span class="brand__text">
 <span class="brand__name">${esc(site.name)}</span>
 <span class="brand__tag">Independent patient education</span>
@@ -151,7 +151,7 @@ ${items.map((i) => `<li><a href="${i.href}"${/^https?:/.test(i.href) ? ' target=
 <div class="footer-top">
 <div class="footer-brand">
 <a class="brand" href="${site.base}">
-<span class="brand__ico" aria-hidden="true"><img class="brand__logo" src="/assets/img/quantum-health-logo-mark.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></span>
+<span class="brand__ico" aria-hidden="true"><img class="brand__logo" src="/images/home/quantum-health-logo-mark.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></span>
 <span class="brand__text"><span class="brand__name">${esc(site.name)}</span><span class="brand__tag">Independent patient education</span></span>
 </a>
 <p>${esc(site.footerBlurb)}</p>
@@ -735,7 +735,7 @@ function renderHero(b, site) {
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>`;
   }).join('\n          ');
-  const bgBlock = `<div class="hero__bg" aria-hidden="true" style="position:absolute;inset:0;z-index:0;width:100%;height:100%;overflow:hidden">${responsiveMarkup('<img class="hero__image" src="/hero-banner.webp" alt="" width="1599" height="893" loading="eager" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center">', '100vw')}</div>`;
+  const bgBlock = `<div class="hero__bg" aria-hidden="true" style="position:absolute;inset:0;z-index:0;width:100%;height:100%;overflow:hidden">${responsiveMarkup('<img class="hero__image" src="/images/banners/hero-banner.webp" alt="" width="1599" height="893" loading="eager" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center">', '100vw')}</div>`;
   const strip = b.featureStrip ? renderFeatureStrip(b.featureStrip) : '';
   return `<section class="hero petals" style="position:relative;min-height:80vh;min-height:80dvh;overflow:hidden;isolation:isolate">
   <span class="hero__rose hero__rose--tl" aria-hidden="true"></span>
@@ -798,17 +798,7 @@ function layout(page, site) {
   // Apply the root-image pipeline once more after all blocks have rendered.
   // This catches trusted prose fragments, article cards and doctor portraits
   // that do not pass through a component-specific renderer.
-  let body = responsiveMarkup(rawBody);
-  // Defer layout/paint of below-the-fold sections so the browser can reach
-  // LCP sooner. The first section (home hero, or the opening section of a
-  // subpage) stays eager; the banner is handled separately above.
-  let cvSection = 0;
-  body = body.replace(/<section\b/g, () => {
-    cvSection += 1;
-    return cvSection === 1
-      ? '<section'
-      : '<section style="content-visibility:auto;contain-intrinsic-size:auto 500px"';
-  });
+  const body = responsiveMarkup(rawBody);
   const banner = (page.h1 && !isHome && page.showBanner !== false) ? pageBanner(page, site) : '';
   return `${head(page, site)}
 <body class="page-${(page.slug || 'home')}">

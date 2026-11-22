@@ -2,7 +2,7 @@
   {
     "page": "Home",
     "route": "/",
-    "existingImagePath": "/assets/img/qh-independent-patient-education-portrait.svg (rendered as WebP derivatives)",
+    "existingImagePath": "/images/doctors/qh-independent-patient-education-portrait.svg (rendered as WebP derivatives)",
     "recommendedReplacementFilename": "breast-enhancement-consultation-hero.png",
     "recommendedDimensions": "1600x1200",
     "description": "Photorealistic, non-patient-specific editorial consultation scene for the homepage hero; must be clearly labelled as illustration, not a treatment result.",

@@ -77,6 +77,7 @@ function build() {
 
   // assets
   copyDir(path.join(PUB, 'assets'), path.join(DIST, 'assets'));
+  if (fs.existsSync(path.join(PUB, 'images'))) copyDir(path.join(PUB, 'images'), path.join(DIST, 'images'));
   assets.write(DIST);
   // admin panel (static SPA; all data flows through /api/qh)
   copyDir(path.join(PUB, 'admin'), path.join(DIST, 'admin'));

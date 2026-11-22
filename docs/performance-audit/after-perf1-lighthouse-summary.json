@@ -765,10 +765,10 @@
                   "width": 1340,
                   "height": 606
                 },
-                "snippet": "<img src=\"/hero-banner.webp\" alt=\"\" loading=\"eager\" fetchpriority=\"high\" decoding=\"sync\" width=\"1599\" height=\"893\" srcset=\"/assets/responsive/hero-banner-7879e6996dde-480.webp 480w, /assets/respons…\" sizes=\"100vw\">",
+                "snippet": "<img src=\"/images/banners/hero-banner.webp\" alt=\"\" loading=\"eager\" fetchpriority=\"high\" decoding=\"sync\" width=\"1599\" height=\"893\" srcset=\"/assets/responsive/hero-banner-7879e6996dde-480.webp 480w, /assets/respons…\" sizes=\"100vw\">",
                 "nodeLabel": "main#main > section.hero > div.hero__bg > img"
               },
-              "url": "http://localhost:8100/hero-banner.webp",
+              "url": "http://localhost:8100/images/banners/hero-banner.webp",
               "totalBytes": 70094,
               "wastedBytes": 29351,
               "subItems": {

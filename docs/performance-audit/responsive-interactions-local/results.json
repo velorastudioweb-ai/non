@@ -14,7 +14,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:59153/assets/img/qh-website-enquiries-banner-640.webp",
+          "src": "http://127.0.0.1:59153/images/banners/qh-website-enquiries-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -52,7 +52,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:59153/assets/img/qh-website-enquiries-banner-640.webp",
+          "src": "http://127.0.0.1:59153/images/banners/qh-website-enquiries-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {

@@ -126,7 +126,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:57048/assets/img/qh-non-surgical-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:57048/images/banners/qh-non-surgical-evidence-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -289,7 +289,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:57048/assets/img/qh-non-surgical-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:57048/images/banners/qh-non-surgical-evidence-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -452,7 +452,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:57048/assets/img/qh-non-surgical-evidence-banner-960.webp",
+          "src": "http://127.0.0.1:57048/images/banners/qh-non-surgical-evidence-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -501,7 +501,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:57048/hero-banner.webp",
+          "src": "http://127.0.0.1:57048/images/banners/hero-banner.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -539,7 +539,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:57048/Breast%20Augmentation%20Consultation%20Illustration.webp",
+          "src": "http://127.0.0.1:57048/images/surgical/breast-augmentation-consultation-illustration.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -577,7 +577,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:57048/implants.webp",
+          "src": "http://127.0.0.1:57048/images/surgical/implants.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -615,7 +615,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:57048/assets/img/qh-non-surgical-evidence-banner-1600.webp",
+          "src": "http://127.0.0.1:57048/images/banners/qh-non-surgical-evidence-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {

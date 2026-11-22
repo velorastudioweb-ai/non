@@ -55,7 +55,7 @@ async function main() {
           await heading.screenshot({ path: path.join(out, `${route === '/' ? 'home' : route.replace(/\W+/g, '-')}-${width}-banner.png`) });
         }
         // Native lazy loading must be exercised, not disabled by the test.
-        for (const image of await page.locator('main img').all()) {
+        for (const image of await page.locator('img').all()) {
           if (await image.isVisible()) {
             await image.scrollIntoViewIfNeeded();
             await image.evaluate(el => el.decode().catch(() => {}));

@@ -1,4 +1,4 @@
-"""Generate public/assets/img/og-cover.png (1200x630) from the dark luxe palette.
+"""Generate public/images/banners/og-cover.png (1200x630) from the dark luxe palette.
 
 Run:  python build/og.py
 Requires Pillow. Uses Georgia if available, else DejaVu Serif, else Pillow default.

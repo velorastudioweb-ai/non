@@ -156,19 +156,18 @@ const vikasCertifications = section('Certifications', '<p>Specific certification
 const vikasAwards = section('Awards & Achievements', '<p>Public profile material describes recognition in cosmetic medicine, aesthetic practice, clinical excellence and leadership. Exact award titles, issuing bodies and dates will be published only after verification.</p>');
 const vikasMediaVideo = {
   src: '/assets/video/dr-vikas-singh-zee-business-times.mp4',
-  poster: '/assets/img/dr-vikas-singh-media-poster.webp',
+  poster: '/images/doctors/dr-vikas-singh-media-poster.webp',
   width: 1280,
   height: 720
 };
 const vikasMedia = section('Media', `<p>The video below is award-event coverage supplied by the Quantum Health team, who credit it to Zee Business and Times Magazine. It was recorded at the International Glory Awards and shows Dr. Vikas Singh attending the event.</p><figure class="qh-video" id="media"><video class="qh-video__player" controls playsinline preload="none" poster="${vikasMediaVideo.poster}" width="${vikasMediaVideo.width}" height="${vikasMediaVideo.height}"><source src="${vikasMediaVideo.src}" type="video/mp4"></video><figcaption>Award-event coverage from the International Glory Awards, supplied by Quantum Health and credited by the team to Zee Business and Times Magazine. This is an awards appearance, not an interview. This educational website does not verify the original broadcast, the award or the statements made in the recording.</figcaption></figure><p><a href="https://drvikassingh.co.in/our-gallery/" target="_blank" rel="noopener noreferrer">View the published media gallery</a></p>`);
 const vikasBlogs = section('Blogs', '<p><a href="https://drvikassingh.co.in/blog/" target="_blank" rel="noopener noreferrer">Read published blog articles</a></p>');
-const vikasSocial = section('Social Profiles', '<p><a href="https://www.instagram.com/drvikassingh/" target="_blank" rel="noopener noreferrer">Instagram</a></p><p>Facebook and YouTube profile links will be added when verified official URLs are provided.</p>');
 if (vikasPage) {
   vikasPage.blocks[0].html = vikasPage.blocks[0].html
     .replace('<div class="qh-portrait" role="img" aria-label="Approved professional portrait of Dr. Vikas Singh pending">Approved professional portrait pending — provide an authentic, approved image</div>', `<img class="qh-vikas-banner" src="${esc(siteImages.vikasBanner.src)}" alt="${esc(siteImages.vikasBanner.alt)}" width="${siteImages.vikasBanner.width}" height="${siteImages.vikasBanner.height}" loading="eager" fetchpriority="high" decoding="async">`)
     .replace(/<section><h2>Previously Supplied Professional Specialisations<\/h2>[\s\S]*?<\/section><section><h2>Previously Supplied Qualifications<\/h2>[\s\S]*?<\/section>(?=<section><h2>Professional Profile at a Glance)/, `${vikasCredentials}${vikasMemberships}${vikasCertifications}`)
     .replace(/<section><h2>Awards, Achievements and Professional Affiliations<\/h2>[\s\S]*?<\/section>(?=<section><h2>Professional Philosophy)/, vikasAwards)
-    .replace('<section><h2>Professional Philosophy</h2>', `${vikasMedia}${vikasBlogs}${vikasSocial}<section><h2>Professional Philosophy</h2>`);
+    .replace('<section><h2>Professional Philosophy</h2>', `${vikasMedia}${vikasBlogs}<section><h2>Professional Philosophy</h2>`);
 }
 const pages=[page('/meet-doctors/','Meet Doctors','Meet the Quantum Health doctors and executive leadership team, with supplied profiles, qualifications, experience and consultation locations.',directoryBody),...profilePages,page('/leadership/dr-sunitha-devaraj/','Dr. Sunitha Devaraj — Executive Director','Executive Director of Quantum Health: nutrition, aesthetics, regenerative medicine and longevity.',sunithaBody)];
 module.exports={doctors,sunitha,alisha,vikasProfile,pages,doctorPortraits};

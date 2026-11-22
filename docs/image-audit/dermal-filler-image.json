@@ -159,7 +159,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Medical%20Breast%20Augmentation%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/medical-breast-augmentation-infographic.png",
           "alt": "Breast dermal fillers",
           "natural": [
             1536,
@@ -231,7 +231,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Fat%20Transfer%20Medical%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-fat-transfer-medical-infographic.png",
           "alt": "Breast implants",
           "natural": [
             1254,
@@ -249,7 +249,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Fat%20Transfer%20Medical%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-fat-transfer-medical-infographic.png",
           "alt": "Fat transfer breast augmentation",
           "natural": [
             1254,
@@ -267,7 +267,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Options%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-options-infographic.png",
           "alt": "Breast augmentation options",
           "natural": [
             1536,
@@ -443,7 +443,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/hero-banner.webp",
+          "src": "http://127.0.0.1:8142/images/banners/hero-banner.webp",
           "alt": "",
           "natural": [
             1440,
@@ -551,7 +551,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Medical%20Breast%20Augmentation%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/medical-breast-augmentation-infographic.png",
           "alt": "Breast dermal fillers",
           "natural": [
             1536,
@@ -623,7 +623,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Fat%20Transfer%20Medical%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-fat-transfer-medical-infographic.png",
           "alt": "Breast implants",
           "natural": [
             1254,
@@ -641,7 +641,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Fat%20Transfer%20Medical%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-fat-transfer-medical-infographic.png",
           "alt": "Fat transfer breast augmentation",
           "natural": [
             1254,
@@ -659,7 +659,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Options%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-options-infographic.png",
           "alt": "Breast augmentation options",
           "natural": [
             1536,
@@ -807,7 +807,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Non-Surgical%20Breast%20Enhancement%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/non-surgical-breast-enhancement-infographic.png",
           "alt": "",
           "natural": [
             2048,
@@ -825,7 +825,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-without-surgery-evidence-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-without-surgery-evidence-card-480.webp",
           "alt": "Educational illustration: reading the evidence behind enlargement claims",
           "natural": [
             349,
@@ -843,7 +843,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-non-surgical-safety-review-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/qh-non-surgical-safety-review-card-480.webp",
           "alt": "Educational illustration: reviewing non-surgical claims and safety",
           "natural": [
             349,
@@ -861,7 +861,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Medical%20Breast%20Augmentation%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/medical-breast-augmentation-infographic.png",
           "alt": "Breast dermal fillers",
           "natural": [
             1536,
@@ -879,7 +879,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-cog-suture-material-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/home/qh-cog-suture-material-card-480.webp",
           "alt": "Educational illustration: cog-suture material, not a placement guide",
           "natural": [
             349,
@@ -897,7 +897,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-smooth-suture-material-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/home/qh-smooth-suture-material-card-480.webp",
           "alt": "Educational illustration: smooth monofilament-suture material",
           "natural": [
             349,
@@ -915,7 +915,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-prp-preparation-tube-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/qh-prp-preparation-tube-card-480.webp",
           "alt": "Educational illustration: blood-preparation laboratory concept",
           "natural": [
             349,
@@ -933,7 +933,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-biostimulator-research-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/qh-biostimulator-research-card-480.webp",
           "alt": "Educational illustration: biostimulator material research concept",
           "natural": [
             349,
@@ -951,7 +951,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-plla-material-concept-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/qh-plla-material-concept-card-480.webp",
           "alt": "Educational illustration: plla material concept",
           "natural": [
             349,
@@ -969,7 +969,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-regenerative-laboratory-research-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/qh-regenerative-laboratory-research-card-480.webp",
           "alt": "Educational illustration: regenerative laboratory research",
           "natural": [
             349,
@@ -1009,7 +1009,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Non-Surgical%20Breast%20Enhancement%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/non-surgical-breast-enhancement-infographic.png",
           "alt": "",
           "natural": [
             2048,
@@ -1027,7 +1027,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-without-surgery-evidence-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-without-surgery-evidence-card-480.webp",
           "alt": "Educational illustration: reading the evidence behind enlargement claims",
           "natural": [
             413,
@@ -1045,7 +1045,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-non-surgical-safety-review-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/qh-non-surgical-safety-review-card-480.webp",
           "alt": "Educational illustration: reviewing non-surgical claims and safety",
           "natural": [
             413,
@@ -1063,7 +1063,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Medical%20Breast%20Augmentation%20Infographic.png",
+          "src": "http://127.0.0.1:8142/images/surgical/medical-breast-augmentation-infographic.png",
           "alt": "Breast dermal fillers",
           "natural": [
             1536,
@@ -1081,7 +1081,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-cog-suture-material-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/home/qh-cog-suture-material-card-480.webp",
           "alt": "Educational illustration: cog-suture material, not a placement guide",
           "natural": [
             413,
@@ -1099,7 +1099,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-smooth-suture-material-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/home/qh-smooth-suture-material-card-480.webp",
           "alt": "Educational illustration: smooth monofilament-suture material",
           "natural": [
             413,
@@ -1117,7 +1117,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-prp-preparation-tube-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/qh-prp-preparation-tube-card-480.webp",
           "alt": "Educational illustration: blood-preparation laboratory concept",
           "natural": [
             413,
@@ -1135,7 +1135,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-biostimulator-research-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/qh-biostimulator-research-card-480.webp",
           "alt": "Educational illustration: biostimulator material research concept",
           "natural": [
             413,
@@ -1153,7 +1153,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-plla-material-concept-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/qh-plla-material-concept-card-480.webp",
           "alt": "Educational illustration: plla material concept",
           "natural": [
             413,
@@ -1171,7 +1171,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/assets/img/qh-regenerative-laboratory-research-card-480.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/qh-regenerative-laboratory-research-card-480.webp",
           "alt": "Educational illustration: regenerative laboratory research",
           "natural": [
             413,

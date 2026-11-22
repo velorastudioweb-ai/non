@@ -70,7 +70,7 @@
               "description": "Failed to load resource: the server responded with a status of 404 (Not Found)",
               "sourceLocation": {
                 "type": "source-location",
-                "url": "http://localhost:8100/favicon.ico",
+                "url": "http://localhost:8100/images/home/favicon.ico",
                 "urlProvider": "network",
                 "line": 0,
                 "column": 0
@@ -708,7 +708,7 @@
               "description": "Failed to load resource: the server responded with a status of 404 (Not Found)",
               "sourceLocation": {
                 "type": "source-location",
-                "url": "http://localhost:8100/favicon.ico",
+                "url": "http://localhost:8100/images/home/favicon.ico",
                 "urlProvider": "network",
                 "line": 0,
                 "column": 0

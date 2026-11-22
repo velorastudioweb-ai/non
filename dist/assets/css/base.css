@@ -97,7 +97,7 @@ body::after {
   z-index: var(--z-grain);
   pointer-events: none;
   opacity: var(--grain-opacity);
-  background-image: url("../img/grain-v1.webp");
+  background-image: url("../../images/home/grain-v1.webp");
   background-size: 320px 320px;
   mix-blend-mode: overlay;
 }

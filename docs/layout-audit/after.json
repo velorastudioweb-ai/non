@@ -174,7 +174,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-independent-patient-education-portrait-480.webp",
+          "src": "http://127.0.0.1:8152/images/doctors/qh-independent-patient-education-portrait-480.webp",
           "natural": [
             389,
             487
@@ -237,7 +237,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-480.webp",
           "natural": [
             389,
             268
@@ -246,7 +246,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-comparing-treatment-options-card-480.webp",
           "natural": [
             389,
             268
@@ -255,7 +255,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-480.webp",
           "natural": [
             389,
             268
@@ -264,7 +264,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             389,
             268
@@ -273,7 +273,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-breast-tissue-schematic-card-480.webp",
           "natural": [
             389,
             268
@@ -282,7 +282,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-comparing-treatment-options-card-480.webp",
           "natural": [
             389,
             268
@@ -291,7 +291,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-480.webp",
           "natural": [
             389,
             268
@@ -435,7 +435,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-surgical-options-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-surgical-options-banner-640.webp",
           "natural": [
             390,
             156
@@ -444,7 +444,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-480.webp",
           "natural": [
             389,
             268
@@ -453,7 +453,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-shell-profiles-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-shell-profiles-card-480.webp",
           "natural": [
             389,
             268
@@ -462,7 +462,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-monitoring-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-monitoring-card-480.webp",
           "natural": [
             389,
             268
@@ -471,7 +471,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-fat-transfer-tissue-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-fat-transfer-tissue-card-480.webp",
           "natural": [
             389,
             268
@@ -480,7 +480,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-mastopexy-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-mastopexy-planning-card-480.webp",
           "natural": [
             389,
             268
@@ -489,7 +489,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-revision-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-revision-card-480.webp",
           "natural": [
             389,
             268
@@ -498,7 +498,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-removal-assessment-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-filler-removal-assessment-card-480.webp",
           "natural": [
             389,
             268
@@ -507,7 +507,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-reduction-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-reduction-planning-card-480.webp",
           "natural": [
             389,
             268
@@ -516,7 +516,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-chest-contouring-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-chest-contouring-planning-card-480.webp",
           "natural": [
             389,
             268
@@ -525,7 +525,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-480.webp",
           "natural": [
             389,
             268
@@ -603,7 +603,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-non-surgical-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-non-surgical-evidence-banner-640.webp",
           "natural": [
             390,
             156
@@ -612,7 +612,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-without-surgery-evidence-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-without-surgery-evidence-card-480.webp",
           "natural": [
             389,
             268
@@ -621,7 +621,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-non-surgical-safety-review-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-non-surgical-safety-review-card-480.webp",
           "natural": [
             389,
             268
@@ -630,7 +630,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-product-caution-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-filler-product-caution-card-480.webp",
           "natural": [
             389,
             268
@@ -639,7 +639,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-cog-suture-material-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-cog-suture-material-card-480.webp",
           "natural": [
             389,
             268
@@ -648,7 +648,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-smooth-suture-material-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-smooth-suture-material-card-480.webp",
           "natural": [
             389,
             268
@@ -657,7 +657,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-prp-preparation-tube-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-prp-preparation-tube-card-480.webp",
           "natural": [
             389,
             268
@@ -666,7 +666,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-biostimulator-research-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-biostimulator-research-card-480.webp",
           "natural": [
             389,
             268
@@ -675,7 +675,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-plla-material-concept-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-plla-material-concept-card-480.webp",
           "natural": [
             389,
             268
@@ -684,7 +684,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-regenerative-laboratory-research-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-regenerative-laboratory-research-card-480.webp",
           "natural": [
             389,
             268
@@ -753,7 +753,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-education-research-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-education-research-banner-640.webp",
           "natural": [
             390,
             156
@@ -762,7 +762,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             389,
             268
@@ -771,7 +771,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-breast-tissue-schematic-card-480.webp",
           "natural": [
             389,
             268
@@ -780,7 +780,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-comparing-treatment-options-card-480.webp",
           "natural": [
             389,
             268
@@ -789,7 +789,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-480.webp",
           "natural": [
             389,
             268
@@ -798,7 +798,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-480.webp",
           "natural": [
             389,
             268
@@ -807,7 +807,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-scientific-source-references-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-scientific-source-references-card-480.webp",
           "natural": [
             389,
             268
@@ -816,7 +816,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-medical-terms-reference-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-medical-terms-reference-card-480.webp",
           "natural": [
             389,
             268
@@ -825,7 +825,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-480.webp",
           "natural": [
             389,
             268
@@ -1129,7 +1129,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-augmentation-planning-banner-640.webp",
           "natural": [
             390,
             156
@@ -1301,7 +1301,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-shell-profiles-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-implant-shell-profiles-banner-640.webp",
           "natural": [
             390,
             156
@@ -1310,7 +1310,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-shell-profiles-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-shell-profiles-card-480.webp",
           "natural": [
             389,
             268
@@ -1319,7 +1319,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-monitoring-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-monitoring-card-480.webp",
           "natural": [
             389,
             268
@@ -1328,7 +1328,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-480.webp",
           "natural": [
             389,
             268
@@ -1337,7 +1337,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-480.webp",
           "natural": [
             389,
             268
@@ -1475,7 +1475,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-monitoring-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-implant-monitoring-banner-640.webp",
           "natural": [
             390,
             156
@@ -1586,7 +1586,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-fat-transfer-tissue-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-fat-transfer-tissue-banner-640.webp",
           "natural": [
             390,
             156
@@ -1595,7 +1595,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-fat-transfer-tissue-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-fat-transfer-tissue-card-480.webp",
           "natural": [
             389,
             268
@@ -1708,7 +1708,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-mastopexy-planning-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-mastopexy-planning-banner-640.webp",
           "natural": [
             390,
             156
@@ -1817,7 +1817,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-revision-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-implant-revision-banner-640.webp",
           "natural": [
             390,
             156
@@ -1926,7 +1926,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-removal-assessment-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-filler-removal-assessment-banner-640.webp",
           "natural": [
             390,
             156
@@ -2025,7 +2025,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-reduction-planning-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-reduction-planning-banner-640.webp",
           "natural": [
             390,
             156
@@ -2134,7 +2134,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-chest-contouring-planning-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-chest-contouring-planning-banner-640.webp",
           "natural": [
             390,
             156
@@ -2720,7 +2720,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-without-surgery-evidence-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-without-surgery-evidence-banner-640.webp",
           "natural": [
             390,
             156
@@ -2858,7 +2858,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-non-surgical-safety-review-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-non-surgical-safety-review-banner-640.webp",
           "natural": [
             390,
             156
@@ -2867,7 +2867,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-480.webp",
           "natural": [
             389,
             268
@@ -2989,7 +2989,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-product-caution-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-filler-product-caution-banner-640.webp",
           "natural": [
             390,
             156
@@ -3093,7 +3093,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-cog-suture-material-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-cog-suture-material-banner-640.webp",
           "natural": [
             390,
             156
@@ -3102,7 +3102,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-cog-suture-material-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-cog-suture-material-card-480.webp",
           "natural": [
             389,
             268
@@ -3193,7 +3193,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-smooth-suture-material-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-smooth-suture-material-banner-640.webp",
           "natural": [
             390,
             156
@@ -3202,7 +3202,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-smooth-suture-material-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-smooth-suture-material-card-480.webp",
           "natural": [
             389,
             268
@@ -3328,7 +3328,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-prp-preparation-tube-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-prp-preparation-tube-banner-640.webp",
           "natural": [
             390,
             156
@@ -3337,7 +3337,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-prp-preparation-tube-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-prp-preparation-tube-card-480.webp",
           "natural": [
             389,
             268
@@ -3420,7 +3420,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-biostimulator-research-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-biostimulator-research-banner-640.webp",
           "natural": [
             390,
             156
@@ -3503,7 +3503,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-plla-material-concept-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-plla-material-concept-banner-640.webp",
           "natural": [
             390,
             156
@@ -3595,7 +3595,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-regenerative-laboratory-research-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-regenerative-laboratory-research-banner-640.webp",
           "natural": [
             390,
             156
@@ -3604,7 +3604,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-regenerative-laboratory-research-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-regenerative-laboratory-research-card-480.webp",
           "natural": [
             389,
             268
@@ -3757,7 +3757,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-understanding-options-banner-640.webp",
           "natural": [
             390,
             156
@@ -3766,7 +3766,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-480.webp",
           "natural": [
             389,
             268
@@ -3897,7 +3897,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-breast-tissue-schematic-banner-640.webp",
           "natural": [
             390,
             156
@@ -3906,7 +3906,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-breast-tissue-schematic-card-480.webp",
           "natural": [
             389,
             268
@@ -4028,7 +4028,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-comparing-treatment-options-banner-640.webp",
           "natural": [
             390,
             156
@@ -4295,7 +4295,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-safety-informed-choice-banner-640.webp",
           "natural": [
             390,
             156
@@ -4304,7 +4304,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-480.webp",
           "natural": [
             389,
             268
@@ -4383,7 +4383,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-scientific-source-references-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-scientific-source-references-banner-640.webp",
           "natural": [
             390,
             156
@@ -4495,7 +4495,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-medical-terms-reference-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-medical-terms-reference-banner-640.webp",
           "natural": [
             390,
             156
@@ -4572,7 +4572,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-shared-questions-banner-640.webp",
           "natural": [
             390,
             156
@@ -6334,7 +6334,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-external-research-library-banner-640.webp",
           "natural": [
             390,
             156
@@ -6343,7 +6343,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-480.webp",
           "natural": [
             389,
             268
@@ -6352,7 +6352,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-480.webp",
           "natural": [
             389,
             268
@@ -6361,7 +6361,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             389,
             268
@@ -6370,7 +6370,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             389,
             268
@@ -6379,7 +6379,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             389,
             268
@@ -6388,7 +6388,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-480.webp",
           "natural": [
             389,
             268
@@ -6397,7 +6397,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-480.webp",
           "natural": [
             389,
             268
@@ -6406,7 +6406,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-480.webp",
           "natural": [
             389,
             268
@@ -6415,7 +6415,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-480.webp",
           "natural": [
             389,
             268
@@ -6424,7 +6424,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-480.webp",
           "natural": [
             389,
             268
@@ -6433,7 +6433,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-medical-terms-reference-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-medical-terms-reference-card-480.webp",
           "natural": [
             389,
             268
@@ -6442,7 +6442,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-480.webp",
           "natural": [
             389,
             268
@@ -6451,7 +6451,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-480.webp",
           "natural": [
             389,
             268
@@ -6460,7 +6460,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             389,
             268
@@ -6469,7 +6469,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-scientific-source-references-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-scientific-source-references-card-480.webp",
           "natural": [
             389,
             268
@@ -6587,7 +6587,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-independent-patient-education-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-independent-patient-education-banner-640.webp",
           "natural": [
             390,
             156
@@ -6739,7 +6739,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-website-enquiries-banner-640.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-website-enquiries-banner-640.webp",
           "natural": [
             390,
             156
@@ -6748,7 +6748,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-website-enquiries-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-website-enquiries-card-480.webp",
           "natural": [
             389,
             268
@@ -7094,7 +7094,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-independent-patient-education-portrait-960.webp",
+          "src": "http://127.0.0.1:8152/images/doctors/qh-independent-patient-education-portrait-960.webp",
           "natural": [
             768,
             960
@@ -7157,7 +7157,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-960.webp",
           "natural": [
             768,
             528
@@ -7166,7 +7166,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-comparing-treatment-options-card-960.webp",
           "natural": [
             768,
             528
@@ -7175,7 +7175,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             768,
             528
@@ -7184,7 +7184,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-960.webp",
           "natural": [
             768,
             528
@@ -7193,7 +7193,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-breast-tissue-schematic-card-960.webp",
           "natural": [
             768,
             528
@@ -7202,7 +7202,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-comparing-treatment-options-card-960.webp",
           "natural": [
             768,
             528
@@ -7211,7 +7211,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             768,
             528
@@ -7355,7 +7355,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-surgical-options-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-surgical-options-banner-960.webp",
           "natural": [
             768,
             307
@@ -7364,7 +7364,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-960.webp",
           "natural": [
             768,
             528
@@ -7373,7 +7373,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-shell-profiles-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-shell-profiles-card-960.webp",
           "natural": [
             768,
             528
@@ -7382,7 +7382,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-monitoring-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-monitoring-card-960.webp",
           "natural": [
             768,
             528
@@ -7391,7 +7391,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-fat-transfer-tissue-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-fat-transfer-tissue-card-960.webp",
           "natural": [
             768,
             528
@@ -7400,7 +7400,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-mastopexy-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-mastopexy-planning-card-960.webp",
           "natural": [
             768,
             528
@@ -7409,7 +7409,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-revision-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-revision-card-960.webp",
           "natural": [
             768,
             528
@@ -7418,7 +7418,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-removal-assessment-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-filler-removal-assessment-card-960.webp",
           "natural": [
             768,
             528
@@ -7427,7 +7427,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-reduction-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-reduction-planning-card-960.webp",
           "natural": [
             768,
             528
@@ -7436,7 +7436,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-chest-contouring-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-chest-contouring-planning-card-960.webp",
           "natural": [
             768,
             528
@@ -7445,7 +7445,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-960.webp",
           "natural": [
             768,
             528
@@ -7523,7 +7523,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-non-surgical-evidence-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-non-surgical-evidence-banner-960.webp",
           "natural": [
             768,
             307
@@ -7532,7 +7532,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-without-surgery-evidence-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-without-surgery-evidence-card-960.webp",
           "natural": [
             768,
             528
@@ -7541,7 +7541,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-non-surgical-safety-review-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-non-surgical-safety-review-card-960.webp",
           "natural": [
             768,
             528
@@ -7550,7 +7550,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-product-caution-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-filler-product-caution-card-960.webp",
           "natural": [
             768,
             528
@@ -7559,7 +7559,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-cog-suture-material-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-cog-suture-material-card-960.webp",
           "natural": [
             768,
             528
@@ -7568,7 +7568,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-smooth-suture-material-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-smooth-suture-material-card-960.webp",
           "natural": [
             768,
             528
@@ -7577,7 +7577,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-prp-preparation-tube-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-prp-preparation-tube-card-960.webp",
           "natural": [
             768,
             528
@@ -7586,7 +7586,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-biostimulator-research-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-biostimulator-research-card-960.webp",
           "natural": [
             768,
             528
@@ -7595,7 +7595,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-plla-material-concept-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-plla-material-concept-card-960.webp",
           "natural": [
             768,
             528
@@ -7604,7 +7604,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-regenerative-laboratory-research-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-regenerative-laboratory-research-card-960.webp",
           "natural": [
             768,
             528
@@ -7673,7 +7673,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-education-research-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-education-research-banner-960.webp",
           "natural": [
             768,
             307
@@ -7682,7 +7682,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-960.webp",
           "natural": [
             768,
             528
@@ -7691,7 +7691,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-breast-tissue-schematic-card-960.webp",
           "natural": [
             768,
             528
@@ -7700,7 +7700,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-comparing-treatment-options-card-960.webp",
           "natural": [
             768,
             528
@@ -7709,7 +7709,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             768,
             528
@@ -7718,7 +7718,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-960.webp",
           "natural": [
             768,
             528
@@ -7727,7 +7727,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-scientific-source-references-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-scientific-source-references-card-960.webp",
           "natural": [
             768,
             528
@@ -7736,7 +7736,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-medical-terms-reference-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-medical-terms-reference-card-960.webp",
           "natural": [
             768,
             528
@@ -7745,7 +7745,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-960.webp",
           "natural": [
             768,
             528
@@ -8049,7 +8049,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-augmentation-planning-banner-960.webp",
           "natural": [
             768,
             307
@@ -8221,7 +8221,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-shell-profiles-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-implant-shell-profiles-banner-960.webp",
           "natural": [
             768,
             307
@@ -8230,7 +8230,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-shell-profiles-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-shell-profiles-card-960.webp",
           "natural": [
             768,
             528
@@ -8239,7 +8239,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-monitoring-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-monitoring-card-960.webp",
           "natural": [
             768,
             528
@@ -8248,7 +8248,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-960.webp",
           "natural": [
             768,
             528
@@ -8257,7 +8257,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             768,
             528
@@ -8395,7 +8395,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-monitoring-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-implant-monitoring-banner-960.webp",
           "natural": [
             768,
             307
@@ -8506,7 +8506,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-fat-transfer-tissue-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-fat-transfer-tissue-banner-960.webp",
           "natural": [
             768,
             307
@@ -8515,7 +8515,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-fat-transfer-tissue-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-fat-transfer-tissue-card-960.webp",
           "natural": [
             768,
             528
@@ -8628,7 +8628,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-mastopexy-planning-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-mastopexy-planning-banner-960.webp",
           "natural": [
             768,
             307
@@ -8737,7 +8737,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-revision-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-implant-revision-banner-960.webp",
           "natural": [
             768,
             307
@@ -8846,7 +8846,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-removal-assessment-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-filler-removal-assessment-banner-960.webp",
           "natural": [
             768,
             307
@@ -8945,7 +8945,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-reduction-planning-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-reduction-planning-banner-960.webp",
           "natural": [
             768,
             307
@@ -9054,7 +9054,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-chest-contouring-planning-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-chest-contouring-planning-banner-960.webp",
           "natural": [
             768,
             307
@@ -9640,7 +9640,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-without-surgery-evidence-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-without-surgery-evidence-banner-960.webp",
           "natural": [
             768,
             307
@@ -9778,7 +9778,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-non-surgical-safety-review-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-non-surgical-safety-review-banner-960.webp",
           "natural": [
             768,
             307
@@ -9787,7 +9787,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             768,
             528
@@ -9909,7 +9909,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-product-caution-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-filler-product-caution-banner-960.webp",
           "natural": [
             768,
             307
@@ -10013,7 +10013,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-cog-suture-material-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-cog-suture-material-banner-960.webp",
           "natural": [
             768,
             307
@@ -10022,7 +10022,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-cog-suture-material-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-cog-suture-material-card-960.webp",
           "natural": [
             768,
             528
@@ -10113,7 +10113,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-smooth-suture-material-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-smooth-suture-material-banner-960.webp",
           "natural": [
             768,
             307
@@ -10122,7 +10122,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-smooth-suture-material-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-smooth-suture-material-card-960.webp",
           "natural": [
             768,
             528
@@ -10248,7 +10248,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-prp-preparation-tube-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-prp-preparation-tube-banner-960.webp",
           "natural": [
             768,
             307
@@ -10257,7 +10257,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-prp-preparation-tube-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-prp-preparation-tube-card-960.webp",
           "natural": [
             768,
             528
@@ -10340,7 +10340,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-biostimulator-research-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-biostimulator-research-banner-960.webp",
           "natural": [
             768,
             307
@@ -10423,7 +10423,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-plla-material-concept-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-plla-material-concept-banner-960.webp",
           "natural": [
             768,
             307
@@ -10515,7 +10515,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-regenerative-laboratory-research-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-regenerative-laboratory-research-banner-960.webp",
           "natural": [
             768,
             307
@@ -10524,7 +10524,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-regenerative-laboratory-research-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-regenerative-laboratory-research-card-960.webp",
           "natural": [
             768,
             528
@@ -10677,7 +10677,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-understanding-options-banner-960.webp",
           "natural": [
             768,
             307
@@ -10686,7 +10686,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             768,
             528
@@ -10817,7 +10817,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-breast-tissue-schematic-banner-960.webp",
           "natural": [
             768,
             307
@@ -10826,7 +10826,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-breast-tissue-schematic-card-960.webp",
           "natural": [
             768,
             528
@@ -10948,7 +10948,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-comparing-treatment-options-banner-960.webp",
           "natural": [
             768,
             307
@@ -11215,7 +11215,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-safety-informed-choice-banner-960.webp",
           "natural": [
             768,
             307
@@ -11224,7 +11224,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-960.webp",
           "natural": [
             768,
             528
@@ -11303,7 +11303,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-scientific-source-references-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-scientific-source-references-banner-960.webp",
           "natural": [
             768,
             307
@@ -11415,7 +11415,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-medical-terms-reference-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-medical-terms-reference-banner-960.webp",
           "natural": [
             768,
             307
@@ -11492,7 +11492,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-shared-questions-banner-960.webp",
           "natural": [
             768,
             307
@@ -13254,7 +13254,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-external-research-library-banner-960.webp",
           "natural": [
             768,
             307
@@ -13263,7 +13263,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-960.webp",
           "natural": [
             768,
             528
@@ -13272,7 +13272,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             768,
             528
@@ -13281,7 +13281,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-960.webp",
           "natural": [
             768,
             528
@@ -13290,7 +13290,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-960.webp",
           "natural": [
             768,
             528
@@ -13299,7 +13299,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-960.webp",
           "natural": [
             768,
             528
@@ -13308,7 +13308,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             768,
             528
@@ -13317,7 +13317,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-960.webp",
           "natural": [
             768,
             528
@@ -13326,7 +13326,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-960.webp",
           "natural": [
             768,
             528
@@ -13335,7 +13335,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-960.webp",
           "natural": [
             768,
             528
@@ -13344,7 +13344,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-960.webp",
           "natural": [
             768,
             528
@@ -13353,7 +13353,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-medical-terms-reference-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-medical-terms-reference-card-960.webp",
           "natural": [
             768,
             528
@@ -13362,7 +13362,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-960.webp",
           "natural": [
             768,
             528
@@ -13371,7 +13371,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-960.webp",
           "natural": [
             768,
             528
@@ -13380,7 +13380,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-960.webp",
           "natural": [
             768,
             528
@@ -13389,7 +13389,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-scientific-source-references-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-scientific-source-references-card-960.webp",
           "natural": [
             768,
             528
@@ -13507,7 +13507,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-independent-patient-education-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-independent-patient-education-banner-960.webp",
           "natural": [
             768,
             307
@@ -13659,7 +13659,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-website-enquiries-banner-960.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-website-enquiries-banner-960.webp",
           "natural": [
             768,
             307
@@ -13668,7 +13668,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-website-enquiries-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-website-enquiries-card-960.webp",
           "natural": [
             768,
             528
@@ -14014,7 +14014,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-independent-patient-education-portrait-960.webp",
+          "src": "http://127.0.0.1:8152/images/doctors/qh-independent-patient-education-portrait-960.webp",
           "natural": [
             662,
             828
@@ -14077,7 +14077,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-480.webp",
           "natural": [
             310,
             213
@@ -14086,7 +14086,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-comparing-treatment-options-card-480.webp",
           "natural": [
             310,
             213
@@ -14095,7 +14095,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             662,
             455
@@ -14104,7 +14104,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             413,
             283
@@ -14113,7 +14113,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-breast-tissue-schematic-card-480.webp",
           "natural": [
             413,
             283
@@ -14122,7 +14122,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-comparing-treatment-options-card-480.webp",
           "natural": [
             413,
             283
@@ -14131,7 +14131,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-480.webp",
           "natural": [
             413,
             283
@@ -14275,7 +14275,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-surgical-options-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-surgical-options-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -14284,7 +14284,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-480.webp",
           "natural": [
             413,
             283
@@ -14293,7 +14293,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-shell-profiles-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-shell-profiles-card-480.webp",
           "natural": [
             413,
             283
@@ -14302,7 +14302,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-monitoring-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-monitoring-card-480.webp",
           "natural": [
             413,
             283
@@ -14311,7 +14311,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-fat-transfer-tissue-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-fat-transfer-tissue-card-480.webp",
           "natural": [
             413,
             283
@@ -14320,7 +14320,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-mastopexy-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-mastopexy-planning-card-480.webp",
           "natural": [
             413,
             283
@@ -14329,7 +14329,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-revision-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-revision-card-480.webp",
           "natural": [
             413,
             283
@@ -14338,7 +14338,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-removal-assessment-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-filler-removal-assessment-card-480.webp",
           "natural": [
             413,
             283
@@ -14347,7 +14347,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-reduction-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-reduction-planning-card-480.webp",
           "natural": [
             413,
             283
@@ -14356,7 +14356,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-chest-contouring-planning-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-chest-contouring-planning-card-480.webp",
           "natural": [
             413,
             283
@@ -14365,7 +14365,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-960.webp",
           "natural": [
             662,
             455
@@ -14443,7 +14443,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-non-surgical-evidence-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-non-surgical-evidence-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -14452,7 +14452,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-without-surgery-evidence-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-without-surgery-evidence-card-480.webp",
           "natural": [
             413,
             283
@@ -14461,7 +14461,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-non-surgical-safety-review-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-non-surgical-safety-review-card-480.webp",
           "natural": [
             413,
             283
@@ -14470,7 +14470,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-product-caution-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-filler-product-caution-card-480.webp",
           "natural": [
             413,
             283
@@ -14479,7 +14479,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-cog-suture-material-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-cog-suture-material-card-480.webp",
           "natural": [
             413,
             283
@@ -14488,7 +14488,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-smooth-suture-material-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-smooth-suture-material-card-480.webp",
           "natural": [
             413,
             283
@@ -14497,7 +14497,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-prp-preparation-tube-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-prp-preparation-tube-card-480.webp",
           "natural": [
             413,
             283
@@ -14506,7 +14506,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-biostimulator-research-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-biostimulator-research-card-480.webp",
           "natural": [
             413,
             283
@@ -14515,7 +14515,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-plla-material-concept-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-plla-material-concept-card-480.webp",
           "natural": [
             413,
             283
@@ -14524,7 +14524,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-regenerative-laboratory-research-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-regenerative-laboratory-research-card-480.webp",
           "natural": [
             413,
             283
@@ -14593,7 +14593,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-education-research-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-education-research-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -14602,7 +14602,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             413,
             283
@@ -14611,7 +14611,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-breast-tissue-schematic-card-480.webp",
           "natural": [
             413,
             283
@@ -14620,7 +14620,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-comparing-treatment-options-card-480.webp",
           "natural": [
             413,
             283
@@ -14629,7 +14629,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             413,
             283
@@ -14638,7 +14638,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-480.webp",
           "natural": [
             413,
             283
@@ -14647,7 +14647,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-scientific-source-references-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-scientific-source-references-card-480.webp",
           "natural": [
             413,
             283
@@ -14656,7 +14656,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-medical-terms-reference-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-medical-terms-reference-card-480.webp",
           "natural": [
             413,
             283
@@ -14665,7 +14665,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-480.webp",
           "natural": [
             413,
             283
@@ -14969,7 +14969,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-augmentation-planning-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -15141,7 +15141,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-shell-profiles-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-implant-shell-profiles-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -15150,7 +15150,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-shell-profiles-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-shell-profiles-card-960.webp",
           "natural": [
             800,
             550
@@ -15159,7 +15159,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-monitoring-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-implant-monitoring-card-480.webp",
           "natural": [
             413,
             283
@@ -15168,7 +15168,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-960.webp",
           "natural": [
             413,
             283
@@ -15177,7 +15177,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             413,
             283
@@ -15315,7 +15315,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-monitoring-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-implant-monitoring-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -15426,7 +15426,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-fat-transfer-tissue-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-fat-transfer-tissue-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -15435,7 +15435,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-fat-transfer-tissue-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-fat-transfer-tissue-card-960.webp",
           "natural": [
             800,
             550
@@ -15548,7 +15548,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-mastopexy-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-mastopexy-planning-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -15657,7 +15657,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-implant-revision-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-implant-revision-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -15766,7 +15766,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-removal-assessment-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-filler-removal-assessment-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -15865,7 +15865,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-reduction-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-reduction-planning-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -15974,7 +15974,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-chest-contouring-planning-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-chest-contouring-planning-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -16560,7 +16560,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-without-surgery-evidence-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-without-surgery-evidence-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -16698,7 +16698,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-non-surgical-safety-review-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-non-surgical-safety-review-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -16707,7 +16707,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             662,
             455
@@ -16829,7 +16829,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-filler-product-caution-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-filler-product-caution-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -16933,7 +16933,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-cog-suture-material-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-cog-suture-material-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -16942,7 +16942,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-cog-suture-material-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-cog-suture-material-card-960.webp",
           "natural": [
             800,
             550
@@ -17033,7 +17033,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-smooth-suture-material-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-smooth-suture-material-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -17042,7 +17042,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-smooth-suture-material-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-smooth-suture-material-card-960.webp",
           "natural": [
             800,
             550
@@ -17168,7 +17168,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-prp-preparation-tube-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-prp-preparation-tube-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -17177,7 +17177,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-prp-preparation-tube-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-prp-preparation-tube-card-960.webp",
           "natural": [
             800,
             550
@@ -17260,7 +17260,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-biostimulator-research-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-biostimulator-research-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -17343,7 +17343,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-plla-material-concept-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-plla-material-concept-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -17435,7 +17435,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-regenerative-laboratory-research-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-regenerative-laboratory-research-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -17444,7 +17444,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-regenerative-laboratory-research-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/nonsurgical/qh-regenerative-laboratory-research-card-960.webp",
           "natural": [
             800,
             550
@@ -17597,7 +17597,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-understanding-options-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -17606,7 +17606,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             662,
             455
@@ -17737,7 +17737,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-breast-tissue-schematic-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -17746,7 +17746,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-breast-tissue-schematic-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-breast-tissue-schematic-card-960.webp",
           "natural": [
             800,
             550
@@ -17868,7 +17868,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-comparing-treatment-options-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-comparing-treatment-options-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -18135,7 +18135,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-safety-informed-choice-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -18144,7 +18144,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-augmentation-planning-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/surgical/qh-augmentation-planning-card-960.webp",
           "natural": [
             662,
             455
@@ -18223,7 +18223,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-scientific-source-references-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-scientific-source-references-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -18335,7 +18335,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-medical-terms-reference-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-medical-terms-reference-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -18412,7 +18412,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-shared-questions-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -20174,7 +20174,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-external-research-library-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -20183,7 +20183,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-480.webp",
           "natural": [
             413,
             283
@@ -20192,7 +20192,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-960.webp",
           "natural": [
             413,
             283
@@ -20201,7 +20201,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             413,
             283
@@ -20210,7 +20210,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             413,
             283
@@ -20219,7 +20219,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             413,
             283
@@ -20228,7 +20228,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-safety-informed-choice-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-safety-informed-choice-card-480.webp",
           "natural": [
             413,
             283
@@ -20237,7 +20237,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-480.webp",
           "natural": [
             413,
             283
@@ -20246,7 +20246,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-480.webp",
           "natural": [
             413,
             283
@@ -20255,7 +20255,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-480.webp",
           "natural": [
             413,
             283
@@ -20264,7 +20264,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-480.webp",
           "natural": [
             413,
             283
@@ -20273,7 +20273,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-medical-terms-reference-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-medical-terms-reference-card-480.webp",
           "natural": [
             413,
             283
@@ -20282,7 +20282,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-shared-questions-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-shared-questions-card-480.webp",
           "natural": [
             413,
             283
@@ -20291,7 +20291,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-external-research-library-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-external-research-library-card-480.webp",
           "natural": [
             413,
             283
@@ -20300,7 +20300,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-understanding-options-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-understanding-options-card-480.webp",
           "natural": [
             413,
             283
@@ -20309,7 +20309,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-scientific-source-references-card-480.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-scientific-source-references-card-480.webp",
           "natural": [
             413,
             283
@@ -20427,7 +20427,7 @@
       "formControls": [],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-independent-patient-education-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-independent-patient-education-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -20579,7 +20579,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-website-enquiries-banner-1600.webp",
+          "src": "http://127.0.0.1:8152/images/banners/qh-website-enquiries-banner-1600.webp",
           "natural": [
             1440,
             576
@@ -20588,7 +20588,7 @@
           "loading": "eager"
         },
         {
-          "src": "http://127.0.0.1:8152/assets/img/qh-website-enquiries-card-960.webp",
+          "src": "http://127.0.0.1:8152/images/home/qh-website-enquiries-card-960.webp",
           "natural": [
             662,
             455

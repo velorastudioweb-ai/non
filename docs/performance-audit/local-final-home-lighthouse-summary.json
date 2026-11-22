@@ -363,7 +363,7 @@
           ],
           "items": [
             {
-              "url": "http://localhost:8100/assets/img/grain-v1.webp",
+              "url": "http://localhost:8100/images/home/grain-v1.webp",
               "totalBytes": 335540,
               "wastedBytes": 318473,
               "subItems": {
@@ -941,7 +941,7 @@
           ],
           "items": [
             {
-              "url": "http://localhost:8100/assets/img/grain-v1.webp",
+              "url": "http://localhost:8100/images/home/grain-v1.webp",
               "totalBytes": 335540,
               "wastedBytes": 318473,
               "subItems": {
@@ -1118,10 +1118,10 @@
                   "width": 1340,
                   "height": 680
                 },
-                "snippet": "<img src=\"/hero-banner.webp\" alt=\"\" loading=\"eager\" fetchpriority=\"high\" width=\"1599\" height=\"893\" srcset=\"/assets/responsive/hero-banner-7879e6996dde-480.webp 480w, /assets/respons…\" sizes=\"(max-width: 1023px) min(100vw, 720px), 100vw\">",
+                "snippet": "<img src=\"/images/banners/hero-banner.webp\" alt=\"\" loading=\"eager\" fetchpriority=\"high\" width=\"1599\" height=\"893\" srcset=\"/assets/responsive/hero-banner-7879e6996dde-480.webp 480w, /assets/respons…\" sizes=\"(max-width: 1023px) min(100vw, 720px), 100vw\">",
                 "nodeLabel": "main#main > section.hero > div.hero__bg > img"
               },
-              "url": "http://localhost:8100/hero-banner.webp",
+              "url": "http://localhost:8100/images/banners/hero-banner.webp",
               "totalBytes": 70094,
               "wastedBytes": 20869,
               "subItems": {

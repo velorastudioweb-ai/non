@@ -1,5 +1,5 @@
 {
-  "/123213.png": {
+  "/images/home/123213.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "cc9fb2df1f6070c5bd1e8fa8f018b63a30a562f2fc825548b07b2cadc4d498fc",
@@ -51,7 +51,7 @@
       }
     ]
   },
-  "/before-after-breast-enhancement.webp": {
+  "/images/home/before-after-breast-enhancement.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "2cc16cb17267af17d186302fcf29d1cb0bfc81068ab3bb07bb0ead65bffa03ef",
@@ -103,7 +103,7 @@
       }
     ]
   },
-  "/Bengaluru Clinic Panel.webp": {
+  "/images/locations/bengaluru-clinic-panel.webp": {
     "width": 1100,
     "height": 713,
     "sha256": "386a9aa8163089651b59d2bbd40294401e952f34ae015d8a2bf04c5c1dcbb8de",
@@ -149,7 +149,7 @@
       }
     ]
   },
-  "/Breast Anatomy and Augmentation Illustration.webp": {
+  "/images/surgical/breast-anatomy-and-augmentation-illustration.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "9898f73fcdf1b6fe9ccde7906e1074dbe764cc84c3aa3c396bb7d7e080c8cfcd",
@@ -201,7 +201,7 @@
       }
     ]
   },
-  "/Breast Augmentation Consultation Illustration.webp": {
+  "/images/surgical/breast-augmentation-consultation-illustration.webp": {
     "width": 1600,
     "height": 600,
     "sha256": "ac5493578cf02d9c6a04a1349cf3292500bd35d7fb1aef91bb380b0af12f635e",
@@ -259,7 +259,7 @@
       }
     ]
   },
-  "/Breast Augmentation Journey Infographic.png": {
+  "/images/surgical/breast-augmentation-journey-infographic.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "0ee6c0914b60c4f65a703b86f1d1b746d7891f7396cf69b11c31364108d2dc5d",
@@ -311,7 +311,7 @@
       }
     ]
   },
-  "/Breast Augmentation Medical Collage.webp": {
+  "/images/surgical/breast-augmentation-medical-collage.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "a8232e65263bb10480a0942d50df2e56a1f801372fbf6e38eab3b600c47be756",
@@ -363,7 +363,7 @@
       }
     ]
   },
-  "/Breast Augmentation Options Infographic.png": {
+  "/images/surgical/breast-augmentation-options-infographic.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "04d7efb932d8a061df322acb4c216236b6719207cdf00789cc6d492e6a3d528d",
@@ -415,7 +415,7 @@
       }
     ]
   },
-  "/Breast Augmentation Procedure Journey.png": {
+  "/images/surgical/breast-augmentation-procedure-journey.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "35c7fed29aa6b8ad420290981921766e1de8f68355b9f56fbfa843236075d68a",
@@ -467,7 +467,7 @@
       }
     ]
   },
-  "/Breast Augmentation Results Timeline.png": {
+  "/images/surgical/breast-augmentation-results-timeline.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "33c31c4d87cfba22eaca2d27434c94e4e90006fd9bb4d14d43b0313b334c81f9",
@@ -519,7 +519,7 @@
       }
     ]
   },
-  "/Breast Augmentation Safety Consultation Infographic.webp": {
+  "/images/surgical/breast-augmentation-safety-consultation-infographic.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "646791fa64b1e864a1309df12bd4575367f2f4d6fedcd76a157ebcc279da1306",
@@ -571,7 +571,7 @@
       }
     ]
   },
-  "/Breast Education and Research Collage.png": {
+  "/images/home/breast-education-and-research-collage.png": {
     "width": 1991,
     "height": 790,
     "sha256": "86e68390c39f5562d2ca55f9d4e294d459c6d0deb175857b8ff255ed2ed15579",
@@ -635,7 +635,7 @@
       }
     ]
   },
-  "/Breast Enhancement Medical Infographic.webp": {
+  "/images/home/breast-enhancement-medical-infographic.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "15c6c38e8714bd6535a8db70f0d3041d65b6c341b832e434ce55ed37198adb5f",
@@ -687,7 +687,7 @@
       }
     ]
   },
-  "/Breast Enhancement Options Infographic.webp": {
+  "/images/home/breast-enhancement-options-infographic.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "1ece795f9a0acdd53ed262de5272fdfc3c1784ea17e3081904496a474a3e93b1",
@@ -739,7 +739,7 @@
       }
     ]
   },
-  "/Breast Fat Transfer Medical Infographic.png": {
+  "/images/surgical/breast-fat-transfer-medical-infographic.png": {
     "width": 1254,
     "height": 1254,
     "sha256": "d022e2a0bcc7917591fd3a6fc775e4b25935fa6d4c73fa5ed842d78299dca275",
@@ -785,7 +785,7 @@
       }
     ]
   },
-  "/Breast Filler Removal Medical Infographic.png": {
+  "/images/nonsurgical/breast-filler-removal-medical-infographic.png": {
     "width": 1254,
     "height": 1254,
     "sha256": "32266b37473a353aac4eb0c7bc2bda7a072f5a0374bd6eea25b92da9b4ffc12e",
@@ -831,7 +831,7 @@
       }
     ]
   },
-  "/Breast Health Education Workspace.png": {
+  "/images/home/breast-health-education-workspace.png": {
     "width": 1991,
     "height": 790,
     "sha256": "0ea0244aea7b6c9d9e8034639e8c88697b9fd3f2d774c00a5c841eecc29db981",
@@ -895,7 +895,7 @@
       }
     ]
   },
-  "/Breast Implant Longevity Guide.png": {
+  "/images/surgical/breast-implant-longevity-guide.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "865b8e0e497d2b7bce73cfed960eeba3ddd868d1298911f3a098551d3dec3657",
@@ -947,7 +947,7 @@
       }
     ]
   },
-  "/Breast Implant Medical Illustration.png": {
+  "/images/surgical/breast-implant-medical-illustration.png": {
     "width": 1254,
     "height": 1254,
     "sha256": "1f750dc4194b987e6885e37263ba588d853851ae1afba97fd7e4e3d64d12005a",
@@ -993,7 +993,7 @@
       }
     ]
   },
-  "/Breast Implant Placement Comparison.png": {
+  "/images/surgical/breast-implant-placement-comparison.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "94d31d8e2a831239ef9da60c7dcb1a93fa3958309c40ac63e0f1afd5e2aa2a68",
@@ -1045,7 +1045,7 @@
       }
     ]
   },
-  "/Breast Implant Placement Guide.png": {
+  "/images/surgical/breast-implant-placement-guide.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "d5514321682779b840d1fc42551e0df98cc733d4a90d769edd34899e2384c3a6",
@@ -1097,7 +1097,7 @@
       }
     ]
   },
-  "/Breast Implant Revision Infographic.png": {
+  "/images/surgical/breast-implant-revision-infographic.png": {
     "width": 1254,
     "height": 1254,
     "sha256": "78c087da7f81b1fdb2b9adf9df22bf2fc2b85212fbbdc8f72170f5a661f52f1d",
@@ -1143,7 +1143,7 @@
       }
     ]
   },
-  "/Breast Implant Safety Infographic.png": {
+  "/images/surgical/breast-implant-safety-infographic.png": {
     "width": 1254,
     "height": 1254,
     "sha256": "03460546f2b8c2c65bd09097da7c60bd5cd70cad0574a9e4b8b3f40965ea7865",
@@ -1189,7 +1189,7 @@
       }
     ]
   },
-  "/Breast Reduction Benefits Infographic.png": {
+  "/images/surgical/breast-reduction-benefits-infographic.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "f649df44814f88f530bfcd67367c67570e6ca8418b517cc717606a75b5111b00",
@@ -1241,7 +1241,7 @@
       }
     ]
   },
-  "/Breast Surgery Planning and Recovery Collage.png": {
+  "/images/surgical/breast-surgery-planning-and-recovery-collage.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "68d7bcdfbd00e3b24078e1bf55fa616cca60c57ecd0b9678c61ca3e554267715",
@@ -1293,7 +1293,7 @@
       }
     ]
   },
-  "/breast-enhancement-options-non-surgical.webp": {
+  "/images/nonsurgical/breast-enhancement-options-non-surgical.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "553c045c97df5b4f26212dd87d6596cd94cd9b80298815d72d6cf11398e93fca",
@@ -1345,7 +1345,7 @@
       }
     ]
   },
-  "/breast-enhancement-options-surgical.webp": {
+  "/images/surgical/breast-enhancement-options-surgical.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "fabbe0427e76e739abe1086ec311b7b3c9ca0317d7c9518981935d75f5e85a4d",
@@ -1397,7 +1397,7 @@
       }
     ]
   },
-  "/breast-enhancement-treatment-grid.webp": {
+  "/images/home/breast-enhancement-treatment-grid.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "6df7e175f68c1cb82f185c2b2cc5ebcceb913a342e80fed84e1f8c2673abb4ff",
@@ -1449,7 +1449,7 @@
       }
     ]
   },
-  "/breast-enhancement-treatment-infographic.webp": {
+  "/images/home/breast-enhancement-treatment-infographic.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "372b38ff08c5aac66a7e404cf2948196f03145218bff0d5be85441e003109408",
@@ -1501,7 +1501,7 @@
       }
     ]
   },
-  "/breast-implants-banner.png": {
+  "/images/banners/breast-implants-banner.png": {
     "width": 377,
     "height": 370,
     "sha256": "545609d6b992aafd2a7d59f150515734ada467d246664c034923f24ed7209de6",
@@ -1523,7 +1523,7 @@
       }
     ]
   },
-  "/ChatGPT Image Oct 29, 2026, 07_10_19 AM.png": {
+  "/images/home/chatgpt-image-oct-29-2026-07-10-19-am.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "25f298942b84f8af277b46e6a690ed3825418ab7e05be87df4e943aa54332646",
@@ -1575,7 +1575,7 @@
       }
     ]
   },
-  "/Choosing Implant Size_ A Visual Guide.png": {
+  "/images/surgical/choosing-implant-size-a-visual-guide.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "03e35b99adcdef5790bdc6a35ce82533867b614460eeeaeb41bae654d1280be1",
@@ -1627,7 +1627,7 @@
       }
     ]
   },
-  "/Cosmetic Implant Infographic in Burgundy.png": {
+  "/images/surgical/cosmetic-implant-infographic-in-burgundy.png": {
     "width": 2048,
     "height": 768,
     "sha256": "51c5e2fca52682681c4b7e662a0e572b2daf2a521d262f9eb9d5eeccb4efb998",
@@ -1691,7 +1691,7 @@
       }
     ]
   },
-  "/dermal-fillers.webp": {
+  "/images/nonsurgical/dermal-fillers.webp": {
     "width": 1254,
     "height": 1254,
     "sha256": "1d62e177adb8f7c6c5e7d0e6861b01e45d1a99bb60a4cdca7f26f5d9e4fda1ec",
@@ -1737,7 +1737,7 @@
       }
     ]
   },
-  "/dfsjifl.png": {
+  "/images/home/dfsjifl.png": {
     "width": 1254,
     "height": 1254,
     "sha256": "d022e2a0bcc7917591fd3a6fc775e4b25935fa6d4c73fa5ed842d78299dca275",
@@ -1782,9 +1782,9 @@
         "bytes": 189056
       }
     ],
-    "canonicalSource": "/Breast Fat Transfer Medical Infographic.png"
+    "canonicalSource": "/images/surgical/breast-fat-transfer-medical-infographic.png"
   },
-  "/Dr Vikas Singh Global Practice Banner.webp": {
+  "/images/doctors/dr-vikas-singh-global-practice-banner.webp": {
     "width": 1600,
     "height": 753,
     "sha256": "879319963875ebd2a158c0ab4a9d43a7274dee55dc6e9f7cc7b6063e6229c15e",
@@ -1842,7 +1842,7 @@
       }
     ]
   },
-  "/dr-alisha-khan.png": {
+  "/images/doctors/dr-alisha-khan.png": {
     "width": 208,
     "height": 246,
     "sha256": "84fe17c1b572e9bc3842d3555278ebbe4ad63f8439760869dec09779dac10b2c",
@@ -1858,7 +1858,7 @@
       }
     ]
   },
-  "/dr-amod-rao.png": {
+  "/images/doctors/dr-amod-rao.png": {
     "width": 268,
     "height": 342,
     "sha256": "ce4bb71dab97ec55648bcd786fc6f446a253ed9227986cb7e81d1bcc6a8c36d8",
@@ -1874,7 +1874,7 @@
       }
     ]
   },
-  "/dr-arivazhagan.png": {
+  "/images/doctors/dr-arivazhagan.png": {
     "width": 367,
     "height": 348,
     "sha256": "2ee717d7a39bada435119e303c968408151ba11c36215501b52ec2f7bbca225f",
@@ -1896,7 +1896,7 @@
       }
     ]
   },
-  "/dr-nandita.png": {
+  "/images/doctors/dr-nandita.png": {
     "width": 377,
     "height": 370,
     "sha256": "545609d6b992aafd2a7d59f150515734ada467d246664c034923f24ed7209de6",
@@ -1917,9 +1917,9 @@
         "bytes": 9704
       }
     ],
-    "canonicalSource": "/breast-implants-banner.png"
+    "canonicalSource": "/images/banners/breast-implants-banner.png"
   },
-  "/dr-sekhar.png": {
+  "/images/doctors/dr-sekhar.png": {
     "width": 382,
     "height": 372,
     "sha256": "b0acf59b0f26bad029d8706eeb7606109a5b5ed0ee723db5a23c899c73a32f30",
@@ -1941,7 +1941,7 @@
       }
     ]
   },
-  "/dr-subramini.png": {
+  "/images/doctors/dr-subramini.png": {
     "width": 376,
     "height": 362,
     "sha256": "1e4e8f5369e2ca1028dde55ef67f4fb4f7afb6fed890296022c18092e72b84d6",
@@ -1963,7 +1963,7 @@
       }
     ]
   },
-  "/dr-sunitha-devaraj.png": {
+  "/images/doctors/dr-sunitha-devaraj.png": {
     "width": 426,
     "height": 452,
     "sha256": "ef08d3625cc26d47f3e02ae23a5be1c349de114bb2b1aabe85edeb01277963ba",
@@ -1985,7 +1985,7 @@
       }
     ]
   },
-  "/dr-surindher-dsa.png": {
+  "/images/doctors/dr-surindher-dsa.png": {
     "width": 353,
     "height": 317,
     "sha256": "226f449b4856f31d166842009bc09e7769dd8a42ed8109e81aba5f31107baddf",
@@ -2007,7 +2007,7 @@
       }
     ]
   },
-  "/Dubai Clinic Panel.webp": {
+  "/images/locations/dubai-clinic-panel.webp": {
     "width": 1100,
     "height": 714,
     "sha256": "b866ea408cd7d0f4aefe67a7fa94ad5419495c7f0627a323d84afa157a90918e",
@@ -2053,7 +2053,7 @@
       }
     ]
   },
-  "/education-research.webp": {
+  "/images/home/education-research.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "49452734319e90b095f3909cce72bc9bbf6258d3a96d7e7b5fbaa6e22cae859d",
@@ -2105,7 +2105,7 @@
       }
     ]
   },
-  "/Elegant Pink Beauty Lift Banner.png": {
+  "/images/banners/elegant-pink-beauty-lift-banner.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "cc9fb2df1f6070c5bd1e8fa8f018b63a30a562f2fc825548b07b2cadc4d498fc",
@@ -2156,9 +2156,9 @@
         "bytes": 39732
       }
     ],
-    "canonicalSource": "/123213.png"
+    "canonicalSource": "/images/home/123213.png"
   },
-  "/fat-transfer.webp": {
+  "/images/surgical/fat-transfer.webp": {
     "width": 1254,
     "height": 1254,
     "sha256": "e67fc9e5161167ca1c3aec21ae578187d5cb6323a5fa0e2ebb48055f26e0f2ed",
@@ -2204,7 +2204,7 @@
       }
     ]
   },
-  "/Five-Step Beauty Consultation Journey.webp": {
+  "/images/home/five-step-beauty-consultation-journey.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "2d61a805f6d1abf1b33ccd874cef57e9cbbaaebf51abcfc2212274f15ab2bd05",
@@ -2256,7 +2256,7 @@
       }
     ]
   },
-  "/hero-banner.webp": {
+  "/images/banners/hero-banner.webp": {
     "width": 1599,
     "height": 893,
     "sha256": "7879e6996ddeb61ccfcaaf77d8cd9d7ca94ec91332f29988ca40914aa0b59aa5",
@@ -2314,7 +2314,7 @@
       }
     ]
   },
-  "/implants.webp": {
+  "/images/surgical/implants.webp": {
     "width": 1254,
     "height": 1254,
     "sha256": "5c45fc6a5a111d48a5eb61a2b5da039dafaa8d388ed3de4da110fa758fab6452",
@@ -2360,7 +2360,7 @@
       }
     ]
   },
-  "/Luxury Burgundy Suit Editorial Portrait.png": {
+  "/images/doctors/luxury-burgundy-suit-editorial-portrait.png": {
     "width": 1027,
     "height": 1531,
     "sha256": "0834fdcaf7a13e82372efac3c59422d5734641d4b4579cc3461a79b3eb29ffcd",
@@ -2406,7 +2406,7 @@
       }
     ]
   },
-  "/Maroon Medical Booking Service Scene.png": {
+  "/images/home/maroon-medical-booking-service-scene.png": {
     "width": 1991,
     "height": 790,
     "sha256": "7bdd7ec1150581c4c2605100b352d12f432e5355bce7402d9da949ce014e6b5f",
@@ -2470,7 +2470,7 @@
       }
     ]
   },
-  "/Medical Breast Augmentation Infographic.png": {
+  "/images/surgical/medical-breast-augmentation-infographic.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "38c92086da5855068fa158f4e9501213b3e805cf661e1ecc706842d93d3408c9",
@@ -2522,7 +2522,7 @@
       }
     ]
   },
-  "/Neon Cityscape with Golden Location Pins.png": {
+  "/images/locations/neon-cityscape-with-golden-location-pins.png": {
     "width": 1762,
     "height": 892,
     "sha256": "973bcecba2f5220738304c59ae7c219ba158d977f4978d865260162bced2e48c",
@@ -2580,7 +2580,7 @@
       }
     ]
   },
-  "/non surgical.webp": {
+  "/images/nonsurgical/non-surgical.webp": {
     "width": 1254,
     "height": 1254,
     "sha256": "bf9edbf01ebbf68dac4426ba9e60d97002bc5eb47758c60898ef16b8fc9aff50",
@@ -2626,7 +2626,7 @@
       }
     ]
   },
-  "/Non-Surgical Breast Enhancement Guide.png": {
+  "/images/nonsurgical/non-surgical-breast-enhancement-guide.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "458dd0f266b62d1c8d61e1ac257d3b3c3ccdaf4179e258e75bc3b151f2c58672",
@@ -2678,7 +2678,7 @@
       }
     ]
   },
-  "/Non-Surgical Breast Enhancement Infographic.png": {
+  "/images/nonsurgical/non-surgical-breast-enhancement-infographic.png": {
     "width": 2048,
     "height": 768,
     "sha256": "7dec2c8dffdb8eb8672edebcc33002b1f8001776e9c3e597b676f847e5f39205",
@@ -2742,7 +2742,7 @@
       }
     ]
   },
-  "/Our approach.webp": {
+  "/images/home/our-approach.webp": {
     "width": 1536,
     "height": 1024,
     "sha256": "773a3867911570d892a45eac80df157416b38488a5a7aee892bb21558e2b31b3",
@@ -2794,7 +2794,7 @@
       }
     ]
   },
-  "/Personalized Breast Consultation Scene.png": {
+  "/images/home/personalized-breast-consultation-scene.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "7610cea30a0394fa2d601c4d878bc9da2541df037c0ef5fa3b917631b9cd9a5f",
@@ -2846,7 +2846,7 @@
       }
     ]
   },
-  "/Preparing for Breast Augmentation.png": {
+  "/images/surgical/preparing-for-breast-augmentation.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "1f8024399fb918f975fb79ffa899524706e239432c7592a435bca1ec3af9b157",
@@ -2898,7 +2898,7 @@
       }
     ]
   },
-  "/prp.webp": {
+  "/images/nonsurgical/prp.webp": {
     "width": 1254,
     "height": 1254,
     "sha256": "4f0e03d51ff67abc0fe693ca3e3ea4d5eb886769e62561b5a23bdba12202b45a",
@@ -2944,7 +2944,7 @@
       }
     ]
   },
-  "/Quantum Health Consultation Scene.webp": {
+  "/images/home/quantum-health-consultation-scene.webp": {
     "width": 1536,
     "height": 969,
     "sha256": "3f7cb71138dbd89b5eced9e978df29f40ce58c36574538c87f8040e4d38b23f2",
@@ -2996,7 +2996,7 @@
       }
     ]
   },
-  "/Round vs. Anatomical Implants_ A Visual Guide.png": {
+  "/images/surgical/round-vs-anatomical-implants-a-visual-guide.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "08f1b9687b15a75489ef4cfb84c4fbea484005917fd8406c74a14322fb94c600",
@@ -3048,7 +3048,7 @@
       }
     ]
   },
-  "/sculptra.webp": {
+  "/images/nonsurgical/sculptra.webp": {
     "width": 1254,
     "height": 1254,
     "sha256": "8151bdedc23712365da660e5d1431901f2a1897e5ffe5beebaaffa294332a43c",
@@ -3094,7 +3094,7 @@
       }
     ]
   },
-  "/Silicone vs Saline Implant Guide.png": {
+  "/images/surgical/silicone-vs-saline-implant-guide.png": {
     "width": 1536,
     "height": 1024,
     "sha256": "b70ff2f66db0adfc1d7596fde9cddbbd49ddf36610d1938deb784cd610d2efdf",
@@ -3146,7 +3146,7 @@
       }
     ]
   },
-  "/surgical.webp": {
+  "/images/surgical/surgical.webp": {
     "width": 1254,
     "height": 1254,
     "sha256": "e0e94529e38cbfa4063e4e8e095f5b7d703ff9607c3374e1c0dbab5ab7a6ffa5",
@@ -3192,7 +3192,7 @@
       }
     ]
   },
-  "/threads.webp": {
+  "/images/nonsurgical/threads.webp": {
     "width": 1254,
     "height": 1254,
     "sha256": "d1268aa5a3c4ad0a2c32d9474f5d74dd1d2319b8d14d8849a967ebc72c139900",
