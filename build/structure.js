@@ -483,16 +483,16 @@ const menuLabel = (title) => title.split(':')[0];
 const primarySections = sections.slice(0, 2);
 finalSite.nav = [
   { label: 'Home', href: '/' },
-  { label: 'Blogs', href: '/blogs/' },
-  { label: 'Locations', href: '/locations/' },
-  { label: 'Contact us', href: '/contact/' },
   ...primarySections.map((s, i) => ({
     ...s,
     shortLabel: ['Surgical', 'Non-surgical'][i],
     children: [surgical, nonsurgical][i].map(([href, label]) => ({ href, label: menuLabel(label) }))
   })),
   { label: 'Dr. Vikas Singh', href: '/doctors/dr-vikas-singh/' },
-  { label: 'Meet Doctors', href: '/meet-doctors/' }
+  { label: 'Meet Doctors', href: '/meet-doctors/' },
+  { label: 'Blogs', href: '/blogs/' },
+  { label: 'Locations', href: '/locations/' },
+  { label: 'Contact us', href: '/contact/' }
 ];
 finalSite.footerPatient = education.filter(([u]) => ['/breast-enlargement-safety/', '/research/', '/references/', '/glossary/', '/faqs/'].includes(u)).map(([href, label]) => ({ href, label }));
 finalSite.footerExplore = sections.concat([{ label: 'Dr. Vikas Singh', href: '/doctors/dr-vikas-singh/' }, { label: 'Meet Doctors', href: '/meet-doctors/' }], finalSite.footerPatient);
