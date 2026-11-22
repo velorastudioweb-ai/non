@@ -371,7 +371,7 @@ nonsurgicalSubpagesByParent.forEach((entries, url) => {
 
 const finalHome = clone(home);
 const pathways = finalHome.blocks.find((b) => b.id === 'treatments');
-Object.assign(pathways, { cols: 3, eyebrow: 'Three educational sections', heading: 'Find your starting point', lead: 'Explore the options, then compare the evidence and safety considerations.', items: sections.map((s, i) => ({ title: s.label, href: s.href, text: landings[i].seoDescription, media: i === 0 ? topicImage('surgicalOptions', { alt: 'Surgical Breast Enlargement' }) : i === 1 ? topicImage('nonSurgicalOverview', { alt: 'Non-Surgical Breast Enlargement' }) : i === 2 ? topicImage('educationResearch', { alt: 'Education and Research' }) : undefined, slot: undefined })) });
+Object.assign(pathways, { cols: 3, eyebrow: 'Three educational sections', heading: 'Find your starting point', lead: 'Explore the options, then compare the evidence and safety considerations.', items: sections.map((s, i) => ({ title: s.label, href: s.href, text: landings[i].seoDescription, media: i === 0 ? topicImage('surgicalOptions', { alt: 'Surgical Breast Enlargement' }) : i === 1 ? topicImage('nonSurgicalHero', { alt: 'Non-Surgical Breast Enlargement' }) : i === 2 ? topicImage('educationResearch', { alt: 'Education and Research' }) : undefined, slot: undefined })) });
 // Replace duplicate article and publisher archives on the home page with the
 // canonical shared-education links; detailed topic content stays on its page.
 finalHome.blocks = finalHome.blocks.filter((b) => !['Education and insights', 'Research & sources'].includes(b.eyebrow));

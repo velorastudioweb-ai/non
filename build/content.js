@@ -240,11 +240,13 @@ const NS = 'Non-surgical treatment information';
 const SG = 'Surgical treatment information';
 
 function treatmentPage(o) {
+  const image = o.imageKey ? siteImages[o.imageKey] : null;
   return {
     url: o.url, slug: o.slug, h1: o.h1,
     seoTitle: o.seoTitle, seoDescription: o.seoDescription,
     bannerEyebrow: o.bannerEyebrow, bannerLead: o.bannerLead,
     breadcrumb: o.breadcrumb,
+    ...(image ? { bannerImage: image.src, bannerWidth: image.width, bannerHeight: image.height, bannerAlt: o.bannerAlt || image.alt } : {}),
     schema: [{ '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: o.h1, url: site.url + o.url, isPartOf: { '@type': 'WebSite', name: site.name, url: site.url + '/' } }],
     blocks: [].concat(o.blocks, [stdCta({ heading: o.ctaHeading || "Discuss whether this option may be appropriate for you" })])
   };
@@ -260,6 +262,9 @@ pages.push({
   seoDescription: 'Explore non-surgical breast enhancement options — dermal fillers, PRP, threads, Sculptra and biostimulators — with their evidence, limitations and safety considerations.',
   bannerEyebrow: NS,
   bannerLead: 'Non-surgical treatments differ widely in their intended effects, evidence and regulatory status. This section explains those differences clearly, without advertising claims.',
+  bannerImage: siteImages.nonSurgicalEnhancement.src,
+  bannerWidth: siteImages.nonSurgicalEnhancement.width,
+  bannerHeight: siteImages.nonSurgicalEnhancement.height,
   breadcrumb: [{ label: 'Non-surgical' }],
   schema: [{ '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: 'Non-Surgical Breast Enhancement', url: site.url + '/non-surgical/' }],
   blocks: [
@@ -317,6 +322,7 @@ pages.push({
 /* ---------- Individual non-surgical treatment pages ---------- */
 pages.push(treatmentPage({
   url: '/non-surgical/dermal-fillers/', slug: 'dermal-fillers',
+  imageKey: 'dermalFillers',
   h1: 'Breast Dermal Fillers: Safety, Evidence & Alternatives',
   seoTitle: 'Breast Fillers: Safety, Evidence & Alternatives | Breast Enlargement Guide',
   seoDescription: 'An evidence-aware overview of injectable dermal fillers and breast enhancement: approved uses, serious safety concerns, FDA advice and evidence-based alternatives.',
@@ -350,6 +356,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/prp/', slug: 'prp',
+  imageKey: 'prp',
   h1: 'PRP and Breast Enhancement: What the Evidence Says',
   seoTitle: 'PRP and Breast Enhancement: Evidence Explained | Breast Enlargement Guide',
   seoDescription: 'How platelet-rich plasma (PRP) is prepared, what it is intended to do, and why evidence and regulatory requirements matter for any breast-enhancement claim.',
@@ -381,6 +388,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/breast-threads/', slug: 'breast-threads',
+  imageKey: 'threadProcedures',
   h1: 'Breast Thread Procedures: Uses & Limitations',
   seoTitle: 'Breast Thread Procedures: Uses & Limitations | Breast Enlargement Guide',
   seoDescription: 'PDO cog threads and thread-based aesthetic procedures: intended effects, product-specific indications, limitations and potential risks.',
@@ -411,6 +419,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/mono-threads/', slug: 'mono-threads',
+  imageKey: 'monoThreads',
   h1: 'Mono Threads: Design, Effect & Limitations',
   seoTitle: 'Mono Threads: Uses and Limitations | Breast Enlargement Guide',
   seoDescription: 'What mono threads are, how they differ from cog threads in design and intended mechanical effect, and why breast-enlargement claims require evidence.',
@@ -433,6 +442,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/regenerative-medicine/', slug: 'regenerative-medicine',
+  imageKey: 'regenerativeMedicine',
   h1: 'Stem Cells & Regenerative Medicine: An Honest Overview',
   seoTitle: 'Stem Cells and Regenerative Medicine | Breast Enlargement Guide',
   seoDescription: 'Stem cells and regenerative products are the subject of ongoing research. What “regenerative” does and does not establish, and why regulatory status matters.',
@@ -456,6 +466,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/sculptra-plla/', slug: 'sculptra-plla',
+  imageKey: 'sculptraBiostimulators',
   h1: 'Sculptra and PLLA: Uses, Safety & Evidence',
   seoTitle: 'Sculptra and PLLA: Uses, Safety & Evidence | Breast Enlargement Guide',
   seoDescription: 'Sculptra and poly-L-lactic acid injectables: intended approved uses, the difference between collagen-stimulation claims and breast augmentation, and key safety points.',
@@ -479,6 +490,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/biostimulators/', slug: 'biostimulators',
+  imageKey: 'biostimulators',
   h1: 'Biostimulators: Collagen-Stimulating Treatments Explained',
   seoTitle: 'Biostimulators: Collagen-Stimulating Treatments | Breast Enlargement Guide',
   seoDescription: 'Biostimulators are a broad category intended to stimulate a tissue response for selected indications. Their ingredients, authorised uses and safety profiles vary.',
@@ -934,6 +946,9 @@ pages.push({
   seoDescription: 'An evidence-based scorecard of more than 20 popular breast enlargement methods — what adds real volume, what only changes appearance, and what to avoid.',
   bannerEyebrow: 'Evidence guide · Scorecard',
   bannerLead: 'What works, what doesn’t — a verdict for every popular method, with the evidence, the risks and the red flags behind it.',
+  bannerImage: siteImages.withoutSurgery.src,
+  bannerWidth: siteImages.withoutSurgery.width,
+  bannerHeight: siteImages.withoutSurgery.height,
   breadcrumb: [{ label: 'Evidence guide' }],
   schema: [{ '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: 'Breast Enlargement Without Surgery: What Works and What Doesn’t', url: site.url + '/breast-enlargement-without-surgery/' }],
   blocks: [
