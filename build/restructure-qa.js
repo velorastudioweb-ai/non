@@ -44,9 +44,7 @@ for (const phrase of [
   'QUANTUM HEALTH STEMCELL RESORT', 'Approved professional portrait pending',
   'verification pending'
 ]) assert(!aboutHtml.includes(phrase), 'Unapproved Meet-Doctors material remains: ' + phrase);
-assert(aboutHtml.includes('does not provide treatment or medical consultations'), 'Meet Doctors must align with the educational-site purpose');
-assert(aboutHtml.includes('not been independently verified'), 'Profile-listed details must not be presented as verified facts');
-assert(aboutHtml.includes('does not represent or endorse the clinicians listed'), 'Doctor links must be framed as non-endorsing references');
+assert(!aboutHtml.includes('Names, profile-listed expertise, and qualifications are transcribed from supplied profiles for reference only.'), 'Removed doctor-profile disclaimer remains');
 const nanditaHtml = html('/doctors/dr-nandita/');
 assert(nanditaHtml.includes('Portrait of Dr. Nandita'), 'Dr. Nandita must show her supplied portrait');
 assert(!nanditaHtml.includes('qh-portrait--initials'), 'Dr. Nandita must not use the initials fallback');

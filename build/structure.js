@@ -422,7 +422,7 @@ const aboutDoctorCards = quantumHealth.doctors.map((doctor) => {
 }).join('');
 const aboutBody = `
   <section id="our-doctors" aria-labelledby="our-doctors-heading">
-    <div class="qh-about-section-head"><div><p class="eyebrow">Reference profiles</p><h2 id="our-doctors-heading">Our Doctors</h2></div><p class="qh-about-note">Names, profile-listed expertise, and qualifications are transcribed from supplied profiles for reference only. They have not been independently verified. This website does not represent or endorse the clinicians listed, provide treatment, or arrange appointments. Check credentials and affiliations with the relevant professional registers.</p></div>
+    <div class="qh-about-section-head"><div><p class="eyebrow">Reference profiles</p><h2 id="our-doctors-heading">Our Doctors</h2></div></div>
     <div class="qh-grid">${aboutDoctorCards}</div>
     <p class="qh-about-note">Media coverage: award-event video supplied by the Quantum Health team, credited by them to Zee Business and Times Magazine, is published on <a href="/doctors/dr-vikas-singh/#media">Dr. Vikas Singh's profile page</a>. It is an awards appearance rather than an interview, and this website does not verify the original broadcast or the statements made in it.</p>
   </section>
