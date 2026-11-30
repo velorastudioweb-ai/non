@@ -488,7 +488,17 @@ finalSite.nav = [
     shortLabel: ['Surgical', 'Non-surgical'][i],
     children: [surgical, nonsurgical][i].map(([href, label]) => ({ href, label: menuLabel(label) }))
   })),
-  { label: 'Dr. Vikas Singh', href: '/doctors/dr-vikas-singh/' },
+  {
+    label: 'Dr. Vikas Singh',
+    href: '/doctors/dr-vikas-singh/',
+    shortLabel: 'Dr. Vikas',
+    children: [
+      { href: '/doctors/dr-vikas-singh/#professional-journey', label: 'Professional Journey' },
+      { href: '/doctors/dr-vikas-singh/#ventures', label: 'Ventures & Institutions' },
+      { href: '/doctors/dr-vikas-singh/#contributions', label: 'Contributions' },
+      { href: '/doctors/dr-vikas-singh/#team', label: 'Medical Team' }
+    ]
+  },
   { label: 'Meet Doctors', href: '/meet-doctors/' },
   { label: 'Blogs', href: '/blogs/' },
   { label: 'Locations', href: '/locations/' },

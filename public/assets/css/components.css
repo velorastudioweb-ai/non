@@ -2391,6 +2391,7 @@ body.nav-open .mobile-quickbar { display: none; }
   aspect-ratio: auto;
 }
 .educational-visual .editorial-picture img { width: 100%; }
+.educational-visual img[src^="/png/"] { aspect-ratio: 16 / 9; height: auto; object-fit: contain; }
 .educational-visual figcaption { padding: 1rem 1.25rem; color: var(--ivory-soft); font-size: var(--fs-sm); line-height: 1.6; }
 /* Wide explanatory figures: readable infographics that need the full column. */
 .figure-feature { max-width: 1100px; margin-inline: auto; border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; background: #4A0D24; }
@@ -2570,6 +2571,33 @@ body .qh .qh-card {
 }
 body .qh .qh-card ul { padding-left: 1.2rem; }
 body .qh .qh-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
+/* Enhanced professional-profile components */
+body .qh .qh-enhanced-card { min-height: 100%; }
+body .qh .qh-card__meta { color: var(--gold-light) !important; font-size: .85rem; letter-spacing: .04em; }
+body .qh .qh-timeline { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--gold-line-solid); }
+body .qh .qh-timeline__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  padding: 0 0 clamp(1.5rem, 4vw, 2.5rem) clamp(1.25rem, 3vw, 2rem);
+}
+body .qh .qh-timeline__item:last-child { padding-bottom: 0; }
+body .qh .qh-timeline__item::before {
+  content: "";
+  position: absolute;
+  left: -5px; top: .35rem;
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+body .qh .qh-timeline__year { color: var(--gold-light) !important; font-size: 1.05rem; letter-spacing: .1em; text-transform: uppercase; }
+body .qh .qh-timeline__category { color: var(--ivory-faint) !important; font-size: .85rem; }
+body .qh .qh-team-card img.qh-portrait-image { max-height: 240px; width: auto; margin-inline: auto; object-fit: contain; }
+@media (max-width: 760px) {
+  body .qh .qh-timeline__item { grid-template-columns: 1fr; gap: .4rem; }
+  body .qh .qh-grid { grid-template-columns: 1fr; }
+}
 body .qh .qh-btn {
   display: inline-flex;
   align-items: center;

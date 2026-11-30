@@ -13,6 +13,9 @@ tmp-*.js
 tmp-*.py
 tmp-*.ps1
 tmp-*.html
+
+# Private clinical footage — never commit or deploy
+private/
 docs/restructure-audit/before.zip
 docs/restructure-audit/complete-pdf.txt
 docs/performance-audit/**/*.png

@@ -10,6 +10,47 @@
    (pendingFrame) — no generated artwork stands in for a real case.
    ============================================================================= */
 const visualPlan = require('./visual-plan');
+const { siteImages } = require('./site-images');
+
+/* Non-surgical cards use the supplied PNG artwork from public/png/ instead of
+   the generated abstract illustrations used elsewhere on the site. */
+const SITE_IMAGE_BY_HREF = {
+  '/non-surgical-breast-enlargement/': 'nonSurgicalHero',
+  '/non-surgical/trending-options/': 'nonSurgicalSafety',
+  '/breast-enlargement-without-surgery/': 'withoutSurgery',
+  '/non-surgical/': 'nonSurgicalEnhancement',
+  '/non-surgical/dermal-fillers/': 'dermalFillers',
+  '/non-surgical/breast-threads/': 'threadProcedures',
+  '/non-surgical/mono-threads/': 'monoThreads',
+  '/non-surgical/prp/': 'prp',
+  '/non-surgical/biostimulators/': 'biostimulators',
+  '/non-surgical/sculptra-plla/': 'sculptraBiostimulators',
+  '/non-surgical/regenerative-medicine/': 'regenerativeMedicine'
+};
+const SITE_IMAGE_BY_SLOT = {
+  'Dermal filler imagery': 'dermalFillers',
+  'PRP preparation imagery': 'prp',
+  'Thread procedure imagery': 'threadProcedures',
+  'Mono thread imagery': 'monoThreads',
+  'PLLA product imagery': 'sculptraBiostimulators',
+  'Biostimulator imagery': 'biostimulators',
+  'Regenerative research imagery': 'regenerativeMedicine',
+  'Evidence guide imagery': 'withoutSurgery',
+  'Non-surgical treatment imagery': 'nonSurgicalEnhancement',
+  'Consultation imagery': 'nonSurgicalEnhancement'
+};
+const SITE_IMAGE_BY_KEY = {
+  'qh-non-surgical-evidence': 'nonSurgicalHero',
+  'qh-without-surgery-evidence': 'withoutSurgery',
+  'qh-non-surgical-safety-review': 'nonSurgicalSafety',
+  'qh-filler-product-caution': 'dermalFillers',
+  'qh-cog-suture-material': 'threadProcedures',
+  'qh-smooth-suture-material': 'monoThreads',
+  'qh-prp-preparation-tube': 'prp',
+  'qh-biostimulator-research': 'biostimulators',
+  'qh-plla-material-concept': 'sculptraBiostimulators',
+  'qh-regenerative-laboratory-research': 'regenerativeMedicine'
+};
 
 /* name -> { widths:[w,h]..., alt }  (heights are the real exported dimensions) */
 const IMAGES = {
@@ -233,16 +274,19 @@ function hash(str) {
 /* Resolve a content slot label (and optional route) to an image key.
    Returns null when the content is deliberately unpublished. */
 function keyFor(item) {
+  const href = item && item.href ? item.href.split('#')[0] : '';
+  if (href && SITE_IMAGE_BY_HREF[href]) return SITE_IMAGE_BY_HREF[href];
+  const slot = item && item.slot;
+  if (slot && SITE_IMAGE_BY_SLOT[slot]) return SITE_IMAGE_BY_SLOT[slot];
   const planned = visualPlan.forItem(item);
   if (planned) return planned;
-  const slot = item && item.slot;
   if (slot) {
     if (Object.prototype.hasOwnProperty.call(SLOTS, slot)) return SLOTS[slot];
     return FALLBACK[hash(slot) % FALLBACK.length];
   }
-  const href = item && item.href;
-  if (href && Object.prototype.hasOwnProperty.call(ROUTES, href)) return ROUTES[href];
-  if (href) return FALLBACK[hash(href) % FALLBACK.length];
+  const rawHref = item && item.href;
+  if (rawHref && Object.prototype.hasOwnProperty.call(ROUTES, rawHref)) return ROUTES[rawHref];
+  if (rawHref) return FALLBACK[hash(rawHref) % FALLBACK.length];
   return FALLBACK[0];
 }
 
@@ -254,6 +298,14 @@ function esc(s) {
 /* <img> markup with srcset, intrinsic size and an accurate alt attribute. */
 function picture(key, opts) {
   const o = opts || {};
+  const resolvedKey = SITE_IMAGE_BY_KEY[key] || key;
+  const siteImage = siteImages[resolvedKey];
+  if (siteImage) {
+    const alt = o.alt != null ? o.alt : siteImage.alt;
+    const eager = o.eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy" decoding="async"';
+    const cls = o.className ? ' class="' + esc(o.className) + '"' : '';
+    return '<img' + cls + ' src="' + esc(siteImage.src) + '" width="' + siteImage.width + '" height="' + siteImage.height + '" alt="' + esc(alt) + '"' + eager + '>';
+  }
   const meta = IMAGES[key];
   if (!meta) return '';
   if (meta.editorial) {
@@ -288,7 +340,7 @@ function pictureFor(item, opts) {
   const key = keyFor(item);
   if (!key) return '';
   return picture(key, Object.assign({}, opts, {
-    alt: (opts && opts.alt) || (item && item.alt) || IMAGES[key].alt
+    alt: (opts && opts.alt) || (item && item.alt) || (siteImages[key] ? siteImages[key].alt : IMAGES[key].alt)
   }));
 }
 

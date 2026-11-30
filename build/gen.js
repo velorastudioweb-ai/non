@@ -7,6 +7,7 @@ const { site, allPages } = require('./structure');
 const { writeStubs } = require('./redirects');
 const assets = require('./assets');
 const { verifyImages } = require('./responsive-images');
+const vikasData = require('./vikas-profile-data');
 
 const ROOT = path.join(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
@@ -78,6 +79,7 @@ function build() {
   // assets
   copyDir(path.join(PUB, 'assets'), path.join(DIST, 'assets'));
   if (fs.existsSync(path.join(PUB, 'images'))) copyDir(path.join(PUB, 'images'), path.join(DIST, 'images'));
+  if (fs.existsSync(path.join(PUB, 'png'))) copyDir(path.join(PUB, 'png'), path.join(DIST, 'png'));
   assets.write(DIST);
   // admin panel (static SPA; all data flows through /api/qh)
   copyDir(path.join(PUB, 'admin'), path.join(DIST, 'admin'));
@@ -104,6 +106,13 @@ function build() {
     generatedAt: new Date().toISOString(),
     pages: all.map((p) => ({ url: p.url, slug: slugOf(p.url), title: p.seoTitle || p.h1, h1: p.h1, noindex: !!p.noindex }))
   }), 'utf8');
+  // Published-only professional profile records for the existing admin/CMS
+  // layer. Draft recognitions, partner drafts and unpublished media remain in
+  // build/vikas-profile-data.js and are never written to public data.
+  fs.writeFileSync(path.join(qhData, 'vikas-records.json'), JSON.stringify({
+    generatedAt: new Date().toISOString(),
+    records: vikasData.published(vikasData.allRecords)
+  }, null, 2), 'utf8');
 
   // placeholder baseline: scan generated HTML for template leftovers
   const patterns = [

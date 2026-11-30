@@ -249,12 +249,11 @@
   --blur-reduced: 6px;
   --grain-opacity: .035;
 
-  /* ruby / orchid duotone for photography — luminous, never muddy brown */
-  --img-tint: brightness(.70) contrast(1.08) saturate(.92) hue-rotate(-6deg);
-  --img-tint-soft: brightness(.86) contrast(1.05) saturate(.96) hue-rotate(-4deg);
-
-  /* no-image tint on hero portrait — keep the editorial portrait intact */
-  --img-tint-hero: contrast(1.02) saturate(1.02);
+  /* Photographs are shown without colour or brightness filters so the source
+     image quality and colour remain intact. */
+  --img-tint: none;
+  --img-tint-soft: none;
+  --img-tint-hero: none;
 
   --ease: cubic-bezier(.22,.61,.36,1);
   --dur: .4s;
