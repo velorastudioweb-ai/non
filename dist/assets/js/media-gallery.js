@@ -1,0 +1,61 @@
+'use strict';
+(function () {
+  var root = document.querySelector('[data-media-gallery]');
+  if (!root) return;
+  var grid = root.querySelector('[data-media-grid]'), status = root.querySelector('[data-media-status]');
+  var load = root.querySelector('[data-media-load]'), currentType = 'all', currentCategory = 'all', page = 0, pageSize = 12, items = [];
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' })[c]; }); }
+  function filtered() { return items.filter(function (x) { return (currentType === 'all' || x.kind === currentType) && (currentCategory === 'all' || x.category === currentCategory); }); }
+  var lightbox = document.createElement('div');
+  lightbox.className = 'media-lightbox';
+  lightbox.setAttribute('role', 'dialog');
+  lightbox.setAttribute('aria-modal', 'true');
+  lightbox.hidden = true;
+  lightbox.innerHTML = '<button type="button" class="media-lightbox__close" aria-label="Close image viewer">×</button><button type="button" class="media-lightbox__prev" aria-label="Previous image">‹</button><figure><img alt=""><figcaption></figcaption></figure><button type="button" class="media-lightbox__next" aria-label="Next image">›</button>';
+  document.body.appendChild(lightbox);
+  var lightboxImage = lightbox.querySelector('img'), lightboxCaption = lightbox.querySelector('figcaption'), lightboxIndex = 0, lastFocus = null;
+  function imageItems() { return filtered().filter(function (x) { return x.kind === 'image'; }); }
+  function showImage(index) {
+    var list = imageItems();
+    if (!list.length) return;
+    lightboxIndex = (index + list.length) % list.length;
+    var item = list[lightboxIndex];
+    lightboxImage.src = item.src; lightboxImage.alt = item.title || item.caption || '';
+    lightboxCaption.textContent = item.caption || item.description || item.title || '';
+  }
+  function openImage(index, focus) { lastFocus = focus || document.activeElement; showImage(index); lightbox.hidden = false; document.body.classList.add('media-lightbox-open'); lightbox.querySelector('.media-lightbox__close').focus(); }
+  function closeImage() { lightbox.hidden = true; document.body.classList.remove('media-lightbox-open'); if (lastFocus) lastFocus.focus(); }
+  lightbox.querySelector('.media-lightbox__close').addEventListener('click', closeImage);
+  lightbox.querySelector('.media-lightbox__prev').addEventListener('click', function () { showImage(lightboxIndex - 1); });
+  lightbox.querySelector('.media-lightbox__next').addEventListener('click', function () { showImage(lightboxIndex + 1); });
+  document.addEventListener('keydown', function (event) { if (lightbox.hidden) return; if (event.key === 'Escape') closeImage(); if (event.key === 'ArrowLeft') showImage(lightboxIndex - 1); if (event.key === 'ArrowRight') showImage(lightboxIndex + 1); });
+  var touchStart = 0;
+  lightbox.addEventListener('touchstart', function (event) { touchStart = event.changedTouches[0].screenX; }, { passive: true });
+  lightbox.addEventListener('touchend', function (event) { var delta = event.changedTouches[0].screenX - touchStart; if (Math.abs(delta) > 45) showImage(lightboxIndex + (delta < 0 ? 1 : -1)); }, { passive: true });
+  function render(reset) {
+    var list = filtered(), visible = list.slice(0, (page + 1) * pageSize);
+    if (reset) grid.innerHTML = '';
+    grid.innerHTML = visible.map(function (x, i) {
+      var imageIndex = x.kind === 'image' ? imageItems().indexOf(x) : i;
+      var media = x.kind === 'video'
+        ? '<video controls preload="metadata" poster="' + esc(x.poster || '') + '" src="' + esc(x.src) + '" aria-label="' + esc(x.title) + '"></video>'
+        : '<button type="button" data-gallery-open="' + imageIndex + '" aria-label="Open ' + esc(x.title) + '"><img loading="lazy" decoding="async" src="' + esc(x.src) + '" alt="' + esc(x.title || x.caption || '') + '"></button>';
+      return '<article class="media-gallery__card">' + media + '<div class="media-gallery__caption"><strong>' + esc(x.title) + '</strong><span>' + esc(x.caption || x.description || x.category || '') + '</span></div></article>';
+    }).join('');
+    status.textContent = list.length ? 'Showing ' + visible.length + ' of ' + list.length + ' approved item' + (list.length === 1 ? '' : 's') : 'No approved media in this filter yet.';
+    load.hidden = visible.length >= list.length;
+  }
+  function categories() {
+    var names = Array.from(new Set(items.map(function (x) { return x.category; }).filter(Boolean))).sort();
+    root.querySelector('[data-media-categories]').innerHTML = ['all'].concat(names).map(function (name) { return '<button type="button" data-media-category="' + esc(name) + '" class="' + (name === 'all' ? 'is-active' : '') + '">' + esc(name === 'all' ? 'All categories' : name) + '</button>'; }).join('');
+  }
+  root.addEventListener('click', function (event) {
+    var tab = event.target.closest('[data-media-filter]'), cat = event.target.closest('[data-media-category]');
+    if (tab) { currentType = tab.getAttribute('data-media-filter'); root.querySelectorAll('[data-media-filter]').forEach(function (b) { var on = b === tab; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); }); page = 0; render(true); }
+    if (cat) { currentCategory = cat.getAttribute('data-media-category'); root.querySelectorAll('[data-media-category]').forEach(function (b) { b.classList.toggle('is-active', b === cat); }); page = 0; render(true); }
+    var imageButton = event.target.closest('[data-gallery-open]');
+    if (imageButton) openImage(Number(imageButton.getAttribute('data-gallery-open')), imageButton);
+  });
+  load.addEventListener('click', function () { page += 1; render(false); });
+  fetch('/api/qh/gallery/').then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); }).then(function (data) { items = Array.isArray(data.items) ? data.items : []; categories(); render(true); }).catch(function () { status.textContent = 'The gallery is temporarily unavailable. Please try again later.'; });
+}());

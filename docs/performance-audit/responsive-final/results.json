@@ -1,0 +1,130 @@
+{
+  "base": "http://127.0.0.1:54607",
+  "label": "responsive-final",
+  "allowDesktopCover": true,
+  "checks": 2,
+  "desktopCrops": [
+    {
+      "route": "/",
+      "width": 1440
+    }
+  ],
+  "problems": [
+    {
+      "route": "/",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "overflow": 0,
+      "banners": [
+        {
+          "src": "http://127.0.0.1:54607/assets/responsive/hero-banner-7879e6996dde-480.webp",
+          "loaded": true,
+          "fit": "cover",
+          "box": {
+            "left": 0,
+            "top": 71.390625,
+            "right": 390,
+            "bottom": 746.578125,
+            "width": 390,
+            "height": 675.1875
+          },
+          "text": {
+            "left": 24,
+            "top": 71.390625,
+            "right": 366,
+            "bottom": 684.484375,
+            "width": 342,
+            "height": 613.09375
+          },
+          "uncropped": false,
+          "separate": false,
+          "artOpacity": "1",
+          "loading": "eager",
+          "priority": "high"
+        }
+      ],
+      "broken": [],
+      "outside": [],
+      "images": 20
+    }
+  ],
+  "results": [
+    {
+      "route": "/",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "overflow": 0,
+      "banners": [
+        {
+          "src": "http://127.0.0.1:54607/assets/responsive/hero-banner-7879e6996dde-480.webp",
+          "loaded": true,
+          "fit": "cover",
+          "box": {
+            "left": 0,
+            "top": 71.390625,
+            "right": 390,
+            "bottom": 746.578125,
+            "width": 390,
+            "height": 675.1875
+          },
+          "text": {
+            "left": 24,
+            "top": 71.390625,
+            "right": 366,
+            "bottom": 684.484375,
+            "width": 342,
+            "height": 613.09375
+          },
+          "uncropped": false,
+          "separate": false,
+          "artOpacity": "1",
+          "loading": "eager",
+          "priority": "high"
+        }
+      ],
+      "broken": [],
+      "outside": [],
+      "images": 20
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "overflow": 0,
+      "banners": [
+        {
+          "src": "http://127.0.0.1:54607/assets/responsive/hero-banner-7879e6996dde-1536.webp",
+          "loaded": true,
+          "fit": "cover",
+          "box": {
+            "left": 0,
+            "top": 106.59375,
+            "right": 1440,
+            "bottom": 826.59375,
+            "width": 1440,
+            "height": 720
+          },
+          "text": {
+            "left": 120,
+            "top": 82.59375,
+            "right": 1320,
+            "bottom": 771.71875,
+            "width": 1200,
+            "height": 689.125
+          },
+          "uncropped": false,
+          "separate": false,
+          "artOpacity": "1",
+          "loading": "eager",
+          "priority": "high"
+        }
+      ],
+      "broken": [],
+      "outside": [],
+      "images": 20
+    }
+  ]
+}

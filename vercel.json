@@ -13,6 +13,9 @@
     "api/qh/file/[...name].js": {
       "maxDuration": 15
     },
+    "api/qh/gallery.js": {
+      "maxDuration": 15
+    },
     "api/contact.js": {
       "maxDuration": 30
     }

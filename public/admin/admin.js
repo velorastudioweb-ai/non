@@ -116,7 +116,8 @@ function route() {
 
 /* ---------------- editor state ---------------- */
 const ED = {
-  slug: null, url: null, current: null, structure: [], dirty: false, saving: false, lastSaved: null, pendingPick: null
+  slug: null, url: null, current: null, structure: [], dirty: false, saving: false, lastSaved: null, pendingPick: null,
+  history: [], future: [], historyBusy: false, previewMode: 'desktop'
 };
 function docOr() { return ED.current || (ED.current = blankDoc()); }
 function sendToFrame(msg) {
@@ -158,6 +159,7 @@ function fieldEntry(sid, fid) {
 }
 let saveTimer = null;
 function markDirty() {
+  historyRecord();
   ED.dirty = true;
   clearTimeout(saveTimer);
   saveTimer = setTimeout(saveDraft, 900);
@@ -267,6 +269,7 @@ VIEWS.editor = async function (args) {
     const data = await api('page.get', { slug }).catch((e) => { toast(e.message, true); return {}; });
     ED.loadState = data.draft ? 'draft' : (data.published ? 'published' : 'base');
     ED.current = JSON.parse(JSON.stringify(data.draft || data.published || blankDoc()));
+    ED.history = [JSON.stringify(ED.current)]; ED.future = [];
     ED.structure = [];
     ED.pendingPick = null;
   }
@@ -285,6 +288,11 @@ VIEWS.editor = async function (args) {
   tb.appendChild(el('span', { class: 'preview-status draft', id: 'edit-status' }, 'loading preview...'));
   tb.appendChild(el('button', { class: 'btn ghost small', onclick: async () => { ED.dirty = true; await saveDraft(); toast('Draft saved'); } }, 'Save Draft'));
   tb.appendChild(el('button', { class: 'btn small', onclick: () => window.open(ED.url, '_blank') }, 'View Live'));
+  tb.appendChild(el('button', { class: 'btn ghost small', onclick: undoEdit }, 'Undo'));
+  tb.appendChild(el('button', { class: 'btn ghost small', onclick: redoEdit }, 'Redo'));
+  tb.appendChild(el('button', { class: 'btn ghost small', onclick: () => setPreviewMode('desktop') }, 'Desktop'));
+  tb.appendChild(el('button', { class: 'btn ghost small', onclick: () => setPreviewMode('tablet') }, 'Tablet'));
+  tb.appendChild(el('button', { class: 'btn ghost small', onclick: () => setPreviewMode('mobile') }, 'Mobile'));
   tb.appendChild(el('button', { class: 'btn primary small', onclick: publishCurrent }, 'Save & Publish'));
   tb.appendChild(el('button', { class: 'btn ghost small', onclick: showRevisions }, 'History'));
   const v = $('#view');
@@ -299,6 +307,41 @@ async function publishCurrent() {
     toast('Published - live on the website within seconds (edge cache up to 30s).');
     const s = $('#edit-status'); if (s) { s.textContent = 'PUBLISHED'; s.className = 'preview-status published'; }
   } catch (e) { toast(e.message, true); }
+}
+function historyRecord() {
+  if (ED.historyBusy || !ED.current) return;
+  const snap = JSON.stringify(ED.current);
+  if (ED.history[ED.history.length - 1] !== snap) {
+    ED.history.push(snap);
+    if (ED.history.length > 50) ED.history.shift();
+    ED.future = [];
+  }
+}
+function restoreHistory(snap) {
+  ED.current = JSON.parse(snap);
+  ED.dirty = true;
+  sendToFrame({ cmd: 'apply', doc: ED.current });
+  renderSections();
+  const note = $('#save-note'); if (note) note.textContent = 'Unsaved history change';
+}
+function undoEdit() {
+  if (ED.history.length < 2) return toast('Nothing to undo');
+  ED.historyBusy = true;
+  ED.future.push(ED.history.pop());
+  restoreHistory(ED.history[ED.history.length - 1]);
+  ED.historyBusy = false;
+}
+function redoEdit() {
+  if (!ED.future.length) return toast('Nothing to redo');
+  ED.historyBusy = true;
+  const snap = ED.future.pop(); ED.history.push(snap); restoreHistory(snap);
+  ED.historyBusy = false;
+}
+function setPreviewMode(mode) {
+  ED.previewMode = mode;
+  const frame = $('#editor-frame'); if (!frame) return;
+  frame.classList.remove('preview-desktop', 'preview-tablet', 'preview-mobile');
+  frame.classList.add('preview-' + mode);
 }
 function showRevisions() {
   const box = el('div');
@@ -434,6 +477,14 @@ function selectField(sid, fid) {
     const hid = el('input', { type: 'checkbox', checked: !!entry.hidden });
     hid.addEventListener('change', () => { entry.hidden = hid.checked || undefined; upd(); });
     box.appendChild(el('label', { class: 'pill-toggle' }, [hid, ' Hide this image']));
+  } else if (f.type === 'video') {
+    const src = el('input', { value: entry.src != null ? entry.src : (f.src || ''), placeholder: '/api/qh/file/... or /assets/...' });
+    const poster = el('input', { value: entry.poster != null ? entry.poster : (f.poster || ''), placeholder: 'Poster image URL' });
+    src.addEventListener('change', () => { entry.src = src.value; upd(); });
+    poster.addEventListener('change', () => { entry.poster = poster.value; upd(); });
+    box.appendChild(el('label', { class: 'field-label' }, 'Video URL')); box.appendChild(src);
+    box.appendChild(el('label', { class: 'field-label' }, 'Poster image URL')); box.appendChild(poster);
+    box.appendChild(el('p', { class: 'muted small' }, 'Video playback remains manual; autoplay with sound is not enabled.'));
   } else if (f.type === 'link') {
     const text = el('input', { value: entry.text != null ? entry.text : f.text });
     text.addEventListener('input', () => { entry.text = text.value; delete entry.html; upd(); });
@@ -522,13 +573,13 @@ function pickMedia(cb) {
 VIEWS.media = async function () {
   $('#view-title').textContent = 'Media Library';
   const tb = $('#top-actions'); tb.innerHTML = '';
-  const file = el('input', { type: 'file', accept: 'image/*', multiple: 'multiple', style: 'display:none' });
+  const file = el('input', { type: 'file', accept: 'image/*,video/mp4,video/webm', multiple: 'multiple', style: 'display:none' });
   tb.appendChild(file);
   tb.appendChild(el('button', { class: 'btn primary small', onclick: () => file.click() }, 'Upload images'));
   const folderPref = el('input', { placeholder: 'upload folder (optional)', style: 'width:14rem' });
   tb.appendChild(folderPref);
   const v = $('#view');
-  const dz = el('div', { class: 'dropzone' }, 'Drop image files here (up to 8 MB each) - resized to max 1920px, converted to WebP where supported, stored in the private media library and served from this site origin.');
+  const dz = el('div', { class: 'dropzone' }, 'Drop image or video files here. Images: up to 8 MB; videos: up to 80 MB. New media is private until explicitly approved for public use.');
   v.innerHTML = ''; v.appendChild(dz); v.appendChild(el('div', { class: 'medgrid', id: 'medgrid' }));
   const draw = async () => {
     const r = await api('media.list');
@@ -536,8 +587,8 @@ VIEWS.media = async function () {
     (r.assets || []).forEach((a) => {
       const cell = el('div', { class: 'medcell' });
       const url = '/api/qh/file/' + a.path;
-      cell.appendChild(el('img', { src: url, alt: a.alt || a.name, loading: 'lazy' }));
-      cell.appendChild(el('div', { class: 'meta' }, [el('b', {}, a.name), el('span', {}, (a.folder || 'general') + ' | ' + Math.round(a.size / 1024) + ' KB')]));
+      cell.appendChild(a.kind === 'video' ? el('video', { src: url, controls: 'true', preload: 'metadata', style: 'width:100%;height:110px;object-fit:cover' }) : el('img', { src: url, alt: a.alt || a.name, loading: 'lazy' }));
+      cell.appendChild(el('div', { class: 'meta' }, [el('b', {}, a.name), el('span', {}, (a.folder || 'general') + ' | ' + Math.round(a.size / 1024) + ' KB'), el('span', { class: a.publicApproved ? 'badge done' : 'badge warn' }, a.publicApproved ? 'approved' : 'private')]));
       const ops = el('div', { class: 'ops' });
       ops.appendChild(el('button', { class: 'btn ghost small', onclick: () => editAlt(a, url) }, 'Alt/name'));
       ops.appendChild(el('button', { class: 'btn ghost small', onclick: () => copy(url) }, 'Copy URL'));
@@ -551,18 +602,19 @@ VIEWS.media = async function () {
     const box = el('div');
     box.appendChild(el('h3', {}, 'Edit asset'));
     box.appendChild(el('img', { src: url, style: 'max-width:100%;border-radius:8px' }));
-    const name = el('input', { value: a.name }); const alt = el('input', { value: a.alt || '' }); const folder = el('input', { value: a.folder || 'general' });
+     const name = el('input', { value: a.name }); const alt = el('input', { value: a.alt || '' }); const folder = el('input', { value: a.folder || 'general' }); const approved = el('input', { type: 'checkbox', checked: a.publicApproved === true });
     box.appendChild(el('label', { class: 'field-label' }, 'File name')); box.appendChild(name);
     box.appendChild(el('label', { class: 'field-label' }, 'Alt text')); box.appendChild(alt);
-    box.appendChild(el('label', { class: 'field-label' }, 'Folder')); box.appendChild(folder);
-    box.appendChild(el('button', { class: 'btn primary', style: 'margin-top:.8rem', onclick: async () => { await api('media.update', { id: a.id, name: name.value, alt: alt.value, folder: folder.value }); modalClose(); draw(); } }, 'Save'));
+     box.appendChild(el('label', { class: 'field-label' }, 'Folder')); box.appendChild(folder);
+     box.appendChild(el('label', { class: 'pill-toggle', style: 'margin-top:.7rem' }, [approved, ' Approved for public use']));
+     box.appendChild(el('button', { class: 'btn primary', style: 'margin-top:.8rem', onclick: async () => { await api('media.update', { id: a.id, name: name.value, alt: alt.value, folder: folder.value, publicApproved: approved.checked }); modalClose(); draw(); } }, 'Save'));
     modalOpen(box);
   };
   async function uploadFiles(list) {
     for (const f of Array.from(list)) {
-      if (!f.type || !f.type.startsWith('image/')) continue;
+       if (!f.type || (!f.type.startsWith('image/') && !['video/mp4', 'video/webm'].includes(f.type))) continue;
       try {
-        const dataUrl = await resizeToDataUrl(f);
+        const dataUrl = f.type.startsWith('video/') ? await readAsDataUrl(f) : await resizeToDataUrl(f);
         const r = await api('media.upload', { name: f.name, alt: '', folder: (folderPref.value || 'general').trim(), dataUrl });
         toast('Uploaded ' + f.name + ' -> ' + r.asset.path);
       } catch (e) { toast('Upload failed: ' + e.message, true); }
@@ -595,6 +647,14 @@ function resizeToDataUrl(file) {
     };
     img.onerror = () => reject(new Error('Could not read this image file.'));
     img.src = url;
+  });
+}
+function readAsDataUrl(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result);
+    reader.onerror = () => reject(new Error('Could not read this media file.'));
+    reader.readAsDataURL(file);
   });
 }
 function copy(text) { navigator.clipboard.writeText(location.origin + text).then(() => toast('Copied full URL'), () => toast(text)); }
@@ -692,12 +752,12 @@ VIEWS.gallery = async function () {
       const row = el('div', { class: 'list-row' });
       row.appendChild(el('b', { class: 'grow' }, g.title || '(untitled)'));
       row.appendChild(el('span', { class: 'badge' }, g.category || 'uncategorised'));
-      row.appendChild(g.consent ? el('span', { class: 'badge done' }, 'consent recorded') : el('span', { class: 'badge warn' }, 'illustrative'));
+       row.appendChild(g.publicApproved ? el('span', { class: 'badge done' }, 'public approved') : el('span', { class: 'badge warn' }, 'private'));
       row.appendChild(el('button', { class: 'btn small', onclick: () => edit(i) }, 'Edit'));
       row.appendChild(el('button', { class: 'btn danger small', onclick: () => { items.splice(i, 1); draw(); } }, 'Remove'));
       list.appendChild(row);
     });
-    list.appendChild(el('button', { class: 'btn primary small', style: 'margin-top:.6rem', onclick: () => { items.push({ id: 'g' + Date.now().toString(36), title: '', before: null, after: null, consent: false, published: true }); edit(items.length - 1); } }, '+ Add before/after item'));
+     list.appendChild(el('button', { class: 'btn primary small', style: 'margin-top:.6rem', onclick: () => { items.push({ id: 'g' + Date.now().toString(36), title: '', before: null, after: null, consent: false, publicApproved: false, published: true }); edit(items.length - 1); } }, '+ Add before/after item'));
   }
   function edit(i) {
     const g = items[i];
@@ -709,7 +769,7 @@ VIEWS.gallery = async function () {
     const bs = el('input', { value: (g.before && g.before.src) || '' });
     const as = el('input', { value: (g.after && g.after.src) || '' });
     const consent = el('input', { type: 'checkbox', checked: !!g.consent });
-    const pub = el('input', { type: 'checkbox', checked: g.published !== false });
+     const pub = el('input', { type: 'checkbox', checked: g.published !== false }); const approved = el('input', { type: 'checkbox', checked: g.publicApproved === true });
     const pick = (target) => el('button', { class: 'btn small', onclick: () => pickMedia((a) => { target.value = a.url; }) }, 'Library');
     box.appendChild(el('label', { class: 'field-label' }, 'Title')); box.appendChild(title);
     box.appendChild(el('label', { class: 'field-label' }, 'Treatment category')); box.appendChild(cat);
@@ -717,11 +777,12 @@ VIEWS.gallery = async function () {
     box.appendChild(el('label', { class: 'field-label' }, 'Before image URL')); box.appendChild(el('div', { class: 'row' }, [bs, pick(bs)]));
     box.appendChild(el('label', { class: 'field-label' }, 'After image URL')); box.appendChild(el('div', { class: 'row' }, [as, pick(as)]));
     box.appendChild(el('label', { class: 'pill-toggle' }, [consent, ' Written patient consent on file']));
-    box.appendChild(el('label', { class: 'pill-toggle' }, [pub, ' Published']));
+     box.appendChild(el('label', { class: 'pill-toggle' }, [pub, ' Published']));
+     box.appendChild(el('label', { class: 'pill-toggle' }, [approved, ' Approved for public gallery']));
     box.appendChild(el('button', { class: 'btn primary', style: 'margin-top:1rem', onclick: () => {
       g.title = title.value; g.category = cat.value; g.caption = cap.value;
       g.before = bs.value ? { src: bs.value } : null; g.after = as.value ? { src: as.value } : null;
-      g.consent = consent.checked; g.published = pub.checked;
+       g.consent = consent.checked; g.published = pub.checked; g.publicApproved = approved.checked;
       modalClose(); draw();
     } }, 'Save item'));
     modalOpen(box);

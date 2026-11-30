@@ -14,6 +14,11 @@ async function handler(req, res) {
     if (!rel.startsWith('media/') || rel.includes('..')) {
       res.statusCode = 404; res.setHeader('Content-Type', 'text/plain'); return res.end('Not found');
     }
+    const index = await L.readDoc('media/index.json', { assets: [] });
+    const asset = (index.assets || []).find((entry) => entry.path === rel);
+    if (!asset || asset.publicApproved !== true) {
+      res.statusCode = 404; res.setHeader('Content-Type', 'text/plain'); return res.end('Not found');
+    }
     const buf = await L.readBlobBuffer(rel);
     if (!buf) { res.statusCode = 404; res.setHeader('Content-Type', 'text/plain'); return res.end('Not found'); }
     const ext = (rel.split('.').pop() || '').toLowerCase();

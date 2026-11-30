@@ -1,0 +1,1112 @@
+{
+  "widths": [
+    320,
+    360,
+    375,
+    390,
+    412,
+    430,
+    768,
+    820,
+    1024,
+    1280,
+    1366,
+    1440,
+    1920,
+    2560
+  ],
+  "results": [
+    {
+      "width": 320,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            272,
+            508
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            272,
+            484
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-480.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            320,
+            220
+          ],
+          "box": [
+            272,
+            467
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            272,
+            484
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            272,
+            514
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 320
+    },
+    {
+      "width": 360,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            312,
+            514
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            312,
+            489
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-480.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            360,
+            247
+          ],
+          "box": [
+            312,
+            470
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            312,
+            514
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            312,
+            519
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 360
+    },
+    {
+      "width": 375,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            327,
+            501
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            327,
+            501
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-480.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            375,
+            257
+          ],
+          "box": [
+            327,
+            480
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            327,
+            525
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            327,
+            530
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 375
+    },
+    {
+      "width": 390,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            342,
+            512
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            342,
+            512
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-480.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            389,
+            268
+          ],
+          "box": [
+            342,
+            491
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            342,
+            512
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            342,
+            542
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 390
+    },
+    {
+      "width": 412,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            364,
+            528
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            364,
+            528
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-480.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            411,
+            283
+          ],
+          "box": [
+            364,
+            506
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            364,
+            528
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            364,
+            558
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 412
+    },
+    {
+      "width": 430,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            382,
+            542
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            382,
+            517
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-480.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            430,
+            295
+          ],
+          "box": [
+            382,
+            494
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            382,
+            542
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            382,
+            547
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 430
+    },
+    {
+      "width": 768,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            348,
+            516
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            348,
+            516
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-960.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            768,
+            528
+          ],
+          "box": [
+            348,
+            516
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            348,
+            516
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            348,
+            546
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 768
+    },
+    {
+      "width": 820,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            374,
+            536
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            374,
+            536
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-960.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            820,
+            563
+          ],
+          "box": [
+            374,
+            536
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            374,
+            536
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            374,
+            541
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 820
+    },
+    {
+      "width": 1024,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            304,
+            504
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            305,
+            504
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-1600.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            1024,
+            704
+          ],
+          "box": [
+            305,
+            505
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            304,
+            509
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            305,
+            509
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 1024
+    },
+    {
+      "width": 1280,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            380,
+            553
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            381,
+            555
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-1600.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            1280,
+            880
+          ],
+          "box": [
+            384,
+            559
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            380,
+            558
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            381,
+            561
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 1280
+    },
+    {
+      "width": 1366,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            378,
+            551
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            379,
+            552
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-1600.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            1366,
+            939
+          ],
+          "box": [
+            380,
+            554
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            378,
+            556
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            379,
+            557
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 1366
+    },
+    {
+      "width": 1440,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            378,
+            550
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            378,
+            550
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-1600.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            1440,
+            990
+          ],
+          "box": [
+            378,
+            551
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            378,
+            555
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            378,
+            556
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 1440
+    },
+    {
+      "width": 1920,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            417,
+            556
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            418,
+            557
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-1600.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            1920,
+            1320
+          ],
+          "box": [
+            419,
+            558
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            417,
+            556
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            418,
+            557
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 1920
+    },
+    {
+      "width": 2560,
+      "errors": [],
+      "cards": [
+        {
+          "title": "Risks overview",
+          "href": "/surgical/breast-implant-risks/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-breast-implant-risks.webp",
+          "alt": "Educational medical illustration of breast implant risks, tissue changes, monitoring and clinical consultation.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            510,
+            626
+          ]
+        },
+        {
+          "title": "Implant rupture",
+          "href": "/surgical/implant-rupture/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-rupture.webp",
+          "alt": "Medical illustration of implant shell rupture, diagnostic imaging and follow-up monitoring.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            511,
+            628
+          ]
+        },
+        {
+          "title": "Sensation changes",
+          "href": "/surgical/breast-sensation-changes/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-implant-monitoring-card-1600.webp",
+          "alt": "Educational illustration: sensation changes",
+          "natural": [
+            2560,
+            1760
+          ],
+          "box": [
+            514,
+            631
+          ]
+        },
+        {
+          "title": "Early complications",
+          "href": "/surgical/early-implant-complications/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-early-implant-complications.webp",
+          "alt": "Medical illustration of potential early implant complications and clinical assessment.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            510,
+            626
+          ]
+        },
+        {
+          "title": "Who should delay or avoid implants",
+          "href": "/surgical/who-should-delay-implants/",
+          "src": "http://127.0.0.1:8142/images/surgical/qh-who-should-delay-implants.webp",
+          "alt": "Medical consultation illustration representing health assessment, pregnancy considerations and reasons to postpone elective surgery.",
+          "natural": [
+            1448,
+            1086
+          ],
+          "box": [
+            511,
+            628
+          ]
+        }
+      ],
+      "overflow": 0,
+      "viewport": 2560
+    }
+  ]
+}

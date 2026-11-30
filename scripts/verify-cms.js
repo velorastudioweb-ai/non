@@ -82,7 +82,7 @@ async function call(action, payload) {
 
   /* media */
   const png = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==';
-  const up = await call('media.upload', { name: 'qa.png', dataUrl: 'data:image/png;base64,' + png, alt: 'QA pixel' });
+  const up = await call('media.upload', { name: 'qa.png', dataUrl: 'data:image/png;base64,' + png, alt: 'QA pixel', publicApproved: true });
   ok('media upload', up.status === 200 && !!up.json.url, JSON.stringify(up.json).slice(0, 140));
   if (up.json && up.json.url) {
     const served = await fetch(BASE + up.json.url);

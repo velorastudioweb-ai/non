@@ -212,6 +212,24 @@ topicPages.push(research);
 byUrl.set(research.url, research);
 
 function cards(entries, heading, lead) {
+  const fourThreeCardUrls = new Set([
+    '/surgical/fat-transfer-survival/',
+    '/surgical/breast-lift-vs-augmentation/',
+    '/surgical/breast-asymmetry/',
+    '/surgical/breast-surgery-warning-signs/',
+    '/surgical/bia-alcl-implant-illness/',
+    '/surgical/mammograms-with-implants/',
+    '/surgical/pregnancy-breastfeeding-implants/',
+    '/surgical/how-breast-implants-are-made/',
+    '/surgical/implant-profile-width-volume/',
+    '/surgical/implant-rippling/',
+    '/surgical/implant-surface-texture/',
+    '/surgical/implant-records-warranties/',
+    '/surgical/breast-implant-risks/',
+    '/surgical/implant-rupture/',
+    '/surgical/early-implant-complications/',
+    '/surgical/who-should-delay-implants/'
+  ]);
   return { type: 'cards', cols: 3, heading, lead, items: entries.map(([href, title]) => {
     const p = byUrl.get(href);
     const imageKey = {
@@ -237,7 +255,16 @@ function cards(entries, heading, lead) {
       '/surgical/fat-transfer-survival/': 'fatTransferSurvivalCard',
       '/surgical/breast-lift-vs-augmentation/': 'breastLiftVsAugmentationCard',
       '/surgical/breast-asymmetry/': 'breastAsymmetryCard',
-      '/surgical/breast-surgery-warning-signs/': 'breastSurgeryWarningSignsCard'
+      '/surgical/breast-surgery-warning-signs/': 'breastSurgeryWarningSignsCard',
+      '/surgical/bia-alcl-implant-illness/': 'biaAlclImplantIllnessCard',
+      '/surgical/mammograms-with-implants/': 'implantsMammogramsCard',
+      '/surgical/pregnancy-breastfeeding-implants/': 'pregnancyBreastfeedingImplantsCard',
+      '/surgical/how-breast-implants-are-made/': 'implantManufacturingCard',
+      '/surgical/implant-profile-width-volume/': 'implantProfileWidthVolumeCard',
+      '/surgical/breast-implant-risks/': 'breastImplantRisksCard',
+      '/surgical/implant-rupture/': 'implantRuptureCard',
+      '/surgical/early-implant-complications/': 'earlyImplantComplicationsCard',
+      '/surgical/who-should-delay-implants/': 'whoShouldDelayImplantsCard'
     }[href];
     const groupImageKey = {
       augmentation: 'qh-augmentation-planning',
@@ -250,7 +277,7 @@ function cards(entries, heading, lead) {
     let media;
     if (imageKey) media = topicImage(imageKey);
     else if (groupImageKey) media = require('./images').picture(groupImageKey, { variant: 'card', alt: 'Educational illustration: ' + title.toLowerCase() });
-    return { title, href, text: p.seoDescription, slot: title, media };
+     return { title, href, text: p.seoDescription, slot: title, media, ratio: fourThreeCardUrls.has(href) ? 'ratio-4-3' : undefined };
   }) };
 }
 function landing(section, title, lead, blocks, slug) {
@@ -475,7 +502,20 @@ function blogIndexMarkup() {
   </div>`;
 }
 blogsIndex.blocks[0].html = blogIndexMarkup();
-const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
+const galleryPage = {
+  url: '/gallery/', slug: 'gallery', h1: 'Images & Videos Gallery',
+  seoTitle: 'Images & Videos Gallery | Quantum Health',
+  seoDescription: 'Browse approved educational images and videos from Quantum Health.',
+  bannerEyebrow: 'Approved media',
+  bannerLead: 'A curated gallery of approved educational images and videos.',
+  bannerImage: siteImages.nonSurgicalEnhancement.src,
+  bannerWidth: siteImages.nonSurgicalEnhancement.width,
+  bannerHeight: siteImages.nonSurgicalEnhancement.height,
+  bannerAlt: siteImages.nonSurgicalEnhancement.alt,
+  showBanner: true,
+  blocks: [{ type: 'media-gallery', id: 'approved-media', heading: 'Images & videos', lead: 'Filter by media type or category. Select an image to open the accessible full-screen viewer; videos include controls and never autoplay with sound.' }]
+};
+const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, galleryPage, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
 const finalSite = clone(site);
 const menuLabel = (title) => title.split(':')[0];
 // The main navigation promotes the clinician profile in the position formerly
@@ -501,6 +541,7 @@ finalSite.nav = [
   },
   { label: 'Meet Doctors', href: '/meet-doctors/' },
   { label: 'Blogs', href: '/blogs/' },
+  { label: 'Gallery', href: '/gallery/' },
   { label: 'Locations', href: '/locations/' },
   { label: 'Contact us', href: '/contact/' }
 ];

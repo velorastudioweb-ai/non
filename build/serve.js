@@ -63,7 +63,8 @@ const server = http.createServer((req, res) => {
     const rel = urlPath.replace('/api/qh/', '');
     if (rel === 'content') return require('../api/qh/content')(req, res);
     if (rel === 'content/') return require('../api/qh/content')(req, res);
-    if (rel === 'admin' || rel === 'admin/') return require('../api/qh/admin')(req, res);
+     if (rel === 'admin' || rel === 'admin/') return require('../api/qh/admin')(req, res);
+     if (rel === 'gallery' || rel === 'gallery/') return require('../api/qh/gallery')(req, res);
     if (rel.startsWith('file/')) { req.query.name = rel.slice(5).split('/'); return require('../api/qh/file/[...name]')(req, res); }
     res.statusCode = 404; return res.end('{"error":"Unknown endpoint"}');
   }

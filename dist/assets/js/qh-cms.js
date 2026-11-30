@@ -13,8 +13,8 @@
   var WA_DEFAULT = 'Hello Quantum Health, I would like to know more about your treatments and consultation availability.';
 
   /* ---------- sanitization (mirror of the server allowlist) ---------- */
-  var ALLOW = { P: 1, BR: 1, B: 1, I: 1, EM: 1, STRONG: 1, U: 1, A: 1, H2: 1, H3: 1, H4: 1, H5: 1, UL: 1, OL: 1, LI: 1, SPAN: 1, DIV: 1, SECTION: 1, ARTICLE: 1, FIGURE: 1, FIGCAPTION: 1, IMG: 1, TABLE: 1, THEAD: 1, TBODY: 1, TR: 1, TH: 1, TD: 1, BLOCKQUOTE: 1, ADDRESS: 1 };
-  var ATTRS = { A: ['href', 'title'], IMG: ['src', 'alt', 'width', 'height', 'class'] };
+  var ALLOW = { P: 1, BR: 1, B: 1, I: 1, EM: 1, STRONG: 1, U: 1, A: 1, H2: 1, H3: 1, H4: 1, H5: 1, UL: 1, OL: 1, LI: 1, SPAN: 1, DIV: 1, SECTION: 1, ARTICLE: 1, FIGURE: 1, FIGCAPTION: 1, IMG: 1, VIDEO: 1, TABLE: 1, THEAD: 1, TBODY: 1, TR: 1, TH: 1, TD: 1, BLOCKQUOTE: 1, ADDRESS: 1 };
+  var ATTRS = { A: ['href', 'title'], IMG: ['src', 'alt', 'width', 'height', 'class'], VIDEO: ['src', 'poster', 'width', 'height', 'class', 'controls', 'preload'] };
   function safeUrl(u) { u = String(u || '').trim(); return /^(https?:|mailto:|tel:|\/|#|data:image\/)/i.test(u) && !/javascript:/i.test(u) ? u : '#'; }
   function sanitize(node) {
     var kids = Array.prototype.slice.call(node.childNodes);
@@ -54,7 +54,7 @@
   }
 
   /* ---------- element identification ---------- */
-  var FIELD_SELECT = 'h1,h2,h3,h4,h5,p,li,figcaption,blockquote,a[href],img';
+  var FIELD_SELECT = 'h1,h2,h3,h4,h5,p,li,figcaption,blockquote,td,th,summary,label,button,a[href],img,video';
   var sections = []; // {el, sid, fields:[{el,fid,type}]}
   function indexMain(done) {
     var main = document.getElementById('main');
@@ -76,7 +76,7 @@
           var tag = n.tagName;
           var fid = 'f' + fields.length;
           n.setAttribute('data-qh-f', sid + '.' + fid);
-          fields.push({ el: n, fid: fid, type: tag === 'IMG' ? 'img' : (tag === 'A' ? 'link' : 'text') });
+           fields.push({ el: n, fid: fid, type: tag === 'IMG' ? 'img' : (tag === 'VIDEO' ? 'video' : (tag === 'A' ? 'link' : 'text')) });
         });
         sections.push({ el: el, sid: sid, fields: fields });
       }
@@ -116,13 +116,28 @@
     var wrap = target.parentElement && target.parentElement.tagName === 'DIV' && !target.parentElement.textContent.trim() ? target.parentElement : target;
     wrap.setAttribute('hidden', '');
   }
+  function applyVideo(f, val) {
+    var video = f.el;
+    if (val.src) video.setAttribute('src', safeUrl(val.src));
+    if (val.poster) video.setAttribute('poster', safeUrl(val.poster));
+    if (val.width) video.setAttribute('width', String(val.width));
+    if (val.height) video.setAttribute('height', String(val.height));
+    video.controls = true;
+    if (val.hidden) video.setAttribute('hidden', '');
+  }
   function applyField(f, val) {
     if (!val) return;
     var el = f.el;
     if (val.hidden) { el.setAttribute('hidden', ''); return; }
     if (f.type === 'img') { applyImg(f, val); return; }
+    if (f.type === 'video') { applyVideo(f, val); return; }
     if (val.href != null && f.type === 'link') el.setAttribute('href', safeUrl(val.href));
-    if (val.html != null) el.innerHTML = cleanHtml(val.html);
+    if (el.tagName === 'LABEL' && (val.text != null || val.html != null)) {
+      var first = el.firstChild;
+      while (first && first.nodeType !== 3) first = first.nextSibling;
+      if (first) first.nodeValue = val.html != null ? String(val.html).replace(/<[^>]+>/g, '') : String(val.text);
+      else el.insertBefore(document.createTextNode(val.html != null ? String(val.html).replace(/<[^>]+>/g, '') : String(val.text)), el.firstChild);
+    } else if (val.html != null) el.innerHTML = cleanHtml(val.html);
     else if (val.text != null) el.textContent = String(val.text);
     var st = val.style || {};
     if (st.color) el.style.color = st.color;
@@ -343,6 +358,7 @@
     var fid = (el.getAttribute('data-qh-f') || '').split('.')[1];
     var out = { sid: sid, fid: fid, kind: 'field', tag: el.tagName };
     if (el.tagName === 'IMG') { out.src = el.getAttribute('src'); out.alt = el.getAttribute('alt'); out.width = el.getAttribute('width'); out.height = el.getAttribute('height'); }
+    else if (el.tagName === 'VIDEO') { out.src = el.getAttribute('src'); out.poster = el.getAttribute('poster'); }
     else if (el.tagName === 'A') { out.href = el.getAttribute('href'); out.text = el.textContent; }
     else { out.text = el.textContent; out.html = el.innerHTML; }
     return out;
@@ -358,6 +374,7 @@
         fields: sec.fields.map(function (f) {
           var o = { fid: f.fid, type: f.type, tag: f.el.tagName };
           if (f.type === 'img') { o.src = f.el.currentSrc || f.el.getAttribute('src'); o.alt = f.el.getAttribute('alt'); }
+          else if (f.type === 'video') { o.src = f.el.getAttribute('src'); o.poster = f.el.getAttribute('poster'); }
           else if (f.type === 'link') { o.text = f.el.textContent; o.href = f.el.getAttribute('href'); }
           else o.text = f.el.textContent.slice(0, 400);
           return o;
@@ -386,7 +403,8 @@
     indexMain();
     applyOverlay(doc);
     applySite(LAST_SITE);
-    send({ type: 'qh:ready', structure: structure() });
+    window.QH_CMS_STRUCTURE = structure();
+    send({ type: 'qh:ready', structure: window.QH_CMS_STRUCTURE });
   }
   var PRISTINE_MAIN = null, PRISTINE_HEADER = null, PRISTINE_FOOTER = null, PRISTINE_QUICK = null, LAST_SITE = null;
 
@@ -411,7 +429,8 @@
         activeOutline();
         // The admin parent already holds the draft document (page.get) and pushes
         // it back via postMessage; no content fetch is needed in edit mode.
-        send({ type: 'qh:ready', structure: structure() });
+        window.QH_CMS_STRUCTURE = structure();
+        send({ type: 'qh:ready', structure: window.QH_CMS_STRUCTURE });
         return;
       }
       fetch('/api/qh/content/?page=' + encodeURIComponent(location.pathname), { credentials: 'same-origin' })

@@ -9,6 +9,13 @@ function urlToSlug(pathname) {
   if (!seg || seg === 'index') return 'home';
   return seg.replace(/\/+$/, '').replace(/\//g, '-').replace(/[^a-zA-Z0-9-]/g, '-').toLowerCase();
 }
+function pageSlug(value) {
+  const slug = L.clean(value, 100).toLowerCase();
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+    throw Object.assign(new Error('Invalid page identifier.'), { status: 422 });
+  }
+  return slug;
+}
 
 /* ------------- document helpers ------------- */
 async function pagesMeta() { return L.readDoc('pages/index.json', { pages: {} }); }
@@ -34,7 +41,7 @@ async function addRevision(slug, doc, label) {
 }
 
 /* ------------- validation of overlay documents ------------- */
-const FIELD_KEYS = ['text', 'html', 'src', 'srcBase', 'width', 'height', 'alt', 'href', 'hidden', 'style'];
+const FIELD_KEYS = ['text', 'html', 'src', 'srcBase', 'poster', 'width', 'height', 'alt', 'caption', 'href', 'hidden', 'style'];
 function validateOverlay(doc) {
   if (!doc || typeof doc !== 'object') throw Object.assign(new Error('invalid document'), { status: 422 });
   const out = { v: 1, seo: null, sections: {}, order: null, added: [], doctorsGrid: null };
@@ -66,8 +73,9 @@ function validateOverlay(doc) {
         if (f[k] === undefined || f[k] === null || f[k] === '') return;
         if (k === 'html') fo.html = L.sanitizeHtml(f.html);
         else if (k === 'text') fo.text = String(f.text).slice(0, 20000);
-        else if (k === 'src' || k === 'srcBase' || k === 'href') fo[k] = L.safeUrl(f[k]);
-        else if (k === 'alt') fo.alt = String(f.alt).slice(0, 300);
+         else if (k === 'src' || k === 'srcBase' || k === 'poster' || k === 'href') fo[k] = L.safeUrl(f[k]);
+         else if (k === 'alt') fo.alt = String(f.alt).slice(0, 300);
+         else if (k === 'caption') fo.caption = String(f.caption).slice(0, 400);
         else if (k === 'width' || k === 'height') fo[k] = Math.max(1, Math.min(6000, Number(f[k]) || 0)) || undefined;
         else if (k === 'hidden') fo.hidden = f.hidden === true || undefined;
         else if (k === 'style') {
@@ -258,8 +266,8 @@ async function touchSession(token, req) {
 }
 
 /* ------------- media ------------- */
-const MIME_EXT = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/avif': 'avif', 'image/gif': 'gif' };
-const EXT_MIME = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', avif: 'image/avif', gif: 'image/gif' };
+const MIME_EXT = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/avif': 'avif', 'image/gif': 'gif', 'video/mp4': 'mp4', 'video/webm': 'webm' };
+const EXT_MIME = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', avif: 'image/avif', gif: 'image/gif', mp4: 'video/mp4', webm: 'video/webm' };
 
 /* public enquiry intake — used by api/contact.js and the admin API alike */
 async function createEnquiry(value) {
@@ -330,7 +338,7 @@ async function run(action, payload, ctx) {
   switch (action) {
     /* ---- pages / overlay ---- */
     case 'page.get': {
-      const slug = L.clean(payload.slug, 80);
+      const slug = pageSlug(payload.slug);
       const [published, draft, revisions, meta] = await Promise.all([
         L.readDoc(`pages/${slug}/published.json`, null),
         L.readDoc(`pages/${slug}/draft.json`, null),
@@ -340,7 +348,7 @@ async function run(action, payload, ctx) {
       return { slug, published, draft, revisions: revisions.list, meta: meta.pages[slug] || null };
     }
     case 'page.saveDraft': {
-      const slug = L.clean(payload.slug, 80);
+      const slug = pageSlug(payload.slug);
       const doc = validateOverlay(payload.doc);
       await L.writeDoc(`pages/${slug}/draft.json`, doc);
       const m = await writePageMeta(slug, { hasDraft: true, draftAt: L.nowIso() });
@@ -348,7 +356,7 @@ async function run(action, payload, ctx) {
       return { ok: true, meta: m };
     }
     case 'page.publish': {
-      const slug = L.clean(payload.slug, 80);
+      const slug = pageSlug(payload.slug);
       const draft = await L.readDoc(`pages/${slug}/draft.json`, null);
       if (!draft) throw Object.assign(new Error('Nothing to publish — save a draft first.'), { status: 422 });
       const previous = await L.readDoc(`pages/${slug}/published.json`, null);
@@ -359,7 +367,7 @@ async function run(action, payload, ctx) {
       return { ok: true };
     }
     case 'page.unpublish': {
-      const slug = L.clean(payload.slug, 80);
+      const slug = pageSlug(payload.slug);
       const previous = await L.readDoc(`pages/${slug}/published.json`, null);
       if (previous) await addRevision(slug, previous, 'unpublished snapshot');
       try { await L.deleteDoc(`pages/${slug}/published.json`); } catch {}
@@ -368,18 +376,18 @@ async function run(action, payload, ctx) {
       return { ok: true };
     }
     case 'page.discardDraft': {
-      const slug = L.clean(payload.slug, 80);
+      const slug = pageSlug(payload.slug);
       try { await L.deleteDoc(`pages/${slug}/draft.json`); } catch {}
       await writePageMeta(slug, { hasDraft: false });
       return { ok: true };
     }
     case 'page.revisions': {
-      const slug = L.clean(payload.slug, 80);
+      const slug = pageSlug(payload.slug);
       const revisions = await L.readDoc(`pages/${slug}/revisions.json`, { list: [] });
       return { list: revisions.list.map(({ rev, at, label }) => ({ rev, at, label })) };
     }
     case 'page.restore': {
-      const slug = L.clean(payload.slug, 80);
+      const slug = pageSlug(payload.slug);
       const rev = L.clean(payload.rev, 40);
       const revisions = await L.readDoc(`pages/${slug}/revisions.json`, { list: [] });
       const found = revisions.list.find((x) => x.rev === rev);
@@ -453,11 +461,12 @@ async function run(action, payload, ctx) {
     case 'media.list': return L.readDoc('media/index.json', { assets: [] });
     case 'media.upload': {
       const dataUrl = String(payload.dataUrl || '');
-      const m = dataUrl.match(/^data:(image\/(jpeg|png|webp|avif|gif));base64,([A-Za-z0-9+/=]+)$/);
-      if (!m) throw Object.assign(new Error('Unsupported image data.'), { status: 422 });
+      const m = dataUrl.match(/^data:((?:image|video)\/(jpeg|png|webp|avif|gif|mp4|webm));base64,([A-Za-z0-9+/=]+)$/);
+      if (!m || !MIME_EXT[m[1]]) throw Object.assign(new Error('Unsupported media file. Use JPG, PNG, WebP, AVIF, GIF, MP4 or WebM.'), { status: 422 });
       const buffer = Buffer.from(m[3], 'base64');
-      if (buffer.length > 8 * 1024 * 1024) throw Object.assign(new Error('Image exceeds the 8 MB limit.'), { status: 413 });
-      const ext = MIME_EXT[m[1]] || 'webp';
+      const max = m[1].startsWith('video/') ? 80 * 1024 * 1024 : 8 * 1024 * 1024;
+      if (buffer.length > max) throw Object.assign(new Error('Media exceeds the configured file-size limit.'), { status: 413 });
+      const ext = MIME_EXT[m[1]];
       const mediaId = L.id('img').replace('img-', '');
       const folder = L.clean(payload.folder, 30) || 'general';
       const path = `media/${folder}/${mediaId}.${ext}`;
@@ -465,8 +474,12 @@ async function run(action, payload, ctx) {
       const index = await L.readDoc('media/index.json', { assets: [] });
       const asset = {
         id: mediaId, path, folder, ext, size: buffer.length,
-        name: L.clean(payload.name, 90) || (mediaId + '.' + ext),
-        alt: L.clean(payload.alt, 300),
+         name: L.clean(payload.name, 90) || (mediaId + '.' + ext),
+         kind: m[1].startsWith('video/') ? 'video' : 'image',
+         alt: L.clean(payload.alt, 300),
+         caption: String(payload.caption || '').slice(0, 400),
+         description: String(payload.description || '').slice(0, 1000),
+         publicApproved: payload.publicApproved === true,
         width: Number(payload.width) || undefined, height: Number(payload.height) || undefined,
         createdAt: L.nowIso(), updatedAt: L.nowIso()
       };
@@ -482,6 +495,9 @@ async function run(action, payload, ctx) {
       if (payload.alt !== undefined) a.alt = L.clean(payload.alt, 300);
       if (payload.name !== undefined) a.name = L.clean(payload.name, 90);
       if (payload.folder !== undefined) a.folder = L.clean(payload.folder, 30);
+      if (payload.caption !== undefined) a.caption = String(payload.caption).slice(0, 400);
+      if (payload.description !== undefined) a.description = String(payload.description).slice(0, 1000);
+      if (payload.publicApproved !== undefined) a.publicApproved = payload.publicApproved === true;
       a.updatedAt = L.nowIso();
       await L.writeDoc('media/index.json', index);
       return { ok: true, asset: a };
@@ -561,7 +577,13 @@ async function run(action, payload, ctx) {
         before: g.before && g.before.src ? { src: L.safeUrl(g.before.src), alt: L.clean(g.before.alt, 200), width: Number(g.before.width) || undefined, height: Number(g.before.height) || undefined } : null,
         after: g.after && g.after.src ? { src: L.safeUrl(g.after.src), alt: L.clean(g.after.alt, 200), width: Number(g.after.width) || undefined, height: Number(g.after.height) || undefined } : null,
         consent: g.consent === true,
-        published: g.published !== false,
+         published: g.published !== false,
+         publicApproved: g.publicApproved === true,
+         mediaId: L.clean(g.mediaId, 80),
+         kind: g.kind === 'video' ? 'video' : 'image',
+         src: g.src ? L.safeUrl(g.src) : '',
+         poster: g.poster ? L.safeUrl(g.poster) : '',
+         description: String(g.description || '').slice(0, 1000),
         order: Number.isFinite(g.order) ? g.order : i
       })).filter((g) => g.title).slice(0, 100);
       const pageSlug = L.clean(payload.page, 80) || 'understanding-breast-enlargement';

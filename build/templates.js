@@ -36,7 +36,7 @@ function head(page, site) {
   collect(page.blocks || []);
   const isBlog = page.url === '/blogs/' || page.url.startsWith('/blogs/');
   const isProfile = page.url === '/meet-doctors/' || page.url.startsWith('/doctors/');
-  const componentStyles = ['form', 'gallery', ...(page.url === '/research/' ? ['research'] : []), ...(isBlog ? ['blog'] : []), ...(isProfile ? ['profiles'] : [])]
+  const componentStyles = ['form', 'gallery', ...(types.has('media-gallery') ? ['media-gallery'] : []), ...(page.url === '/research/' ? ['research'] : []), ...(isBlog ? ['blog'] : []), ...(isProfile ? ['profiles'] : [])]
     .filter(name => name === 'form' ? (types.has('form') || types.has('appointment')) : (['research', 'blog', 'profiles'].includes(name) || types.has(name)))
     .map(name => `<link rel="stylesheet" href="${assets.href(name + '.css')}">`).join('\n');
   const schema = (page.schema || []).map((s) =>
@@ -70,6 +70,7 @@ ${componentStyles}
 <link rel="stylesheet" href="${assets.href('site.css')}">
   <script src="${assets.href('smooth-scroll.js')}" defer></script>
   <script src="${assets.href('motion.js')}" defer></script>
+  ${types.has('media-gallery') ? `<script src="${assets.href('media-gallery.js')}" defer></script>` : ''}
 
 ${schema}
 </head>`;
@@ -781,6 +782,7 @@ case 'notice': return `<section${sid} class="section section--tight">${renderNot
 case 'table': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderTable(b)}</section>`;
 case 'faq': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderFaq(b)}</section>`;
 case 'gallery': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderGallery(b)}</section>`;
+case 'media-gallery': return `<section${sid} class="section section--media-gallery"><div class="container"><div class="media-gallery" data-media-gallery><div class="media-gallery__intro"><p class="eyebrow">Approved media library</p><h2>${esc(b.heading || 'Images & videos')}</h2><p>${esc(b.lead || 'Browse approved educational images and videos. Nothing plays automatically with sound.')}</p></div><div class="media-gallery__tabs" role="tablist" aria-label="Media filter"><button type="button" class="is-active" data-media-filter="all" role="tab" aria-selected="true">All media</button><button type="button" data-media-filter="image" role="tab" aria-selected="false">Images</button><button type="button" data-media-filter="video" role="tab" aria-selected="false">Videos</button></div><div class="media-gallery__categories" data-media-categories></div><div class="media-gallery__status" data-media-status role="status" aria-live="polite">Loading approved media…</div><div class="media-gallery__grid" data-media-grid></div><button type="button" class="btn btn--outline media-gallery__load" data-media-load hidden>Load more</button></div></div></section>`;
 case 'figure': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderFigure(b)}</section>`;
 case 'form': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderForm(b, site)}</section>`;
 case 'locations': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderLocations(b, site)}</section>`;
@@ -814,5 +816,4 @@ ${footer(page, site)}
 </html>`;
 }
 module.exports = { layout, head, header, footer, icon, media, renderFeatureStrip, esc, raw };
-
 

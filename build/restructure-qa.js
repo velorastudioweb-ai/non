@@ -10,10 +10,12 @@ const html = (url) => fs.readFileSync(path.join(dist, url.replace(/^\//, ''), 'i
 assert.equal(pages.size, allPages.length, 'Canonical routes must be unique');
 assert.equal(surgical.length, 9);
 assert.equal(nonsurgical.length, 10);
-assert.deepEqual(site.nav.map((n) => n.label), ['Home', 'Surgical Breast Enlargement', 'Non-Surgical Breast Enlargement', 'Dr. Vikas Singh', 'Meet Doctors', 'Blogs', 'Locations', 'Contact us']);
+assert.deepEqual(site.nav.map((n) => n.label), ['Home', 'Surgical Breast Enlargement', 'Non-Surgical Breast Enlargement', 'Dr. Vikas Singh', 'Meet Doctors', 'Blogs', 'Gallery', 'Locations', 'Contact us']);
 const doctorsNav = site.nav.find((n) => n.label === 'Dr. Vikas Singh');
 assert(doctorsNav && doctorsNav.href === '/doctors/dr-vikas-singh/', 'Primary navigation must link to the Dr. Vikas Singh profile page');
 assert(!site.nav.some((n) => n.href === '/education-research/'), 'Education & Research must not remain in the primary navigation');
+assert(pages.has('/gallery/'), 'Approved media gallery must have a canonical route');
+assert(html('/gallery/').includes('data-media-gallery'), 'Gallery route must render the dynamic media gallery shell');
 assert(!pages.has('/doctors/') && !pages.has('/leadership/dr-sunitha-devaraj/'), 'Doctor directory must live at /doctors/dr-vikas-singh/ and leadership must be consolidated into Meet Doctors');
 assert(redirects.some((r) => r.from === '/doctors/' && r.to === '/doctors/dr-vikas-singh/'));
 assert(redirects.some((r) => r.from === '/about-us/' && r.to === '/meet-doctors/'));
