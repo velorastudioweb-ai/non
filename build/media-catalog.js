@@ -52,5 +52,27 @@ const catalog = galleryFiles.map((name, index) => {
     size: fs.statSync(path.join(galleryDir, name)).size
   };
 });
+const awardVideoCaption = 'Award-event coverage from the International Glory Awards, credited to Zee Business and Times Magazine. This is an awards appearance, not an interview.';
+catalog.push({
+  id: 'award-event-zee-business-times',
+  kind: 'video',
+  src: '/assets/video/dr-vikas-singh-zee-business-times.mp4',
+  thumbnail: '/images/doctors/dr-vikas-singh-media-poster.webp',
+  poster: '/images/doctors/dr-vikas-singh-media-poster.webp',
+  title: awardVideoCaption,
+  alt: awardVideoCaption,
+  caption: awardVideoCaption,
+  description: awardVideoCaption,
+  category: 'Awards and Recognition',
+  publicApproved: true,
+  published: true,
+  visible: true,
+  galleryVisible: true,
+  featured: false,
+  order: catalog.length,
+  source: 'public/assets/video',
+  path: 'public/assets/video/dr-vikas-singh-zee-business-times.mp4',
+  size: fs.statSync(path.join(__dirname, '..', 'public', 'assets', 'video', 'dr-vikas-singh-zee-business-times.mp4')).size
+});
 
 module.exports = { catalog, audit };

@@ -5,7 +5,8 @@
 const L = require('../_qh/lib');
 const { catalog } = require('../../build/media-catalog');
 function inGalleryScope(item) {
-  return (item.kind === 'image' || item.kind === 'video') && /^\/gallery\//.test(item.src || '');
+  return (item.kind === 'image' || item.kind === 'video')
+    && (/^\/gallery\//.test(item.src || '') || item.src === '/assets/video/dr-vikas-singh-zee-business-times.mp4');
 }
 
 module.exports = async function handler(req, res) {
@@ -33,10 +34,8 @@ module.exports = async function handler(req, res) {
       })
       .map((item) => ({
         id: item.id, alt: item.alt || item.title,
-        title: item.kind === 'video'
-          ? 'Professional feature — Dr. Vikas Singh on Zee Business / Times'
-          : (item.title || 'Doctor Profile'),
-        category: 'Awards and Recognition',
+        title: item.title || (item.kind === 'video' ? 'Professional video' : 'Doctor Profile'),
+        category: item.category || 'Awards and Recognition',
         caption: item.caption || item.title,
         description: item.description, kind: item.kind === 'video' ? 'video' : 'image',
         thumbnail: item.thumbnail || item.src || '',

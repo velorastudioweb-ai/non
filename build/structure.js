@@ -546,6 +546,13 @@ const clinicGalleryVideos = [
   alt: name.replace(/\.[^.]+$/, ''),
   caption: name.replace(/\.[^.]+$/, '')
 }));
+clinicGalleryVideos.push({
+  kind: 'video',
+  src: '/assets/video/dr-vikas-singh-zee-business-times.mp4',
+  title: 'Award-event coverage from the International Glory Awards, credited to Zee Business and Times Magazine. This is an awards appearance, not an interview.',
+  alt: 'Award-event coverage from the International Glory Awards, credited to Zee Business and Times Magazine. This is an awards appearance, not an interview.',
+  caption: 'Award-event coverage from the International Glory Awards, credited to Zee Business and Times Magazine. This is an awards appearance, not an interview.'
+});
 const galleryPage = {
   url: '/gallery/', slug: 'gallery', h1: 'Quantum Health Gallery',
   seoTitle: 'Quantum Health Gallery',
