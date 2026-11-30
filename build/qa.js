@@ -88,10 +88,11 @@ files.forEach((f) => {
     if (!resolve(href)) errors.push(rel + ': broken link -> ' + href);
   }
   // src (img/script/link) internal
-  const srcRe = /\s(?:src|href)="(\/[^"#?]+\.(?:svg|png|jpg|jpeg|webp|css|js))"/g;
+  const srcRe = /\s(?:src|href)="(\/[^"#?]+\.(?:svg|png|jpg|jpeg|webp|gif|avif|mp4|webm|mov|m4v|css|js))"/g;
   while ((m = srcRe.exec(html))) {
     const p = m[1];
-    if (!fs.existsSync(path.join(DIST, p.replace(/^\//, '')))) errors.push(rel + ': missing asset -> ' + p);
+    const diskPath = path.join(DIST, decodedUrl(p).replace(/^\//, ''));
+    if (!fs.existsSync(diskPath)) errors.push(rel + ': missing asset -> ' + p);
   }
   // Validate every responsive source, not only the <img> fallback.
   for (const match of html.matchAll(/\s(?:srcset|imagesrcset)="([^"]+)"/g)) {
