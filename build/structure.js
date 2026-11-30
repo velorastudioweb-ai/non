@@ -502,18 +502,49 @@ function blogIndexMarkup() {
   </div>`;
 }
 blogsIndex.blocks[0].html = blogIndexMarkup();
+const clinicGalleryItems = [
+    'ChatGPT Image Nov 30, 2026, 10_07_39 PM-1.png',
+    'ChatGPT Image Nov 30, 2026, 10_07_41 PM-2.png',
+    'ChatGPT Image Nov 30, 2026, 10_07_42 PM-3.png',
+    'ChatGPT Image Nov 30, 2026, 10_07_43 PM-4.png',
+    'ChatGPT Image Nov 30, 2026, 10_07_44 PM-5.png',
+    'ChatGPT Image Nov 30, 2026, 10_07_46 PM-6.png',
+    'ChatGPT Image Nov 30, 2026, 10_07_47 PM-7.png',
+    'ChatGPT Image Nov 30, 2026, 10_07_48 PM-8.png',
+    'ChatGPT Image Nov 30, 2026, 10_07_49 PM-9.png',
+    'ChatGPT Image Nov 30, 2026, 10_07_51 PM-10.png'
+  ];
+const clinicGalleryLabels = [
+  'Reception areas',
+  'Entrance/facade',
+  'Reception areas',
+  'Reception areas',
+  'Hallways',
+  'Treatment room',
+  'Exterior night',
+  'Entrance/facade',
+  'Consultation rooms',
+  'Reception areas'
+];
+const clinicGalleryItemsWithLabels = clinicGalleryItems.map((name, index) => ({
+    label: clinicGalleryLabels[index] || 'Clinic gallery',
+    src: '/gallery/' + encodeURIComponent(name),
+    title: clinicGalleryLabels[index] || 'Clinic gallery',
+    alt: clinicGalleryLabels[index] || 'Clinic gallery',
+    caption: clinicGalleryLabels[index] || 'Clinic gallery'
+  }));
 const galleryPage = {
-  url: '/gallery/', slug: 'gallery', h1: 'Awards Video Gallery',
-  seoTitle: 'Awards Video Gallery | Quantum Health',
-  seoDescription: 'Browse approved educational images and videos from Quantum Health.',
+  url: '/gallery/', slug: 'gallery', h1: 'Quantum Health Gallery',
+  seoTitle: 'Quantum Health Gallery',
+  seoDescription: 'Browse the approved Quantum Health clinic gallery.',
   bannerEyebrow: 'Approved media',
-  bannerLead: 'A curated gallery of approved educational images and videos.',
+  bannerLead: 'A curated gallery of Quantum Health clinic views.',
   bannerImage: siteImages.nonSurgicalEnhancement.src,
   bannerWidth: siteImages.nonSurgicalEnhancement.width,
   bannerHeight: siteImages.nonSurgicalEnhancement.height,
   bannerAlt: siteImages.nonSurgicalEnhancement.alt,
   showBanner: true,
-  blocks: [{ type: 'media-gallery', id: 'approved-media', heading: 'Awards & Recognition', lead: 'Watch approved professional recognition media. Videos include controls and never autoplay.' }]
+  blocks: [{ type: 'media-gallery', id: 'approved-media', heading: 'Clinic Gallery', lead: 'Browse approved interior and exterior views of Quantum Health.', items: clinicGalleryItemsWithLabels }]
 };
 const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, galleryPage, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
 const finalSite = clone(site);

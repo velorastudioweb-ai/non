@@ -381,6 +381,12 @@ ${(b.caption || b.note || b.src) ? `<figcaption>${b.caption ? `<span class="figu
   </figure>
 </div>`;
 }
+function renderStaticMediaGalleryItems(items) {
+  return (Array.isArray(items) ? items : []).map((it, i) => `<article class="media-gallery__card${i === 0 ? ' is-featured' : ''}">
+<button type="button" data-gallery-open="${i}" aria-label="${esc('Open ' + (it.title || 'gallery image'))}"><img loading="lazy" decoding="async" src="${esc(it.src)}" data-full="${esc(it.src)}" alt="${esc(it.alt || it.title || '')}"></button>
+<div class="media-gallery__caption"><strong>${esc(it.title || 'Quantum Health clinic')}</strong><span>${esc(it.caption || 'Quantum Health clinic')}</span></div>
+</article>`).join('');
+}
 function renderCta(b) {
   return `<div class="container">
   <span class="ornament ornament--cta" aria-hidden="true">${divider}</span>
@@ -782,7 +788,7 @@ case 'notice': return `<section${sid} class="section section--tight">${renderNot
 case 'table': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderTable(b)}</section>`;
 case 'faq': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderFaq(b)}</section>`;
 case 'gallery': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderGallery(b)}</section>`;
-case 'media-gallery': return `<section${sid} class="section section--media-gallery"><div class="container"><div class="media-gallery" data-media-gallery><div class="media-gallery__intro"><p class="eyebrow">Approved recognition media</p><h2>${esc(b.heading || 'Awards & Recognition')}</h2><p>${esc(b.lead || 'Watch approved professional recognition media. Nothing plays automatically.')}</p></div><div class="media-gallery__tools"><div class="media-gallery__tabs" role="tablist" aria-label="Media filter"><button type="button" class="is-active" data-media-filter="all" role="tab" aria-selected="true">All media</button><button type="button" data-media-filter="video" role="tab" aria-selected="false">Videos</button></div><label class="media-gallery__search">Search media<input type="search" data-media-search placeholder="Search recognition media"></label></div><div class="media-gallery__categories" data-media-categories></div><div class="media-gallery__counts" data-media-counts></div><div class="media-gallery__status" data-media-status role="status" aria-live="polite">Loading approved media…</div><div class="media-gallery__grid" data-media-grid></div><button type="button" class="btn btn--outline media-gallery__load" data-media-load hidden>Load more</button></div></div></section>`;
+case 'media-gallery': return `<section${sid} class="section section--media-gallery"><div class="container"><div class="media-gallery" data-media-gallery><div class="media-gallery__intro"><p class="eyebrow">Approved clinic gallery</p><h2>${esc(b.heading || 'Clinic Gallery')}</h2><p>${esc(b.lead || 'Browse approved Quantum Health clinic views.')}</p></div><div class="media-gallery__tools"><div class="media-gallery__tabs" role="tablist" aria-label="Media filter"><button type="button" class="is-active" data-media-filter="all" role="tab" aria-selected="true">All images</button></div><label class="media-gallery__search">Search gallery<input type="search" data-media-search placeholder="Search clinic gallery"></label></div><div class="media-gallery__categories" data-media-categories></div><div class="media-gallery__counts" data-media-counts>10 images</div><div class="media-gallery__status" data-media-status role="status" aria-live="polite">Showing 10 approved images.</div><div class="media-gallery__grid" data-media-grid>${renderStaticMediaGalleryItems(b.items)}</div><button type="button" class="btn btn--outline media-gallery__load" data-media-load hidden>Load more</button></div></div></section>`;
 case 'figure': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderFigure(b)}</section>`;
 case 'form': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderForm(b, site)}</section>`;
 case 'locations': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderLocations(b, site)}</section>`;

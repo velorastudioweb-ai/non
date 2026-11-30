@@ -5,7 +5,7 @@
 const L = require('../_qh/lib');
 const { catalog } = require('../../build/media-catalog');
 function inGalleryScope(item) {
-  return item.kind === 'video';
+  return item.kind === 'image' && /^\/gallery\//.test(item.src || '');
 }
 
 module.exports = async function handler(req, res) {
@@ -13,11 +13,9 @@ module.exports = async function handler(req, res) {
     const doc = await L.readDoc('gallery.json', { items: [] });
     const overrides = await L.readDoc('media/library-overrides.json', { items: {} });
     const local = catalog.map((item) => Object.assign({}, item, overrides.items && overrides.items[item.id] || {}));
-    const cmsItems = (Array.isArray(doc.items) ? doc.items : [])
-      .filter((item) => item && item.published !== false && item.publicApproved === true)
-      .filter((item) => item.galleryVisible !== false)
-      .filter(inGalleryScope)
-      .map((item) => Object.assign({ source: 'cms' }, item));
+    // The public gallery is intentionally limited to the approved files in
+    // public/gallery; CMS media must not add extra items to this page.
+    const cmsItems = [];
     const seen = new Set();
     const items = local.concat(cmsItems)
       .filter((item) => item.visible !== false && item.published !== false && item.publicApproved === true)

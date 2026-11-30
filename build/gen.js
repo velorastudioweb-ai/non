@@ -80,6 +80,7 @@ function build() {
   copyDir(path.join(PUB, 'assets'), path.join(DIST, 'assets'));
   if (fs.existsSync(path.join(PUB, 'images'))) copyDir(path.join(PUB, 'images'), path.join(DIST, 'images'));
   if (fs.existsSync(path.join(PUB, 'png'))) copyDir(path.join(PUB, 'png'), path.join(DIST, 'png'));
+  if (fs.existsSync(path.join(PUB, 'gallery'))) copyDir(path.join(PUB, 'gallery'), path.join(DIST, 'gallery'));
   assets.write(DIST);
   // admin panel (static SPA; all data flows through /api/qh)
   copyDir(path.join(PUB, 'admin'), path.join(DIST, 'admin'));

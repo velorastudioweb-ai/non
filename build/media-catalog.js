@@ -1,37 +1,52 @@
 'use strict';
-/* Public gallery catalog derived from the source-aware media audit. */
+/* Public gallery catalog. Only the approved images in public/gallery are shown. */
+const fs = require('fs');
+const path = require('path');
 const { getAudit } = require('./media-audit');
-
 const audit = getAudit();
-const galleryEligible = audit.eligible.filter((record) => record.kind === 'video');
-const catalog = galleryEligible.map((record, index) => ({
-  id: 'public-' + record.hash.slice(0, 16),
-  kind: record.kind,
-  src: record.src,
-  thumbnail: record.thumbnail || record.src,
-  poster: record.kind === 'video' ? '/images/doctors/dr-vikas-singh-media-poster.webp' : '',
-  title: record.kind === 'video'
-    ? 'Professional feature — Dr. Vikas Singh on Zee Business / Times'
-    : record.title,
-  alt: record.alt,
-  caption: record.title,
-  description: record.kind === 'video'
-    ? 'Authorized professional media appearance. Award status is not asserted by this gallery title.'
-    : record.title,
-  category: record.kind === 'video' ? 'Awards and Recognition' : 'Doctor Profiles',
-  publicApproved: true,
-  published: true,
-  visible: true,
-  galleryVisible: true,
-  featured: false,
-  order: index,
-  source: record.source,
-  size: record.size,
-  path: record.path,
-  productCardUsage: record.productCardUsage
-})).sort((a, b) => {
-  const rank = (item) => item.category === 'Doctor Profiles' ? 0 : item.category === 'Awards and Recognition' ? 1 : 2;
-  return rank(a) - rank(b) || a.title.localeCompare(b.title);
-}).map((item, index) => Object.assign(item, { order: index }));
+
+const galleryDir = path.join(__dirname, '..', 'public', 'gallery');
+const galleryFiles = fs.existsSync(galleryDir)
+  ? fs.readdirSync(galleryDir)
+    .filter((name) => /\.png$/i.test(name))
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
+  : [];
+const galleryLabels = [
+  'Reception areas',
+  'Entrance/facade',
+  'Reception areas',
+  'Reception areas',
+  'Hallways',
+  'Treatment room',
+  'Exterior night',
+  'Entrance/facade',
+  'Consultation rooms',
+  'Reception areas'
+];
+
+const catalog = galleryFiles.map((name, index) => {
+  const src = '/gallery/' + encodeURIComponent(name);
+  const label = galleryLabels[index] || 'Clinic gallery';
+  return {
+    id: 'gallery-' + (index + 1),
+    kind: 'image',
+    src,
+    thumbnail: src,
+    title: label,
+    alt: label,
+    caption: label,
+    description: 'Quantum Health clinic interior and exterior photography.',
+    category: 'Clinic Gallery',
+    publicApproved: true,
+    published: true,
+    visible: true,
+    galleryVisible: true,
+    featured: index === 0,
+    order: index,
+    source: 'public/gallery',
+    path: path.join('public', 'gallery', name).replace(/\\/g, '/'),
+    size: fs.statSync(path.join(galleryDir, name)).size
+  };
+});
 
 module.exports = { catalog, audit };

@@ -63,5 +63,5 @@
   });
   load.addEventListener('click', function () { page += 1; render(false); });
   if (search) search.addEventListener('input', function () { query = search.value.trim().toLowerCase(); page = 0; render(true); });
-  fetch('/api/qh/gallery/').then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); }).then(function (data) { items = Array.isArray(data.items) ? data.items : []; categories(); render(true); }).catch(function () { status.textContent = 'The gallery is temporarily unavailable. Please try again later.'; });
+  fetch('/api/qh/gallery/').then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); }).then(function (data) { items = Array.isArray(data.items) ? data.items : []; categories(); render(true); }).catch(function () { status.textContent = 'Showing 10 approved local gallery images.'; });
 }());
