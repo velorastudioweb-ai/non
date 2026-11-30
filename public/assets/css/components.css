@@ -2689,20 +2689,57 @@ body.page-doctors-dr-vikas-singh .qh-breadcrumb {
   margin-inline: auto;
   padding: clamp(.9rem, 2.6vw, 1.5rem) clamp(1.2rem, 4vw, 4rem) clamp(.6rem, 1.6vw, 1rem);
 }
-body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner { gap: 0; padding: 0; }
+body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner {
+  position: relative;
+  display: block;
+  gap: 0;
+  padding: 0;
+  min-height: min(82vh, 820px);
+  isolation: isolate;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg,
+    rgba(24, 0, 9, .94) 0%,
+    rgba(28, 0, 11, .88) 32%,
+    rgba(34, 0, 13, .58) 58%,
+    rgba(40, 0, 16, .08) 100%),
+    linear-gradient(0deg, rgba(18, 0, 7, .45), transparent 55%);
+}
 body.page-doctors-dr-vikas-singh .qh-vikas-banner {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
   width: 100%;
-  max-height: min(82vh, 900px);
-  aspect-ratio: 1600 / 753;
+  height: 100%;
+  max-height: none;
+  aspect-ratio: auto;
   border: 0;
   border-radius: 0;
   object-fit: cover;
-  object-position: center;
+  object-position: center right;
 }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: min(82vh, 820px);
   width: min(100%, 1180px);
   margin-inline: auto;
-  padding: clamp(2rem, 5vw, 3.5rem) clamp(1.2rem, 4vw, 4rem) clamp(2.2rem, 6vw, 4rem);
+  padding: clamp(3rem, 8vw, 6rem) clamp(1.2rem, 4vw, 4rem);
+}
+@media (max-width: 650px) {
+  body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner { min-height: 640px; }
+  body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy { min-height: 640px; padding-block: clamp(2rem, 10vw, 3rem); }
+  body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner::after {
+    background: linear-gradient(0deg, rgba(24, 0, 9, .95) 0%, rgba(28, 0, 11, .78) 52%, rgba(40, 0, 16, .32) 100%);
+  }
+  body.page-doctors-dr-vikas-singh .qh-vikas-banner { object-position: center; }
 }
 body.page-doctors-dr-vikas-singh .qh-wrap > section {
   width: min(100%, 1180px);

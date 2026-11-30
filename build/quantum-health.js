@@ -205,7 +205,6 @@ const vEnhancedSections = [
   section('Professional Journey', vTimeline(), 'professional-journey'),
   section('Entrepreneurial Ventures & Institutions', vVentures(), 'ventures'),
   section('Contributions to Healthcare', vContributions(), 'contributions'),
-  section('Medical Team & Associated Specialists', vTeam(), 'team'),
   section('Clinical Information Architecture', vClinical(), 'clinical-information'),
   vApprovedGallery(),
   vApprovedRecognition(),

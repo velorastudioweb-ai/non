@@ -496,7 +496,6 @@ finalSite.nav = [
       { href: '/doctors/dr-vikas-singh/#professional-journey', label: 'Professional Journey' },
       { href: '/doctors/dr-vikas-singh/#ventures', label: 'Ventures & Institutions' },
       { href: '/doctors/dr-vikas-singh/#contributions', label: 'Contributions' },
-      { href: '/doctors/dr-vikas-singh/#team', label: 'Medical Team' }
     ]
   },
   { label: 'Meet Doctors', href: '/meet-doctors/' },
