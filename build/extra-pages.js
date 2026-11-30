@@ -8,7 +8,6 @@
 
 const { site } = require('./content');
 const { organizationSchema, WHATSAPP, whatsappLink, WHATSAPP_MESSAGE, locations } = require('./locations');
-const { siteImages } = require('./site-images');
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 const mailIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="6" width="17" height="12" rx="1.5"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg>';
 const whatsappIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.4 11.7a8.4 8.4 0 0 1-12.4 7.4L3.6 20.4l1.3-4.3a8.4 8.4 0 1 1 15.5-4.4Z"/><path d="M9 8.4h2l.8 2-1 .8a6 6 0 0 0 2.9 2.9l.8-1 2 .8v2a1 1 0 0 1-1 1 7.6 7.6 0 0 1-6.6-6.5 1 1 0 0 1 1-1Z"/></svg>';
@@ -60,13 +59,6 @@ const contact = {
         '</div>'
     },
     {
-      type: 'locations',
-      eyebrow: 'Our global locations',
-      heading: 'Hong Kong, Bengaluru and Dubai',
-      lead: 'Location and telephone details supplied by Quantum Health. Opening hours, practitioner availability and treatment availability are confirmed directly by the team and are not published here.',
-      locations: site.contact.locations
-    },
-    {
       type: 'appointment',
       id: 'appointment',
       eyebrow: 'Appointment enquiry',
@@ -80,17 +72,6 @@ const contact = {
         'Please do not include sensitive medical records, symptoms or images in this form.'
       ]
     },
-    {
-      type: 'icon-grid',
-      eyebrow: 'Before you write',
-      heading: 'What helps the team route your enquiry',
-      cols: 3,
-      items: [
-        { icon: 'pin', title: 'Preferred location', text: 'Tell us whether you are asking about Hong Kong, La Crown or Ritz in Bengaluru, or Dubai — Badr Al Samaa Medical Center.' },
-        { icon: 'calendar', title: 'A realistic window', text: 'Give a preferred date and time window rather than an exact slot. The team will confirm the actual appointment time.' },
-        { icon: 'safety', title: 'No urgent medical details', text: 'Use this form for appointment enquiries only. Do not send test results, images or detailed medical history, and never use it for an emergency.' }
-      ]
-    }
   ]
 };
 
@@ -110,33 +91,6 @@ const locationsPage = {
     organizationSchema(site.url)
   ],
   blocks: [
-    {
-      type: 'city-panels',
-      center: true,
-      eyebrow: 'Dubai and Bengaluru',
-      heading: 'Where consultations happen in Dubai and Bengaluru',
-      lead: 'Dubai consultations are held at Badr Al Samaa Medical Center in Mankhool, Bur Dubai. In Bengaluru the team consults at La Crown in Jayanagar and at Ritz. Choose a panel to send an enquiry to that branch.',
-      panels: [
-        {
-          image: siteImages.dubaiPanel,
-          country: 'United Arab Emirates',
-          city: 'Dubai',
-          address: 'Badr Al Samaa Medical Center, Ground Floor, Mankhool, Bur Dubai',
-          phones: locations.find((location) => location.id === 'dubai').phones,
-          href: '/contact/?branch=dubai#appointment',
-          cta: 'Enquire'
-        },
-        {
-          image: siteImages.bengaluruPanel,
-          country: 'India',
-          city: 'Bengaluru',
-          address: 'La Crown, Jayanagar, and Ritz — confirm the branch when you book',
-          phones: locations.find((location) => location.id === 'la-crown').phones.slice(0, 2),
-          href: '/contact/?branch=la-crown#appointment',
-          cta: 'Enquire'
-        }
-      ]
-    },
     {
       type: 'locations',
       eyebrow: 'Where to reach us',
