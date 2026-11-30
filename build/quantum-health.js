@@ -257,7 +257,7 @@ if (vikasPage) {
     .replace('<div class="qh-portrait" role="img" aria-label="Approved professional portrait of Dr. Vikas Singh pending">Approved professional portrait pending — provide an authentic, approved image</div>', vApprovedPortrait() || `<img class="qh-vikas-banner" src="${esc(siteImages.vikasBanner.src)}" alt="${esc(siteImages.vikasBanner.alt)}" width="${siteImages.vikasBanner.width}" height="${siteImages.vikasBanner.height}" loading="eager" fetchpriority="high" decoding="async">`)
     .replace(/<section><h2>Previously Supplied Professional Specialisations<\/h2>[\s\S]*?<\/section><section><h2>Previously Supplied Qualifications<\/h2>[\s\S]*?<\/section>(?=<section><h2>Professional Profile at a Glance)/, `${vikasCredentials}${vikasMemberships}${vikasCertifications}`)
     .replace(/<section><h2>Awards, Achievements and Professional Affiliations<\/h2>[\s\S]*?<\/section>(?=<section><h2>Professional Philosophy)/, vikasAwards)
-    .replace('<section><h2>Professional Philosophy</h2>', `${vikasMedia}${vikasBlogs}<section><h2>Professional Philosophy</h2>`);
+    .replace('<section><h2>Professional Philosophy</h2>', `${vikasMedia}<section><h2>Professional Philosophy</h2>`);
 }
 const pages=[page('/meet-doctors/','Meet Doctors','Meet the Quantum Health doctors and executive leadership team, with supplied profiles, qualifications, experience and consultation locations.',directoryBody),...profilePages,page('/leadership/dr-sunitha-devaraj/','Dr. Sunitha Devaraj — Executive Director','Executive Director of Quantum Health: nutrition, aesthetics, regenerative medicine and longevity.',sunithaBody)];
 module.exports={doctors,sunitha,alisha,vikasProfile,pages,doctorPortraits};
