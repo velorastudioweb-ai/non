@@ -233,7 +233,11 @@ function cards(entries, heading, lead) {
       '/surgical/breast-filler-removal/': 'breastFillerRemoval',
       '/surgical/breast-reduction/': 'breastReduction',
       '/non-surgical/': 'nonSurgicalSafety',
-      '/non-surgical/dermal-fillers/': 'dermalFillers'
+      '/non-surgical/dermal-fillers/': 'dermalFillers',
+      '/surgical/fat-transfer-survival/': 'fatTransferSurvivalCard',
+      '/surgical/breast-lift-vs-augmentation/': 'breastLiftVsAugmentationCard',
+      '/surgical/breast-asymmetry/': 'breastAsymmetryCard',
+      '/surgical/breast-surgery-warning-signs/': 'breastSurgeryWarningSignsCard'
     }[href];
     const groupImageKey = {
       augmentation: 'qh-augmentation-planning',
