@@ -285,3 +285,7 @@
    --z-loader: 2700;
    --z-skip: 2600;
 }
+
+/* Wide-viewport container scaling */
+@media (min-width: 1600px) { :root { --container: 1320px; } }
+@media (min-width: 2560px) { :root { --container: 1600px; } }
