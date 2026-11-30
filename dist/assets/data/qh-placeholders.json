@@ -1,11 +1,6 @@
 {
- "generatedAt": "2026-11-30T10:23:28.790Z",
+ "generatedAt": "2026-11-30T10:24:38.076Z",
  "findings": [
-  {
-   "page": "/blogs/",
-   "pattern": "placeholder-token",
-   "count": 1
-  },
   {
    "page": "/contact/",
    "pattern": "placeholder-token",

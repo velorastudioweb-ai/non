@@ -461,8 +461,6 @@ function blogIndexMarkup() {
     <h1>Breast Enlargement Blogs</h1>
     <p class="lead">Clear, evidence-aware articles about options, safety, recovery and decision-making. Patient-perspective pieces are fictional educational scenarios, never testimonials.</p>
     <div class="blog-tools">
-      <label for="blog-search">Search articles</label>
-      <input id="blog-search" type="search" placeholder="Search by topic or category" aria-describedby="blog-results">
       <div class="blog-tabs" role="group" aria-label="Filter articles by category">
         <button type="button" data-blog-filter="All Articles" aria-controls="blog-grid" aria-pressed="true">All Articles</button>
         <button type="button" data-blog-filter="Breast Enlargement Education" aria-controls="blog-grid" aria-pressed="false">Breast Enlargement Education</button>
