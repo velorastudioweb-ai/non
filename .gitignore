@@ -13,6 +13,7 @@ tmp-*.js
 tmp-*.py
 tmp-*.ps1
 tmp-*.html
+tmp-serve.*
 
 # Private clinical footage — never commit or deploy
 private/
