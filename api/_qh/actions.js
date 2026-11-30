@@ -463,9 +463,15 @@ async function run(action, payload, ctx) {
         L.readDoc('media/index.json', { assets: [] }),
         L.readDoc('media/library-overrides.json', { items: {} })
       ]);
-      const { catalog } = require('../../build/media-catalog');
+      const { catalog, audit } = require('../../build/media-catalog');
       const discovered = catalog.map((asset) => Object.assign({}, asset, overrides.items && overrides.items[asset.id] || {}, { readOnly: true }));
-      return { assets: discovered.concat(stored.assets || []) };
+      const auditedExcluded = audit.records.filter((record) => record.status === 'excluded').map((record) => ({
+        id: 'audit-' + (record.hash || record.originalSource || record.title).slice(0, 16), kind: record.kind, src: record.src, thumbnail: record.thumbnail || record.src,
+        path: record.src ? record.path : '', originalSource: record.originalSource || '', name: record.path || record.originalSource || record.title, title: record.title, alt: record.alt,
+        category: record.category, size: record.size, publicApproved: false, published: false,
+        readOnly: true, auditOnly: true, auditReason: record.reason, productCardUsage: record.productCardUsage
+      }));
+      return { assets: discovered.concat(auditedExcluded, stored.assets || []) };
     }
     case 'media.upload': {
       const dataUrl = String(payload.dataUrl || '');
@@ -508,6 +514,7 @@ async function run(action, payload, ctx) {
         ['title', 'name', 'alt', 'caption', 'description', 'category', 'order'].forEach((key) => {
           if (payload[key] !== undefined) next[key] = key === 'order' ? Number(payload[key]) || 0 : String(payload[key]).slice(0, key === 'description' ? 1000 : 400);
         });
+        ['poster', 'thumbnail'].forEach((key) => { if (payload[key] !== undefined) next[key] = String(payload[key] || '').trim() ? L.safeUrl(payload[key]) : ''; });
         ['publicApproved', 'visible', 'featured', 'published', 'galleryVisible'].forEach((key) => { if (payload[key] !== undefined) next[key] = payload[key] === true; });
         overrides.items = Object.assign({}, overrides.items, { [id]: next });
         await L.writeDoc('media/library-overrides.json', overrides);
@@ -521,12 +528,35 @@ async function run(action, payload, ctx) {
        if (payload.caption !== undefined) a.caption = String(payload.caption).slice(0, 400);
        if (payload.description !== undefined) a.description = String(payload.description).slice(0, 1000);
        if (payload.category !== undefined) a.category = L.clean(payload.category, 80);
+       if (payload.poster !== undefined) a.poster = String(payload.poster || '').trim() ? L.safeUrl(payload.poster) : '';
+       if (payload.thumbnail !== undefined) a.thumbnail = String(payload.thumbnail || '').trim() ? L.safeUrl(payload.thumbnail) : '';
        if (payload.publicApproved !== undefined) a.publicApproved = payload.publicApproved === true;
        ['visible', 'featured', 'published', 'galleryVisible'].forEach((key) => { if (payload[key] !== undefined) a[key] = payload[key] === true; });
        if (payload.order !== undefined) a.order = Number(payload.order) || 0;
       a.updatedAt = L.nowIso();
       await L.writeDoc('media/index.json', index);
-      return { ok: true, asset: a };
+       return { ok: true, asset: a };
+     }
+    case 'media.replace': {
+      const id = L.clean(payload.id, 80);
+      const index = await L.readDoc('media/index.json', { assets: [] });
+      const a = index.assets.find((x) => x.id === id);
+      if (!a) throw Object.assign(new Error('Only uploaded media can be replaced; catalog assets are source-controlled.'), { status: 422 });
+      const dataUrl = String(payload.dataUrl || '');
+      const m = dataUrl.match(/^data:((?:image|video)\/(jpeg|png|webp|avif|gif|mp4|webm));base64,([A-Za-z0-9+/=]+)$/);
+      if (!m || !MIME_EXT[m[1]]) throw Object.assign(new Error('Unsupported replacement media type.'), { status: 422 });
+      const buffer = Buffer.from(m[3], 'base64');
+      const max = m[1].startsWith('video/') ? 80 * 1024 * 1024 : 8 * 1024 * 1024;
+      if (buffer.length > max) throw Object.assign(new Error('Replacement media exceeds the configured file-size limit.'), { status: 413 });
+      const ext = MIME_EXT[m[1]];
+      const nextPath = `media/${L.clean(a.folder, 30) || 'general'}/${id}.${ext}`;
+      await L.writeBinary(nextPath, buffer, m[1]);
+      if (a.path !== nextPath) { try { await L.deleteDoc(a.path); } catch {} }
+      a.path = nextPath; a.ext = ext; a.size = buffer.length;
+      a.kind = m[1].startsWith('video/') ? 'video' : 'image'; a.updatedAt = L.nowIso();
+      await L.writeDoc('media/index.json', index);
+      await audit({ action: 'media.replace', path: nextPath });
+      return { ok: true, asset: a, url: '/api/qh/file/' + nextPath };
     }
     case 'media.delete': {
       const index = await L.readDoc('media/index.json', { assets: [] });

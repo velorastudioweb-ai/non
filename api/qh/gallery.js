@@ -4,6 +4,11 @@
  * never returned to anonymous callers. */
 const L = require('../_qh/lib');
 const { catalog } = require('../../build/media-catalog');
+function inGalleryScope(item) {
+  return item.kind === 'video' ||
+    item.category === 'Doctor Profiles' ||
+    /\/images\/doctors\//i.test(String(item.src || item.thumbnail || ''));
+}
 
 module.exports = async function handler(req, res) {
   try {
@@ -13,11 +18,17 @@ module.exports = async function handler(req, res) {
     const cmsItems = (Array.isArray(doc.items) ? doc.items : [])
       .filter((item) => item && item.published !== false && item.publicApproved === true)
       .filter((item) => item.galleryVisible !== false)
+      .filter(inGalleryScope)
       .map((item) => Object.assign({ source: 'cms' }, item));
     const seen = new Set();
     const items = local.concat(cmsItems)
       .filter((item) => item.visible !== false && item.published !== false && item.publicApproved === true)
-      .sort((a, b) => (Number(a.order) || 0) - (Number(b.order) || 0))
+      .filter(inGalleryScope)
+      .sort((a, b) => {
+        const aVideo = a.kind === 'video' ? 1 : 0;
+        const bVideo = b.kind === 'video' ? 1 : 0;
+        return aVideo - bVideo || (Number(a.order) || 0) - (Number(b.order) || 0);
+      })
       .filter((item) => {
         const key = item.src || item.mediaId || item.id;
         if (seen.has(key)) return false;
@@ -25,7 +36,12 @@ module.exports = async function handler(req, res) {
         return true;
       })
       .map((item) => ({
-        id: item.id, title: item.title, alt: item.alt || item.title, category: item.category, caption: item.caption || item.title,
+        id: item.id, alt: item.alt || item.title,
+        title: item.kind === 'video'
+          ? 'Professional feature — Dr. Vikas Singh on Zee Business / Times'
+          : (item.title || 'Doctor Profile'),
+        category: item.kind === 'video' ? 'Awards and Recognition' : 'Doctor Profiles',
+        caption: item.caption || item.title,
         description: item.description, kind: item.kind === 'video' ? 'video' : 'image',
         thumbnail: item.thumbnail || item.src || '',
         featured: item.featured === true,

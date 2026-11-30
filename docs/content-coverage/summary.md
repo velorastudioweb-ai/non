@@ -1,6 +1,6 @@
 # CMS content coverage inventory
 
-Generated: 2026-11-30T15:59:06.396Z
+Generated: 2026-11-30T16:15:10.710Z
 
 - Public routes inventoried: 169
 - Sections inventoried: 973

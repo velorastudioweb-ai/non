@@ -584,13 +584,15 @@ VIEWS.media = async function () {
   [['all', 'All types'], ['image', 'Images'], ['video', 'Videos']].forEach(([value, label]) => kind.appendChild(el('option', { value }, label)));
   const approval = el('select');
   [['all', 'All approval states'], ['approved', 'Approved/published'], ['pending', 'Pending/private']].forEach(([value, label]) => approval.appendChild(el('option', { value }, label)));
-  const filters = el('div', { class: 'row media-filters' }, [search, kind, approval]);
+  const categoryFilter = el('select');
+  const filters = el('div', { class: 'row media-filters' }, [search, kind, approval, categoryFilter]);
   const dz = el('div', { class: 'dropzone' }, 'Drop image or video files here. Images: up to 8 MB; videos: up to 80 MB. New media is private until explicitly approved for public use.');
   v.innerHTML = ''; v.appendChild(filters); v.appendChild(dz); v.appendChild(el('div', { class: 'row media-bulk' }, [
     el('span', { class: 'muted small', id: 'media-selection' }, '0 selected'),
     el('button', { class: 'btn ghost small', id: 'media-approve', onclick: () => bulkUpdate(true) }, 'Approve selected'),
     el('button', { class: 'btn ghost small', id: 'media-hide', onclick: () => bulkUpdate(false) }, 'Hide selected'),
-    el('button', { class: 'btn ghost small', id: 'media-feature', onclick: () => bulkFeature() }, 'Feature selected')
+    el('button', { class: 'btn ghost small', id: 'media-feature', onclick: () => bulkFeature() }, 'Feature selected'),
+    el('button', { class: 'btn ghost small', id: 'media-category', onclick: () => bulkCategory() }, 'Categorize selected')
   ])); v.appendChild(el('div', { class: 'medgrid', id: 'medgrid' }));
   let allAssets = [], selected = new Set();
   const mediaUrl = (a) => a.src || (a.path ? '/api/qh/file/' + a.path : '');
@@ -605,29 +607,47 @@ VIEWS.media = async function () {
     for (const id of selected) await api('media.update', { id, featured: true });
     selected.clear(); toast('Selected media featured.'); draw();
   }
+  async function bulkCategory() {
+    if (!selected.size) return toast('Select at least one media item first.', true);
+    const category = window.prompt('Category for selected media:', 'Professional Activities');
+    if (!category || !category.trim()) return;
+    for (const id of selected) await api('media.update', { id, category: category.trim() });
+    selected.clear(); toast('Selected media categorized.'); draw();
+  }
   const draw = async () => {
     const r = await api('media.list');
     allAssets = r.assets || [];
+    const selectedCategory = categoryFilter.value || 'all';
+    const categories = Array.from(new Set(allAssets.map((a) => a.category).filter(Boolean))).sort();
+    categoryFilter.innerHTML = '';
+    [['all', 'All categories']].concat(categories.map((value) => [value, value])).forEach(([value, label]) => categoryFilter.appendChild(el('option', { value }, label)));
+    categoryFilter.value = categories.includes(selectedCategory) ? selectedCategory : 'all';
     const q = search.value.trim().toLowerCase();
     const filtered = allAssets.filter((a) => {
       const text = [a.name, a.title, a.alt, a.caption, a.description, a.category].join(' ').toLowerCase();
       return (!q || text.includes(q)) && (kind.value === 'all' || (a.kind || 'image') === kind.value) &&
-        (approval.value === 'all' || (approval.value === 'approved' ? a.publicApproved === true && a.published !== false : a.publicApproved !== true));
+        (approval.value === 'all' || (approval.value === 'approved' ? a.publicApproved === true && a.published !== false : a.publicApproved !== true)) &&
+        (categoryFilter.value === 'all' || a.category === categoryFilter.value);
     });
     const g = $('#medgrid'); g.innerHTML = '';
     filtered.forEach((a) => {
       const cell = el('div', { class: 'medcell' });
       const url = mediaUrl(a);
-      const check = el('input', { type: 'checkbox', checked: selected.has(a.id), 'aria-label': 'Select ' + (a.name || a.title || a.id) });
+      const check = el('input', { type: 'checkbox', checked: selected.has(a.id), disabled: a.auditOnly, 'aria-label': 'Select ' + (a.name || a.title || a.id) });
       check.addEventListener('change', () => { if (check.checked) selected.add(a.id); else selected.delete(a.id); updateSelection(); });
       cell.appendChild(el('div', { class: 'media-select' }, [check]));
-      cell.appendChild(a.kind === 'video' ? el('video', { src: url, controls: 'true', preload: 'metadata', style: 'width:100%;height:110px;object-fit:cover' }) : el('img', { src: url || a.thumbnail, alt: a.alt || a.name || a.title, loading: 'lazy' }));
+      if (url || a.thumbnail) cell.appendChild(a.kind === 'video' ? el('video', { src: url || a.thumbnail, controls: 'true', preload: 'metadata', style: 'width:100%;height:110px;object-fit:cover' }) : el('img', { src: url || a.thumbnail, alt: a.alt || a.name || a.title, loading: 'lazy' }));
+      else cell.appendChild(el('div', { class: 'medcell__unavailable' }, 'No local preview — approval/import required'));
       const metaKids = [el('b', {}, a.title || a.name), el('span', {}, (a.category || a.folder || 'general') + ' | ' + (a.size ? Math.round(a.size / 1024) + ' KB' : 'catalog asset')), el('span', { class: a.publicApproved && a.published !== false ? 'badge done' : 'badge warn' }, a.publicApproved && a.published !== false ? 'approved/published' : 'pending/private')];
       if (a.featured) metaKids.push(el('span', { class: 'badge' }, 'featured'));
       cell.appendChild(el('div', { class: 'meta' }, metaKids));
       const ops = el('div', { class: 'ops' });
-      ops.appendChild(el('button', { class: 'btn ghost small', onclick: () => editAlt(a, url) }, 'Edit metadata'));
-      ops.appendChild(el('button', { class: 'btn ghost small', onclick: () => copy(url) }, 'Copy URL'));
+      if (a.auditOnly) {
+        ops.appendChild(el('span', { class: 'muted small' }, a.auditReason || 'Excluded by media audit'));
+      } else {
+        ops.appendChild(el('button', { class: 'btn ghost small', onclick: () => editAlt(a, url) }, 'Edit metadata'));
+        if (url) ops.appendChild(el('button', { class: 'btn ghost small', onclick: () => copy(url) }, 'Copy URL'));
+      }
       if (!a.readOnly) ops.appendChild(el('button', { class: 'btn danger small', onclick: async () => { if (!confirm('Delete this media? It may be referenced by published content.')) return; try { await api('media.delete', { id: a.id, force: false }); draw(); } catch (e) { toast(e.message, true); } } }, 'Delete'));
       cell.appendChild(ops);
       g.appendChild(cell);
@@ -640,18 +660,26 @@ VIEWS.media = async function () {
     box.appendChild(el('h3', {}, 'Edit asset'));
     if (a.kind === 'video') box.appendChild(el('video', { src: url, controls: 'true', style: 'max-width:100%;border-radius:8px' }));
     else box.appendChild(el('img', { src: url || a.thumbnail, style: 'max-width:100%;border-radius:8px' }));
-    const name = el('input', { value: a.name || a.title || '' }); const title = el('input', { value: a.title || a.name || '' }); const alt = el('input', { value: a.alt || '' }); const category = el('input', { value: a.category || '' }); const caption = el('textarea', { value: a.caption || '' }); const description = el('textarea', { value: a.description || '' }); const folder = el('input', { value: a.folder || 'general' }); const approved = el('input', { type: 'checkbox', checked: a.publicApproved === true }); const visible = el('input', { type: 'checkbox', checked: a.visible !== false && a.galleryVisible !== false }); const featured = el('input', { type: 'checkbox', checked: a.featured === true });
+    const name = el('input', { value: a.name || a.title || '' }); const title = el('input', { value: a.title || a.name || '' }); const alt = el('input', { value: a.alt || '' }); const category = el('input', { value: a.category || '' }); const caption = el('textarea', { value: a.caption || '' }); const description = el('textarea', { value: a.description || '' }); const poster = el('input', { value: a.poster || '' }); const folder = el('input', { value: a.folder || 'general' }); const approved = el('input', { type: 'checkbox', checked: a.publicApproved === true }); const visible = el('input', { type: 'checkbox', checked: a.visible !== false && a.galleryVisible !== false }); const featured = el('input', { type: 'checkbox', checked: a.featured === true });
     box.appendChild(el('label', { class: 'field-label' }, 'File name')); box.appendChild(name);
     box.appendChild(el('label', { class: 'field-label' }, 'Gallery title')); box.appendChild(title);
     box.appendChild(el('label', { class: 'field-label' }, 'Alt text')); box.appendChild(alt);
     box.appendChild(el('label', { class: 'field-label' }, 'Category')); box.appendChild(category);
     box.appendChild(el('label', { class: 'field-label' }, 'Caption')); box.appendChild(caption);
     box.appendChild(el('label', { class: 'field-label' }, 'Description')); box.appendChild(description);
+    if (a.kind === 'video') { box.appendChild(el('label', { class: 'field-label' }, 'Video poster/thumbnail URL')); box.appendChild(poster); }
     box.appendChild(el('label', { class: 'field-label' }, 'Folder')); box.appendChild(folder);
     box.appendChild(el('label', { class: 'pill-toggle', style: 'margin-top:.7rem' }, [approved, ' Approved for public use']));
     box.appendChild(el('label', { class: 'pill-toggle' }, [visible, ' Visible in public gallery']));
     box.appendChild(el('label', { class: 'pill-toggle' }, [featured, ' Featured media']));
-    box.appendChild(el('button', { class: 'btn primary', style: 'margin-top:.8rem', onclick: async () => { await api('media.update', { id: a.id, name: name.value, title: title.value, alt: alt.value, category: category.value, caption: caption.value, description: description.value, folder: folder.value, publicApproved: approved.checked, published: approved.checked, visible: visible.checked, galleryVisible: visible.checked, featured: featured.checked }); modalClose(); draw(); } }, 'Save metadata'));
+    const save = el('button', { class: 'btn primary', style: 'margin-top:.8rem', onclick: async () => { await api('media.update', { id: a.id, name: name.value, title: title.value, alt: alt.value, category: category.value, caption: caption.value, description: description.value, poster: poster.value, folder: folder.value, publicApproved: approved.checked, published: approved.checked, visible: visible.checked, galleryVisible: visible.checked, featured: featured.checked }); modalClose(); draw(); } }, 'Save metadata');
+    box.appendChild(save);
+    if (!a.readOnly) {
+      const replace = el('input', { type: 'file', accept: 'image/*,video/mp4,video/webm', style: 'display:none' });
+      box.appendChild(replace);
+      box.appendChild(el('button', { class: 'btn ghost', style: 'margin-top:.8rem', onclick: () => replace.click() }, 'Replace file'));
+      replace.addEventListener('change', async () => { const file = replace.files && replace.files[0]; if (!file) return; try { const dataUrl = file.type.startsWith('video/') ? await readAsDataUrl(file) : await resizeToDataUrl(file); await api('media.replace', { id: a.id, dataUrl }); toast('Media file replaced.'); modalClose(); draw(); } catch (e) { toast(e.message, true); } });
+    }
     modalOpen(box);
   };
   async function uploadFiles(list) {
@@ -670,7 +698,7 @@ VIEWS.media = async function () {
   dz.addEventListener('dragleave', () => dz.classList.remove('on'));
   dz.addEventListener('drop', (e) => { e.preventDefault(); dz.classList.remove('on'); uploadFiles(e.dataTransfer.files); });
   dz.addEventListener('click', () => file.click());
-  search.addEventListener('input', draw); kind.addEventListener('change', draw); approval.addEventListener('change', draw);
+  search.addEventListener('input', draw); kind.addEventListener('change', draw); approval.addEventListener('change', draw); categoryFilter.addEventListener('change', draw);
   await draw();
 };
 function resizeToDataUrl(file) {
