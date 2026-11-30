@@ -3,9 +3,7 @@
 const { getAudit } = require('./media-audit');
 
 const audit = getAudit();
-const galleryEligible = audit.eligible.filter((record) =>
-  record.kind === 'video' || record.category === 'Doctor Profiles'
-);
+const galleryEligible = audit.eligible.filter((record) => record.kind === 'video');
 const catalog = galleryEligible.map((record, index) => ({
   id: 'public-' + record.hash.slice(0, 16),
   kind: record.kind,

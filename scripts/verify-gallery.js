@@ -34,10 +34,12 @@ const ok = (name, condition, extra) => {
       cards: document.querySelectorAll('.media-gallery__card').length,
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
       counts: document.querySelector('[data-media-counts]')?.textContent || '',
-      filters: document.querySelectorAll('[data-media-filter]').length
+      filters: document.querySelectorAll('[data-media-filter]').length,
+      images: document.querySelectorAll('.media-gallery__card img').length,
+      videos: document.querySelectorAll('.media-gallery__card video').length
     }));
-    ok('gallery renders at ' + width + 'px', initial.cards > 0 && !initial.overflow && initial.filters === 3, JSON.stringify(initial));
-    ok('gallery counts visible at ' + width + 'px', /images/.test(initial.counts) && /videos/.test(initial.counts), initial.counts);
+    ok('gallery renders at ' + width + 'px', initial.cards > 0 && !initial.overflow && initial.filters === 2 && initial.images === 0 && initial.videos > 0, JSON.stringify(initial));
+    ok('gallery counts visible at ' + width + 'px', /0 images/.test(initial.counts) && /1 videos/.test(initial.counts), initial.counts);
     await page.evaluate(async () => {
       for (;;) {
         const button = document.querySelector('[data-media-load]');
@@ -49,27 +51,25 @@ const ok = (name, condition, extra) => {
     const complete = await page.evaluate(() => ({
       cards: document.querySelectorAll('.media-gallery__card').length,
       videos: document.querySelectorAll('video[preload="none"]').length,
+      images: document.querySelectorAll('.media-gallery__card img').length,
       broken: Array.from(document.images).filter((image) => image.src && image.complete && image.naturalWidth === 0).length,
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth
     }));
-    ok('all progressive items accessible at ' + width + 'px', complete.cards > 0 && complete.videos >= 1 && complete.broken === 0 && !complete.overflow, JSON.stringify(complete));
+    ok('all progressive items accessible at ' + width + 'px', complete.cards > 0 && complete.images === 0 && complete.videos >= 1 && complete.broken === 0 && !complete.overflow, JSON.stringify(complete));
     if (width === 390) {
       await page.evaluate(() => {
         const search = document.querySelector('[data-media-search]');
-        search.value = 'doctor';
+        search.value = 'zee';
         search.dispatchEvent(new Event('input', { bubbles: true }));
       });
       await page.waitForTimeout(50);
       const searched = await page.locator('.media-gallery__card').count();
-      ok('search filter works', searched > 0 && searched < complete.cards, String(searched));
-      await page.locator('[data-gallery-open]').first().click();
-      const lightbox = await page.evaluate(() => ({
-        open: !document.querySelector('.media-lightbox').hidden,
-        counter: document.querySelector('.media-lightbox__counter')?.textContent || '',
-        zoom: !!document.querySelector('.media-lightbox__zoom-in')
-      }));
-      ok('lightbox controls work', lightbox.open && lightbox.zoom && /^\d+\s*\/\s*\d+$/.test(lightbox.counter), JSON.stringify(lightbox));
-      await page.keyboard.press('Escape');
+      ok('search filter works', searched > 0 && searched <= complete.cards, String(searched));
+      const videoControls = await page.evaluate(() => {
+        const video = document.querySelector('.media-gallery__card video');
+        return Boolean(video && video.controls && video.preload === 'none');
+      });
+      ok('video controls work', videoControls);
     }
     ok('no gallery page errors at ' + width + 'px', errors.length === 0, errors.join(' | '));
     if ([390, 768, 1440].includes(width)) {

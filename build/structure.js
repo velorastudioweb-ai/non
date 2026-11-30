@@ -503,8 +503,8 @@ function blogIndexMarkup() {
 }
 blogsIndex.blocks[0].html = blogIndexMarkup();
 const galleryPage = {
-  url: '/gallery/', slug: 'gallery', h1: 'Doctors & Awards Gallery',
-  seoTitle: 'Doctors & Awards Gallery | Quantum Health',
+  url: '/gallery/', slug: 'gallery', h1: 'Awards Video Gallery',
+  seoTitle: 'Awards Video Gallery | Quantum Health',
   seoDescription: 'Browse approved educational images and videos from Quantum Health.',
   bannerEyebrow: 'Approved media',
   bannerLead: 'A curated gallery of approved educational images and videos.',
@@ -513,7 +513,7 @@ const galleryPage = {
   bannerHeight: siteImages.nonSurgicalEnhancement.height,
   bannerAlt: siteImages.nonSurgicalEnhancement.alt,
   showBanner: true,
-  blocks: [{ type: 'media-gallery', id: 'approved-media', heading: 'Doctors & Awards', lead: 'Browse approved doctor images first, followed by professional recognition media. Select an image for the full-screen viewer; videos include controls and never autoplay.' }]
+  blocks: [{ type: 'media-gallery', id: 'approved-media', heading: 'Awards & Recognition', lead: 'Watch approved professional recognition media. Videos include controls and never autoplay.' }]
 };
 const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, galleryPage, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
 const finalSite = clone(site);

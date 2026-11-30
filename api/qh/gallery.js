@@ -5,9 +5,7 @@
 const L = require('../_qh/lib');
 const { catalog } = require('../../build/media-catalog');
 function inGalleryScope(item) {
-  return item.kind === 'video' ||
-    item.category === 'Doctor Profiles' ||
-    /\/images\/doctors\//i.test(String(item.src || item.thumbnail || ''));
+  return item.kind === 'video';
 }
 
 module.exports = async function handler(req, res) {
@@ -40,7 +38,7 @@ module.exports = async function handler(req, res) {
         title: item.kind === 'video'
           ? 'Professional feature — Dr. Vikas Singh on Zee Business / Times'
           : (item.title || 'Doctor Profile'),
-        category: item.kind === 'video' ? 'Awards and Recognition' : 'Doctor Profiles',
+        category: 'Awards and Recognition',
         caption: item.caption || item.title,
         description: item.description, kind: item.kind === 'video' ? 'video' : 'image',
         thumbnail: item.thumbnail || item.src || '',
