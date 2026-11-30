@@ -5,7 +5,7 @@
 const L = require('../_qh/lib');
 const { catalog } = require('../../build/media-catalog');
 function inGalleryScope(item) {
-  return item.kind === 'image' && /^\/gallery\//.test(item.src || '');
+  return (item.kind === 'image' || item.kind === 'video') && /^\/gallery\//.test(item.src || '');
 }
 
 module.exports = async function handler(req, res) {

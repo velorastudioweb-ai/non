@@ -533,6 +533,19 @@ const clinicGalleryItemsWithLabels = clinicGalleryItems.map((name, index) => ({
     alt: clinicGalleryLabels[index] || 'Clinic gallery',
     caption: clinicGalleryLabels[index] || 'Clinic gallery'
   }));
+const clinicGalleryVideos = [
+  '01_exterior_day_to_twilight.mp4',
+  '02_entrance_and_reception.mp4',
+  '03_reception_and_lounge.mp4',
+  '04_corridor_and_office.mp4',
+  '05_interior_design.mp4'
+].map((name) => ({
+  kind: 'video',
+  src: '/gallery/' + encodeURIComponent(name),
+  title: name.replace(/\.[^.]+$/, ''),
+  alt: name.replace(/\.[^.]+$/, ''),
+  caption: name.replace(/\.[^.]+$/, '')
+}));
 const galleryPage = {
   url: '/gallery/', slug: 'gallery', h1: 'Quantum Health Gallery',
   seoTitle: 'Quantum Health Gallery',
@@ -544,7 +557,7 @@ const galleryPage = {
   bannerHeight: siteImages.nonSurgicalEnhancement.height,
   bannerAlt: siteImages.nonSurgicalEnhancement.alt,
   showBanner: true,
-  blocks: [{ type: 'media-gallery', id: 'approved-media', heading: 'Clinic Gallery', lead: 'Browse approved interior and exterior views of Quantum Health.', items: clinicGalleryItemsWithLabels }]
+  blocks: [{ type: 'media-gallery', id: 'approved-media', heading: 'Clinic Gallery', lead: 'Browse approved interior and exterior views of Quantum Health.', items: clinicGalleryItemsWithLabels.concat(clinicGalleryVideos) }]
 };
 const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, galleryPage, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
 const finalSite = clone(site);
