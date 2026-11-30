@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:40:13.683Z",
+  "generatedAt": "2026-11-30T15:59:06.393Z",
   "rows": [
     {
       "url": "/",
@@ -1697,8 +1697,8 @@
       "url": "/gallery/",
       "slug": "gallery",
       "sectionCount": 2,
-      "totalMeaningfulElements": 12,
-      "editableElements": 12,
+      "totalMeaningfulElements": 13,
+      "editableElements": 13,
       "remainingHardcodedElements": 0,
       "editingVerification": "automated-selector-inventory",
       "publishingVerification": "requires-authenticated-staging-run",

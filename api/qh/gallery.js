@@ -3,16 +3,32 @@
  * private CMS storage. Drafts, unapproved clinical media and private paths are
  * never returned to anonymous callers. */
 const L = require('../_qh/lib');
+const { catalog } = require('../../build/media-catalog');
 
 module.exports = async function handler(req, res) {
   try {
     const doc = await L.readDoc('gallery.json', { items: [] });
-    const items = (Array.isArray(doc.items) ? doc.items : [])
+    const overrides = await L.readDoc('media/library-overrides.json', { items: {} });
+    const local = catalog.map((item) => Object.assign({}, item, overrides.items && overrides.items[item.id] || {}));
+    const cmsItems = (Array.isArray(doc.items) ? doc.items : [])
       .filter((item) => item && item.published !== false && item.publicApproved === true)
+      .filter((item) => item.galleryVisible !== false)
+      .map((item) => Object.assign({ source: 'cms' }, item));
+    const seen = new Set();
+    const items = local.concat(cmsItems)
+      .filter((item) => item.visible !== false && item.published !== false && item.publicApproved === true)
       .sort((a, b) => (Number(a.order) || 0) - (Number(b.order) || 0))
+      .filter((item) => {
+        const key = item.src || item.mediaId || item.id;
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      })
       .map((item) => ({
-        id: item.id, title: item.title, category: item.category, caption: item.caption,
+        id: item.id, title: item.title, alt: item.alt || item.title, category: item.category, caption: item.caption || item.title,
         description: item.description, kind: item.kind === 'video' ? 'video' : 'image',
+        thumbnail: item.thumbnail || item.src || '',
+        featured: item.featured === true,
         src: item.src || (item.mediaId ? '/api/qh/file/media/gallery/' + encodeURIComponent(item.mediaId) : ''),
         poster: item.poster || '', before: item.before || null, after: item.after || null
       }));

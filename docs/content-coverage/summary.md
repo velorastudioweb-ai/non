@@ -1,11 +1,11 @@
 # CMS content coverage inventory
 
-Generated: 2026-11-30T13:40:13.685Z
+Generated: 2026-11-30T15:59:06.396Z
 
 - Public routes inventoried: 169
 - Sections inventoried: 973
-- Meaningful generated elements: 14394
-- Elements covered by the structured editor selector: 14394
+- Meaningful generated elements: 14395
+- Elements covered by the structured editor selector: 14395
 - Remaining selector gaps: 0
 - Automated structural coverage: **100.00%**
 

@@ -458,7 +458,15 @@ async function run(action, payload, ctx) {
     }
 
     /* ---- media ---- */
-    case 'media.list': return L.readDoc('media/index.json', { assets: [] });
+    case 'media.list': {
+      const [stored, overrides] = await Promise.all([
+        L.readDoc('media/index.json', { assets: [] }),
+        L.readDoc('media/library-overrides.json', { items: {} })
+      ]);
+      const { catalog } = require('../../build/media-catalog');
+      const discovered = catalog.map((asset) => Object.assign({}, asset, overrides.items && overrides.items[asset.id] || {}, { readOnly: true }));
+      return { assets: discovered.concat(stored.assets || []) };
+    }
     case 'media.upload': {
       const dataUrl = String(payload.dataUrl || '');
       const m = dataUrl.match(/^data:((?:image|video)\/(jpeg|png|webp|avif|gif|mp4|webm));base64,([A-Za-z0-9+/=]+)$/);
@@ -491,13 +499,31 @@ async function run(action, payload, ctx) {
     case 'media.update': {
       const index = await L.readDoc('media/index.json', { assets: [] });
       const a = index.assets.find((x) => x.id === L.clean(payload.id, 40));
-      if (!a) throw Object.assign(new Error('Asset not found.'), { status: 404 });
+      if (!a) {
+        const { catalog } = require('../../build/media-catalog');
+        if (!catalog.some((x) => x.id === L.clean(payload.id, 40))) throw Object.assign(new Error('Asset not found.'), { status: 404 });
+        const overrides = await L.readDoc('media/library-overrides.json', { items: {} });
+        const id = L.clean(payload.id, 80);
+        const next = Object.assign({}, overrides.items && overrides.items[id] || {});
+        ['title', 'name', 'alt', 'caption', 'description', 'category', 'order'].forEach((key) => {
+          if (payload[key] !== undefined) next[key] = key === 'order' ? Number(payload[key]) || 0 : String(payload[key]).slice(0, key === 'description' ? 1000 : 400);
+        });
+        ['publicApproved', 'visible', 'featured', 'published', 'galleryVisible'].forEach((key) => { if (payload[key] !== undefined) next[key] = payload[key] === true; });
+        overrides.items = Object.assign({}, overrides.items, { [id]: next });
+        await L.writeDoc('media/library-overrides.json', overrides);
+        await audit({ action: 'media.catalog.update', id });
+        return { ok: true, asset: Object.assign(catalog.find((x) => x.id === id), next, { readOnly: true }) };
+      }
       if (payload.alt !== undefined) a.alt = L.clean(payload.alt, 300);
       if (payload.name !== undefined) a.name = L.clean(payload.name, 90);
-      if (payload.folder !== undefined) a.folder = L.clean(payload.folder, 30);
-      if (payload.caption !== undefined) a.caption = String(payload.caption).slice(0, 400);
-      if (payload.description !== undefined) a.description = String(payload.description).slice(0, 1000);
-      if (payload.publicApproved !== undefined) a.publicApproved = payload.publicApproved === true;
+       if (payload.folder !== undefined) a.folder = L.clean(payload.folder, 30);
+       if (payload.title !== undefined) a.title = L.clean(payload.title, 120);
+       if (payload.caption !== undefined) a.caption = String(payload.caption).slice(0, 400);
+       if (payload.description !== undefined) a.description = String(payload.description).slice(0, 1000);
+       if (payload.category !== undefined) a.category = L.clean(payload.category, 80);
+       if (payload.publicApproved !== undefined) a.publicApproved = payload.publicApproved === true;
+       ['visible', 'featured', 'published', 'galleryVisible'].forEach((key) => { if (payload[key] !== undefined) a[key] = payload[key] === true; });
+       if (payload.order !== undefined) a.order = Number(payload.order) || 0;
       a.updatedAt = L.nowIso();
       await L.writeDoc('media/index.json', index);
       return { ok: true, asset: a };
