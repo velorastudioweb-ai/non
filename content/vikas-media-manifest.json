@@ -1,0 +1,2912 @@
+{
+  "generated_at": "2026-11-30T06:27:13.656Z",
+  "reference_site": "https://www.drvikassingh.co.in",
+  "note": "Internal editorial inventory only. All items are unapproved for republication until the owner confirms reuse rights. No files were downloaded.",
+  "pages": [
+    {
+      "page": "https://www.drvikassingh.co.in/",
+      "status": 200,
+      "ok": true,
+      "media_candidates": 100
+    },
+    {
+      "page": "https://www.drvikassingh.co.in/about-us/",
+      "status": 200,
+      "ok": true,
+      "media_candidates": 33
+    },
+    {
+      "page": "https://www.drvikassingh.co.in/our-gallery/",
+      "status": 200,
+      "ok": true,
+      "media_candidates": 242
+    },
+    {
+      "page": "https://www.drvikassingh.co.in/gallery/",
+      "status": 404,
+      "ok": false,
+      "media_candidates": 0
+    },
+    {
+      "page": "https://www.drvikassingh.co.in/blog/",
+      "status": 200,
+      "ok": true,
+      "media_candidates": 10
+    },
+    {
+      "page": "https://www.drvikassingh.co.in/media/",
+      "status": 404,
+      "ok": false,
+      "media_candidates": 0
+    },
+    {
+      "page": "https://www.drvikassingh.co.in/professional-profile/",
+      "status": 404,
+      "ok": false,
+      "media_candidates": 0
+    }
+  ],
+  "portrait_candidate": {
+    "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Dr-vikas-1.png",
+    "source_page": "https://www.drvikassingh.co.in/",
+    "status": "Unconfirmed — owner approval required",
+    "reused_locally": false,
+    "note": "Authentic professional portrait identified on the reference homepage. Retained as a source URL only; no local copy was created."
+  },
+  "summary": {
+    "pages_checked": 7,
+    "media_urls": 200,
+    "accessible": 200,
+    "inaccessible": 0,
+    "by_category": {
+      "Institutional activity / general professional media": 180,
+      "Professional portraits": 9,
+      "Awards and recognition": 7,
+      "Clinic facilities": 4
+    }
+  },
+  "assets": [
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/WhatsApp-Image-2026-05-16-at-15.24.57-1024x656.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/",
+        "https://www.drvikassingh.co.in/our-gallery/",
+        "https://www.drvikassingh.co.in/blog/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/WhatsApp-Image-2026-05-16-at-15.24.57-300x192.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/",
+        "https://www.drvikassingh.co.in/our-gallery/",
+        "https://www.drvikassingh.co.in/blog/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/WhatsApp-Image-2026-05-16-at-15.24.57-768x492.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/",
+        "https://www.drvikassingh.co.in/our-gallery/",
+        "https://www.drvikassingh.co.in/blog/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/WhatsApp-Image-2026-05-16-at-15.24.57-1536x984.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/",
+        "https://www.drvikassingh.co.in/our-gallery/",
+        "https://www.drvikassingh.co.in/blog/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/WhatsApp-Image-2026-05-16-at-15.24.57.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/",
+        "https://www.drvikassingh.co.in/our-gallery/",
+        "https://www.drvikassingh.co.in/blog/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Dr-vikas-1-874x1024.png",
+      "category": "Professional portraits",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Dr-vikas-1-256x300.png",
+      "category": "Professional portraits",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Dr-vikas-1-768x899.png",
+      "category": "Professional portraits",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Dr-vikas-1-1312x1536.png",
+      "category": "Professional portraits",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Dr-vikas-1-1749x2048.png",
+      "category": "Professional portraits",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Dr-vikas-1.png",
+      "category": "Professional portraits",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Kosmedix-Award-1024x563.png",
+      "category": "Awards and recognition",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Kosmedix-Award-300x165.png",
+      "category": "Awards and recognition",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Kosmedix-Award-768x422.png",
+      "category": "Awards and recognition",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Kosmedix-Award.png",
+      "category": "Awards and recognition",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/mission-1.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/mission-1-300x300.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/mission-1-150x150.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Vision.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Vision-300x300.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Vision-150x150.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/award.png",
+      "category": "Awards and recognition",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/award-300x300.png",
+      "category": "Awards and recognition",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/award-150x150.png",
+      "category": "Awards and recognition",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0PRP-GFC-Hair-Therapy.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0PRP-GFC-Hair-Therapy-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0PRP-GFC-Hair-Therapy-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Botox-Fillers.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Botox-Fillers-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Botox-Fillers-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/PDO-Threads.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/PDO-Threads-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/PDO-Threads-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Exosome-Facial-Therapy.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Exosome-Facial-Therapy-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Exosome-Facial-Therapy-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0Body-Contouring-Double-Chin-Reduction.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0Body-Contouring-Double-Chin-Reduction-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0Body-Contouring-Double-Chin-Reduction-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0Mounjaro-Ozempic-Weight-Loss-Program.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0Mounjaro-Ozempic-Weight-Loss-Program-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0Mounjaro-Ozempic-Weight-Loss-Program-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0Stem-Cell-Anti-Aging-Therapy.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0Stem-Cell-Anti-Aging-Therapy-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0Stem-Cell-Anti-Aging-Therapy-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Acne-Pigmentation-and-Scar-Repair.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Acne-Pigmentation-and-Scar-Repair-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Acne-Pigmentation-and-Scar-Repair-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Skin-Laser-Rejuvenation.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Skin-Laser-Rejuvenation-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Skin-Laser-Rejuvenation-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Micro-Bio-FUE-Hair-Transplant-1024x563.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Micro-Bio-FUE-Hair-Transplant-300x165.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Micro-Bio-FUE-Hair-Transplant-768x422.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Micro-Bio-FUE-Hair-Transplant.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Morpheus-MNRF.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Morpheus-MNRF-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Morpheus-MNRF-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/sexual-wellness.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/sexual-wellness-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/sexual-wellness-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/stemcell-wirh-IV-vitamin-therapy-1.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/stemcell-wirh-IV-vitamin-therapy-1-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/stemcell-wirh-IV-vitamin-therapy-1-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Non-Surgical-Breast-Lift.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Non-Surgical-Breast-Lift-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Non-Surgical-Breast-Lift-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Non-Surgical-Breast-Lift-1.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Non-Surgical-Breast-Lift-1-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Non-Surgical-Breast-Lift-1-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/IV-Vitamin-Therapy.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/IV-Vitamin-Therapy-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/IV-Vitamin-Therapy-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/EECP-ECMR.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/EECP-ECMR-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/EECP-ECMR-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Chelation.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Chelation-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Chelation-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Chelation-1.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Chelation-1-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Chelation-1-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Years-of-experience.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Years-of-experience-300x300.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Years-of-experience-150x150.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Happy-Clients.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Happy-Clients-300x300.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Happy-Clients-150x150.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Trained-Doctors.png",
+      "category": "Professional portraits",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Trained-Doctors-300x300.png",
+      "category": "Professional portraits",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Trained-Doctors-150x150.png",
+      "category": "Professional portraits",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/whatclinic_trns-1024x405.jpg",
+      "category": "Clinic facilities",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/whatclinic_trns-300x119.jpg",
+      "category": "Clinic facilities",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/whatclinic_trns-768x304.jpg",
+      "category": "Clinic facilities",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/whatclinic_trns.jpg",
+      "category": "Clinic facilities",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Screenshot-2025-07-12-at-6.18.26%E2%80%AFPM-1024x490.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Screenshot-2025-07-12-at-6.18.26%E2%80%AFPM-300x144.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Screenshot-2025-07-12-at-6.18.26%E2%80%AFPM-768x367.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Screenshot-2025-07-12-at-6.18.26%E2%80%AFPM.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Screenshot_2025-06-22_at_2.08.09_PM-removebg-preview.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/",
+        "https://www.drvikassingh.co.in/about-us/",
+        "https://www.drvikassingh.co.in/our-gallery/",
+        "https://www.drvikassingh.co.in/blog/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-1020x1024.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-300x300.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-150x150.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-768x771.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.56.27.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.56.27-298x300.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.56.27-150x150.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.56.27-768x772.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-1.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-1-300x296.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-2.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-2-300x273.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-2-768x698.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-3.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-3-229x300.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-12.26.34.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-12.26.34-300x277.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-12.26.34-768x710.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-12.30.45.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-12.30.45-255x300.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/about-us/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-206x300.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-703x1024.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-768x1119.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-1054x1536.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-1.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-1-200x300.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-1-683x1024.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-1-768x1152.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-2.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-2-200x300.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-2-683x1024.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.34-2-768x1152.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.33.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.33-300x300.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.33-1022x1024.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.33-150x150.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.33-768x770.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-300x199.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-1024x678.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-768x508.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-1536x1017.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-1.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-1-300x200.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-1-1024x683.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-1-768x512.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-1-1536x1024.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-2.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-2-300x208.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-2-1024x710.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-2-768x533.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-16-at-15.59.35-2-1536x1066.jpeg",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/jpeg",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/1.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/1-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/1-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/2.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/2-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/2-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/3.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/3-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/3-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/4.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/4-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/4-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/5.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/5-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/5-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/6.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/6-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/6-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/7.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/7-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/7-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/9.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/9-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/9-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/10.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/10-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/10-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/11.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/11-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/11-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/12.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/12-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/12-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/13.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/13-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/13-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/14.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/14-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/14-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/15.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/15-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/15-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/16.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/16-300x209.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/16-768x536.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    },
+    {
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/17.png",
+      "category": "Institutional activity / general professional media",
+      "source_pages": [
+        "https://www.drvikassingh.co.in/our-gallery/"
+      ],
+      "permission": "Unconfirmed — owner approval required",
+      "publication_status": "Draft",
+      "reuse_allowed": false,
+      "status": 200,
+      "ok": true,
+      "content_type": "image/png",
+      "accessible": true
+    }
+  ]
+}

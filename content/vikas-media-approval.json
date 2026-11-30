@@ -1,0 +1,50 @@
+{
+  "source": "content/vikas-media-manifest.json",
+  "status": "Internal approval inventory — no external media republished",
+  "priority": [
+    {
+      "category": "Professional portraits",
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Dr-vikas-1.png",
+      "placement": "Doctor profile hero portrait",
+      "permission": "Unconfirmed — owner approval required"
+    },
+    {
+      "category": "Awards and recognition",
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Kosmedix-Award.png",
+      "placement": "Recognition record: best-cosmetic-physician",
+      "permission": "Unconfirmed — owner approval required"
+    },
+    {
+      "category": "Certificates and credentials",
+      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Chelation.png",
+      "placement": "Credentials section",
+      "permission": "Unconfirmed — owner approval required"
+    }
+  ],
+  "award_associations": [
+    {
+      "recognition_id": "best-cosmetic-physician",
+      "media_url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Kosmedix-Award.png",
+      "evidence": "Reference award photograph names Best Cosmetic Physician — South India, 2022-23, Times of India",
+      "publication_status": "Draft"
+    }
+  ],
+  "team_portrait_candidates": [
+    "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-1.jpeg",
+    "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-2.jpeg",
+    "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37-3.jpeg",
+    "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.51.37.jpeg",
+    "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-11.56.27.jpeg",
+    "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-12.26.34.jpeg",
+    "https://drvikassingh.co.in/wp-content/uploads/2026/05/WhatsApp-Image-2026-03-09-at-12.30.45.jpeg"
+  ],
+  "exclusion_rules": [
+    "patient before/after comparisons",
+    "intimate clinical or procedure imagery",
+    "treatment promotional graphics",
+    "decorative icons and unverified statistics",
+    "logos",
+    "unrelated or uncontextualised promotional posters"
+  ],
+  "retained_video": "/assets/video/dr-vikas-singh-zee-business-times.mp4"
+}
