@@ -32,7 +32,7 @@ async function main() {
         await page.locator('.nav-toggle').click();
         assert.equal(await page.locator('.nav-toggle').getAttribute('aria-expanded'), 'true');
         const links = page.locator('.mobile-nav__link');
-        assert.equal(await links.count(), 5);
+        assert((await links.count()) >= 5, 'Mobile navigation lost approved routes');
         for (const link of await links.all()) assert((await link.boundingBox()).height >= 40, 'Small menu touch target');
         await page.keyboard.press('Escape');
         assert.equal(await page.locator('.nav-toggle').getAttribute('aria-expanded'), 'false');

@@ -80,7 +80,7 @@ function navLink(item, activeUrl, currentUrl) {
   const menuId = 'topics-' + item.href.replace(/[^a-z0-9]+/gi, '-');
   return `<li class="nav__item${item.children ? ' nav__item--has-menu' : ''}">
     <div class="nav__parent">
-      <a class="nav__link" href="${item.href}"${active ? ' aria-current="page"' : ''}${item.shortLabel ? ` title="${esc(item.label)}" aria-label="${esc(item.label)}"` : ''}>${esc(item.shortLabel || item.label)}</a>
+      <a class="nav__link" href="${item.href}"${active ? ' aria-current="page"' : ''}${item.shortLabel ? ` title="${esc(item.label)}"` : ''}>${esc(item.shortLabel || item.label)}</a>
       ${item.children ? `<button class="nav__dropdown-toggle" type="button" aria-expanded="false" aria-controls="${menuId}" aria-label="Browse ${esc(item.label)} topics"><svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>` : ''}
     </div>
     ${item.children ? `<div class="nav__menu" id="${menuId}"><p class="nav__menu-title">${esc(item.label)}</p><a class="nav__overview" href="${item.href}">Section overview</a><ul>${item.children.map((child) => `<li><a href="${child.href}"${currentUrl === child.href ? ' aria-current="page"' : ''}>${esc(child.label)}</a></li>`).join('')}</ul></div>` : ''}
@@ -95,7 +95,7 @@ return `<li class="mobile-nav__item"><a class="mobile-nav__link" href="${i.href}
   return `<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="container header-inner">
-<a class="brand" href="${site.base}" aria-label="${esc(site.name)} Independent patient education — home">
+<a class="brand" href="${site.base}">
 <span class="brand__ico" aria-hidden="true"><img class="brand__logo" src="/images/home/quantum-health-logo-mark.webp" width="320" height="320" alt="" loading="eager" decoding="async"></span>
 <span class="brand__text">
 <span class="brand__name">${esc(site.name)}</span>
@@ -237,7 +237,7 @@ function renderCards(b) {
   const sizes = '(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-width: 1300px) ' + Math.round(100 / cols) + 'vw, ' +
     Math.floor(1240 / cols) + 'px';
   const cards = b.items.map((it, i) => `<article class="card${it.href ? ' card--interactive' : ''} reveal reveal--card" data-delay="${(i % cols) + 1}">
-${visualPlan.showCardImages(b) ? `<div class="card__media ${esc(cardRatio)}">${it.media ? responsiveMarkup(it.media, sizes) : media(it, { sizes, alt: it.imgAlt }, cardRatio)}</div>` : ''}
+${visualPlan.showCardImages(b) ? `<div class="card__media ${esc(it.ratio || cardRatio)}">${it.media ? responsiveMarkup(it.media, sizes) : media(it, { sizes, alt: it.imgAlt }, it.ratio || cardRatio)}</div>` : ''}
 <div class="card__body">
 ${it.kicker ? `<p class="card__kicker">${esc(it.kicker)}</p>` : ''}
 <h3 class="card__title">${esc(it.title)}</h3>
@@ -763,7 +763,7 @@ function renderHero(b, site) {
     </svg>
   </div>
   ${strip}
-  <a class="hero__scroll-cue" href="#treatments" aria-label="Scroll to explore your treatment options">Explore</a>
+  <a class="hero__scroll-cue" href="#treatments">Explore</a>
 </section>`;
 }
 /* ---------- SECTION WRAPPER ---------- */
@@ -814,6 +814,5 @@ ${footer(page, site)}
 </html>`;
 }
 module.exports = { layout, head, header, footer, icon, media, renderFeatureStrip, esc, raw };
-
 
 

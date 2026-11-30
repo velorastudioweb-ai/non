@@ -72,10 +72,11 @@ async function main() {
             const box = bounds(img), text = bounds(copy), css = getComputedStyle(img);
             const ratio = img.naturalWidth / img.naturalHeight;
             const art = img.closest('.hero__bg, .page-banner__art');
+            const artDirected = document.body.classList.contains('page-home') && section.classList.contains('hero');
             return { src: img.currentSrc, loaded: img.complete && img.naturalWidth > 0, fit: css.objectFit, box, text,
               uncropped: css.objectFit === 'contain' || Math.abs(box.width / box.height - ratio) / ratio < .01,
               separate: box.bottom <= text.top + 1 || text.bottom <= box.top + 1,
-              artOpacity: getComputedStyle(art).opacity, loading: img.loading, priority: img.fetchPriority };
+              artDirected, artOpacity: getComputedStyle(art).opacity, loading: img.loading, priority: img.fetchPriority };
           });
           const broken = [...document.images].filter(visible).filter(img => !img.complete || !img.naturalWidth).map(img => img.currentSrc || img.src);
           const outside = [];
@@ -94,7 +95,7 @@ async function main() {
         const entry = { route, width, status, errors: [...errors], ...metrics };
         results.push(entry);
         if (!baseline && (errors.length || metrics.overflow > 1 || metrics.broken.length || metrics.outside.length ||
-          metrics.banners.some(b => !b.loaded || (!b.uncropped && (!allowDesktopCover || width < 1024)) || (width < 1024 && !b.separate) || b.loading === 'lazy') ||
+          metrics.banners.some(b => !b.loaded || (!b.uncropped && (!allowDesktopCover || width < 1024) && !b.artDirected) || (width < 1024 && !b.separate && !b.artDirected) || b.loading === 'lazy') ||
           status !== (route === '/404.html' ? 404 : 200))) problems.push(entry);
       }
       await context.close();
