@@ -293,16 +293,17 @@
   white-space: nowrap;
 }
 
-/* Header-only brand fitting (do not constrain the footer brand) */
-.site-header .brand { flex-shrink: 1; max-width: 280px; }
+/* Header-only brand fitting (do not constrain the footer brand). Keep the
+   complete Quantum Health name visible while allowing the nav to flex. */
+.site-header .brand { flex: 0 1 auto; min-width: max-content; max-width: none; }
 .site-header .brand__text { line-height: 1.15; }
 .site-header .brand__name {
   font-size: clamp(1.1rem, 1.05rem + .2vw, 1.25rem);
   letter-spacing: .04em;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 100%;
+  overflow: visible;
+  text-overflow: clip;
+  max-width: none;
   display: inline-block;
 }
 .site-header .brand__tag { margin-top: 4px; white-space: normal; letter-spacing: .12em; }
@@ -2686,7 +2687,13 @@ body.page-doctors-dr-vikas-singh .qh-vikas-hero {
   grid-template-columns: minmax(0, 1.12fr) minmax(260px, .68fr);
   gap: clamp(2rem, 6vw, 5rem);
   min-height: 0;
-  padding-block: clamp(2rem, 5vw, 4.5rem);
+  padding: clamp(2rem, 5vw, 4.5rem) clamp(1rem, 4vw, 3rem);
+}
+body.page-doctors-dr-vikas-singh .qh .qh-wrap {
+  width: min(100%, 1180px);
+  max-width: 1180px;
+  padding-inline: clamp(1rem, 3vw, 2rem);
+  margin-inline: auto;
 }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy { min-width: 0; }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__intro {
@@ -2709,7 +2716,7 @@ body.page-doctors-dr-vikas-singh .qh-vikas-profile-image {
   margin: 0 auto;
   border: var(--hairline) solid var(--border-soft);
   border-radius: var(--radius-md);
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy h1 {
@@ -2728,10 +2735,12 @@ body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-actions { margin-top: 
 body.page-doctors-dr-vikas-singh .qh-breadcrumb,
 body.page-doctors-dr-vikas-singh .qh-wrap > section { max-width: none; margin-inline: 0; }
 @media (max-width: 760px) {
+  .site-header .brand { min-width: 0; }
+  .site-header .brand__name { font-size: clamp(.95rem, 4vw, 1.1rem); }
   body.page-doctors-dr-vikas-singh .qh-vikas-hero {
     grid-template-columns: 1fr;
     gap: 1.75rem;
-    padding-block: 2rem 3rem;
+    padding: 2rem 1rem 3rem;
   }
   body.page-doctors-dr-vikas-singh .qh-vikas-profile-placeholder {
     order: -1;
