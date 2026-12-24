@@ -374,7 +374,8 @@
    return dateUtc >= todayUtc || 'Please choose a date from today onwards.';
   },
   preferred_time: function (){ return true; },
- consent: function (v){ return v === true || v === 'on' || 'Please confirm you agree to be contacted.'; }
+  message: function (v){ return v.length <= 4000 || 'Please keep your message to 4,000 characters or fewer.'; },
+  consent: function (v){ return v === true || v === 'on' || 'Please confirm you agree to be contacted.'; }
  };
  function fieldWrap(input){ return input.closest('.field') || input.closest('.checkbox'); }
  function showError(input,msg){

@@ -1,0 +1,3083 @@
+{
+  "generatedAt": "2026-12-24T10:37:39.646Z",
+  "sourceRevision": "d2628a5f7e16950bb2391a60d7c545a8da27d13e",
+  "configuredCanonicalHost": "https://nonsurgicalbreastenlargement.in",
+  "auditInputs": {
+    "siteAudit": "Quantum_Health_Site_Audit.md",
+    "linkInventory": "Quantum_Health_Link_Inventory.csv",
+    "status": "not-found-in-repository",
+    "note": "The requested audit inputs were not available; no historical URL comparison was fabricated."
+  },
+  "counts": {
+    "registryRoutes": 169,
+    "sitemapRoutes": 165,
+    "redirectRoutes": 37,
+    "policyRoutes": 4,
+    "generatedResults": 169
+  },
+  "routeSets": {
+    "currentRoutes": [
+      "/",
+      "/surgical-breast-enlargement/",
+      "/non-surgical-breast-enlargement/",
+      "/education-research/",
+      "/surgical/breast-augmentation/",
+      "/breast-implants/",
+      "/breast-implant-safety/",
+      "/surgical/fat-transfer-breast-augmentation/",
+      "/surgical/breast-lift/",
+      "/surgical/breast-revision/",
+      "/surgical/breast-filler-removal/",
+      "/surgical/breast-reduction/",
+      "/surgical/mastectomy-chest-surgery/",
+      "/surgical/silicone-vs-saline-implants/",
+      "/surgical/round-vs-anatomical-implants/",
+      "/surgical/implant-size/",
+      "/surgical/implant-placement/",
+      "/surgical/implant-longevity/",
+      "/surgical/capsular-contracture/",
+      "/surgical/bia-alcl-implant-illness/",
+      "/surgical/mammograms-with-implants/",
+      "/surgical/pregnancy-breastfeeding-implants/",
+      "/surgical/fat-transfer-survival/",
+      "/surgical/breast-lift-vs-augmentation/",
+      "/surgical/breast-asymmetry/",
+      "/surgical/breast-surgery-warning-signs/",
+      "/surgical/breast-augmentation-candidacy/",
+      "/surgical/breast-augmentation-procedure/",
+      "/surgical/breast-augmentation-incisions/",
+      "/surgical/preparing-for-breast-augmentation/",
+      "/surgical/breast-augmentation-results/",
+      "/surgical/how-breast-implants-are-made/",
+      "/surgical/implant-profile-width-volume/",
+      "/surgical/implant-rippling/",
+      "/surgical/implant-surface-texture/",
+      "/surgical/implant-records-warranties/",
+      "/surgical/breast-implant-risks/",
+      "/surgical/implant-rupture/",
+      "/surgical/breast-sensation-changes/",
+      "/surgical/early-implant-complications/",
+      "/surgical/who-should-delay-implants/",
+      "/surgical/fat-transfer-breast-augmentation/candidacy/",
+      "/surgical/fat-transfer-breast-augmentation/procedure/",
+      "/surgical/fat-transfer-breast-augmentation/recovery/",
+      "/surgical/fat-transfer-breast-augmentation/lumps-fat-necrosis/",
+      "/surgical/fat-transfer-breast-augmentation/with-implants/",
+      "/surgical/breast-lift/understanding-sagging/",
+      "/surgical/breast-lift/incisions-scars/",
+      "/surgical/breast-lift/recovery/",
+      "/surgical/breast-lift/risks/",
+      "/surgical/breast-lift/protecting-results/",
+      "/surgical/breast-revision/reasons/",
+      "/surgical/breast-revision/removal-exchange/",
+      "/surgical/breast-revision/capsule-surgery/",
+      "/surgical/breast-revision/malposition/",
+      "/surgical/breast-revision/preparing/",
+      "/surgical/breast-filler-removal/why-removal/",
+      "/surgical/breast-filler-removal/assessment/",
+      "/surgical/breast-filler-removal/removal-options/",
+      "/surgical/breast-filler-removal/permanent-unknown/",
+      "/surgical/breast-filler-removal/after-removal/",
+      "/surgical/breast-reduction/candidacy/",
+      "/surgical/breast-reduction/techniques/",
+      "/surgical/breast-reduction/recovery/",
+      "/surgical/breast-reduction/risks/",
+      "/surgical/breast-reduction/outcomes/",
+      "/surgical/mastectomy-chest-surgery/why-chest-surgery-is-done/",
+      "/surgical/mastectomy-chest-surgery/types-of-mastectomy/",
+      "/surgical/mastectomy-chest-surgery/contouring-after-mastectomy/",
+      "/surgical/mastectomy-chest-surgery/gender-affirming-chest-surgery/",
+      "/surgical/mastectomy-chest-surgery/gynaecomastia/",
+      "/non-surgical/trending-options/",
+      "/breast-enlargement-without-surgery/",
+      "/non-surgical/",
+      "/non-surgical/dermal-fillers/",
+      "/non-surgical/breast-threads/",
+      "/non-surgical/mono-threads/",
+      "/non-surgical/prp/",
+      "/non-surgical/biostimulators/",
+      "/non-surgical/sculptra-plla/",
+      "/non-surgical/regenerative-medicine/",
+      "/non-surgical/what-breast-enlargement-means/",
+      "/non-surgical/bras-posture-clothing/",
+      "/non-surgical/hormones-breast-size/",
+      "/non-surgical/weight-breast-size/",
+      "/non-surgical/unhappy-breast-size/",
+      "/non-surgical/treatments-at-a-glance/",
+      "/non-surgical/appearance-vs-volume/",
+      "/non-surgical/reading-the-evidence/",
+      "/non-surgical/regulatory-status/",
+      "/non-surgical/questions-red-flags/",
+      "/non-surgical/hyaluronic-acid-fillers/",
+      "/non-surgical/why-breast-fillers-differ/",
+      "/non-surgical/filler-complications/",
+      "/non-surgical/fillers-and-screening/",
+      "/non-surgical/fillers-options-compared/",
+      "/non-surgical/breast-threads-types/",
+      "/non-surgical/breast-threads-results/",
+      "/non-surgical/breast-threads-procedure/",
+      "/non-surgical/breast-threads-risks/",
+      "/non-surgical/threads-vs-breast-lift/",
+      "/non-surgical/mono-threads-basics/",
+      "/non-surgical/mono-vs-cog-threads/",
+      "/non-surgical/mono-threads-collagen/",
+      "/non-surgical/mono-threads-procedure/",
+      "/non-surgical/mono-threads-risks/",
+      "/non-surgical/what-is-prp/",
+      "/non-surgical/prp-uses/",
+      "/non-surgical/prp-fat-transfer/",
+      "/non-surgical/prp-safety/",
+      "/non-surgical/prp-claims/",
+      "/non-surgical/biostimulators/what-are-biostimulators/",
+      "/non-surgical/biostimulators/approved-uses/",
+      "/non-surgical/biostimulators/how-collagen-stimulation-works/",
+      "/non-surgical/biostimulators/risks/",
+      "/non-surgical/biostimulators/chest-skin-vs-breast-volume/",
+      "/non-surgical/sculptra-plla/what-is-plla/",
+      "/non-surgical/sculptra-plla/approvals-evidence/",
+      "/non-surgical/sculptra-plla/preparation-technique/",
+      "/non-surgical/sculptra-plla/nodules-complications/",
+      "/non-surgical/sculptra-plla/realistic-expectations/",
+      "/non-surgical/regenerative-medicine/stem-cell-terms/",
+      "/non-surgical/regenerative-medicine/marketing-claims-evidence/",
+      "/non-surgical/regenerative-medicine/cell-assisted-fat-grafting/",
+      "/non-surgical/regenerative-medicine/safety-unproven-treatments/",
+      "/non-surgical/regenerative-medicine/clinical-trials/",
+      "/non-surgical/creams-pills-massage/",
+      "/non-surgical/unsafe-breast-injections/",
+      "/non-surgical/breast-enlargement-myths/",
+      "/understanding-breast-enlargement/",
+      "/breast-anatomy/",
+      "/breast-enhancement-comparison/",
+      "/breast-enlargement-safety/",
+      "/references/",
+      "/glossary/",
+      "/faqs/",
+      "/breast-surgeon-credentials/",
+      "/breast-augmentation-consultation-checklist/",
+      "/breast-surgery-costs/",
+      "/research/",
+      "/blogs/",
+      "/gallery/",
+      "/blogs/breast-enlargement-complete-guide/",
+      "/blogs/breast-implants-vs-fat-transfer/",
+      "/blogs/non-surgical-breast-enlargement/",
+      "/blogs/breast-augmentation-recovery/",
+      "/blogs/breast-enlargement-safety/",
+      "/blogs/considering-breast-enlargement/",
+      "/blogs/first-breast-augmentation-consultation/",
+      "/blogs/breast-augmentation-recovery-diary/",
+      "/blogs/natural-results-implants-vs-fat-transfer/",
+      "/blogs/breast-enlargement-self-confidence/",
+      "/meet-doctors/",
+      "/contact/",
+      "/locations/",
+      "/privacy-policy/",
+      "/cookie-policy/",
+      "/terms-of-use/",
+      "/medical-disclaimer/",
+      "/doctors/dr-vikas-singh/",
+      "/doctors/dr-surindher-dsa/",
+      "/doctors/dr-amod-rao/",
+      "/doctors/dr-arivazhagan/",
+      "/doctors/dr-subramini/",
+      "/doctors/dr-dr-sekhar/",
+      "/doctors/dr-nandita/",
+      "/doctors/dr-alisha-khan/",
+      "/doctors/dr-madhusudhan-vl/",
+      "/doctors/dr-rutuja-r-athawale/"
+    ],
+    "sitemapRoutes": [
+      "/",
+      "/surgical-breast-enlargement/",
+      "/non-surgical-breast-enlargement/",
+      "/education-research/",
+      "/surgical/breast-augmentation/",
+      "/breast-implants/",
+      "/breast-implant-safety/",
+      "/surgical/fat-transfer-breast-augmentation/",
+      "/surgical/breast-lift/",
+      "/surgical/breast-revision/",
+      "/surgical/breast-filler-removal/",
+      "/surgical/breast-reduction/",
+      "/surgical/mastectomy-chest-surgery/",
+      "/surgical/silicone-vs-saline-implants/",
+      "/surgical/round-vs-anatomical-implants/",
+      "/surgical/implant-size/",
+      "/surgical/implant-placement/",
+      "/surgical/implant-longevity/",
+      "/surgical/capsular-contracture/",
+      "/surgical/bia-alcl-implant-illness/",
+      "/surgical/mammograms-with-implants/",
+      "/surgical/pregnancy-breastfeeding-implants/",
+      "/surgical/fat-transfer-survival/",
+      "/surgical/breast-lift-vs-augmentation/",
+      "/surgical/breast-asymmetry/",
+      "/surgical/breast-surgery-warning-signs/",
+      "/surgical/breast-augmentation-candidacy/",
+      "/surgical/breast-augmentation-procedure/",
+      "/surgical/breast-augmentation-incisions/",
+      "/surgical/preparing-for-breast-augmentation/",
+      "/surgical/breast-augmentation-results/",
+      "/surgical/how-breast-implants-are-made/",
+      "/surgical/implant-profile-width-volume/",
+      "/surgical/implant-rippling/",
+      "/surgical/implant-surface-texture/",
+      "/surgical/implant-records-warranties/",
+      "/surgical/breast-implant-risks/",
+      "/surgical/implant-rupture/",
+      "/surgical/breast-sensation-changes/",
+      "/surgical/early-implant-complications/",
+      "/surgical/who-should-delay-implants/",
+      "/surgical/fat-transfer-breast-augmentation/candidacy/",
+      "/surgical/fat-transfer-breast-augmentation/procedure/",
+      "/surgical/fat-transfer-breast-augmentation/recovery/",
+      "/surgical/fat-transfer-breast-augmentation/lumps-fat-necrosis/",
+      "/surgical/fat-transfer-breast-augmentation/with-implants/",
+      "/surgical/breast-lift/understanding-sagging/",
+      "/surgical/breast-lift/incisions-scars/",
+      "/surgical/breast-lift/recovery/",
+      "/surgical/breast-lift/risks/",
+      "/surgical/breast-lift/protecting-results/",
+      "/surgical/breast-revision/reasons/",
+      "/surgical/breast-revision/removal-exchange/",
+      "/surgical/breast-revision/capsule-surgery/",
+      "/surgical/breast-revision/malposition/",
+      "/surgical/breast-revision/preparing/",
+      "/surgical/breast-filler-removal/why-removal/",
+      "/surgical/breast-filler-removal/assessment/",
+      "/surgical/breast-filler-removal/removal-options/",
+      "/surgical/breast-filler-removal/permanent-unknown/",
+      "/surgical/breast-filler-removal/after-removal/",
+      "/surgical/breast-reduction/candidacy/",
+      "/surgical/breast-reduction/techniques/",
+      "/surgical/breast-reduction/recovery/",
+      "/surgical/breast-reduction/risks/",
+      "/surgical/breast-reduction/outcomes/",
+      "/surgical/mastectomy-chest-surgery/why-chest-surgery-is-done/",
+      "/surgical/mastectomy-chest-surgery/types-of-mastectomy/",
+      "/surgical/mastectomy-chest-surgery/contouring-after-mastectomy/",
+      "/surgical/mastectomy-chest-surgery/gender-affirming-chest-surgery/",
+      "/surgical/mastectomy-chest-surgery/gynaecomastia/",
+      "/non-surgical/trending-options/",
+      "/breast-enlargement-without-surgery/",
+      "/non-surgical/",
+      "/non-surgical/dermal-fillers/",
+      "/non-surgical/breast-threads/",
+      "/non-surgical/mono-threads/",
+      "/non-surgical/prp/",
+      "/non-surgical/biostimulators/",
+      "/non-surgical/sculptra-plla/",
+      "/non-surgical/regenerative-medicine/",
+      "/non-surgical/what-breast-enlargement-means/",
+      "/non-surgical/bras-posture-clothing/",
+      "/non-surgical/hormones-breast-size/",
+      "/non-surgical/weight-breast-size/",
+      "/non-surgical/unhappy-breast-size/",
+      "/non-surgical/treatments-at-a-glance/",
+      "/non-surgical/appearance-vs-volume/",
+      "/non-surgical/reading-the-evidence/",
+      "/non-surgical/regulatory-status/",
+      "/non-surgical/questions-red-flags/",
+      "/non-surgical/hyaluronic-acid-fillers/",
+      "/non-surgical/why-breast-fillers-differ/",
+      "/non-surgical/filler-complications/",
+      "/non-surgical/fillers-and-screening/",
+      "/non-surgical/fillers-options-compared/",
+      "/non-surgical/breast-threads-types/",
+      "/non-surgical/breast-threads-results/",
+      "/non-surgical/breast-threads-procedure/",
+      "/non-surgical/breast-threads-risks/",
+      "/non-surgical/threads-vs-breast-lift/",
+      "/non-surgical/mono-threads-basics/",
+      "/non-surgical/mono-vs-cog-threads/",
+      "/non-surgical/mono-threads-collagen/",
+      "/non-surgical/mono-threads-procedure/",
+      "/non-surgical/mono-threads-risks/",
+      "/non-surgical/what-is-prp/",
+      "/non-surgical/prp-uses/",
+      "/non-surgical/prp-fat-transfer/",
+      "/non-surgical/prp-safety/",
+      "/non-surgical/prp-claims/",
+      "/non-surgical/biostimulators/what-are-biostimulators/",
+      "/non-surgical/biostimulators/approved-uses/",
+      "/non-surgical/biostimulators/how-collagen-stimulation-works/",
+      "/non-surgical/biostimulators/risks/",
+      "/non-surgical/biostimulators/chest-skin-vs-breast-volume/",
+      "/non-surgical/sculptra-plla/what-is-plla/",
+      "/non-surgical/sculptra-plla/approvals-evidence/",
+      "/non-surgical/sculptra-plla/preparation-technique/",
+      "/non-surgical/sculptra-plla/nodules-complications/",
+      "/non-surgical/sculptra-plla/realistic-expectations/",
+      "/non-surgical/regenerative-medicine/stem-cell-terms/",
+      "/non-surgical/regenerative-medicine/marketing-claims-evidence/",
+      "/non-surgical/regenerative-medicine/cell-assisted-fat-grafting/",
+      "/non-surgical/regenerative-medicine/safety-unproven-treatments/",
+      "/non-surgical/regenerative-medicine/clinical-trials/",
+      "/non-surgical/creams-pills-massage/",
+      "/non-surgical/unsafe-breast-injections/",
+      "/non-surgical/breast-enlargement-myths/",
+      "/understanding-breast-enlargement/",
+      "/breast-anatomy/",
+      "/breast-enhancement-comparison/",
+      "/breast-enlargement-safety/",
+      "/references/",
+      "/glossary/",
+      "/faqs/",
+      "/breast-surgeon-credentials/",
+      "/breast-augmentation-consultation-checklist/",
+      "/breast-surgery-costs/",
+      "/research/",
+      "/blogs/",
+      "/gallery/",
+      "/blogs/breast-enlargement-complete-guide/",
+      "/blogs/breast-implants-vs-fat-transfer/",
+      "/blogs/non-surgical-breast-enlargement/",
+      "/blogs/breast-augmentation-recovery/",
+      "/blogs/breast-enlargement-safety/",
+      "/blogs/considering-breast-enlargement/",
+      "/blogs/first-breast-augmentation-consultation/",
+      "/blogs/breast-augmentation-recovery-diary/",
+      "/blogs/natural-results-implants-vs-fat-transfer/",
+      "/blogs/breast-enlargement-self-confidence/",
+      "/meet-doctors/",
+      "/contact/",
+      "/locations/",
+      "/doctors/dr-vikas-singh/",
+      "/doctors/dr-surindher-dsa/",
+      "/doctors/dr-amod-rao/",
+      "/doctors/dr-arivazhagan/",
+      "/doctors/dr-subramini/",
+      "/doctors/dr-dr-sekhar/",
+      "/doctors/dr-nandita/",
+      "/doctors/dr-alisha-khan/",
+      "/doctors/dr-madhusudhan-vl/",
+      "/doctors/dr-rutuja-r-athawale/"
+    ],
+    "policyRoutes": [
+      "/privacy-policy/",
+      "/cookie-policy/",
+      "/terms-of-use/",
+      "/medical-disclaimer/"
+    ],
+    "currentRoutesNotInSitemap": [
+      "/privacy-policy/",
+      "/cookie-policy/",
+      "/terms-of-use/",
+      "/medical-disclaimer/"
+    ],
+    "auditedRoutesAddedAfterAudit": null,
+    "auditedRoutesMissingNow": null
+  },
+  "redirects": [
+    {
+      "source": "/surgical-breast-enhancement/",
+      "target": "/surgical-breast-enlargement/"
+    },
+    {
+      "source": "/choosing-a-surgeon/",
+      "target": "/breast-enlargement-safety/#choosing-a-surgeon"
+    },
+    {
+      "source": "/breast-enlargement-research/",
+      "target": "/research/#pubmed"
+    },
+    {
+      "source": "/research/breast-enlargement/",
+      "target": "/research/#pmc"
+    },
+    {
+      "source": "/blogs/surgical-vs-non-surgical-breast-enhancement/",
+      "target": "/breast-enhancement-comparison/"
+    },
+    {
+      "source": "/blogs/before-choosing-breast-implants/",
+      "target": "/breast-implants/"
+    },
+    {
+      "source": "/blogs/prp-and-breast-enhancement-what-the-evidence-says/",
+      "target": "/non-surgical/prp/"
+    },
+    {
+      "source": "/blogs/ten-questions-to-ask-at-a-breast-enhancement-consultation/",
+      "target": "/breast-enlargement-safety/"
+    },
+    {
+      "source": "/blogs/breast-fillers-sculptra-and-biostimulators-safety-questions/",
+      "target": "/non-surgical/dermal-fillers/"
+    },
+    {
+      "source": "/blogs/breast-enlargement-without-surgery-what-works/",
+      "target": "/breast-enlargement-without-surgery/"
+    },
+    {
+      "source": "/research/cochrane-breast-enlargement/",
+      "target": "/research/#cochrane"
+    },
+    {
+      "source": "/research/fda-breast-enlargement/",
+      "target": "/research/#fda"
+    },
+    {
+      "source": "/research/nhs-breast-enlargement/",
+      "target": "/research/#nhs"
+    },
+    {
+      "source": "/research/healthdirect-breast-enlargement/",
+      "target": "/research/#healthdirect"
+    },
+    {
+      "source": "/research/cleveland-clinic-breast-enlargement/",
+      "target": "/research/#clevelandclinic"
+    },
+    {
+      "source": "/research/asps-breast-enlargement/",
+      "target": "/research/#asps"
+    },
+    {
+      "source": "/research/bapras-breast-augmentation/",
+      "target": "/research/#bapras"
+    },
+    {
+      "source": "/research/baaps-breast-enlargement/",
+      "target": "/research/#baaps"
+    },
+    {
+      "source": "/research/statpearls-breast-augmentation/",
+      "target": "/research/#statpearls"
+    },
+    {
+      "source": "/research/medlineplus-breast-enlargement/",
+      "target": "/research/#medlineplus"
+    },
+    {
+      "source": "/research/wikipedia-breast-enlargement/",
+      "target": "/research/#wikipedia"
+    },
+    {
+      "source": "/research/wikipedia-breast-augmentation/",
+      "target": "/research/#wikipediaaug"
+    },
+    {
+      "source": "/about-dr-vikas-singh/",
+      "target": "/doctors/dr-vikas-singh/"
+    },
+    {
+      "source": "/media-and-press/",
+      "target": "/meet-doctors/"
+    },
+    {
+      "source": "/technology-and-medical-standards/",
+      "target": "/meet-doctors/"
+    },
+    {
+      "source": "/patient-photography-consent/",
+      "target": "/meet-doctors/"
+    },
+    {
+      "source": "/our-team/",
+      "target": "/breast-enlargement-safety/#choosing-a-surgeon"
+    },
+    {
+      "source": "/before-after-gallery/",
+      "target": "/understanding-breast-enlargement/"
+    },
+    {
+      "source": "/video-gallery/",
+      "target": "/education-research/"
+    },
+    {
+      "source": "/book-consultation/",
+      "target": "/contact/"
+    },
+    {
+      "source": "/candidacy-and-safety/",
+      "target": "/breast-enlargement-safety/"
+    },
+    {
+      "source": "/surgical/silicone-breast-implants/",
+      "target": "/breast-implants/"
+    },
+    {
+      "source": "/about-us/",
+      "target": "/meet-doctors/"
+    },
+    {
+      "source": "/doctors/",
+      "target": "/doctors/dr-vikas-singh/"
+    },
+    {
+      "source": "/leadership/dr-sunitha-devaraj/",
+      "target": "/meet-doctors/#leadership"
+    },
+    {
+      "source": "/wiki/breast-augmentation-scars/",
+      "target": "/surgical/breast-augmentation/#scars"
+    },
+    {
+      "source": "/wiki/non-surgical-breast-enlargement/",
+      "target": "/breast-enlargement-without-surgery/"
+    }
+  ],
+  "results": [
+    {
+      "route": "/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/",
+      "title": "Breast Enlargement: Non-Surgical &amp; Surgical Options Explained",
+      "description": "Patient education about surgical and non-surgical breast enlargement — what works, what does not, the risks, and the questions to ask before any decision.",
+      "h1Count": 1,
+      "idCount": 12
+    },
+    {
+      "route": "/surgical-breast-enlargement/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical-breast-enlargement/",
+      "title": "Surgical Breast Enlargement | Quantum Health",
+      "description": "Surgical options can increase breast volume or alter breast shape. Like all surgery, they carry risks, require informed consent and may involve future procedures.",
+      "h1Count": 1,
+      "idCount": 11
+    },
+    {
+      "route": "/non-surgical-breast-enlargement/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical-breast-enlargement/",
+      "title": "Non-Surgical Breast Enlargement | Quantum Health",
+      "description": "Understand what changes appearance, what has evidence for lasting volume, and which breast-enlargement claims are unsupported or unsafe.",
+      "h1Count": 1,
+      "idCount": 10
+    },
+    {
+      "route": "/education-research/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/education-research/",
+      "title": "General Education &amp; Research | Quantum Health",
+      "description": "Shared information on anatomy, comparisons, candidacy, warning signs and the external evidence behind surgical and non-surgical options.",
+      "h1Count": 1,
+      "idCount": 7
+    },
+    {
+      "route": "/surgical/breast-augmentation/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation/",
+      "title": "Breast Augmentation: Implants &amp; Fat Transfer | Quantum Health",
+      "description": "Breast augmentation using implants or autologous fat transfer: treatment planning, preoperative assessment, recovery, risks and the possibility of revision surgery.",
+      "h1Count": 1,
+      "idCount": 21
+    },
+    {
+      "route": "/breast-implants/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/breast-implants/",
+      "title": "Breast Implants: Types, Placement &amp; Long-Term Reality | Quantum Health",
+      "description": "An evidence-aware guide to breast implants — saline and silicone, smooth and textured, shape and profile, placement and incisions, longevity, monitoring and the difference from injectable silicone.",
+      "h1Count": 1,
+      "idCount": 6
+    },
+    {
+      "route": "/breast-implant-safety/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/breast-implant-safety/",
+      "title": "Breast Implant Safety: Rupture, ALCL, Contracture &amp; Monitoring | Quantum Health",
+      "description": "What is actually known about breast implant safety — rupture and silent rupture, capsular contracture, BIA-ALCL, systemic symptoms, screening and the regulator guidance behind monitoring.",
+      "h1Count": 1,
+      "idCount": 6
+    },
+    {
+      "route": "/surgical/fat-transfer-breast-augmentation/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-breast-augmentation/",
+      "title": "Fat Transfer Breast Augmentation: What to Know | Quantum Health",
+      "description": "Fat transfer breast augmentation: how the procedure works, donor-site and liposuction considerations, variable fat retention, recovery and potential complications.",
+      "h1Count": 1,
+      "idCount": 11
+    },
+    {
+      "route": "/surgical/breast-lift/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-lift/",
+      "title": "Breast Lift Surgery (Mastopexy): Shape, Scars &amp; Longevity | Quantum Health",
+      "description": "Breast lift (mastopexy): what it changes — sagging skin, nipple position and breast shape — how it differs from augmentation, scarring, longevity and combination options.",
+      "h1Count": 1,
+      "idCount": 13
+    },
+    {
+      "route": "/surgical/breast-revision/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-revision/",
+      "title": "Breast Revision Surgery: Implant Exchange, Removal &amp; Repair | Quantum Health",
+      "description": "Breast revision surgery: why implants may need revision — capsular contracture, rupture, displacement, asymmetry or a change in preferences — and what revision planning involves.",
+      "h1Count": 1,
+      "idCount": 13
+    },
+    {
+      "route": "/surgical/breast-filler-removal/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-filler-removal/",
+      "title": "Breast Filler Removal: Clearing Injected Fillers &amp; Silicone | Quantum Health",
+      "description": "Breast filler removal: why injected fillers and liquid silicone cause complications, how removal is approached, and what to expect regarding imaging, scars and staged treatment.",
+      "h1Count": 1,
+      "idCount": 13
+    },
+    {
+      "route": "/surgical/breast-reduction/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-reduction/",
+      "title": "Breast Reduction Surgery: Benefits, Techniques &amp; Recovery | Quantum Health",
+      "description": "Breast reduction surgery: how reducing breast volume and weight can relieve physical symptoms, what the procedure involves, scarring, recovery and factors that shape the outcome.",
+      "h1Count": 1,
+      "idCount": 13
+    },
+    {
+      "route": "/surgical/mastectomy-chest-surgery/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/mastectomy-chest-surgery/",
+      "title": "Mastectomy &amp; Chest Contouring Surgery: Patient Information | Quantum Health",
+      "description": "Mastectomy and chest contouring: why surgery is performed, common approaches, recovery and questions for people considering mastectomy, gender-affirming chest surgery or gynaecomastia surgery.",
+      "h1Count": 1,
+      "idCount": 13
+    },
+    {
+      "route": "/surgical/silicone-vs-saline-implants/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/silicone-vs-saline-implants/",
+      "title": "Silicone vs Saline Breast Implants: Differences and Monitoring | Quantum Health",
+      "description": "Compare silicone gel and saline breast implants, including feel, appearance, rupture detection, monitoring and questions to ask your surgeon.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/round-vs-anatomical-implants/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/round-vs-anatomical-implants/",
+      "title": "Round vs Anatomical (Teardrop) Breast Implants | Quantum Health",
+      "description": "Learn how round and teardrop-shaped breast implants differ in shape, rotation risk and appearance, and which questions help you choose.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/implant-size/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/implant-size/",
+      "title": "How to Choose Breast Implant Size Realistically | Quantum Health",
+      "description": "Why cup size is unreliable, how surgeons assess implant volume, and what to consider so your expectations match your anatomy.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/implant-placement/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/implant-placement/",
+      "title": "Breast Implant Placement: Over, Under or Dual Plane | Quantum Health",
+      "description": "Understand where breast implants can be placed, how each position affects appearance, recovery and complications, and what to ask your surgeon.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/implant-longevity/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/implant-longevity/",
+      "title": "How Long Do Breast Implants Last? | Quantum Health",
+      "description": "Breast implants are not lifetime devices. Learn what affects their lifespan, why monitoring matters and when replacement or removal may be needed.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/capsular-contracture/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/capsular-contracture/",
+      "title": "Capsular Contracture After Breast Implants | Quantum Health",
+      "description": "What capsular contracture is, how it is graded, possible causes, symptoms and treatment options after breast implant surgery.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/bia-alcl-implant-illness/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/bia-alcl-implant-illness/",
+      "title": "BIA-ALCL and Breast Implant Illness: What the Evidence Says | Quantum Health",
+      "description": "A calm, factual explanation of BIA-ALCL and breast implant illness, what is known, what is uncertain and when to talk to a doctor.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/mammograms-with-implants/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/mammograms-with-implants/",
+      "title": "Breast Implants and Mammograms: What You Should Know | Quantum Health",
+      "description": "How breast implants affect mammograms and breast screening, what to tell the imaging team and why screening still matters.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/pregnancy-breastfeeding-implants/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/pregnancy-breastfeeding-implants/",
+      "title": "Breast Augmentation, Pregnancy and Breastfeeding | Quantum Health",
+      "description": "How breast augmentation may affect pregnancy, breastfeeding and breast shape, and what to consider if you plan to have children.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/fat-transfer-survival/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-survival/",
+      "title": "Fat Transfer: How Much Fat Actually Survives? | Quantum Health",
+      "description": "Why fat survival after breast fat transfer varies, what affects it, how many sessions may be needed and how to set realistic expectations.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-lift-vs-augmentation/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-lift-vs-augmentation/",
+      "title": "Breast Lift vs Breast Augmentation: Which Do You Need? | Quantum Health",
+      "description": "Understand the difference between a breast lift and augmentation, when each is used, and when they are combined.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-asymmetry/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-asymmetry/",
+      "title": "Breast Asymmetry: What Is Normal and What Can Be Done | Quantum Health",
+      "description": "Most people have some breast asymmetry. Learn what is normal, what causes larger differences and what options exist.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-surgery-warning-signs/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-surgery-warning-signs/",
+      "title": "Warning Signs After Breast Surgery or Injection | Quantum Health",
+      "description": "Know the symptoms after breast surgery, fat transfer or injections that need urgent medical care, and what to do next.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-augmentation-candidacy/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation-candidacy/",
+      "title": "Who Is a Good Candidate for Breast Augmentation? | Quantum Health",
+      "description": "Understand who may be suitable for breast augmentation, who may need to wait, and the health and expectation factors a surgeon assesses.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-augmentation-procedure/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation-procedure/",
+      "title": "Breast Augmentation Step by Step: Before, During and After | Quantum Health",
+      "description": "A plain-language walkthrough of breast augmentation, from the consultation and anaesthesia to the operation, recovery and follow-up.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-augmentation-incisions/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation-incisions/",
+      "title": "Breast Augmentation Incision Options and Trade-Offs | Quantum Health",
+      "description": "Compare inframammary, periareolar and armpit incisions for breast augmentation, including scarring, visibility and practical considerations.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/preparing-for-breast-augmentation/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/preparing-for-breast-augmentation/",
+      "title": "Preparing for Breast Augmentation: A Practical Checklist | Quantum Health",
+      "description": "How to prepare for breast augmentation, covering medical checks, medicines, smoking, home preparation and what to arrange for recovery.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-augmentation-results/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation-results/",
+      "title": "Breast Augmentation Results Over Time: Year One and Beyond | Quantum Health",
+      "description": "How breast augmentation results change from the first weeks to years later, including swelling, settling, ageing and weight change.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/how-breast-implants-are-made/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/how-breast-implants-are-made/",
+      "title": "How Breast Implants Are Made and Regulated | Quantum Health",
+      "description": "What breast implants are made of, how they are regulated as medical devices, and why knowing the manufacturer and model matters.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/implant-profile-width-volume/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/implant-profile-width-volume/",
+      "title": "Breast Implant Profile, Width and Volume Explained | Quantum Health",
+      "description": "How implant profile, base width and volume work together to determine how a breast implant looks, and why volume alone is a poor guide.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/implant-rippling/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/implant-rippling/",
+      "title": "Breast Implant Rippling and Visibility: Causes and Prevention | Quantum Health",
+      "description": "Why some breast implants show visible rippling or edges, who is more likely to be affected and what can reduce the risk.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/implant-surface-texture/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/implant-surface-texture/",
+      "title": "Smooth vs Textured Breast Implants: Why Surface Matters | Quantum Health",
+      "description": "How smooth and textured implant surfaces differ, why texture became a safety issue and what to ask about the surface of any implant.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/implant-records-warranties/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/implant-records-warranties/",
+      "title": "Implant Cards, Registries, Recalls and Warranties | Quantum Health",
+      "description": "Why you should keep your implant card, how registries and recalls work, and what implant warranties usually cover.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-implant-risks/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-implant-risks/",
+      "title": "Breast Implant Risks: An Overview of What Can Go Wrong | Quantum Health",
+      "description": "A balanced overview of the main risks of breast implant surgery, from early complications to long-term issues, and why informed consent matters.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/implant-rupture/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/implant-rupture/",
+      "title": "Breast Implant Rupture: Silent and Visible | Quantum Health",
+      "description": "How breast implants can rupture or leak, why silicone ruptures may go unnoticed, how they are detected and what happens next.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-sensation-changes/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-sensation-changes/",
+      "title": "Nipple and Breast Sensation Changes After Augmentation | Quantum Health",
+      "description": "Why feeling in the nipple and breast can change after implant surgery, how common it is, how long it lasts and when to seek advice.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/early-implant-complications/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/early-implant-complications/",
+      "title": "Early Implant Complications: Infection, Haematoma and Seroma | Quantum Health",
+      "description": "Understand infection, bleeding (haematoma) and fluid collection (seroma) after breast implant surgery, including warning signs and treatment.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/who-should-delay-implants/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/who-should-delay-implants/",
+      "title": "Who Should Delay or Avoid Breast Implants? | Quantum Health",
+      "description": "Situations in which breast implants may be unsuitable or better delayed, including health, lifestyle and expectation-related factors.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/fat-transfer-breast-augmentation/candidacy/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-breast-augmentation/candidacy/",
+      "title": "Fat Transfer Breast Augmentation: Candidacy and Limits | Quantum Health",
+      "description": "Who may be suited to breast fat transfer, who may not, and why donor fat, skin and goals matter.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/fat-transfer-breast-augmentation/procedure/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-breast-augmentation/procedure/",
+      "title": "How Breast Fat Transfer Is Performed | Quantum Health",
+      "description": "A step-by-step explanation of fat harvesting, processing and injection in breast fat transfer, with what to ask a surgeon.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/fat-transfer-breast-augmentation/recovery/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-breast-augmentation/recovery/",
+      "title": "Recovery After Breast Fat Transfer | Quantum Health",
+      "description": "What to expect after breast fat transfer, including swelling, donor-site recovery, garments, activity limits and when to call your surgeon.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/fat-transfer-breast-augmentation/lumps-fat-necrosis/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-breast-augmentation/lumps-fat-necrosis/",
+      "title": "Lumps After Fat Transfer: Fat Necrosis and Oil Cysts | Quantum Health",
+      "description": "Why lumps can form after breast fat transfer, how they are assessed and why any new breast lump should still be checked by a doctor.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/fat-transfer-breast-augmentation/with-implants/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-breast-augmentation/with-implants/",
+      "title": "Combining Fat Transfer With Breast Implants | Quantum Health",
+      "description": "When surgeons combine fat transfer with breast implants, the possible benefits, limits and questions to ask about this composite approach.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-lift/understanding-sagging/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-lift/understanding-sagging/",
+      "title": "Types of Breast Sagging and What a Lift Can Do | Quantum Health",
+      "description": "How surgeons classify breast sagging (ptosis), the difference between true sagging and pseudoptosis, and what a lift can and cannot change.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-lift/incisions-scars/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-lift/incisions-scars/",
+      "title": "Breast Lift Incisions and Scars: What to Expect | Quantum Health",
+      "description": "The main breast lift incision patterns, which sagging each suits, how scars heal and how to look after them.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-lift/recovery/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-lift/recovery/",
+      "title": "Recovery After a Breast Lift | Quantum Health",
+      "description": "What to expect in the days and weeks after a breast lift, including dressings, activity limits, scar care and warning signs.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-lift/risks/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-lift/risks/",
+      "title": "Breast Lift Risks: Scars, Sensation and Healing | Quantum Health",
+      "description": "The main risks of breast lift surgery, including scarring, nipple blood supply, sensation changes, asymmetry and the chance of sagging again.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-lift/protecting-results/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-lift/protecting-results/",
+      "title": "How Long Does a Breast Lift Last? | Quantum Health",
+      "description": "How long breast lift results can last, what causes sagging to return and what you can do to look after your results.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-revision/reasons/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-revision/reasons/",
+      "title": "Why People Need Breast Revision Surgery | Quantum Health",
+      "description": "The most common reasons for breast revision surgery, including implant problems, shape changes and personal choice, and what revision involves.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-revision/removal-exchange/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-revision/removal-exchange/",
+      "title": "Breast Implant Removal and Exchange | Quantum Health",
+      "description": "Compare removing implants, replacing them and removing them with a lift or fat transfer, including how breast shape may change.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-revision/capsule-surgery/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-revision/capsule-surgery/",
+      "title": "Capsulotomy, Capsulectomy and En Bloc Removal | Quantum Health",
+      "description": "The differences between releasing, partly removing and fully removing the scar capsule around a breast implant, and why surgeons choose each.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-revision/malposition/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-revision/malposition/",
+      "title": "Implant Malposition: Bottoming Out and Symmastia | Quantum Health",
+      "description": "What it means when implants move out of position, what causes it and the options for correcting it.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-revision/preparing/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-revision/preparing/",
+      "title": "Preparing for Breast Revision Surgery | Quantum Health",
+      "description": "How to prepare for revision breast surgery, covering records, second opinions, realistic expectations and questions to ask.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-filler-removal/why-removal/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-filler-removal/why-removal/",
+      "title": "Why Breast Filler or Injection Removal May Be Needed | Quantum Health",
+      "description": "Signs that breast injections may be causing problems, what complications look like and why early medical assessment matters.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-filler-removal/assessment/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-filler-removal/assessment/",
+      "title": "How Doctors Assess Breasts After Injections | Quantum Health",
+      "description": "What to expect when a doctor assesses breast injections, including history, examination, imaging and why the substance identity matters.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-filler-removal/removal-options/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-filler-removal/removal-options/",
+      "title": "Options for Removing Breast Filler | Quantum Health",
+      "description": "Approaches to treating breast filler complications, including dissolving, drainage and surgical removal, and when each may be considered.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-filler-removal/permanent-unknown/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-filler-removal/permanent-unknown/",
+      "title": "Permanent or Unknown Breast Injections | Quantum Health",
+      "description": "Why permanent or unidentified breast injections such as liquid silicone or oils are hard to treat, and what specialists may consider.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-filler-removal/after-removal/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-filler-removal/after-removal/",
+      "title": "After Breast Filler Removal: Recovery and Follow-Up | Quantum Health",
+      "description": "What to expect after treatment for breast filler complications, including recovery, healing, scars, screening and possible further procedures.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-reduction/candidacy/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-reduction/candidacy/",
+      "title": "Who Is a Candidate for Breast Reduction? | Quantum Health",
+      "description": "The symptoms, health factors and expectations that surgeons consider when assessing suitability for breast reduction surgery.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-reduction/techniques/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-reduction/techniques/",
+      "title": "Breast Reduction Techniques and Scars | Quantum Health",
+      "description": "The main breast reduction techniques, including inverted-T, vertical and liposuction-assisted methods, and how they differ in scars and suitability.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-reduction/recovery/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-reduction/recovery/",
+      "title": "Recovery After Breast Reduction | Quantum Health",
+      "description": "What to expect after breast reduction, including pain, swelling, dressings, activity limits, scar care and warning signs.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-reduction/risks/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-reduction/risks/",
+      "title": "Breast Reduction Risks and Trade-offs | Quantum Health",
+      "description": "The main risks and trade-offs of breast reduction surgery, from scarring and nipple blood supply to sensation and breastfeeding.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/breast-reduction/outcomes/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/breast-reduction/outcomes/",
+      "title": "Life After Breast Reduction: Outcomes and Long-Term Care | Quantum Health",
+      "description": "What research and patients report about life after breast reduction, including pain relief, exercise, satisfaction and long-term breast care.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/mastectomy-chest-surgery/why-chest-surgery-is-done/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/mastectomy-chest-surgery/why-chest-surgery-is-done/",
+      "title": "Why Chest Surgery Is Done | Quantum Health",
+      "description": "An overview of the main reasons for chest and breast removal or reshaping surgery, and how contouring fits into each.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/mastectomy-chest-surgery/types-of-mastectomy/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/mastectomy-chest-surgery/types-of-mastectomy/",
+      "title": "Types of Mastectomy and Chest Shape | Quantum Health",
+      "description": "The main types of mastectomy, how each affects the chest and what options exist afterwards, including reconstruction or a flat chest.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/mastectomy-chest-surgery/contouring-after-mastectomy/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/mastectomy-chest-surgery/contouring-after-mastectomy/",
+      "title": "Chest Contouring After Mastectomy | Quantum Health",
+      "description": "Options for shaping the chest after mastectomy, including flat closure, revision of excess skin or scars, fat grafting and recovery.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/mastectomy-chest-surgery/gender-affirming-chest-surgery/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/mastectomy-chest-surgery/gender-affirming-chest-surgery/",
+      "title": "Gender-Affirming Chest Surgery: An Overview | Quantum Health",
+      "description": "A respectful, educational overview of masculinising chest surgery, including techniques, candidacy standards, recovery and risks.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/surgical/mastectomy-chest-surgery/gynaecomastia/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/surgical/mastectomy-chest-surgery/gynaecomastia/",
+      "title": "Gynaecomastia: Causes and Surgical Options | Quantum Health",
+      "description": "What gynaecomastia is, common causes, when to see a doctor, how surgery works and what recovery involves.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/trending-options/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/trending-options/",
+      "title": "Trending Options For Non-Surgical Breast Enlargement | Quantum Health",
+      "description": "A neutral comparison of injectable fillers, biostimulators, threads, PRP and regenerative claims for non-surgical breast enlargement, including evidence limits and safety questions.",
+      "h1Count": 1,
+      "idCount": 28
+    },
+    {
+      "route": "/breast-enlargement-without-surgery/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/breast-enlargement-without-surgery/",
+      "title": "Breast Enlargement Without Surgery: What Works — Evidence Guide | Quantum Health",
+      "description": "An evidence-based scorecard of more than 20 popular breast enlargement methods — what adds real volume, what only changes appearance, and what to avoid.",
+      "h1Count": 1,
+      "idCount": 27
+    },
+    {
+      "route": "/non-surgical/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/",
+      "title": "Non-Surgical Breast Enhancement: Options &amp; Safety | Quantum Health",
+      "description": "Explore non-surgical breast enhancement options — dermal fillers, PRP, threads, Sculptra and biostimulators — with their evidence, limitations and safety considerations.",
+      "h1Count": 1,
+      "idCount": 13
+    },
+    {
+      "route": "/non-surgical/dermal-fillers/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/dermal-fillers/",
+      "title": "Breast fillers: understand the risks | Quantum Health",
+      "description": "Clear, patient-friendly information about breast fillers, their uncertain safety, possible risks and questions to ask before treatment.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/breast-threads/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/breast-threads/",
+      "title": "Breast Thread Procedures: Uses &amp; Limitations | Quantum Health",
+      "description": "PDO cog threads and thread-based aesthetic procedures: intended effects, product-specific indications, limitations and potential risks.",
+      "h1Count": 1,
+      "idCount": 11
+    },
+    {
+      "route": "/non-surgical/mono-threads/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/mono-threads/",
+      "title": "Mono Threads: Uses and Limitations | Quantum Health",
+      "description": "What mono threads are, how they differ from cog threads in design and intended mechanical effect, and why breast-enlargement claims require evidence.",
+      "h1Count": 1,
+      "idCount": 6
+    },
+    {
+      "route": "/non-surgical/prp/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/prp/",
+      "title": "PRP and Breast Enhancement: Evidence Explained | Quantum Health",
+      "description": "How platelet-rich plasma (PRP) is prepared, what it is intended to do, and why evidence and regulatory requirements matter for any breast-enhancement claim.",
+      "h1Count": 1,
+      "idCount": 11
+    },
+    {
+      "route": "/non-surgical/biostimulators/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/biostimulators/",
+      "title": "Biostimulators: Collagen-Stimulating Treatments | Quantum Health",
+      "description": "Biostimulators are a broad category intended to stimulate a tissue response for selected indications. Their ingredients, authorised uses and safety profiles vary.",
+      "h1Count": 1,
+      "idCount": 6
+    },
+    {
+      "route": "/non-surgical/sculptra-plla/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/sculptra-plla/",
+      "title": "Sculptra and PLLA: Uses, Safety &amp; Evidence | Quantum Health",
+      "description": "Sculptra and poly-L-lactic acid injectables: intended approved uses, the difference between collagen-stimulation claims and breast augmentation, and key safety points.",
+      "h1Count": 1,
+      "idCount": 6
+    },
+    {
+      "route": "/non-surgical/regenerative-medicine/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/regenerative-medicine/",
+      "title": "Stem Cells and Regenerative Medicine | Quantum Health",
+      "description": "Stem cells and regenerative products are the subject of ongoing research. What “regenerative” does and does not establish, and why regulatory status matters.",
+      "h1Count": 1,
+      "idCount": 6
+    },
+    {
+      "route": "/non-surgical/what-breast-enlargement-means/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/what-breast-enlargement-means/",
+      "title": "What Does Breast Enlargement Mean? Volume vs Appearance | Quantum Health",
+      "description": "The difference between a real increase in breast volume and a temporary change in how the breasts look, and why it matters when judging claims.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/bras-posture-clothing/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/bras-posture-clothing/",
+      "title": "Bras, Posture and Clothing: Changing How Breasts Look | Quantum Health",
+      "description": "Practical, low-risk ways to change the appearance of your bust through bra fit, posture and clothing, and why fit matters for comfort.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/hormones-breast-size/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/hormones-breast-size/",
+      "title": "Hormones and Natural Breast Size: What Is Known | Quantum Health",
+      "description": "How hormones, genetics and life stages shape natural breast size, and why hormone products are not a safe route to enlargement.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/weight-breast-size/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/weight-breast-size/",
+      "title": "Weight, Body Fat and Breast Size | Quantum Health",
+      "description": "How gaining or losing weight changes breast size and shape, and why weight change is not a targeted or controllable way to enlarge breasts.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/unhappy-breast-size/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/unhappy-breast-size/",
+      "title": "Unhappy With Your Breast Size: Next Steps | Quantum Health",
+      "description": "Support for people who feel unhappy about breast size, including how to think about the feeling, what helps and when to seek advice.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/treatments-at-a-glance/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/treatments-at-a-glance/",
+      "title": "Non-Surgical Breast Treatments at a Glance | Quantum Health",
+      "description": "A plain overview of fillers, threads, PRP, biostimulators and regenerative approaches, what each is designed for and the main limitation of each.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/appearance-vs-volume/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/appearance-vs-volume/",
+      "title": "Appearance vs Volume: Why Results Are Temporary | Quantum Health",
+      "description": "Why some non-surgical breast treatments may change how the breasts look briefly without adding lasting volume, and how to avoid being misled.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/reading-the-evidence/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/reading-the-evidence/",
+      "title": "How to Read Evidence on Non-Surgical Breast Treatments | Quantum Health",
+      "description": "A practical guide to judging studies, reviews and testimonials on non-surgical breast enlargement, including common weaknesses.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/regulatory-status/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/regulatory-status/",
+      "title": "Approved vs Off-Label Use: Regulatory Status | Quantum Health",
+      "description": "What it means for a product to be approved, cleared or used off-label, and why it matters for non-surgical breast treatments.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/questions-red-flags/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/questions-red-flags/",
+      "title": "Questions and Red Flags Before Breast Treatment | Quantum Health",
+      "description": "A practical checklist of questions to ask a clinic offering non-surgical breast treatments, and the warning signs that should make you pause.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/hyaluronic-acid-fillers/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/hyaluronic-acid-fillers/",
+      "title": "Hyaluronic Acid Fillers: Uses and Limits | Quantum Health",
+      "description": "What hyaluronic acid fillers are, how they work, their usual approved uses and why those approvals do not extend to breast enlargement.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/why-breast-fillers-differ/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/why-breast-fillers-differ/",
+      "title": "Why the Breast Is Not Like the Face: Filler Safety | Quantum Health",
+      "description": "The practical and safety reasons why injectable fillers designed for the face are difficult to use for breast enlargement.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/filler-complications/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/filler-complications/",
+      "title": "Complications of Breast Filler Injections | Quantum Health",
+      "description": "The potential complications of breast filler injections, signs to watch for and how doctors may approach treatment.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/fillers-and-screening/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/fillers-and-screening/",
+      "title": "Breast Fillers and Screening: What to Know | Quantum Health",
+      "description": "How injected breast fillers can appear on mammograms, ultrasound and MRI, and why you should tell your imaging team.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/fillers-options-compared/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/fillers-options-compared/",
+      "title": "Fillers vs Fat Transfer and Implants | Quantum Health",
+      "description": "A balanced comparison of fillers with fat transfer, implants and non-medical options for people seeking a change in breast fullness.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/breast-threads-types/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/breast-threads-types/",
+      "title": "What Are Breast Threads? Types and Purpose | Quantum Health",
+      "description": "An introduction to thread procedures sometimes offered for the breast, the materials used and what they are designed to do.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/breast-threads-results/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/breast-threads-results/",
+      "title": "What Breast Threads Can and Cannot Do | Quantum Health",
+      "description": "A realistic look at the possible effects of breast threads, including mild lifting or skin support, and why they do not substitute for surgery.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/breast-threads-procedure/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/breast-threads-procedure/",
+      "title": "Breast Thread Procedure and Recovery | Quantum Health",
+      "description": "How breast thread procedures are described, what the experience may involve, typical aftercare and when to contact a doctor.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/breast-threads-risks/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/breast-threads-risks/",
+      "title": "Risks of Breast Thread Procedures | Quantum Health",
+      "description": "The potential complications of breast threads, including infection, visible or migrating threads, dimpling and asymmetry, and how they may be managed.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/threads-vs-breast-lift/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/threads-vs-breast-lift/",
+      "title": "Breast Threads vs a Surgical Breast Lift | Quantum Health",
+      "description": "How thread procedures differ from surgical breast lift in what they can achieve, how long they last, risks and cost considerations.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/mono-threads-basics/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/mono-threads-basics/",
+      "title": "What Are Mono Threads? Smooth PDO Threads | Quantum Health",
+      "description": "An introduction to mono threads, smooth absorbable threads used in aesthetic medicine, what they are meant to do and how they differ from lifting threads.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/mono-vs-cog-threads/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/mono-vs-cog-threads/",
+      "title": "Mono Threads vs Cog Threads: The Difference | Quantum Health",
+      "description": "How smooth mono threads differ from barbed cog threads in design, intended effect and typical uses.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/mono-threads-collagen/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/mono-threads-collagen/",
+      "title": "Collagen Stimulation and Mono Threads | Quantum Health",
+      "description": "A cautious look at the theory and evidence behind collagen stimulation from absorbable threads, and what it can and cannot mean for the breast.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/mono-threads-procedure/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/mono-threads-procedure/",
+      "title": "Mono Thread Treatment and Aftercare | Quantum Health",
+      "description": "What the mono thread process typically involves, usual aftercare and what to expect about duration of effects.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/mono-threads-risks/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/mono-threads-risks/",
+      "title": "Mono Thread Risks and Who Should Avoid Them | Quantum Health",
+      "description": "The possible side effects of mono threads in the breast, who may be at higher risk and the questions to ask before treatment.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/what-is-prp/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/what-is-prp/",
+      "title": "What Is PRP? Platelet-Rich Plasma Explained | Quantum Health",
+      "description": "A plain explanation of platelet-rich plasma, how it is made from your own blood and why preparation methods differ.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/prp-uses/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/prp-uses/",
+      "title": "Where Is PRP Used? Evidence by Area | Quantum Health",
+      "description": "The medical settings where PRP is used, how strong the evidence is in each and why that evidence does not extend to breast enlargement.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/prp-fat-transfer/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/prp-fat-transfer/",
+      "title": "PRP With Fat Transfer: What Is Known | Quantum Health",
+      "description": "Why some surgeons add PRP to breast fat transfer, what the theory is and how limited the evidence remains.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/prp-safety/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/prp-safety/",
+      "title": "Is PRP Safe? Risks and Quality Standards | Quantum Health",
+      "description": "The risks of PRP injections, why preparation quality matters and how to judge whether a clinic follows safe standards.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/prp-claims/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/prp-claims/",
+      "title": "Evaluating PRP Breast Enhancement Claims | Quantum Health",
+      "description": "How to judge PRP breast enhancement marketing, the warning signs of overstated claims and where to turn for balanced advice.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/biostimulators/what-are-biostimulators/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/biostimulators/what-are-biostimulators/",
+      "title": "What Are Biostimulators? Fillers Compared | Quantum Health",
+      "description": "An introduction to collagen-stimulating injectables, how they differ from traditional fillers and why they are not breast enlargement treatments.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/biostimulators/approved-uses/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/biostimulators/approved-uses/",
+      "title": "Biostimulator Approved Uses and Breast Limits | Quantum Health",
+      "description": "What biostimulating products are typically approved for, how approval is specific to use and area, and what that means for breast treatments.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/biostimulators/how-collagen-stimulation-works/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/biostimulators/how-collagen-stimulation-works/",
+      "title": "How Collagen-Stimulating Injectables Work | Quantum Health",
+      "description": "The biology behind collagen-stimulating injectables, why results appear gradually and what that means for expectations and repeat treatment.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/biostimulators/risks/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/biostimulators/risks/",
+      "title": "Biostimulator Risks: Nodules and Delayed Reactions | Quantum Health",
+      "description": "The potential complications of collagen-stimulating injectables, including delayed nodules, and why technique and product knowledge matter.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/biostimulators/chest-skin-vs-breast-volume/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/biostimulators/chest-skin-vs-breast-volume/",
+      "title": "Chest Skin Quality vs Breast Volume | Quantum Health",
+      "description": "How treatments sold for the chest or décolletage differ from breast enlargement, and how to interpret claims about firmness and fullness.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/sculptra-plla/what-is-plla/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/sculptra-plla/what-is-plla/",
+      "title": "What Is Sculptra and PLLA? | Quantum Health",
+      "description": "An introduction to PLLA, the material in products such as Sculptra, how it is supplied, how it works and what it is used for.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/sculptra-plla/approvals-evidence/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/sculptra-plla/approvals-evidence/",
+      "title": "Sculptra and PLLA: Approvals, Evidence and Breast Use | Quantum Health",
+      "description": "What PLLA products are approved for, what research supports and why breast use is outside the established evidence.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/sculptra-plla/preparation-technique/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/sculptra-plla/preparation-technique/",
+      "title": "PLLA Preparation and Injection Technique | Quantum Health",
+      "description": "The role of reconstitution, dilution and injection technique in PLLA treatment, and why these details are relevant to safety.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/sculptra-plla/nodules-complications/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/sculptra-plla/nodules-complications/",
+      "title": "PLLA Nodules and Other Complications | Quantum Health",
+      "description": "The main risks of PLLA injections, including delayed nodules, how they are managed and when to seek help.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/sculptra-plla/realistic-expectations/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/sculptra-plla/realistic-expectations/",
+      "title": "Sculptra for the Chest or Breast: Expectations | Quantum Health",
+      "description": "What people may reasonably expect, and not expect, from PLLA injections in the chest or breast area, and the alternatives for those seeking volume.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/regenerative-medicine/stem-cell-terms/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/regenerative-medicine/stem-cell-terms/",
+      "title": "Stem Cells and Regenerative Medicine: Key Terms | Quantum Health",
+      "description": "A plain-language guide to stem cells, regenerative medicine and the terms used in breast enhancement marketing.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/regenerative-medicine/marketing-claims-evidence/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/regenerative-medicine/marketing-claims-evidence/",
+      "title": "Stem Cell Breast Enlargement: Marketing vs Evidence | Quantum Health",
+      "description": "What clinics mean by stem cell breast augmentation, what the research actually shows and why regulators urge caution.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/regenerative-medicine/cell-assisted-fat-grafting/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/regenerative-medicine/cell-assisted-fat-grafting/",
+      "title": "Cell-Assisted Fat Grafting: Research Explained | Quantum Health",
+      "description": "What cell-assisted lipotransfer is, why researchers study it, what early studies suggest and why it remains investigational.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/regenerative-medicine/safety-unproven-treatments/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/regenerative-medicine/safety-unproven-treatments/",
+      "title": "Safety Concerns With Unproven Stem Cell Treatments | Quantum Health",
+      "description": "The risks of unapproved stem cell products and “stem cell tourism”, and how to protect yourself when considering a regenerative treatment.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/regenerative-medicine/clinical-trials/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/regenerative-medicine/clinical-trials/",
+      "title": "Clinical Trials for Breast Regenerative Treatments | Quantum Health",
+      "description": "What a clinical trial is, how participation works, how to check a trial is legitimate and what questions to ask before joining.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/non-surgical/creams-pills-massage/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/creams-pills-massage/",
+      "title": "Do Breast Enlargement Creams, Pills and Massage Work? | Quantum Health",
+      "description": "What the evidence says about breast enlargement creams, herbal pills, massage, exercises and suction devices, and why most claims are unsupported.",
+      "h1Count": 1,
+      "idCount": 10
+    },
+    {
+      "route": "/non-surgical/unsafe-breast-injections/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/unsafe-breast-injections/",
+      "title": "Unsafe Breast Injections: Fillers, Liquid Silicone and Unknown Substances | Quantum Health",
+      "description": "Understand why breast injections of liquid silicone, oils or non-approved fillers can cause permanent harm, and what to do if you have already had them.",
+      "h1Count": 1,
+      "idCount": 10
+    },
+    {
+      "route": "/non-surgical/breast-enlargement-myths/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/non-surgical/breast-enlargement-myths/",
+      "title": "Seven Myths About Non-Surgical Breast Enlargement | Quantum Health",
+      "description": "Common myths about breast threads, fillers, PRP, creams and “natural” enlargement, and what the evidence actually says.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/understanding-breast-enlargement/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/understanding-breast-enlargement/",
+      "title": "Understanding Breast Enlargement: An Evidence-Aware Overview | Quantum Health",
+      "description": "What breast enlargement means, the difference between real tissue growth and temporary appearance change, the main routes to more volume, and how to read the evidence behind any claim.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/breast-anatomy/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/breast-anatomy/",
+      "title": "Breast Anatomy Explained: Tissue, Ligaments and Blood Supply | Quantum Health",
+      "description": "A clear guide to breast anatomy — glandular and fatty tissue, Cooper’s ligaments, skin envelope, blood supply, nerves and lymph drainage — and why each structure matters for enlargement.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/breast-enhancement-comparison/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/breast-enhancement-comparison/",
+      "title": "Breast Enhancement Options Compared: Surgical vs Non-Surgical | Quantum Health",
+      "description": "A side-by-side comparison of breast enhancement options — dermal fillers, PRP, threads, Sculptra, stem cells, implants and fat transfer — and their key limitations.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/breast-enlargement-safety/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/breast-enlargement-safety/",
+      "title": "Breast Enlargement Safety: Candidacy, Risks and Warning Signs | Quantum Health",
+      "description": "A safety overview across every breast enlargement route — candidacy and contraindications, the risks common to each option, when to seek urgent care, and the questions that reveal a safe clinic.",
+      "h1Count": 1,
+      "idCount": 13
+    },
+    {
+      "route": "/references/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/references/",
+      "title": "Clinical Studies, Reviews and Research References | Quantum Health",
+      "description": "A consolidated bibliography of every source indexed by this website — FDA, NHS, Cochrane, ASPS, BAPRAS, BAAPS, StatPearls, plus the complete PubMed Central record set.",
+      "h1Count": 1,
+      "idCount": 15
+    },
+    {
+      "route": "/glossary/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/glossary/",
+      "title": "Glossary of Medical Terms | Quantum Health",
+      "description": "Plain-language definitions of the terms used across this site — implant types, capsular contracture, BIA-ALCL, fat transfer, mastopexy, revision surgery and more.",
+      "h1Count": 1,
+      "idCount": 42
+    },
+    {
+      "route": "/faqs/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/faqs/",
+      "title": "Breast Enlargement FAQs: 15 Questions Answered | Quantum Health",
+      "description": "Clear answers to 15 common questions about surgical and non-surgical breast enlargement, including safety, recovery, longevity and choosing a clinician.",
+      "h1Count": 1,
+      "idCount": 36
+    },
+    {
+      "route": "/breast-surgeon-credentials/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/breast-surgeon-credentials/",
+      "title": "How to Check a Breast Surgeon’s Credentials in India | Quantum Health",
+      "description": "A practical checklist for verifying a doctor’s registration, specialist training and facility before breast enlargement surgery in India.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/breast-augmentation-consultation-checklist/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/breast-augmentation-consultation-checklist/",
+      "title": "Breast Augmentation Consultation Checklist | Quantum Health",
+      "description": "A printable checklist of what to bring, ask and look for at a breast augmentation consultation, so you leave informed rather than rushed.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/breast-surgery-costs/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/breast-surgery-costs/",
+      "title": "Understanding the Costs of Breast Surgery | Quantum Health",
+      "description": "What typically makes up the cost of breast augmentation, what to check is included, and how to avoid hidden costs. No prices quoted.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/research/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/research/",
+      "title": "Breast Enlargement Research Library | Quantum Health",
+      "description": "Published breast enlargement studies, systematic reviews, regulator guidance and searchable PMC citations, with external source attribution and evidence limitations.",
+      "h1Count": 1,
+      "idCount": 173
+    },
+    {
+      "route": "/blogs/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/",
+      "title": "Breast Enlargement Blogs | Quantum Health",
+      "description": "Evidence-aware breast enlargement education and illustrative patient-perspective articles.",
+      "h1Count": 1,
+      "idCount": 9
+    },
+    {
+      "route": "/gallery/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/gallery/",
+      "title": "Quantum Health Gallery",
+      "description": "View Quantum Health clinic spaces and public gallery media, including images and videos of shared areas.",
+      "h1Count": 1,
+      "idCount": 22
+    },
+    {
+      "route": "/blogs/breast-enlargement-complete-guide/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/breast-enlargement-complete-guide/",
+      "title": "Breast Enlargement: A Complete Guide to Surgical and Non-Surgical Options | Quantum Health",
+      "description": "An evidence-aware guide to surgical and non-surgical breast enlargement options, limitations, safety and questions to ask.",
+      "h1Count": 1,
+      "idCount": 16
+    },
+    {
+      "route": "/blogs/breast-implants-vs-fat-transfer/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/breast-implants-vs-fat-transfer/",
+      "title": "Breast Implants vs Fat Transfer — Which Option Is Right for You? | Quantum Health",
+      "description": "Compare breast implants and fat transfer: volume, recovery, risks, scarring and long-term expectations.",
+      "h1Count": 1,
+      "idCount": 16
+    },
+    {
+      "route": "/blogs/non-surgical-breast-enlargement/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/non-surgical-breast-enlargement/",
+      "title": "Non-Surgical Breast Enlargement — What Actually Works? | Quantum Health",
+      "description": "Evidence-aware guidance on non-surgical enlargement claims, temporary appearance changes and unsafe injections.",
+      "h1Count": 1,
+      "idCount": 16
+    },
+    {
+      "route": "/blogs/breast-augmentation-recovery/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/breast-augmentation-recovery/",
+      "title": "Breast Augmentation Recovery — Week-by-Week Expectations | Quantum Health",
+      "description": "A week-by-week educational overview of breast augmentation recovery, aftercare, restrictions and warning signs.",
+      "h1Count": 1,
+      "idCount": 16
+    },
+    {
+      "route": "/blogs/breast-enlargement-safety/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/breast-enlargement-safety/",
+      "title": "Breast Enlargement Safety — Risks, Complications and Questions to Ask | Quantum Health",
+      "description": "Risks, monitoring, informed consent and clinic red flags for people considering breast enlargement.",
+      "h1Count": 1,
+      "idCount": 16
+    },
+    {
+      "route": "/blogs/considering-breast-enlargement/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/considering-breast-enlargement/",
+      "title": "I Was Considering Breast Enlargement - Here Are the Questions I Wanted Answered | Quantum Health",
+      "description": "Fictional educational scenario — not a real patient testimonial. An illustrative, educational patient-perspective scenario about informed breast enlargement decisions.",
+      "h1Count": 1,
+      "idCount": 16
+    },
+    {
+      "route": "/blogs/first-breast-augmentation-consultation/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/first-breast-augmentation-consultation/",
+      "title": "What I Wish I Knew Before My First Breast Augmentation Consultation | Quantum Health",
+      "description": "Fictional educational scenario — not a real patient testimonial. An illustrative, educational patient-perspective scenario about informed breast enlargement decisions.",
+      "h1Count": 1,
+      "idCount": 16
+    },
+    {
+      "route": "/blogs/breast-augmentation-recovery-diary/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/breast-augmentation-recovery-diary/",
+      "title": "My Breast Augmentation Recovery Diary — The First Six Weeks | Quantum Health",
+      "description": "Fictional educational scenario — not a real patient testimonial. An illustrative, educational patient-perspective scenario about informed breast enlargement decisions.",
+      "h1Count": 1,
+      "idCount": 16
+    },
+    {
+      "route": "/blogs/natural-results-implants-vs-fat-transfer/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/natural-results-implants-vs-fat-transfer/",
+      "title": "I Wanted Natural-Looking Results — How I Compared Implants and Fat Transfer | Quantum Health",
+      "description": "Fictional educational scenario — not a real patient testimonial. An illustrative, educational patient-perspective scenario about informed breast enlargement decisions.",
+      "h1Count": 1,
+      "idCount": 16
+    },
+    {
+      "route": "/blogs/breast-enlargement-self-confidence/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/blogs/breast-enlargement-self-confidence/",
+      "title": "Breast Enlargement and Self-Confidence — How I Learned to Make My Own Decision | Quantum Health",
+      "description": "Fictional educational scenario — not a real patient testimonial. An illustrative, educational patient-perspective scenario about informed breast enlargement decisions.",
+      "h1Count": 1,
+      "idCount": 16
+    },
+    {
+      "route": "/meet-doctors/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/meet-doctors/",
+      "title": "Meet Doctors | Breast Enlargement Guide",
+      "description": "Learn about this patient-education website on breast-enlargement options, evidence, limitations, and safety.",
+      "h1Count": 1,
+      "idCount": 11
+    },
+    {
+      "route": "/contact/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/contact/",
+      "title": "Contact Us &amp; Appointment Enquiries | Quantum Health",
+      "description": "Contact Quantum Health about breast enlargement: Hong Kong head office, La Crown and Ritz in Bengaluru, Badr Al Samaa Medical Center in Dubai, click-to-call numbers and an appointment enquiry form.",
+      "h1Count": 1,
+      "idCount": 33
+    },
+    {
+      "route": "/locations/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/locations/",
+      "title": "Our Global Locations | Quantum Health",
+      "description": "Quantum Health global contact network: Hong Kong head office in Tuen Mun, Bengaluru branches at La Crown Jayanagar and Ritz, and Badr Al Samaa Medical Center in Bur Dubai, with telephone numbers and map links.",
+      "h1Count": 1,
+      "idCount": 10
+    },
+    {
+      "route": "/privacy-policy/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/privacy-policy/",
+      "title": "Privacy Policy | Quantum Health",
+      "description": "How the Quantum Health website handles personal information submitted through its contact form.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/cookie-policy/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/cookie-policy/",
+      "title": "Cookie Policy | Quantum Health",
+      "description": "How the Quantum Health website uses cookies and similar technologies, and how consent is managed.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/terms-of-use/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/terms-of-use/",
+      "title": "Terms of Use | Quantum Health",
+      "description": "The terms governing use of the Quantum Health website and its educational content.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/medical-disclaimer/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/medical-disclaimer/",
+      "title": "Medical Disclaimer | Quantum Health",
+      "description": "The medical disclaimer for content published on the Quantum Health website.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/doctors/dr-vikas-singh/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/doctors/dr-vikas-singh/",
+      "title": "Dr. Vikas Singh | Quantum Health",
+      "description": "Educational directory profile for Dr. Vikas Singh. Current details require confirmation with the clinic team.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/doctors/dr-surindher-dsa/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/doctors/dr-surindher-dsa/",
+      "title": "Dr. Surindher D.S.A | Quantum Health",
+      "description": "Educational directory profile for Dr. Surindher D.S.A. Current details require confirmation with the clinic team.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/doctors/dr-amod-rao/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/doctors/dr-amod-rao/",
+      "title": "Dr. Amod Rao | Quantum Health",
+      "description": "Educational directory profile for Dr. Amod Rao. Current details require confirmation with the clinic team.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/doctors/dr-arivazhagan/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/doctors/dr-arivazhagan/",
+      "title": "Dr. Arivazhagan | Quantum Health",
+      "description": "Educational directory profile for Dr. Arivazhagan. Current details require confirmation with the clinic team.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/doctors/dr-subramini/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/doctors/dr-subramini/",
+      "title": "Dr. Subramini | Quantum Health",
+      "description": "Educational directory profile for Dr. Subramini. Current details require confirmation with the clinic team.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/doctors/dr-dr-sekhar/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/doctors/dr-dr-sekhar/",
+      "title": "Dr. D R Sekhar | Quantum Health",
+      "description": "Educational directory profile for Dr. D R Sekhar. Current details require confirmation with the clinic team.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/doctors/dr-nandita/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/doctors/dr-nandita/",
+      "title": "Dr. Nandita | Quantum Health",
+      "description": "Educational directory profile for Dr. Nandita. Current details require confirmation with the clinic team.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/doctors/dr-alisha-khan/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/doctors/dr-alisha-khan/",
+      "title": "Dr. Alisha Khan | Quantum Health",
+      "description": "Educational directory profile for Dr. Alisha Khan. Current details require confirmation with the clinic team.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/doctors/dr-madhusudhan-vl/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/doctors/dr-madhusudhan-vl/",
+      "title": "Dr. Madhusudhan V.L | Quantum Health",
+      "description": "Educational directory profile for Dr. Madhusudhan V.L. Current details require confirmation with the clinic team.",
+      "h1Count": 1,
+      "idCount": 5
+    },
+    {
+      "route": "/doctors/dr-rutuja-r-athawale/",
+      "canonical": "https://nonsurgicalbreastenlargement.in/doctors/dr-rutuja-r-athawale/",
+      "title": "Dr. Rutuja R. Athawale | Quantum Health",
+      "description": "Educational directory profile for Dr. Rutuja R. Athawale. Current details require confirmation with the clinic team.",
+      "h1Count": 1,
+      "idCount": 5
+    }
+  ],
+  "failures": [],
+  "warnings": [
+    {
+      "source": "/",
+      "target": "https://nonsurgicalbreastenlargement.in/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical-breast-enlargement/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical-breast-enlargement/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical-breast-enlargement/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical-breast-enlargement/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical-breast-enlargement/",
+      "target": "https://www.fda.gov/medical-devices/implants-and-prosthetics/breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical-breast-enlargement/",
+      "target": "https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/breast-enlargement/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/non-surgical-breast-enlargement/",
+      "target": "https://nonsurgicalbreastenlargement.in/non-surgical-breast-enlargement/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/non-surgical-breast-enlargement/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/non-surgical-breast-enlargement/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/education-research/",
+      "target": "https://nonsurgicalbreastenlargement.in/education-research/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/education-research/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/education-research/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/candidates",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/procedure",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/recovery",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/results",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/safety",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/cost",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/news/plastic-surgery-statistics",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://nonsurgicalbreastenlargement.in/breast-implants/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/#article-18563.s1",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/#article-18563.s2",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/#article-18563.s3",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/#article-18563.s4",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/#article-18563.s5",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/#article-18563.s6",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.plasticsurgery.org/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/candidates",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/consultation",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/questions",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/cost",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implants/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://nonsurgicalbreastenlargement.in/breast-implant-safety/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.fda.gov/medical-devices/implants-and-prosthetics/breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.fda.gov/medical-devices/implants-and-prosthetics/breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.fda.gov/medical-devices/breast-implants/types-breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.fda.gov/medical-devices/breast-implants/risks-and-complications-breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.fda.gov/medical-devices/breast-implants/things-consider-getting-breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.fda.gov/medical-devices/breast-implants/breast-implant-surgery",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/breast-implants-certain-labeling-recommendations-improve-patient-communication",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.cochranelibrary.com/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD007258.pub3/full",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD010895.pub2/full",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD013821.pub2/full",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD016344/full",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD015961/full",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/breast-implant-safety/",
+      "target": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD011966/full",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-breast-augmentation/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-breast-augmentation/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-breast-augmentation/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-breast-augmentation/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/fat-transfer-breast-augmentation",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-lift/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-lift/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-lift/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-lift/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-revision/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-revision/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-revision/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-revision/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-filler-removal/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-filler-removal/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-filler-removal/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-filler-removal/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-reduction/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-reduction/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-reduction/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-reduction/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/mastectomy-chest-surgery/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/mastectomy-chest-surgery/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/mastectomy-chest-surgery/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/mastectomy-chest-surgery/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/silicone-vs-saline-implants/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/silicone-vs-saline-implants/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/silicone-vs-saline-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/silicone-vs-saline-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/round-vs-anatomical-implants/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/round-vs-anatomical-implants/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/round-vs-anatomical-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/round-vs-anatomical-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-size/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/implant-size/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-size/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-size/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-placement/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/implant-placement/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-placement/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-placement/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-longevity/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/implant-longevity/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-longevity/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-longevity/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/capsular-contracture/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/capsular-contracture/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/capsular-contracture/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/capsular-contracture/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/bia-alcl-implant-illness/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/bia-alcl-implant-illness/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/bia-alcl-implant-illness/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/bia-alcl-implant-illness/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/mammograms-with-implants/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/mammograms-with-implants/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/mammograms-with-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/mammograms-with-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/pregnancy-breastfeeding-implants/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/pregnancy-breastfeeding-implants/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/pregnancy-breastfeeding-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/pregnancy-breastfeeding-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-survival/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-survival/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-survival/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-survival/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-lift-vs-augmentation/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-lift-vs-augmentation/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-lift-vs-augmentation/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-lift-vs-augmentation/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-asymmetry/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-asymmetry/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-asymmetry/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-asymmetry/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-surgery-warning-signs/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-surgery-warning-signs/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-surgery-warning-signs/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-surgery-warning-signs/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-candidacy/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation-candidacy/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-candidacy/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-candidacy/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-candidacy/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-candidacy/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-procedure/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation-procedure/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-procedure/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-procedure/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-procedure/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-procedure/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-incisions/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation-incisions/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-incisions/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-incisions/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-incisions/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-incisions/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/preparing-for-breast-augmentation/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/preparing-for-breast-augmentation/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/preparing-for-breast-augmentation/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/preparing-for-breast-augmentation/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/preparing-for-breast-augmentation/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/preparing-for-breast-augmentation/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-results/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation-results/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-results/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-results/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-results/",
+      "target": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-augmentation-results/",
+      "target": "https://www.ncbi.nlm.nih.gov/books/NBK482206/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/how-breast-implants-are-made/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/how-breast-implants-are-made/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/how-breast-implants-are-made/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/how-breast-implants-are-made/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/how-breast-implants-are-made/",
+      "target": "https://www.fda.gov/medical-devices/implants-and-prosthetics/breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/how-breast-implants-are-made/",
+      "target": "https://cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-profile-width-volume/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/implant-profile-width-volume/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-profile-width-volume/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-profile-width-volume/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-profile-width-volume/",
+      "target": "https://www.fda.gov/medical-devices/implants-and-prosthetics/breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-profile-width-volume/",
+      "target": "https://cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-rippling/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/implant-rippling/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-rippling/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-rippling/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-rippling/",
+      "target": "https://www.fda.gov/medical-devices/implants-and-prosthetics/breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-rippling/",
+      "target": "https://cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-surface-texture/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/implant-surface-texture/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-surface-texture/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-surface-texture/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-surface-texture/",
+      "target": "https://www.fda.gov/medical-devices/implants-and-prosthetics/breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-surface-texture/",
+      "target": "https://cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-records-warranties/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/implant-records-warranties/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-records-warranties/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-records-warranties/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-records-warranties/",
+      "target": "https://www.fda.gov/medical-devices/implants-and-prosthetics/breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-records-warranties/",
+      "target": "https://cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-implant-risks/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-implant-risks/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-implant-risks/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-implant-risks/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-implant-risks/",
+      "target": "https://www.fda.gov/medical-devices/breast-implants/risks-and-complications-breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-implant-risks/",
+      "target": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/Medical%20Devices%20Rules,%202017.pdf",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-rupture/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/implant-rupture/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-rupture/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-rupture/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-rupture/",
+      "target": "https://www.fda.gov/medical-devices/breast-implants/risks-and-complications-breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/implant-rupture/",
+      "target": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/Medical%20Devices%20Rules,%202017.pdf",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-sensation-changes/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/breast-sensation-changes/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-sensation-changes/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-sensation-changes/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-sensation-changes/",
+      "target": "https://www.fda.gov/medical-devices/breast-implants/risks-and-complications-breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/breast-sensation-changes/",
+      "target": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/Medical%20Devices%20Rules,%202017.pdf",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/early-implant-complications/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/early-implant-complications/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/early-implant-complications/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/early-implant-complications/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/early-implant-complications/",
+      "target": "https://www.fda.gov/medical-devices/breast-implants/risks-and-complications-breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/early-implant-complications/",
+      "target": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/Medical%20Devices%20Rules,%202017.pdf",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/who-should-delay-implants/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/who-should-delay-implants/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/who-should-delay-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/who-should-delay-implants/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/who-should-delay-implants/",
+      "target": "https://www.fda.gov/medical-devices/breast-implants/risks-and-complications-breast-implants",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/who-should-delay-implants/",
+      "target": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/Medical%20Devices%20Rules,%202017.pdf",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-breast-augmentation/candidacy/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-breast-augmentation/candidacy/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-breast-augmentation/candidacy/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-breast-augmentation/candidacy/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-breast-augmentation/procedure/",
+      "target": "https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-breast-augmentation/procedure/",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-breast-augmentation/procedure/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    },
+    {
+      "source": "/surgical/fat-transfer-breast-augmentation/procedure/",
+      "target": "https://wa.me/919148717036",
+      "type": "external-unconfirmed",
+      "detail": "External target was not fetched"
+    }
+  ],
+  "externalChecks": {
+    "status": "not-run",
+    "reason": "External links were not fetched to avoid access challenges and side effects."
+  }
+}

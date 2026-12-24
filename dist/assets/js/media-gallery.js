@@ -2,7 +2,7 @@
 (function () {
   var root = document.querySelector('[data-media-gallery]');
   if (!root) return;
-  var grid = root.querySelector('[data-media-grid]');
+  var grid = root.querySelector('[data-media-grid]'), status = root.querySelector('[data-media-status]');
   var load = root.querySelector('[data-media-load]'), search = root.querySelector('[data-media-search]'), currentType = 'all', currentCategory = 'all', query = '', page = 0, pageSize = 12, items = [];
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' })[c]; }); }
   function filtered() { return items.filter(function (x) { var text = [x.title, x.caption, x.description, x.category].join(' ').toLowerCase(); return (currentType === 'all' || x.kind === currentType) && (currentCategory === 'all' || x.category === currentCategory) && (!query || text.indexOf(query) >= 0); }); }
@@ -57,7 +57,8 @@
       var caption = x.caption || x.description || x.category || '';
       return '<article class="media-gallery__card' + (x.featured ? ' is-featured' : '') + '">' + media + '<div class="media-gallery__caption" id="media-caption-' + i + '"><strong>' + esc(x.title) + '</strong>' + (caption && caption !== x.title ? '<span>' + esc(caption) + '</span>' : '') + (x.featured ? '<em>Featured</em>' : '') + '</div></article>';
     }).join('');
-    load.hidden = visible.length >= list.length;
+   load.hidden = visible.length >= list.length;
+    if (status) status.textContent = list.length + ' ' + (list.length === 1 ? 'media item' : 'media items') + ' shown';
     bindVideoStates();
   }
   function categories() {
@@ -90,5 +91,5 @@
   } catch (e) {
     items = [];
   }
-  fetch('/api/qh/gallery/').then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); }).then(function (data) { items = Array.isArray(data.items) ? data.items : []; categories(); render(true); }).catch(function () { status.textContent = items.length ? 'Showing the public gallery from the local page catalog.' : 'Gallery media is temporarily unavailable. Please try again later.'; });
+  fetch('/api/qh/gallery/').then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); }).then(function (data) { items = Array.isArray(data.items) ? data.items : []; categories(); render(true); }).catch(function () { if (status) status.textContent = items.length ? 'Showing the public gallery from the local page catalog.' : 'Gallery media is temporarily unavailable. Please try again later.'; });
 }());

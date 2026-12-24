@@ -24,7 +24,7 @@
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-v21-normal-latin.woff2" crossorigin>
 
 <link rel="stylesheet" href="/assets/built/form-b44b8d16213e.css">
-<link rel="stylesheet" href="/assets/built/site-eaea755b2be8.css">
+<link rel="stylesheet" href="/assets/built/site-8c5e24db9c8d.css">
   <script src="/assets/built/smooth-scroll-e311aa521a9f.js" defer></script>
   <script src="/assets/built/motion-860271a88114.js" defer></script>
 
@@ -185,7 +185,7 @@
 </div>
 </div>
 <div class="appointment__form reveal reveal--right" data-delay="1">
-<form class="form form--appointment" data-consult-form data-endpoint="/api/contact" data-fallback-email="drvikas090909@gmail.com" novalidate>
+<form class="form form--appointment" method="post" action="/api/contact" data-consult-form data-endpoint="/api/contact" data-fallback-email="drvikas090909@gmail.com" novalidate>
 <div class="form-row">
 <div class="field">
 <label for="cf-name">Patient name <span class="req" aria-hidden="true">*</span></label>
@@ -337,8 +337,9 @@
 </div>
 <div class="field">
 <label for="cf-message">Additional message <span class="field__hint">(optional — please do not include sensitive medical details)</span></label>
-<textarea id="cf-message" name="message" rows="4" aria-describedby="cf-message-hint"></textarea>
+<textarea id="cf-message" name="message" rows="4" maxlength="4000" aria-describedby="cf-message-hint cf-message-err"></textarea>
 <span class="field__hint" id="cf-message-hint">Tell us anything that would help the team route your enquiry, such as a preferred language or a question about the information on this website.</span>
+<span class="field__error" id="cf-message-err" role="alert"></span>
 </div>
 <div class="hp-field" aria-hidden="true">
 <label for="cf-company">Company website</label>
@@ -354,6 +355,7 @@
 <button class="btn btn--primary" type="submit">Send appointment enquiry <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 <span class="field__hint">Do not include medical records, symptoms or images. No appointment is confirmed until the team replies.</span>
 </div>
+<noscript><p class="form__noscript">JavaScript is unavailable. This form uses a secure POST without putting your details in the URL. If submission does not complete, please email drvikas090909@gmail.com instead.</p></noscript>
 <div class="form__status" data-status role="status" aria-live="polite"></div>
 </form>
 </div>
@@ -370,7 +372,7 @@
 </a>
 <p>Quantum Health provides this website and the enquiry and location information shown here. Confirm current services and practitioner availability directly with the team.</p>
 </div>
-<div class="footer-col"><h3>Explore</h3><ul>
+<div class="footer-col"><h2 class="h3">Explore</h2><ul>
 <li><a href="/surgical-breast-enlargement/">Surgical Breast Enlargement</a></li>
       <li><a href="/non-surgical-breast-enlargement/">Non-Surgical Breast Enlargement</a></li>
       <li><a href="/education-research/">Education &amp; Research</a></li>
@@ -379,7 +381,7 @@
       <li><a href="/blogs/">Blogs</a></li>
       <li><a href="/gallery/">Gallery</a></li>
 </ul></div>
-<div class="footer-col"><h3>Patient resources</h3><ul>
+<div class="footer-col"><h2 class="h3">Patient resources</h2><ul>
 <li><a href="/understanding-breast-enlargement/">Understanding breast enlargement</a></li>
       <li><a href="/breast-enlargement-safety/">Safety &amp; candidacy</a></li>
       <li><a href="/research/">Research &amp; sources</a></li>
@@ -387,12 +389,12 @@
       <li><a href="/glossary/">Glossary</a></li>
       <li><a href="/faqs/">FAQs</a></li>
 </ul></div>
-<div class="footer-col"><h3>Contact</h3><ul>
+<div class="footer-col"><h2 class="h3">Contact</h2><ul>
 <li><a href="/contact/">Contact &amp; appointment enquiry</a></li>
       <li><a href="/locations/">Our global locations</a></li>
 </ul></div>
 <div class="footer-col footer-col--locations">
-<h3>Global locations</h3>
+ <h2 class="h3">Global locations</h2>
 <ul class="footer-locations">
 <li class="footer-location">
 <a href="/locations/#hong-kong">Hong Kong</a>
@@ -426,7 +428,7 @@
 </div>
   </div>
 </footer>
-<script src="/assets/built/main-dd0f4b689176.js" defer></script>
+<script src="/assets/built/main-8bff16ebebd3.js" defer></script>
 <script src="/assets/built/qh-cms-6c728e4a93c0.js" defer></script>
 </body>
 </html>

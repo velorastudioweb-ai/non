@@ -19,8 +19,8 @@ const MEDIA_EXT = new Set(['.png', '.jpg', '.jpeg', '.webp', '.gif', '.svg', '.a
 const VIDEO_EXT = new Set(['.mp4', '.webm', '.mov', '.m4v']);
 const DERIVATIVE_RE = /-(?:320|480|640|768|960|1024|1280|1536|1600|1920|2048)(?=\.[^.]+$)/i;
 const metaBySrc = new Map([
-  ...Object.values(siteImages).map((x) => [x.src, x]),
-  ...Object.values(doctorPortraits).map((x) => [x.src, x])
+  ...Object.values(siteImages).filter(Boolean).map((x) => [x.src, x]),
+  ...Object.values(doctorPortraits).filter(Boolean).map((x) => [x.src, x])
 ]);
 
 function walk(dir, out = []) {

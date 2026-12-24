@@ -76,11 +76,10 @@ const sunitha = {
 };
 const vikasProfile = {
   professionalTitle:'Professional profile',
-  title:'Aesthetic medicine and hair restoration',
+  title:'Professional profile',
   biography:[
     'This page provides a concise reference profile for Dr. Vikas Singh. It is published by Quantum Health and is not a substitute for a clinical consultation.',
-    'The clinic website identifies Dr. Singh as the founder of Kosmedixx Clinics, established in 2005. This profile does not add a biography, experience statement or leadership claim beyond that source.',
-    'The clinic website lists hair restoration and aesthetic skin treatments among its services. Treatment suitability, practitioner involvement and clinical availability must be confirmed directly with the Quantum Health team.'
+    'Education, affiliations, awards, career roles and practitioner involvement are being confirmed with the clinic and are not stated here as verified facts.'
   ],
   reference:'https://drvikassingh.co.in'
 };
@@ -215,17 +214,15 @@ function vApprovedInstitutionalContributions() {
 const vEnhancedSections = '';
 
 function vikasBody(){
-  const about=section('About Dr. Vikas Singh',`${vikasProfile.biography.map(p=>`<p>${esc(p)}</p>`).join('')}<p><strong>Source-reported positioning:</strong> ${vikasData.professionalProfile.positioning.map(esc).join(' · ')}</p><p><strong>Mission:</strong> ${esc(vikasData.professionalProfile.mission)}</p><p><strong>Vision:</strong> ${esc(vikasData.professionalProfile.vision)}</p><p><strong>Guiding philosophy:</strong> ${esc(vikasData.professionalProfile.guidingPhilosophy)}</p>`);
-  const education=section('Education',`${list(vikasEducation)}`);
-  const memberships=section('Memberships and affiliations',`${list(vikasMembershipList)}`);
-  const certifications=section('Certifications and participation',`<h3>Certifications and training</h3>${list(vikasCertificationList)}<h3>Professional participation</h3>${list(vikasMembershipList)}`);
-  const career=section('Career and organizations',`${vTimeline()}${vVentures()}`);
-  const awards=section('Awards and recognition',`${vAwards()}`);
-  const services=section('Services',`<div class="qh-grid">${vikasServices.map((service)=>vCard(service, '<p>Service listed on the source website.</p>')).join('')}</div>`);
+  const about=section('About Dr. Vikas Singh',`${vikasProfile.biography.map(p=>`<p>${esc(p)}</p>`).join('')}`);
+  const education=section('Education',`<p>Education and degree-awarding institutions are pending documentary confirmation and are not published as verified credentials.</p>`);
+  const memberships=section('Memberships and affiliations',`<p>Membership names and current status are pending confirmation. No membership is presented as current here.</p>`);
+  const certifications=section('Certifications and participation',`<h3>Training and certificates</h3><p>Training records, product-course names and awarding institutions are pending exact-credential confirmation. Product training is not presented as professional accreditation.</p><h3>Professional participation</h3><p>Conference attendance and professional participation records are pending confirmation.</p>`);
+  const career=section('Career and organizations',`<p>Career dates, founding dates, organization relationships and current leadership roles are pending confirmation. No CEO, founder or other leadership title is published here.</p>`);
+  const awards=section('Awards and recognition',`<p>Award names, years and awarding bodies are pending primary-record confirmation. No award details are published here.</p>`);
+  const services=section('Services',`<p><strong>Clinic services listed in the supplied source:</strong> The following are a source-level inventory, not a verified list of procedures performed by Dr. Singh. Practitioner involvement, suitability and current availability must be confirmed directly with Quantum Health.</p><div class="qh-grid">${vikasServices.map((service)=>vCard(service, '<p>Clinic-level source listing only; not a doctor-specific claim.</p>')).join('')}</div>`);
   const internalLinks=section('Related educational resources',`<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article><article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article><article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>`);
-  const heroPortrait = doctorPortraits.vikas
-    ? `<img class="qh-vikas-profile-image" src="${esc(doctorPortraits.vikas.src)}" alt="Portrait of Dr. Vikas Singh" width="${doctorPortraits.vikas.width}" height="${doctorPortraits.vikas.height}" loading="eager" fetchpriority="high" decoding="async">`
-    : `<div class="qh-portrait qh-portrait--initials qh-vikas-profile-placeholder" role="img" aria-label="Portrait not available for Dr. Vikas Singh"><span aria-hidden="true">VS</span></div>`;
+  const heroPortrait = `<div class="qh-portrait qh-portrait--initials qh-vikas-profile-placeholder" role="img" aria-label="Approved portrait not available for Dr. Vikas Singh"><span aria-hidden="true">VS</span></div>`;
   return `<header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><h1>DR. VIKAS SINGH</h1><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.professionalTitle)}</p><p class="qh-vikas-hero__intro">${esc(vikasProfile.biography[0])}</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${about}${education}${memberships}${certifications}${career}${awards}${services}${internalLinks}`;
 }
 const profilePages=doctors.map(d=>{const body=`<header class="qh-hero">${portrait(d,true)}<h1>${esc(d.name)}</h1><p>This profile is part of an educational directory. Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.</p></header><div class="qh-actions"><a class="qh-btn" href="/contact/">Contact the team to confirm current information</a></div>`;return page(d.profileUrl, d.name, 'Educational directory profile for '+d.name+'. Current details require confirmation with the clinic team.',body);});

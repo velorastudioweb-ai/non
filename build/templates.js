@@ -4,7 +4,7 @@ const { IMAGES, keyFor, picture, pictureFor, pendingFrame, srcFor, bannerFor, es
 const visualPlan = require('./visual-plan');
 const assets = require('./assets');
 const { imageInfo, responsiveMarkup } = require('./responsive-images');
-const { appointmentTopics, preferredTimes, preferredCountries, branches, telHref } = require('./locations');
+const { appointmentTopics, countryCodes, preferredTimes, preferredCountries, branches, telHref } = require('./locations');
 /* ---------- tiny helpers ---------- */
 const raw = (s) => s; // trusted authored HTML fragments
 /* The home hero uses two authored visual lines so its entrance can be animated
@@ -140,7 +140,7 @@ ${mobileLinks}
 }
 /* ---------- FOOTER ---------- */
 function footer(page, site) {
-  const col = (title, items) => `<div class="footer-col"><h3>${esc(title)}</h3><ul>
+  const col = (title, items) => `<div class="footer-col"><h2 class="h3">${esc(title)}</h2><ul>
 ${items.map((i) => `<li><a href="${i.href}"${/^https?:/.test(i.href) ? ' target="_blank" rel="noopener"' : ''}>${esc(i.label)}</a></li>`).join('\n      ')}
 </ul></div>`;
   const locationItems = (site.contact.locations || []).map((location) => `<li class="footer-location">
@@ -161,7 +161,7 @@ ${col('Explore', site.footerExplore)}
 ${col('Patient resources', site.footerPatient)}
 ${col('Contact', site.footerContact)}
 <div class="footer-col footer-col--locations">
-<h3>Global locations</h3>
+ <h2 class="h3">Global locations</h2>
 <ul class="footer-locations">
 ${locationItems}
 </ul>
@@ -295,7 +295,7 @@ ${b.slot || b.media ? `<div class="media-frame ratio-4-3">${b.media ? responsive
 function renderNotice(b) {
   return `<div class="container"><div class="notice ${b.blush ? 'notice--blush' : ''} reveal reveal--notice">
 <span class="notice__icon" aria-hidden="true">${icon(b.icon || 'info')}</span>
-<div><h3>${esc(b.title)}</h3><p>${raw(b.text)}</p></div>
+ <div><h2 class="h3">${esc(b.title)}</h2><p>${raw(b.text)}</p></div>
   </div></div>`;
 }
 function renderTable(b) {
@@ -406,25 +406,7 @@ ${b.text ? `<p>${esc(b.text)}</p>` : ''}
 function renderForm(b, site) {
   const interests = (b.interests || []).map((o) => `<option value="${esc(o)}">${esc(o)}</option>`).join('\n          ');
   const contacts = (b.contactMethods || ['Phone', 'Email']).map((m, i) => `<label><input type="radio" name="contact_method" value="${esc(m)}"${i === 0 ? ' checked' : ''}> ${esc(m)}</label>`).join('\n        ');
-  const countryCodes = [
-    ['+91', 'India (+91)'], ['+852', 'Hong Kong (+852)'], ['+971', 'United Arab Emirates (+971)'],
-    ['+1', 'United States / Canada (+1)'], ['+44', 'United Kingdom (+44)'],
-    ['+61', 'Australia (+61)'], ['+65', 'Singapore (+65)'], ['+64', 'New Zealand (+64)'],
-    ['+27', 'South Africa (+27)'], ['+353', 'Ireland (+353)'], ['+49', 'Germany (+49)'],
-    ['+33', 'France (+33)'], ['+31', 'Netherlands (+31)'], ['+39', 'Italy (+39)'],
-    ['+34', 'Spain (+34)'], ['+41', 'Switzerland (+41)'], ['+43', 'Austria (+43)'],
-    ['+32', 'Belgium (+32)'], ['+45', 'Denmark (+45)'], ['+46', 'Sweden (+46)'],
-    ['+47', 'Norway (+47)'], ['+358', 'Finland (+358)'], ['+48', 'Poland (+48)'],
-    ['+966', 'Saudi Arabia (+966)'], ['+974', 'Qatar (+974)'], ['+973', 'Bahrain (+973)'],
-    ['+968', 'Oman (+968)'], ['+965', 'Kuwait (+965)'], ['+962', 'Jordan (+962)'],
-    ['+961', 'Lebanon (+961)'], ['+20', 'Egypt (+20)'], ['+254', 'Kenya (+254)'],
-    ['+234', 'Nigeria (+234)'], ['+880', 'Bangladesh (+880)'], ['+92', 'Pakistan (+92)'],
-    ['+94', 'Sri Lanka (+94)'], ['+977', 'Nepal (+977)'], ['+960', 'Maldives (+960)'],
-    ['+66', 'Thailand (+66)'], ['+62', 'Indonesia (+62)'], ['+60', 'Malaysia (+60)'],
-    ['+63', 'Philippines (+63)'], ['+84', 'Vietnam (+84)'], ['+86', 'China (+86)'],
-    ['+81', 'Japan (+81)'], ['+82', 'South Korea (+82)'], ['+90', 'Turkey (+90)'],
-    ['+7', 'Russia / Kazakhstan (+7)'], ['+380', 'Ukraine (+380)'], ['+972', 'Israel (+972)']
-  ].map(([code, label]) => `<option value="${esc(code)}"${code === '+91' ? ' selected' : ''}>${esc(label)}</option>`).join('\n          ');
+  const countryCodeOptions = countryCodes.map(([code, label]) => `<option value="${esc(code)}"${code === '+91' ? ' selected' : ''}>${esc(label)}</option>`).join('\n          ');
   const sidebar = b.points ? `<ul class="stack">${b.points.map((p) => `<li style="display:flex;gap:.7rem;align-items:flex-start"><span style="color:var(--accent-ink);flex:none">${icon('check')}</span><span>${esc(p)}</span></li>`).join('')}</ul>` : '';
   return `<div class="container">
   <div class="split" style="align-items:start">
@@ -454,7 +436,7 @@ ${b.slot ? `<div class="media-frame ratio-4-3" style="margin-top:var(--sp-4)">${
 <div class="field">
 <label for="cf-country-code">Country code <span class="req" aria-hidden="true">*</span></label>
 <select id="cf-country-code" name="country_code" autocomplete="tel-country-code" required aria-describedby="cf-country-code-err">
-${countryCodes}
+${countryCodeOptions}
 </select>
 <span class="field__error" id="cf-country-code-err" role="alert"></span>
 </div>
@@ -599,25 +581,7 @@ function renderAppointment(b, site) {
   const countries = preferredCountries.map((o) => `<option value="${esc(o)}">${esc(o)}</option>`).join('\n          ');
   const times = preferredTimes.map((o) => `<option value="${esc(o)}">${esc(o)}</option>`).join('\n          ');
   const branchOptions = branches.map((o) => `<option value="${esc(o.value)}" data-country="${esc(o.country)}">${esc(o.label)}</option>`).join('\n          ');
-  const countryCodes = [
-    ['+91', 'India (+91)'], ['+852', 'Hong Kong (+852)'], ['+971', 'United Arab Emirates (+971)'],
-    ['+1', 'United States / Canada (+1)'], ['+44', 'United Kingdom (+44)'],
-    ['+61', 'Australia (+61)'], ['+65', 'Singapore (+65)'], ['+64', 'New Zealand (+64)'],
-    ['+27', 'South Africa (+27)'], ['+353', 'Ireland (+353)'], ['+49', 'Germany (+49)'],
-    ['+33', 'France (+33)'], ['+31', 'Netherlands (+31)'], ['+39', 'Italy (+39)'],
-    ['+34', 'Spain (+34)'], ['+41', 'Switzerland (+41)'], ['+43', 'Austria (+43)'],
-    ['+32', 'Belgium (+32)'], ['+45', 'Denmark (+45)'], ['+46', 'Sweden (+46)'],
-    ['+47', 'Norway (+47)'], ['+358', 'Finland (+358)'], ['+48', 'Poland (+48)'],
-    ['+966', 'Saudi Arabia (+966)'], ['+974', 'Qatar (+974)'], ['+973', 'Bahrain (+973)'],
-    ['+968', 'Oman (+968)'], ['+965', 'Kuwait (+965)'], ['+962', 'Jordan (+962)'],
-    ['+961', 'Lebanon (+961)'], ['+20', 'Egypt (+20)'], ['+254', 'Kenya (+254)'],
-    ['+234', 'Nigeria (+234)'], ['+880', 'Bangladesh (+880)'], ['+92', 'Pakistan (+92)'],
-    ['+94', 'Sri Lanka (+94)'], ['+977', 'Nepal (+977)'], ['+960', 'Maldives (+960)'],
-    ['+66', 'Thailand (+66)'], ['+62', 'Indonesia (+62)'], ['+60', 'Malaysia (+60)'],
-    ['+63', 'Philippines (+63)'], ['+84', 'Vietnam (+84)'], ['+86', 'China (+86)'],
-    ['+81', 'Japan (+81)'], ['+82', 'South Korea (+82)'], ['+90', 'Turkey (+90)'],
-    ['+7', 'Russia / Kazakhstan (+7)'], ['+380', 'Ukraine (+380)'], ['+972', 'Israel (+972)']
-  ].map(([code, label]) => `<option value="${esc(code)}"${code === '+91' ? ' selected' : ''}>${esc(label)}</option>`).join('\n          ');
+  const countryCodeOptions = countryCodes.map(([code, label]) => `<option value="${esc(code)}"${code === '+91' ? ' selected' : ''}>${esc(label)}</option>`).join('\n          ');
   const points = (b.points || []).map((p) => `<li>${icon('check')}<span>${esc(p)}</span></li>`).join('');
   return `<div class="container">
   <div class="appointment">
@@ -633,7 +597,7 @@ ${b.lead ? `<p class="lead">${esc(b.lead)}</p>` : ''}
 </div>
 </div>
 <div class="appointment__form reveal reveal--right" data-delay="1">
-<form class="form form--appointment" data-consult-form data-endpoint="${esc(b.endpoint || site.contact.formEndpoint)}" data-fallback-email="${esc(site.contact.email)}" novalidate>
+<form class="form form--appointment" method="post" action="${esc(b.endpoint || site.contact.formEndpoint)}" data-consult-form data-endpoint="${esc(b.endpoint || site.contact.formEndpoint)}" data-fallback-email="${esc(site.contact.email)}" novalidate>
 <div class="form-row">
 <div class="field">
 <label for="cf-name">Patient name <span class="req" aria-hidden="true">*</span></label>
@@ -650,7 +614,7 @@ ${b.lead ? `<p class="lead">${esc(b.lead)}</p>` : ''}
 <div class="field">
 <label for="cf-country-code">Phone country code <span class="req" aria-hidden="true">*</span></label>
 <select id="cf-country-code" name="country_code" autocomplete="tel-country-code" required aria-describedby="cf-country-code-err">
-${countryCodes}
+${countryCodeOptions}
 </select>
 <span class="field__error" id="cf-country-code-err" role="alert"></span>
 </div>
@@ -706,8 +670,9 @@ ${times}
 </div>
 <div class="field">
 <label for="cf-message">Additional message <span class="field__hint">(optional — please do not include sensitive medical details)</span></label>
-<textarea id="cf-message" name="message" rows="4" aria-describedby="cf-message-hint"></textarea>
+<textarea id="cf-message" name="message" rows="4" maxlength="4000" aria-describedby="cf-message-hint cf-message-err"></textarea>
 <span class="field__hint" id="cf-message-hint">Tell us anything that would help the team route your enquiry, such as a preferred language or a question about the information on this website.</span>
+<span class="field__error" id="cf-message-err" role="alert"></span>
 </div>
 <div class="hp-field" aria-hidden="true">
 <label for="cf-company">Company website</label>
@@ -723,6 +688,7 @@ ${times}
 <button class="btn btn--primary" type="submit">${esc(b.submitLabel || 'Send appointment enquiry')} ${icon('arrow')}</button>
 <span class="field__hint">Do not include medical records, symptoms or images. No appointment is confirmed until the team replies.</span>
 </div>
+<noscript><p class="form__noscript">JavaScript is unavailable. This form uses a secure POST without putting your details in the URL. If submission does not complete, please email ${esc(site.contact.email)} instead.</p></noscript>
 <div class="form__status" data-status role="status" aria-live="polite"></div>
 </form>
 </div>
@@ -792,7 +758,7 @@ case 'notice': return `<section${sid} class="section section--tight">${renderNot
 case 'table': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderTable(b)}</section>`;
 case 'faq': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderFaq(b)}</section>`;
 case 'gallery': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderGallery(b)}</section>`;
- case 'media-gallery': return `<section${sid} class="section section--media-gallery"><div class="container"><div class="media-gallery" data-media-gallery><div class="media-gallery__intro"><h2>${esc(b.heading || 'Clinic spaces and media')}</h2><p>${esc(b.lead || 'View public images and videos of clinic spaces.')}</p></div><div class="media-gallery__tools"><div class="media-gallery__tabs" role="tablist" aria-label="Filter media by type"><button type="button" class="is-active" data-media-filter="all" role="tab" aria-selected="true" tabindex="0">All media</button></div><label class="media-gallery__search">Search gallery<input type="search" data-media-search placeholder="Search gallery" aria-label="Search gallery"></label></div><div class="media-gallery__categories" data-media-categories role="tablist" aria-label="Filter gallery by category"></div><div class="media-gallery__grid" data-media-grid>${renderStaticMediaGalleryItems(b.items)}</div><button type="button" class="btn btn--outline media-gallery__load" data-media-load hidden>Load more</button><script type="application/json" data-media-initial>${JSON.stringify(b.items).replace(/</g, '\\u003c')}</script></div></div></section>`;
+ case 'media-gallery': return `<section${sid} class="section section--media-gallery"><div class="container"><div class="media-gallery" data-media-gallery><div class="media-gallery__intro"><h2>${esc(b.heading || 'Clinic spaces and media')}</h2><p>${esc(b.lead || 'View public images and videos of clinic spaces.')}</p></div><div class="media-gallery__tools"><div class="media-gallery__tabs" role="tablist" aria-label="Filter media by type"><button type="button" class="is-active" data-media-filter="all" role="tab" aria-selected="true" tabindex="0">All media</button></div><label class="media-gallery__search">Search gallery<input type="search" data-media-search placeholder="Search gallery" aria-label="Search gallery"></label></div><div class="media-gallery__categories" data-media-categories role="tablist" aria-label="Filter gallery by category"></div><p class="media-gallery__status" data-media-status role="status" aria-live="polite"></p><div class="media-gallery__grid" data-media-grid>${renderStaticMediaGalleryItems(b.items)}</div><button type="button" class="btn btn--outline media-gallery__load" data-media-load hidden>Load more</button><script type="application/json" data-media-initial>${JSON.stringify(b.items).replace(/</g, '\\u003c')}</script></div></div></section>`;
 case 'figure': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderFigure(b)}</section>`;
 case 'form': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderForm(b, site)}</section>`;
 case 'locations': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderLocations(b, site)}</section>`;

@@ -540,7 +540,7 @@ body.nav-open { overflow: hidden; }
   font-weight: var(--w-label);
   letter-spacing: var(--ls-eyebrow);
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--qh-gold);
 }
 .hero__script {
   margin-top: var(--sp-3);
@@ -1444,8 +1444,11 @@ button.gallery-item .gallery-item__cap {
 }
 .prose a {
   position: relative;
-  color: var(--rose-light);
+  color: var(--qh-gold);
 }
+.prose a.btn { color: var(--btn-ink); }
+.prose a.btn--outline,
+.prose a.btn--ghost { color: var(--ivory); }
 .prose a::after {
   content: "";
   position: absolute; left: 0; bottom: -2px;

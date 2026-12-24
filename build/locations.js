@@ -124,7 +124,7 @@ const rawLocations = [
       { display: '+91 74061 10611', tel: '+917406110611', whatsapp: '917406110611' }
     ],
     whatsapp: WHATSAPP.number,
-    note: 'Uses the same India enquiry numbers as La Crown; all support WhatsApp.'
+    note: 'Exact Ritz street address requires clinic confirmation. Uses the same India enquiry numbers as La Crown; all support WhatsApp.'
   },
   {
     id: 'dubai',
@@ -151,7 +151,7 @@ const rawLocations = [
       { display: '+971 50 128 9115', tel: '+971501289115' }
     ],
     whatsapp: '',
-    note: 'Confirm the appointment, floor and meeting point before travelling.'
+    note: 'Confirm the appointment, floor, suite and meeting point before travelling; the exact suite is not documented here.'
   }
 ];
 
@@ -188,6 +188,26 @@ const appointmentTopics = [
   'Safety, risks or recovery',
   'Second opinion or choosing a surgeon',
   'Other / not sure'
+];
+
+const countryCodes = [
+  ['+91', 'India (+91)'], ['+852', 'Hong Kong (+852)'], ['+971', 'United Arab Emirates (+971)'],
+  ['+1', 'United States / Canada (+1)'], ['+44', 'United Kingdom (+44)'],
+  ['+61', 'Australia (+61)'], ['+65', 'Singapore (+65)'], ['+64', 'New Zealand (+64)'],
+  ['+27', 'South Africa (+27)'], ['+353', 'Ireland (+353)'], ['+49', 'Germany (+49)'],
+  ['+33', 'France (+33)'], ['+31', 'Netherlands (+31)'], ['+39', 'Italy (+39)'],
+  ['+34', 'Spain (+34)'], ['+41', 'Switzerland (+41)'], ['+43', 'Austria (+43)'],
+  ['+32', 'Belgium (+32)'], ['+45', 'Denmark (+45)'], ['+46', 'Sweden (+46)'],
+  ['+47', 'Norway (+47)'], ['+358', 'Finland (+358)'], ['+48', 'Poland (+48)'],
+  ['+966', 'Saudi Arabia (+966)'], ['+974', 'Qatar (+974)'], ['+973', 'Bahrain (+973)'],
+  ['+968', 'Oman (+968)'], ['+965', 'Kuwait (+965)'], ['+962', 'Jordan (+962)'],
+  ['+961', 'Lebanon (+961)'], ['+20', 'Egypt (+20)'], ['+254', 'Kenya (+254)'],
+  ['+234', 'Nigeria (+234)'], ['+880', 'Bangladesh (+880)'], ['+92', 'Pakistan (+92)'],
+  ['+94', 'Sri Lanka (+94)'], ['+977', 'Nepal (+977)'], ['+960', 'Maldives (+960)'],
+  ['+66', 'Thailand (+66)'], ['+62', 'Indonesia (+62)'], ['+60', 'Malaysia (+60)'],
+  ['+63', 'Philippines (+63)'], ['+84', 'Vietnam (+84)'], ['+86', 'China (+86)'],
+  ['+81', 'Japan (+81)'], ['+82', 'South Korea (+82)'], ['+90', 'Turkey (+90)'],
+  ['+7', 'Russia / Kazakhstan (+7)'], ['+380', 'Ukraine (+380)'], ['+972', 'Israel (+972)']
 ];
 
 const preferredTimes = [
@@ -247,6 +267,7 @@ module.exports = {
   WHATSAPP_MESSAGE,
   locations,
   appointmentTopics,
+  countryCodes,
   preferredTimes,
   preferredCountries,
   branches,

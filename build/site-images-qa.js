@@ -14,7 +14,12 @@ const entries = [
   ...Object.entries(doctorPortraits).map(([name, image]) => ['doctor:' + name, image])
 ];
 
+// A profile may deliberately have no portrait while identity and reuse rights
+// are unresolved; that page must render its neutral fallback instead.
+assert(doctorPortraits.vikas === null, 'Dr. Vikas portrait must remain approval-gated');
+
 for (const [name, image] of entries) {
+  if (image === null) continue;
   assert(image && typeof image.src === 'string' && image.src.startsWith('/'), name + ' must use a root-relative local source');
   assert(Number.isInteger(image.width) && image.width > 0, name + ' must declare a width');
   assert(Number.isInteger(image.height) && image.height > 0, name + ' must declare a height');

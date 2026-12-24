@@ -294,7 +294,7 @@ const implants = {
         '<p>There is no single best combination. Nava and colleagues reviewed the evidence and found no high-level evidence identifying one ideal technique or implant; complication reduction follows established surgical principles rather than device fashion.</p>' +
         '<h2 class="h3">Longevity, monitoring and revision</h2>' +
         '<p>Breast implants are <strong>not lifetime devices</strong>. There is no fixed lifespan: some remain stable for many years, but additional operations are common over a lifetime of implant use. For silicone implants, the US FDA recommends <strong>MRI or ultrasound screening</strong> five to six years after placement and then every two to three years, because a rupture can be silent.</p>' +
-        '<p>Revision rates after primary augmentation have been reported as high as <strong>36%</strong>, most commonly for capsular contracture, implant malposition and ptosis of the ageing breast. None of this means implants are unsafe — most people are satisfied — but it should shape expectations.</p>'
+         '<p>Published revision rates vary by device, patient group, definition and length of follow-up. Capsular contracture, implant malposition, ageing-related breast changes and personal preference can all lead to further surgery. A single percentage should not be used to predict an individual result; ask the surgeon which outcomes they track and over what follow-up period.</p>'
     },
     {
       type: 'cards',
@@ -361,7 +361,7 @@ const implantSafety = {
         ['<strong>Infection</strong>', 'Infection around the implant', 'May require antibiotics and, in some cases, implant removal.'],
         ['<strong>Systemic symptoms (“BII”)</strong>', 'Self-reported fatigue, “brain fog”, joint pain and rash', 'Widely reported but not an established diagnosis; reviews find the correlation with implants is not established and evidence is limited.'],
         ['<strong>Sensation & breastfeeding changes</strong>', 'Altered nipple or skin sensation; effects on feeding', 'Varies with technique and individual anatomy; discussed before consent.'],
-        ['<strong>Need for revision</strong>', 'Further surgery at some point', 'Reported revision rates after primary augmentation are as high as 36%.']
+         ['<strong>Need for revision</strong>', 'Further surgery at some point', 'Rates vary by device, patient group and follow-up. Contracture, rupture, position changes, ageing and personal preference may all lead to further surgery.']
       ]
     },
     {
@@ -563,7 +563,7 @@ const safety = {
    /glossary/
    ============================================================================= */
 function glossItem(t) {
-  return '<h3 class="h4" id="' + t.slug + '">' + esc(t.term) + '</h3><p>' + esc(t.def) + '</p>';
+  return '<h2 class="h4" id="' + t.slug + '">' + esc(t.term) + '</h2><p>' + esc(t.def) + '</p>';
 }
 const glossary = {
   url: '/glossary/',

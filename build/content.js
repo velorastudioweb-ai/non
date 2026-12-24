@@ -362,11 +362,11 @@ pages.push(treatmentPage({
       '<p>PRP is prepared by taking a sample of the patient’s own blood and processing it to concentrate the platelets. The resulting preparation is intended for specific purposes; those purposes are not interchangeable, and a preparation intended for one indication is not automatically appropriate for another.</p>' +
       '<h2 class="h3">PRP and breast enhancement</h2>' +
       '<p>Claims about PRP and breast enhancement should be assessed against appropriate clinical evidence for the precise procedure being offered. The evidence for a particular use should be established before that use is described as effective.</p>' },
-    { type: 'icon-grid', eyebrow: 'What this page should explain', heading: 'Key points', cols: 3,
+    { type: 'icon-grid', eyebrow: 'At consultation', heading: 'What to consider with PRP', cols: 3,
       items: [
         { icon: 'evidence', title: 'How PRP is prepared', text: 'What it is intended to do, and why preparation and indication matter.' },
         { icon: 'safety', title: 'Procedure-related risks', text: 'Possible pain, bruising, bleeding, infection and other procedure-related risks.' },
-        { icon: 'personalised', title: 'Clinician review', text: 'Why suitability and expected outcomes require review by a qualified clinician, with reference to local regulatory requirements.' }
+         { icon: 'personalised', title: 'Qualified clinician', text: 'Why suitability and expected outcomes require review by a qualified clinician, with reference to local regulatory requirements.' }
       ]
     },
     { type: 'faq', alt: true, id: 'prp', eyebrow: 'Questions', heading: 'PRP FAQs',
@@ -393,7 +393,7 @@ pages.push(treatmentPage({
       '<h2 class="h3">Understanding thread-based procedures</h2>' +
       '<p>Thread-based procedures are not, on current evidence, a predictable alternative to breast surgery. Threads should not be presented as established substitutes for breast augmentation.</p>' +
       '<p>Potential risks include infection, discomfort, visible or palpable threads, asymmetry, thread migration or extrusion, and the need for corrective treatment. Suitability depends on the precise product, intended use, clinician competence and applicable regulations.</p>' },
-    { type: 'icon-grid', eyebrow: 'What this page should cover', heading: 'Points to review at consultation', cols: 3,
+    { type: 'icon-grid', eyebrow: 'At consultation', heading: 'What to clarify before considering threads', cols: 3,
       items: [
         { icon: 'evidence', title: 'Product-specific indications', text: 'Thread material and the indications specific to each product.' },
         { icon: 'scale', title: 'Intended outcome & limits', text: 'What the procedure is intended to do, and what it cannot reasonably achieve.' },
@@ -422,7 +422,7 @@ pages.push(treatmentPage({
   blocks: [
     { type: 'prose', html:
       '<p>Mono threads are fine threads used in aesthetics for particular intended effects. They should not be claimed to reliably enlarge the breast without suitable evidence. As with all thread procedures, the intended effect is defined by the specific product and technique.</p>' },
-    { type: 'icon-grid', eyebrow: 'What this page should cover', heading: 'Review at consultation', cols: 3,
+    { type: 'icon-grid', eyebrow: 'At consultation', heading: 'What to clarify about mono threads', cols: 3,
       items: [
         { icon: 'evidence', title: 'Thread design & indications', text: 'How mono threads differ in design and intended mechanical effect.' },
         { icon: 'scale', title: 'Outcome & limitations', text: 'The intended outcome and the limits of what the procedure can achieve.' },
@@ -491,7 +491,7 @@ pages.push(treatmentPage({
   bannerLead: 'Biostimulators are a broad category of products intended to stimulate a tissue response, such as collagen production, for selected indications. Their ingredients, mechanisms, authorised uses and safety profiles vary considerably.',
   breadcrumb: [{ label: 'Non-surgical', href: '/non-surgical/' }, { label: 'Biostimulators' }],
   blocks: [
-    { type: 'icon-grid', eyebrow: 'What this page should explain', heading: 'Points to clarify', cols: 4,
+    { type: 'icon-grid', eyebrow: 'At consultation', heading: 'What to clarify about biostimulators', cols: 4,
       items: [
         { icon: 'evidence', title: 'Product-specific indications', text: 'The authorised indication for each individual product.' },
         { icon: 'clock', title: 'Onset & limitations', text: 'Expected onset and the limitations of any authorised effect.' },
@@ -1269,10 +1269,10 @@ pages.push({
   schema: [{ '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: 'Breast Enlargement Research (PubMed)', url: site.url + '/breast-enlargement-research/' }],
   blocks: [
     { type: 'prose', html:
-      '<p>This page collects peer-reviewed research on breast enlargement — surgical and non-surgical — indexed in PubMed, the US National Library of Medicine’s database of biomedical literature. In October 2026 we searched PubMed using title and abstract terms covering breast augmentation, breast enlargement, fat transfer and autologous fat grafting, non-surgical enlargement, breast implants and breast fillers. Of 77 unique records retrieved, the most relevant are summarised here, grouped by topic, with a link to each original PubMed record.</p>' +
+       '<p>This page collects peer-reviewed research on breast enlargement — surgical and non-surgical — indexed in PubMed, the US National Library of Medicine’s database of biomedical literature. In October 2026 we searched PubMed using title and abstract terms covering breast augmentation, breast enlargement, fat transfer and autologous fat grafting, non-surgical enlargement, breast implants and breast fillers. The most relevant records are summarised here, grouped by topic, with a link to each original PubMed record. The search result count is not reproduced because the dated export and saved record identifiers are not available in this repository.</p>' +
       '<p><strong>What the literature shows in brief:</strong> breast augmentation with implants remains one of the most frequently performed aesthetic operations worldwide, with predictable volume but real complication and revision rates. Autologous fat grafting is the best-supported route to lasting volume without an implant, but the gain is modest and complications occur in roughly a quarter of cases in the largest systematic review. External vacuum expansion has produced true tissue growth in small studies, but demands weeks of daily device wear. Injectable fillers are not approved for breast enlargement, and published case series document serious complications. Creams, pills and most devices have no credible supporting trials.</p>' },
     { type: 'notice', icon: 'evidence', title: 'How this page was compiled',
-      text: 'Searches were run on PubMed (National Library of Medicine, USA) in October 2026 using title/abstract terms: “breast augmentation”, “breast enlargement”, (“fat transfer” OR “autologous fat grafting” OR “fat grafting”) AND breast augmentation, (“non-surgical” OR filler OR PRP OR “platelet-rich plasma”) AND breast enlargement, and breast implants AND (augmentation OR enlargement). 77 unique records were retrieved; the studies most relevant to breast enlargement are summarised below. Summaries use abstract-level data — consult the full article and current guidelines before drawing clinical conclusions. Inclusion here is not an endorsement of any study or treatment.' },
+       text: 'Searches were run on PubMed (National Library of Medicine, USA) in October 2026 using title/abstract terms: “breast augmentation”, “breast enlargement”, (“fat transfer” OR “autologous fat grafting” OR “fat grafting”) AND breast augmentation, (“non-surgical” OR filler OR PRP OR “platelet-rich plasma”) AND breast enlargement, and breast implants AND (augmentation OR enlargement). The dated export and saved record identifiers are not available in this repository, so a reproducible record count is not claimed. The studies most relevant to breast enlargement are summarised below. Summaries use abstract-level data — consult the full article and current guidelines before drawing clinical conclusions. Inclusion here is not an endorsement of any study or treatment.' },
     { type: 'table', alt: true, eyebrow: 'Evidence at a glance', heading: 'The headline findings, by question',
       lead: 'Each row links to the PubMed record behind the finding.',
       head: ['Question', 'What the published evidence shows', 'Key studies'],
@@ -1281,7 +1281,7 @@ pages.push({
         ['Is fat transfer better than implants?', 'The only randomised trial identified found implants gave more evident and durable augmentation (87.5% vs 70% “excellent” aesthetic outcomes), while fat grafting produced more natural-looking results and better correction of chest-wall deformity.', 'Gentile 2026 (' + pubmed('40908320') + ')'],
         ['Can a vacuum device enlarge breasts without surgery?', 'A 2000 study reported a stable 55% average size increase after 10 weeks of daily external expansion (10–12 h/day); MRI confirmed growth of fat and fibroglandular tissue. Evidence remains limited and largely developer-led.', 'Khouri 2000 (' + pubmed('10845308') + '); Kardorff 2004 (' + pubmed('16285326') + ')'],
         ['Do breast fillers work — and are they safe?', 'Hyaluronic acid gel was briefly authorised for breast use in Europe (2008), then withdrawn worldwide after side effects. A 31-patient complication series found 88.9% of conservatively treated aquafilling cases needed reoperation. Regulators advise against fillers for breast enlargement.', 'Siebert 2014 (' + pubmed('24507861') + '); Gierej 2023 (' + pubmed('37721627') + '); Jeyaratnam 2021 (' + pubmed('34849315') + ')'],
-        ['How often do implants need revision?', 'Reported revision rates after primary augmentation are as high as 36%, most commonly for capsular contracture, implant malposition and ptosis of the ageing breast.', 'Denney 2021 (' + pubmed('34121945') + ')'],
+         ['How often do implants need revision?', 'Revision burden varies substantially by cohort, implant, indication, follow-up duration and definition. Reviews describe capsular contracture, implant malposition and changing breast shape among reasons for further surgery, but this page does not present one rate as applicable to all patients.', 'Denney 2021 (' + pubmed('34121945') + ')'],
         ['Is “breast implant illness” established?', 'Systemic symptoms attributed to implants are widely reported, but a 2024 Danish review notes the correlation with implants is not established, evidence is limited, and it is not a recognised diagnosis.', 'Borhani-Khomani 2024 (' + pubmed('38808767') + ')'],
         ['How common is augmentation worldwide?', 'ISAPS 14-year global data show breast augmentation consistently among the top five surgical aesthetic procedures. Implant removal has been the fastest-growing procedure since 2015 (+46.3% over five years).', 'Triana 2024 (' + pubmed('39103642') + ')']
       ],
@@ -1329,7 +1329,7 @@ pages.push({
     { type: 'table', alt: true, eyebrow: 'Implant studies', heading: 'Implant augmentation: the study data',
       head: ['Study', 'Design', 'What it found'],
       rows: [
-        ['Denney BD, et al. 2021 — <em>Semin Plast Surg</em> (' + pubmed('34121945') + ')', 'Review', 'Revision rates after primary augmentation remain as high as 36%; the commonest causes are capsular contracture, implant malposition and ptosis of the ageing breast.'],
+         ['Denney BD, et al. 2021 — <em>Semin Plast Surg</em> (' + pubmed('34121945') + ')', 'Review', 'Reviews the reasons and reported burden of revision after primary augmentation. Estimates vary with the cohort, device, follow-up and outcome definition, so the review should not be read as a universal patient-specific rate.'],
         ['Nava MB, et al. 2017 — <em>Gland Surg</em> (' + pubmed('28497025') + ')', 'Evidence review', 'No high-level evidence identifies a single best technique or implant; complication reduction follows established surgical principles rather than device fashion.'],
         ['Nahabedian MY. 2019 — <em>Plast Reconstr Surg</em> (' + pubmed('31246764') + ')', 'Review of form-stable implants', 'Reviews diagnosis and management of complications with modern cohesive-gel implants; no implant lasts forever, though devices remain safe and effective per clinical and epidemiologic studies.'],
         ['Kaoutzanis C, et al. 2019 — <em>Semin Plast Surg</em> (' + pubmed('31632203') + ')', 'Historical review', 'Traces implant evolution since 1962, including the silicone-gel controversies, and how successive generations improved safety and aesthetics.'],

@@ -19,21 +19,9 @@
  */
 
 const crypto = require('crypto');
-
-const TOPICS = [
-  'General questions about breast enlargement',
-  'Surgical breast enlargement — overview',
-  'Breast augmentation — implants or fat transfer',
-  'Fat transfer breast augmentation',
-  'Non-surgical breast options — overview',
-  'Breast fillers',
-  'PRP and regenerative treatments',
-  'Thread procedures',
-  'Biostimulators and Sculptra',
-  'Safety, risks or recovery',
-  'Second opinion or choosing a surgeon',
-  'Other / not sure'
-];
+const { appointmentTopics, countryCodes } = require('../build/locations');
+const TOPICS = appointmentTopics;
+const COUNTRY_CODES = countryCodes.map(([code]) => code);
 const COUNTRIES = ['Hong Kong', 'India', 'United Arab Emirates', 'Other / not sure'];
 const BRANCHES = ['hong-kong', 'la-crown', 'ritz', 'dubai', 'no-preference'];
 const BRANCH_COUNTRIES = {
@@ -132,13 +120,14 @@ function validate(input) {
   const topic = clean(data.topic || data.interest, 160);
   const preferredDate = clean(data.preferred_date || data.preferredDate, 20);
   const preferredTime = clean(data.preferred_time || data.preferredTime, 80);
-  const message = clean(data.message, 4000);
+  const rawMessage = String(data.message == null ? '' : data.message);
+  const message = clean(rawMessage, 4000);
   const consent = data.consent === true || data.consent === 'true' || data.consent === 'on' || data.consent === '1';
 
   const errors = {};
   if (name.length < 2) errors.name = 'Please enter your full name.';
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.email = 'Please enter a valid email address.';
-  if (!/^\+\d{1,4}$/.test(countryCode)) errors.country_code = 'Please choose your country calling code.';
+  if (!COUNTRY_CODES.includes(countryCode)) errors.country_code = 'Please choose your country calling code.';
   const phoneDigits = phoneRaw.replace(/[^\d]/g, '');
   const fullDigits = (countryCode + phoneRaw).replace(/[^\d]/g, '');
   if (phoneDigits.length < 7 || phoneDigits.length > 15 || fullDigits.length > 15) {
@@ -152,6 +141,7 @@ function validate(input) {
   if (!TOPICS.includes(topic)) errors.topic = 'Please choose a treatment or consultation topic.';
   if (preferredDate && !isFutureOrToday(preferredDate)) errors.preferred_date = 'Please choose a preferred date from today onwards.';
   if (preferredTime && !TIME_WINDOWS.includes(preferredTime)) errors.preferred_time = 'Please choose a preferred time.';
+  if (rawMessage.length > 4000) errors.message = 'Please keep your message to 4,000 characters or fewer.';
   if (!consent) errors.consent = 'Please confirm you agree to be contacted.';
 
   return {
@@ -408,9 +398,15 @@ async function handler(req, res) {
   }
 
   // If the enquiry is safely stored in the CMS, it is received even when the
-  // optional email relay is not configured — the team reviews it in /admin.
+  // optional email relay is unavailable or fails — the team reviews it in
+  // /admin. Distinguish configuration from a failed delivery for truthful
+  // client and privacy-notice behavior.
   if (storageResult.code === 'stored') {
-    return json(res, 200, { ok: true, storage: 'stored', delivery: 'pending-email-configuration' });
+    return json(res, 200, {
+      ok: true,
+      storage: 'stored',
+      delivery: result.code === 'delivery_unconfigured' ? 'pending-email-configuration' : 'delivery-failed'
+    });
   }
 
   if (result.code === 'delivery_unconfigured') {
@@ -431,3 +427,8 @@ module.exports = handler;
 module.exports.handler = handler;
 module.exports._validate = validate;
 module.exports.FALLBACK_EMAIL = FALLBACK_EMAIL;
+module.exports.TOPICS = TOPICS;
+module.exports.COUNTRY_CODES = COUNTRY_CODES;
+module.exports.TIME_WINDOWS = TIME_WINDOWS;
+module.exports.COUNTRIES = COUNTRIES;
+module.exports.BRANCHES = BRANCHES;
