@@ -267,11 +267,12 @@ function vikasProfileMarkup() {
       '<div class="qh-vikas-hero__copy"><p class="eyebrow">QUANTUM HEALTH · PROFESSIONAL PROFILE</p>' +
       '<h1>DR. VIKAS SINGH</h1><h2>Aesthetic medicine and hair restoration</h2>' +
       '<p>The source website identifies Dr. Singh as the founder and CEO of Kosmedixx Clinics.</p>' +
-      '<div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Contact the Quantum Health team</a>' +
+      '<div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Contact the team to confirm current information</a>' +
       '<a class="qh-btn secondary" href="https://drvikassingh.co.in/" target="_blank" rel="noopener noreferrer">Visit Dr. Singh’s website</a></div></div></header>' +
     section('About Dr. Vikas Singh',
       '<p>Dr. Singh’s website describes his work in aesthetic medicine and hair restoration and lists more than two decades of experience. It names Micro Bio-FUE hair transplantation, PRP and stem-cell therapies, and a range of skin and aesthetic services among its offerings.</p>' +
       '<p>The same website describes Kosmedixx as a clinic network founded in 2005 and uses “Aesthetics with Ethics” as its guiding phrase.</p>' +
+      '<p class="qh-note">This profile is part of an educational directory. Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here. The details below are source-reported and should be confirmed directly with the clinic team.</p>' +
       '<p class="qh-note"><strong>Source note:</strong> This profile summarizes information published on <a href="https://drvikassingh.co.in/" target="_blank" rel="noopener noreferrer">drvikassingh.co.in</a> and details supplied for this profile. It does not independently verify qualifications, registrations, awards, affiliations or current appointment availability. Confirm current information with the team.</p>'
     ) +
     section('Education listed on the source website',
