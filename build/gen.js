@@ -79,13 +79,6 @@ function build() {
   // assets
   copyDir(path.join(PUB, 'assets'), path.join(DIST, 'assets'));
   if (fs.existsSync(path.join(PUB, 'images'))) copyDir(path.join(PUB, 'images'), path.join(DIST, 'images'));
-  // Publish the locally bundled portrait variants with the other static assets.
-  const vikasPortrait = require('./vikas-portrait-data');
-  const doctorImages = path.join(DIST, 'images', 'doctors');
-  ensureDir(doctorImages);
-  for (const [width, base64] of Object.entries(vikasPortrait)) {
-    fs.writeFileSync(path.join(doctorImages, 'dr-vikas-singh-profile-' + width + '.webp'), Buffer.from(base64, 'base64'));
-  }
   if (fs.existsSync(path.join(PUB, 'png'))) copyDir(path.join(PUB, 'png'), path.join(DIST, 'png'));
   if (fs.existsSync(path.join(PUB, 'gallery'))) copyDir(path.join(PUB, 'gallery'), path.join(DIST, 'gallery'));
   assets.write(DIST);

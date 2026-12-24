@@ -14,8 +14,7 @@ const entries = [
   ...Object.entries(doctorPortraits).map(([name, image]) => ['doctor:' + name, image])
 ];
 
-assert(doctorPortraits.vikas && doctorPortraits.vikas.src.endsWith('dr-vikas-singh-profile-960.webp'), 'Dr. Vikas portrait must use the local professional image');
-assert(fs.existsSync(path.join(__dirname, '..', 'dist', 'images/doctors/dr-vikas-singh-profile-480.webp')), 'Missing mobile portrait');
+assert(doctorPortraits.vikas === null, 'Dr. Vikas portrait must remain removed until a replacement is approved');
 
 for (const [name, image] of entries) {
   if (image === null) continue;

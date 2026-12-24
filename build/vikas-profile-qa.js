@@ -33,11 +33,7 @@ assert(html.includes('Aesthetic Physician Fellowship'), 'Fellowship detail missi
 assert(!html.includes('Clinic locations'), 'Removed clinic locations section remains');
 assert(!html.includes('Appointment and contact'), 'Removed appointment section remains');
 assert(!html.includes('Sources and verification note'), 'Removed sources section remains');
-assert(html.includes('alt="Dr. Vikas Singh"'), 'Missing portrait alt text');
-assert(html.includes('/images/doctors/dr-vikas-singh-profile-480.webp') && html.includes('/images/doctors/dr-vikas-singh-profile-960.webp'), 'Missing responsive portrait');
-assert(fs.statSync(path.join(__dirname, '..', 'dist', 'images', 'doctors', 'dr-vikas-singh-profile-480.webp')).size > 1000, 'Mobile portrait file is empty');
-assert(fs.statSync(path.join(__dirname, '..', 'dist', 'images', 'doctors', 'dr-vikas-singh-profile-960.webp')).size > 1000, 'Desktop portrait file is empty');
-assert(!html.includes('Portrait of Dr. Vikas Singh not available'), 'Portrait fallback remains');
+assert(!html.includes('dr-vikas-singh-profile-480.webp') && !html.includes('dr-vikas-singh-profile-960.webp'), 'Removed Vikas portrait is still referenced');
 assert.equal((html.match(/<main\b/gi) || []).length, 1, 'Expected one main landmark');
 assert.equal((html.match(/<h1\b/gi) || []).length, 1, 'Expected one H1');
 console.log(JSON.stringify({ headings: headings.length, responsivePortrait: true, result: 'PASS' }, null, 2));

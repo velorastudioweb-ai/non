@@ -246,7 +246,7 @@ function vikasBody(){
     vCard('Regenerative medicine', '<p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p>') +
     vCard('PRP', '<p><a href="/non-surgical/prp/">Read the evidence overview</a></p>') +
     '</div><p>Reference source: <a href="https://drvikassingh.co.in/" rel="noopener">Dr. Vikas Singh’s professional website</a>.</p>', 'profile-resources');
-  const heroPortrait = `<img class="qh-vikas-profile-image" src="/images/doctors/dr-vikas-singh-profile-480.webp" srcset="/images/doctors/dr-vikas-singh-profile-480.webp 480w, /images/doctors/dr-vikas-singh-profile-960.webp 960w" sizes="(max-width: 760px) calc(100vw - 64px), 360px" width="960" height="1124" alt="Dr. Vikas Singh" loading="eager" fetchpriority="high" decoding="async">`;
+  const heroPortrait = '';
   const contents = '<nav aria-label="On this profile" class="qh-actions qh-profile-nav"><a href="#profile-about">About</a><a href="#profile-career">Career</a><a href="#profile-focus">Focus areas</a><a href="#profile-education">Education</a><a href="#profile-memberships">Memberships</a><a href="#profile-training">Training</a><a href="#profile-recognition">Recognition</a><a href="#profile-services">Services</a></nav>';
   return `<header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><h1>DR. VIKAS SINGH</h1><h2>Cosmetic Physician &amp; Hair Transplant Surgeon</h2><p class="qh-vikas-hero__intro">Doctor Transform · Aesthetic medicine, hair restoration and cosmetic dermatology</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${contents}${about}${career}${focus}${education}${memberships}${certifications}${awards}${services}${resources}`;
 }
