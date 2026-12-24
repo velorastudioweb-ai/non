@@ -214,7 +214,7 @@
     if (!site || !Array.isArray(site.nav)) return;
     var msg = site.settings && site.settings.whatsappPrefill;
     // Desktop + mobile lists: modify the generated items in place by href match.
-    function tune(scope, sel) {
+    function tune(scope, sel, compact) {
       var items = Array.prototype.slice.call(scope.querySelectorAll(sel));
       if (!items.length) return;
       var byHref = {};
@@ -226,7 +226,16 @@
         if (!li) return;
         ordered.push(li);
         var links = li.querySelectorAll('a');
-        if (links.length && n.label) links[0].textContent = n.label;
+        if (links.length && n.label) {
+          // Keep the generated short desktop label when the CMS retains the
+          // same full label. New CMS labels still appear as entered.
+          var link = links[0];
+          var shortLabel = compact && (n.shortLabel ||
+            (link.getAttribute('title') === n.label && link.textContent.trim()));
+          link.textContent = shortLabel || n.label;
+          if (shortLabel) link.setAttribute('aria-label', n.label);
+          else link.removeAttribute('aria-label');
+        }
         links[0] && links[0].setAttribute('href', safeUrl(n.href));
         var ov = li.querySelector('.nav__overview'); if (ov) ov.setAttribute('href', safeUrl(n.href));
         var kids = (li.querySelectorAll('.nav__menu ul li a, .mobile-nav__topics a') || []);
@@ -235,7 +244,7 @@
       var list = items[0].parentElement;
       if (ordered.length === items.length && list) ordered.forEach(function (li) { list.appendChild(li); });
     }
-    tune(document.querySelector('.nav'), '.nav__list > li');
+    tune(document.querySelector('.nav'), '.nav__list > li', true);
     tune(document.getElementById('mobile-nav') || document, '.mobile-nav__list > li');
     // Header/footer CTA label
     var cta = site.settings && site.settings.headerCta;
