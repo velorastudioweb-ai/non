@@ -3313,3 +3313,21 @@ body.page-about-us .qh-about .qh-doctor-card__status {
     backdrop-filter: none;
   }
 }
+
+/* Keep the desktop navigation readable after CMS settings are applied. */
+@media (min-width: 1024px) {
+  .site-header .nav { justify-content: flex-end; min-width: 0; }
+  .site-header .nav__list { gap: clamp(.35rem, .8vw, 1rem); }
+  .site-header .nav__link {
+    white-space: nowrap;
+    max-width: none;
+    padding: .45rem .2rem;
+    font-size: clamp(.72rem, .82vw, .875rem);
+    letter-spacing: .035em;
+  }
+  .site-header .nav__parent { gap: .1rem; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .site-header .nav__list { gap: .25rem; }
+  .site-header .nav__link { font-size: .72rem; padding-inline: .1rem; }
+}
