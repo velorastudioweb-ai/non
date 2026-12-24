@@ -12,7 +12,7 @@
       "<meta property=\"og:title\" content=\"Breast Enlargement: Non-Surgical &amp; Surgical Options Explained\">",
       "<meta property=\"og:description\" content=\"Independent, evidence-based education about surgical and non-surgical breast enlargement — what works, what does not, the risks, and the questions to ask before any decision.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -23,75 +23,75 @@
     ],
     "images": [
       [
-        "/hero-banner.webp",
+        "/images/banners/hero-banner.webp",
         ""
       ],
       [
-        "/surgical.webp",
+        "/images/surgical/surgical.webp",
         "Surgical Breast Enlargement"
       ],
       [
-        "/non surgical.webp",
+        "/images/nonsurgical/non-surgical.webp",
         "Non-Surgical Breast Enlargement"
       ],
       [
-        "/prp.webp",
+        "/images/nonsurgical/prp.webp",
         "Education and Research"
       ],
       [
-        "/Our approach.webp",
+        "/images/home/our-approach.webp",
         "Our approach"
       ],
       [
-        "/dermal-fillers.webp",
+        "/images/nonsurgical/dermal-fillers.webp",
         "Breast dermal fillers"
       ],
       [
-        "/education-research.webp",
+        "/images/home/education-research.webp",
         "PRP"
       ],
       [
-        "/fat-transfer.webp",
+        "/images/surgical/fat-transfer.webp",
         "Thread-based procedures"
       ],
       [
-        "/sculptra.webp",
+        "/images/nonsurgical/sculptra.webp",
         "Sculptra and biostimulators"
       ],
       [
-        "/implants.webp",
+        "/images/surgical/implants.webp",
         "Breast implants"
       ],
       [
-        "/threads.webp",
+        "/images/nonsurgical/threads.webp",
         "Fat transfer"
       ],
       [
-        "/Breast Augmentation Medical Collage.webp",
+        "/images/surgical/breast-augmentation-medical-collage.webp",
         "Breast augmentation"
       ],
       [
-        "/Breast Enhancement Options Infographic.webp",
+        "/images/home/breast-enhancement-options-infographic.webp",
         "Compare all options"
       ],
       [
-        "/Five-Step Beauty Consultation Journey.webp",
+        "/images/home/five-step-beauty-consultation-journey.webp",
         "How to use this website"
       ],
       [
-        "/Breast Enhancement Medical Infographic.webp",
+        "/images/home/breast-enhancement-medical-infographic.webp",
         "Understanding Breast Enlargement"
       ],
       [
-        "/Breast Anatomy and Augmentation Illustration.webp",
+        "/images/surgical/breast-anatomy-and-augmentation-illustration.webp",
         "Breast Anatomy Explained"
       ],
       [
-        "/Breast Enhancement Options Infographic.webp",
+        "/images/home/breast-enhancement-options-infographic.webp",
         "Breast Enhancement Options Compared"
       ],
       [
-        "/Breast Augmentation Safety Consultation Infographic.webp",
+        "/images/surgical/breast-augmentation-safety-consultation-infographic.webp",
         "Breast Enlargement Safety"
       ]
     ],
@@ -536,7 +536,7 @@
       "<meta property=\"og:title\" content=\"Surgical Breast Enlargement | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Surgical options can increase breast volume or alter breast shape. Like all surgery, they carry risks, require informed consent and may involve future procedures.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/surgical-breast-enlargement/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -547,47 +547,47 @@
     ],
     "images": [
       [
-        "/Breast Augmentation Consultation Illustration.webp",
+        "/images/surgical/breast-augmentation-consultation-illustration.webp",
         ""
       ],
       [
-        "/assets/img/qh-augmentation-planning-card.svg",
+        "/images/surgical/qh-augmentation-planning-card.svg",
         "Educational illustration: implants and fat-transfer planning"
       ],
       [
-        "/assets/img/qh-implant-shell-profiles-card.svg",
+        "/images/surgical/qh-implant-shell-profiles-card.svg",
         "Educational illustration: implant-device shapes and outer shells"
       ],
       [
-        "/assets/img/qh-implant-monitoring-card.svg",
+        "/images/surgical/qh-implant-monitoring-card.svg",
         "Educational illustration: implant monitoring and safety"
       ],
       [
-        "/assets/img/qh-fat-transfer-tissue-card.svg",
+        "/images/surgical/qh-fat-transfer-tissue-card.svg",
         "Educational illustration: fat-tissue and cannula concepts"
       ],
       [
-        "/assets/img/qh-mastopexy-planning-card.svg",
+        "/images/surgical/qh-mastopexy-planning-card.svg",
         "Educational illustration: schematic areolar, vertical and fold incision-pattern concepts"
       ],
       [
-        "/assets/img/qh-implant-revision-card.svg",
+        "/images/surgical/qh-implant-revision-card.svg",
         "Educational illustration: implant review and revision planning"
       ],
       [
-        "/assets/img/qh-filler-removal-assessment-card.svg",
+        "/images/nonsurgical/qh-filler-removal-assessment-card.svg",
         "Educational illustration: assessment of previously injected materials"
       ],
       [
-        "/assets/img/qh-reduction-planning-card.svg",
+        "/images/surgical/qh-reduction-planning-card.svg",
         "Educational illustration: back and shoulder symptoms to discuss before breast reduction"
       ],
       [
-        "/assets/img/qh-chest-contouring-planning-card.svg",
+        "/images/home/qh-chest-contouring-planning-card.svg",
         "Educational illustration: chest-surgery garment and follow-up concepts"
       ],
       [
-        "/assets/img/qh-augmentation-planning-card.svg",
+        "/images/surgical/qh-augmentation-planning-card.svg",
         "true"
       ]
     ],
@@ -996,7 +996,7 @@
       "<meta property=\"og:title\" content=\"Non-Surgical Breast Enlargement | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Understand what changes appearance, what has evidence for lasting volume, and which breast-enlargement claims are unsupported or unsafe.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/non-surgical-breast-enlargement/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -1007,43 +1007,43 @@
     ],
     "images": [
       [
-        "/assets/img/qh-non-surgical-evidence-banner.svg",
+        "/images/banners/qh-non-surgical-evidence-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-without-surgery-evidence-card.svg",
+        "/images/surgical/qh-without-surgery-evidence-card.svg",
         "Educational illustration: reading the evidence behind enlargement claims"
       ],
       [
-        "/assets/img/qh-non-surgical-safety-review-card.svg",
+        "/images/nonsurgical/qh-non-surgical-safety-review-card.svg",
         "Educational illustration: reviewing non-surgical claims and safety"
       ],
       [
-        "/assets/img/qh-filler-product-caution-card.svg",
+        "/images/nonsurgical/qh-filler-product-caution-card.svg",
         "Educational illustration: injectable-product safety questions"
       ],
       [
-        "/assets/img/qh-cog-suture-material-card.svg",
+        "/images/home/qh-cog-suture-material-card.svg",
         "Educational illustration: cog-suture material, not a placement guide"
       ],
       [
-        "/assets/img/qh-smooth-suture-material-card.svg",
+        "/images/home/qh-smooth-suture-material-card.svg",
         "Educational illustration: smooth monofilament-suture material"
       ],
       [
-        "/assets/img/qh-prp-preparation-tube-card.svg",
+        "/images/nonsurgical/qh-prp-preparation-tube-card.svg",
         "Educational illustration: blood-preparation laboratory concept"
       ],
       [
-        "/assets/img/qh-biostimulator-research-card.svg",
+        "/images/nonsurgical/qh-biostimulator-research-card.svg",
         "Educational illustration: biostimulator material research concept"
       ],
       [
-        "/assets/img/qh-plla-material-concept-card.svg",
+        "/images/nonsurgical/qh-plla-material-concept-card.svg",
         "Educational illustration: plla material concept"
       ],
       [
-        "/assets/img/qh-regenerative-laboratory-research-card.svg",
+        "/images/nonsurgical/qh-regenerative-laboratory-research-card.svg",
         "Educational illustration: regenerative laboratory research"
       ]
     ],
@@ -1452,7 +1452,7 @@
       "<meta property=\"og:title\" content=\"General Education &amp; Research | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Shared information on anatomy, comparisons, candidacy, warning signs and the external evidence behind surgical and non-surgical options.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/education-research/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -1463,39 +1463,39 @@
     ],
     "images": [
       [
-        "/assets/img/qh-education-research-banner.svg",
+        "/images/banners/qh-education-research-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-understanding-options-card.svg",
+        "/images/home/qh-understanding-options-card.svg",
         "Educational illustration: understanding options before deciding"
       ],
       [
-        "/assets/img/qh-breast-tissue-schematic-card.svg",
+        "/images/home/qh-breast-tissue-schematic-card.svg",
         "Educational illustration: simplified breast-tissue schematic"
       ],
       [
-        "/assets/img/qh-comparing-treatment-options-card.svg",
+        "/images/home/qh-comparing-treatment-options-card.svg",
         "Educational illustration: comparing options without outcome guarantees"
       ],
       [
-        "/assets/img/qh-safety-informed-choice-card.svg",
+        "/images/home/qh-safety-informed-choice-card.svg",
         "Educational illustration: safety and informed choice"
       ],
       [
-        "/assets/img/qh-external-research-library-card.svg",
+        "/images/home/qh-external-research-library-card.svg",
         "Educational illustration: external research and scientific reading"
       ],
       [
-        "/assets/img/qh-scientific-source-references-card.svg",
+        "/images/home/qh-scientific-source-references-card.svg",
         "Educational illustration: external scientific references"
       ],
       [
-        "/assets/img/qh-medical-terms-reference-card.svg",
+        "/images/home/qh-medical-terms-reference-card.svg",
         "Educational illustration: plain-language medical terminology"
       ],
       [
-        "/assets/img/qh-shared-questions-card.svg",
+        "/images/home/qh-shared-questions-card.svg",
         "Educational illustration: questions and informed discussion"
       ]
     ],
@@ -1900,7 +1900,7 @@
       "<meta property=\"og:title\" content=\"Breast Augmentation: Implants &amp; Fat Transfer | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Breast augmentation using implants or autologous fat transfer: treatment planning, preoperative assessment, recovery, risks and the possibility of revision surgery.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/surgical/breast-augmentation/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -1911,7 +1911,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-augmentation-planning-banner.svg",
+        "/images/banners/qh-augmentation-planning-banner.svg",
         ""
       ]
     ],
@@ -2376,7 +2376,7 @@
       "<meta property=\"og:title\" content=\"Breast Implants: Types, Placement &amp; Long-Term Reality | Quantum Health\">",
       "<meta property=\"og:description\" content=\"An evidence-aware guide to breast implants — saline and silicone, smooth and textured, shape and profile, placement and incisions, longevity, monitoring and the difference from injectable silicone.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/breast-implants/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -2387,23 +2387,23 @@
     ],
     "images": [
       [
-        "/implants.webp",
+        "/images/surgical/implants.webp",
         ""
       ],
       [
-        "/assets/img/qh-implant-shell-profiles-card.svg",
+        "/images/surgical/qh-implant-shell-profiles-card.svg",
         "Educational illustration: implant-device shapes and outer shells"
       ],
       [
-        "/assets/img/qh-implant-monitoring-card.svg",
+        "/images/surgical/qh-implant-monitoring-card.svg",
         "Educational illustration: implant monitoring and safety"
       ],
       [
-        "/assets/img/qh-augmentation-planning-card.svg",
+        "/images/surgical/qh-augmentation-planning-card.svg",
         "Educational illustration: implants and fat-transfer planning"
       ],
       [
-        "/assets/img/qh-safety-informed-choice-card.svg",
+        "/images/home/qh-safety-informed-choice-card.svg",
         "Educational illustration: safety and informed choice"
       ]
     ],
@@ -2860,7 +2860,7 @@
       "<meta property=\"og:title\" content=\"Breast Implant Safety: Rupture, ALCL, Contracture &amp; Monitoring | Quantum Health\">",
       "<meta property=\"og:description\" content=\"What is actually known about breast implant safety — rupture and silent rupture, capsular contracture, BIA-ALCL, systemic symptoms, screening and the regulator guidance behind monitoring.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/breast-implant-safety/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -2871,7 +2871,7 @@
     ],
     "images": [
       [
-        "/implants.webp",
+        "/images/surgical/implants.webp",
         ""
       ]
     ],
@@ -3316,7 +3316,7 @@
       "<meta property=\"og:title\" content=\"Fat Transfer Breast Augmentation: What to Know | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Fat transfer breast augmentation: how the procedure works, donor-site and liposuction considerations, variable fat retention, recovery and potential complications.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/surgical/fat-transfer-breast-augmentation/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -3327,11 +3327,11 @@
     ],
     "images": [
       [
-        "/assets/img/qh-fat-transfer-tissue-banner.svg",
+        "/images/banners/qh-fat-transfer-tissue-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-fat-transfer-tissue-card.svg",
+        "/images/surgical/qh-fat-transfer-tissue-card.svg",
         "Educational illustration: fat-tissue and cannula concepts"
       ]
     ],
@@ -3724,7 +3724,7 @@
       "<meta property=\"og:title\" content=\"Breast Lift Surgery (Mastopexy): Shape, Scars &amp; Longevity | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Breast lift (mastopexy): what it changes — sagging skin, nipple position and breast shape — how it differs from augmentation, scarring, longevity and combination options.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/surgical/breast-lift/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -3735,7 +3735,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-mastopexy-planning-banner.svg",
+        "/images/banners/qh-mastopexy-planning-banner.svg",
         ""
       ]
     ],
@@ -4124,7 +4124,7 @@
       "<meta property=\"og:title\" content=\"Breast Revision Surgery: Implant Exchange, Removal &amp; Repair | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Breast revision surgery: why implants may need revision — capsular contracture, rupture, displacement, asymmetry or a change in preferences — and what revision planning involves.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/surgical/breast-revision/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -4135,7 +4135,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-implant-revision-banner.svg",
+        "/images/banners/qh-implant-revision-banner.svg",
         ""
       ]
     ],
@@ -4524,7 +4524,7 @@
       "<meta property=\"og:title\" content=\"Breast Filler Removal: Clearing Injected Fillers &amp; Silicone | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Breast filler removal: why injected fillers and liquid silicone cause complications, how removal is approached, and what to expect regarding imaging, scars and staged treatment.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/surgical/breast-filler-removal/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -4535,7 +4535,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-filler-removal-assessment-banner.svg",
+        "/images/banners/qh-filler-removal-assessment-banner.svg",
         ""
       ]
     ],
@@ -4924,7 +4924,7 @@
       "<meta property=\"og:title\" content=\"Breast Reduction Surgery: Benefits, Techniques &amp; Recovery | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Breast reduction surgery: how reducing breast volume and weight can relieve physical symptoms, what the procedure involves, scarring, recovery and factors that shape the outcome.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/surgical/breast-reduction/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -4935,7 +4935,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-reduction-planning-banner.svg",
+        "/images/banners/qh-reduction-planning-banner.svg",
         ""
       ]
     ],
@@ -5324,7 +5324,7 @@
       "<meta property=\"og:title\" content=\"Mastectomy &amp; Chest Contouring Surgery: Patient Information | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Mastectomy and chest contouring: why the surgery is performed, common surgical approaches, important considerations, recovery and questions to ask at consultation.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/surgical/mastectomy-chest-surgery/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -5335,7 +5335,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-chest-contouring-planning-banner.svg",
+        "/images/banners/qh-chest-contouring-planning-banner.svg",
         ""
       ]
     ],
@@ -5724,7 +5724,7 @@
       "<meta property=\"og:title\" content=\"Breast Enlargement Without Surgery: What Works — Evidence Guide | Quantum Health\">",
       "<meta property=\"og:description\" content=\"An evidence-based scorecard of more than 20 popular breast enlargement methods — what adds real volume, what only changes appearance, and what to avoid.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/breast-enlargement-without-surgery/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -5735,7 +5735,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-without-surgery-evidence-banner.svg",
+        "/images/banners/qh-without-surgery-evidence-banner.svg",
         ""
       ]
     ],
@@ -6136,7 +6136,7 @@
       "<meta property=\"og:title\" content=\"Non-Surgical Breast Enhancement: Options &amp; Safety | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Explore non-surgical breast enhancement options — dermal fillers, PRP, threads, Sculptra and biostimulators — with their evidence, limitations and safety considerations.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/non-surgical/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -6147,11 +6147,11 @@
     ],
     "images": [
       [
-        "/assets/img/qh-non-surgical-safety-review-banner.svg",
+        "/images/banners/qh-non-surgical-safety-review-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-safety-informed-choice-card.svg",
+        "/images/home/qh-safety-informed-choice-card.svg",
         "Educational illustration: safety and informed choice"
       ]
     ],
@@ -6556,7 +6556,7 @@
       "<meta property=\"og:title\" content=\"Breast Fillers: Safety, Evidence &amp; Alternatives | Quantum Health\">",
       "<meta property=\"og:description\" content=\"An evidence-aware overview of injectable dermal fillers and breast enhancement: approved uses, serious safety concerns, FDA advice and evidence-based alternatives.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/non-surgical/dermal-fillers/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -6567,7 +6567,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-filler-product-caution-banner.svg",
+        "/images/banners/qh-filler-product-caution-banner.svg",
         ""
       ]
     ],
@@ -6956,7 +6956,7 @@
       "<meta property=\"og:title\" content=\"Breast Thread Procedures: Uses &amp; Limitations | Quantum Health\">",
       "<meta property=\"og:description\" content=\"PDO cog threads and thread-based aesthetic procedures: intended effects, product-specific indications, limitations and potential risks.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/non-surgical/breast-threads/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -6967,11 +6967,11 @@
     ],
     "images": [
       [
-        "/assets/img/qh-cog-suture-material-banner.svg",
+        "/images/banners/qh-cog-suture-material-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-cog-suture-material-card.svg",
+        "/images/home/qh-cog-suture-material-card.svg",
         "Educational illustration: cog-suture material, not a placement guide"
       ]
     ],
@@ -7360,7 +7360,7 @@
       "<meta property=\"og:title\" content=\"Mono Threads: Uses and Limitations | Quantum Health\">",
       "<meta property=\"og:description\" content=\"What mono threads are, how they differ from cog threads in design and intended mechanical effect, and why breast-enlargement claims require evidence.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/non-surgical/mono-threads/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -7371,11 +7371,11 @@
     ],
     "images": [
       [
-        "/assets/img/qh-smooth-suture-material-banner.svg",
+        "/images/banners/qh-smooth-suture-material-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-smooth-suture-material-card.svg",
+        "/images/home/qh-smooth-suture-material-card.svg",
         "Educational illustration: smooth monofilament-suture material"
       ]
     ],
@@ -7764,7 +7764,7 @@
       "<meta property=\"og:title\" content=\"PRP and Breast Enhancement: Evidence Explained | Quantum Health\">",
       "<meta property=\"og:description\" content=\"How platelet-rich plasma (PRP) is prepared, what it is intended to do, and why evidence and regulatory requirements matter for any breast-enhancement claim.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/non-surgical/prp/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -7775,11 +7775,11 @@
     ],
     "images": [
       [
-        "/assets/img/qh-prp-preparation-tube-banner.svg",
+        "/images/banners/qh-prp-preparation-tube-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-prp-preparation-tube-card.svg",
+        "/images/nonsurgical/qh-prp-preparation-tube-card.svg",
         "Educational illustration: blood-preparation laboratory concept"
       ]
     ],
@@ -8168,7 +8168,7 @@
       "<meta property=\"og:title\" content=\"Biostimulators: Collagen-Stimulating Treatments | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Biostimulators are a broad category intended to stimulate a tissue response for selected indications. Their ingredients, authorised uses and safety profiles vary.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/non-surgical/biostimulators/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -8179,7 +8179,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-biostimulator-research-banner.svg",
+        "/images/banners/qh-biostimulator-research-banner.svg",
         ""
       ]
     ],
@@ -8568,7 +8568,7 @@
       "<meta property=\"og:title\" content=\"Sculptra and PLLA: Uses, Safety &amp; Evidence | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Sculptra and poly-L-lactic acid injectables: intended approved uses, the difference between collagen-stimulation claims and breast augmentation, and key safety points.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/non-surgical/sculptra-plla/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -8579,7 +8579,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-plla-material-concept-banner.svg",
+        "/images/banners/qh-plla-material-concept-banner.svg",
         ""
       ]
     ],
@@ -8968,7 +8968,7 @@
       "<meta property=\"og:title\" content=\"Stem Cells and Regenerative Medicine | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Stem cells and regenerative products are the subject of ongoing research. What “regenerative” does and does not establish, and why regulatory status matters.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/non-surgical/regenerative-medicine/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -8979,11 +8979,11 @@
     ],
     "images": [
       [
-        "/assets/img/qh-regenerative-laboratory-research-banner.svg",
+        "/images/banners/qh-regenerative-laboratory-research-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-regenerative-laboratory-research-card.svg",
+        "/images/nonsurgical/qh-regenerative-laboratory-research-card.svg",
         "Educational illustration: regenerative laboratory research"
       ]
     ],
@@ -9372,7 +9372,7 @@
       "<meta property=\"og:title\" content=\"Understanding Breast Enlargement: An Evidence-Aware Overview | Quantum Health\">",
       "<meta property=\"og:description\" content=\"What breast enlargement means, the difference between real tissue growth and temporary appearance change, the main routes to more volume, and how to read the evidence behind any claim.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/understanding-breast-enlargement/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -9383,11 +9383,11 @@
     ],
     "images": [
       [
-        "/assets/img/qh-understanding-options-banner.svg",
+        "/images/banners/qh-understanding-options-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-safety-informed-choice-card.svg",
+        "/images/home/qh-safety-informed-choice-card.svg",
         "Educational illustration: safety and informed choice"
       ]
     ],
@@ -9780,7 +9780,7 @@
       "<meta property=\"og:title\" content=\"Breast Anatomy Explained: Tissue, Ligaments and Blood Supply | Quantum Health\">",
       "<meta property=\"og:description\" content=\"A clear guide to breast anatomy — glandular and fatty tissue, Cooper’s ligaments, skin envelope, blood supply, nerves and lymph drainage — and why each structure matters for enlargement.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/breast-anatomy/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -9791,11 +9791,11 @@
     ],
     "images": [
       [
-        "/assets/img/qh-breast-tissue-schematic-banner.svg",
+        "/images/banners/qh-breast-tissue-schematic-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-breast-tissue-schematic-card.svg",
+        "/images/home/qh-breast-tissue-schematic-card.svg",
         "Educational illustration: simplified breast-tissue schematic"
       ]
     ],
@@ -10192,7 +10192,7 @@
       "<meta property=\"og:title\" content=\"Breast Enhancement Options Compared: Surgical vs Non-Surgical | Quantum Health\">",
       "<meta property=\"og:description\" content=\"A side-by-side comparison of breast enhancement options — dermal fillers, PRP, threads, Sculptra, stem cells, implants and fat transfer — and their key limitations.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/breast-enhancement-comparison/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -10203,7 +10203,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-comparing-treatment-options-banner.svg",
+        "/images/banners/qh-comparing-treatment-options-banner.svg",
         ""
       ]
     ],
@@ -10592,7 +10592,7 @@
       "<meta property=\"og:title\" content=\"Breast Enlargement Safety: Candidacy, Risks and Warning Signs | Quantum Health\">",
       "<meta property=\"og:description\" content=\"A safety overview across every breast enlargement route — candidacy and contraindications, the risks common to each option, when to seek urgent care, and the questions that reveal a safe clinic.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/breast-enlargement-safety/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -10603,11 +10603,11 @@
     ],
     "images": [
       [
-        "/assets/img/qh-safety-informed-choice-banner.svg",
+        "/images/banners/qh-safety-informed-choice-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-augmentation-planning-card.svg",
+        "/images/surgical/qh-augmentation-planning-card.svg",
         "Educational illustration: implants and fat-transfer planning"
       ]
     ],
@@ -11084,7 +11084,7 @@
       "<meta property=\"og:title\" content=\"Clinical Studies, Reviews and Research References | Quantum Health\">",
       "<meta property=\"og:description\" content=\"A consolidated bibliography of every source indexed by this website — FDA, NHS, Cochrane, ASPS, BAPRAS, BAAPS, StatPearls, plus the complete PubMed Central record set.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/references/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -11095,7 +11095,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-scientific-source-references-banner.svg",
+        "/images/banners/qh-scientific-source-references-banner.svg",
         ""
       ]
     ],
@@ -11948,7 +11948,7 @@
       "<meta property=\"og:title\" content=\"Glossary of Medical Terms | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Plain-language definitions of the terms used across this site — implant types, capsular contracture, BIA-ALCL, fat transfer, mastopexy, revision surgery and more.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/glossary/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -11959,7 +11959,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-medical-terms-reference-banner.svg",
+        "/images/banners/qh-medical-terms-reference-banner.svg",
         ""
       ]
     ],
@@ -12348,7 +12348,7 @@
       "<meta property=\"og:title\" content=\"Frequently Asked Questions | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Answers to common questions about non-surgical and surgical breast enhancement, evidence, safety, recovery and how to choose which option may be appropriate.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/faqs/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -12359,7 +12359,7 @@
     ],
     "images": [
       [
-        "/assets/img/qh-shared-questions-banner.svg",
+        "/images/banners/qh-shared-questions-banner.svg",
         ""
       ]
     ],
@@ -12764,7 +12764,7 @@
       "<meta property=\"og:title\" content=\"Breast Enlargement Research Library | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Published breast enlargement studies, systematic reviews, regulator guidance and searchable PMC citations, with external source attribution and evidence limitations.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/research/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -12775,67 +12775,67 @@
     ],
     "images": [
       [
-        "/assets/img/qh-external-research-library-banner.svg",
+        "/images/banners/qh-external-research-library-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-shared-questions-card.svg",
+        "/images/home/qh-shared-questions-card.svg",
         "Educational illustration: questions and informed discussion"
       ],
       [
-        "/assets/img/qh-safety-informed-choice-card.svg",
+        "/images/home/qh-safety-informed-choice-card.svg",
         "Educational illustration: safety and informed choice"
       ],
       [
-        "/assets/img/qh-understanding-options-card.svg",
+        "/images/home/qh-understanding-options-card.svg",
         "Educational illustration: understanding options before deciding"
       ],
       [
-        "/assets/img/qh-understanding-options-card.svg",
+        "/images/home/qh-understanding-options-card.svg",
         "Educational illustration: understanding options before deciding"
       ],
       [
-        "/assets/img/qh-understanding-options-card.svg",
+        "/images/home/qh-understanding-options-card.svg",
         "Educational illustration: understanding options before deciding"
       ],
       [
-        "/assets/img/qh-safety-informed-choice-card.svg",
+        "/images/home/qh-safety-informed-choice-card.svg",
         "Educational illustration: safety and informed choice"
       ],
       [
-        "/assets/img/qh-external-research-library-card.svg",
+        "/images/home/qh-external-research-library-card.svg",
         "Educational illustration: external research and scientific reading"
       ],
       [
-        "/assets/img/qh-external-research-library-card.svg",
+        "/images/home/qh-external-research-library-card.svg",
         "Educational illustration: external research and scientific reading"
       ],
       [
-        "/assets/img/qh-external-research-library-card.svg",
+        "/images/home/qh-external-research-library-card.svg",
         "Educational illustration: external research and scientific reading"
       ],
       [
-        "/assets/img/qh-shared-questions-card.svg",
+        "/images/home/qh-shared-questions-card.svg",
         "Educational illustration: questions and informed discussion"
       ],
       [
-        "/assets/img/qh-medical-terms-reference-card.svg",
+        "/images/home/qh-medical-terms-reference-card.svg",
         "Educational illustration: plain-language medical terminology"
       ],
       [
-        "/assets/img/qh-shared-questions-card.svg",
+        "/images/home/qh-shared-questions-card.svg",
         "Educational illustration: questions and informed discussion"
       ],
       [
-        "/assets/img/qh-external-research-library-card.svg",
+        "/images/home/qh-external-research-library-card.svg",
         "Educational illustration: external research and scientific reading"
       ],
       [
-        "/assets/img/qh-understanding-options-card.svg",
+        "/images/home/qh-understanding-options-card.svg",
         "Educational illustration: understanding options before deciding"
       ],
       [
-        "/assets/img/qh-scientific-source-references-card.svg",
+        "/images/home/qh-scientific-source-references-card.svg",
         "Educational illustration: external scientific references"
       ]
     ],
@@ -16248,7 +16248,7 @@
       "<meta property=\"og:title\" content=\"About this website | Breast Enlargement Guide\">",
       "<meta property=\"og:description\" content=\"Learn about this independent educational website on breast-enlargement options, evidence, limitations, and safety.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/about-us/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -16671,7 +16671,7 @@
       "<meta property=\"og:title\" content=\"Contact Us | Quantum Health\">",
       "<meta property=\"og:description\" content=\"How to contact the Quantum Health — an independent educational website about breast enlargement options, evidence and safety.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/contact/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -16682,11 +16682,11 @@
     ],
     "images": [
       [
-        "/assets/img/qh-website-enquiries-banner.svg",
+        "/images/banners/qh-website-enquiries-banner.svg",
         ""
       ],
       [
-        "/assets/img/qh-website-enquiries-card.svg",
+        "/images/home/qh-website-enquiries-card.svg",
         "Educational illustration: website correspondence"
       ]
     ],
@@ -17068,7 +17068,7 @@
       "<meta property=\"og:title\" content=\"Privacy Policy | Quantum Health\">",
       "<meta property=\"og:description\" content=\"How the Quantum Health website handles personal information submitted through its contact form.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/privacy-policy/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -17448,7 +17448,7 @@
       "<meta property=\"og:title\" content=\"Cookie Policy | Quantum Health\">",
       "<meta property=\"og:description\" content=\"How the Quantum Health website uses cookies and similar technologies, and how consent is managed.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/cookie-policy/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -17828,7 +17828,7 @@
       "<meta property=\"og:title\" content=\"Terms of Use | Quantum Health\">",
       "<meta property=\"og:description\" content=\"The terms governing use of the Quantum Health website and its educational content.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/terms-of-use/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -18208,7 +18208,7 @@
       "<meta property=\"og:title\" content=\"Medical Disclaimer | Quantum Health\">",
       "<meta property=\"og:description\" content=\"The medical disclaimer for content published on the Quantum Health website.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/medical-disclaimer/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -18587,7 +18587,7 @@
       "<meta property=\"og:title\" content=\"Dr. Vikas Singh — International Celebrity Hair Transplant Surgeon | Cosmetic Dermatologist | Regenerative Medicine Expert | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Dr. Vikas Singh — international hair restoration surgeon, cosmetic dermatologist and regenerative medicine expert. Profile and stated professional locations.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/doctors/dr-vikas-singh/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -18993,7 +18993,7 @@
       "<meta property=\"og:title\" content=\"Dr. Surindher D.S.A — Plastic Surgeon | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Professional profile and supplied qualifications for Dr. Surindher D.S.A.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/doctors/dr-surindher-dsa/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -19371,7 +19371,7 @@
       "<meta property=\"og:title\" content=\"Dr. Amod Rao — Consultant — Cosmetic Surgery | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Professional profile and supplied qualifications for Dr. Amod Rao.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/doctors/dr-amod-rao/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -19749,7 +19749,7 @@
       "<meta property=\"og:title\" content=\"Dr. Arivazhagan — Cardiologist, Cardiothoracic &amp; Vascular Surgeon | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Professional profile and supplied qualifications for Dr. Arivazhagan.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/doctors/dr-arivazhagan/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -20127,7 +20127,7 @@
       "<meta property=\"og:title\" content=\"Dr. Subramini — Consultant Cosmetic, Plastic &amp; Craniofacial Reconstructive Surgeon | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Professional profile and supplied qualifications for Dr. Subramini.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/doctors/dr-subramini/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -20505,7 +20505,7 @@
       "<meta property=\"og:title\" content=\"Dr. D R Sekhar — Senior Consultant — Plastic, Aesthetic &amp; Reconstructive Surgery | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Professional profile and supplied qualifications for Dr. D R Sekhar.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/doctors/dr-dr-sekhar/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -20883,7 +20883,7 @@
       "<meta property=\"og:title\" content=\"Dr. Nandita — Oral &amp; Maxillofacial Surgeon | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Professional profile and supplied qualifications for Dr. Nandita.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/doctors/dr-nandita/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -21261,7 +21261,7 @@
       "<meta property=\"og:title\" content=\"Dr. Alisha Khan — Aesthetic Healer &amp; Cosmetologist | Quantum Health\">",
       "<meta property=\"og:description\" content=\"Professional profile and supplied qualifications for Dr. Alisha Khan.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/doctors/dr-alisha-khan/\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",
@@ -21640,7 +21640,7 @@
       "<meta property=\"og:title\" content=\"Page Not Found | Quantum Health\">",
       "<meta property=\"og:description\" content=\"The page you were looking for could not be found.\">",
       "<meta property=\"og:url\" content=\"https://nonsurgicalbreastenlargement.in/404.html\">",
-      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/assets/img/og-cover.png\">",
+      "<meta property=\"og:image\" content=\"https://nonsurgicalbreastenlargement.in/images/banners/og-cover.png\">",
       "<meta property=\"og:image:width\" content=\"1200\">",
       "<meta property=\"og:image:height\" content=\"630\">",
       "<meta property=\"og:image:alt\" content=\"Quantum Health — independent patient education\">",

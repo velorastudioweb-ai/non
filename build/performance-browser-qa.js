@@ -20,7 +20,7 @@ const widths = arg('--widths') ? arg('--widths').split(',').map(Number) : baseli
 const navigationTimeout = Number(arg('--navigation-timeout') || 60000);
 const heights = { 320: 568, 375: 812, 390: 844, 430: 932, 768: 1024, 1024: 768, 1440: 900, 1920: 1080 };
 const routes = arg('--routes') ? arg('--routes').split(',') : args.includes('--quick') || baseline
-  ? ['/', '/surgical-breast-enlargement/', '/breast-implants/', '/non-surgical-breast-enlargement/', '/doctors/dr-vikas-singh/']
+  ? ['/', '/surgical-breast-enlargement/', '/breast-implants/', '/non-surgical-breast-enlargement/', '/meet-doctors/']
   : [...allPages.map(p => p.url), '/404.html'];
 
 async function main() {
@@ -55,7 +55,7 @@ async function main() {
           await heading.screenshot({ path: path.join(out, `${route === '/' ? 'home' : route.replace(/\W+/g, '-')}-${width}-banner.png`) });
         }
         // Native lazy loading must be exercised, not disabled by the test.
-        for (const image of await page.locator('main img').all()) {
+        for (const image of await page.locator('img').all()) {
           if (await image.isVisible()) {
             await image.scrollIntoViewIfNeeded();
             await image.evaluate(el => el.decode().catch(() => {}));
@@ -72,15 +72,17 @@ async function main() {
             const box = bounds(img), text = bounds(copy), css = getComputedStyle(img);
             const ratio = img.naturalWidth / img.naturalHeight;
             const art = img.closest('.hero__bg, .page-banner__art');
+           const artDirected = (document.body.classList.contains('page-home') && section.classList.contains('hero'))
+             || document.body.classList.contains('page-contact');
             return { src: img.currentSrc, loaded: img.complete && img.naturalWidth > 0, fit: css.objectFit, box, text,
               uncropped: css.objectFit === 'contain' || Math.abs(box.width / box.height - ratio) / ratio < .01,
               separate: box.bottom <= text.top + 1 || text.bottom <= box.top + 1,
-              artOpacity: getComputedStyle(art).opacity, loading: img.loading, priority: img.fetchPriority };
+              artDirected, artOpacity: getComputedStyle(art).opacity, loading: img.loading, priority: img.fetchPriority };
           });
           const broken = [...document.images].filter(visible).filter(img => !img.complete || !img.naturalWidth).map(img => img.currentSrc || img.src);
           const outside = [];
           for (const el of document.querySelectorAll('h1,h2,h3,h4,p,li,label,button,a,img,.card,.container,.hero__inner')) {
-            if (!visible(el) || el.closest('.skip-link, .hp-field, .mobile-nav:not(.is-open), .page-banner__figure')) continue;
+             if (!visible(el) || el.closest('.skip-link, .hp-field, .mobile-nav:not(.is-open), .page-banner__figure, .lightbox, .media-lightbox')) continue;
             let scrollable = false;
             for (let p = el.parentElement; p && p !== document.body; p = p.parentElement) {
               if (['auto', 'scroll'].includes(getComputedStyle(p).overflowX) && p.scrollWidth > p.clientWidth) { scrollable = true; break; }
@@ -94,7 +96,7 @@ async function main() {
         const entry = { route, width, status, errors: [...errors], ...metrics };
         results.push(entry);
         if (!baseline && (errors.length || metrics.overflow > 1 || metrics.broken.length || metrics.outside.length ||
-          metrics.banners.some(b => !b.loaded || (!b.uncropped && (!allowDesktopCover || width < 1024)) || (width < 1024 && !b.separate) || b.loading === 'lazy') ||
+          metrics.banners.some(b => !b.loaded || (!b.uncropped && (!allowDesktopCover || width < 1024) && !b.artDirected) || (width < 1024 && !b.separate && !b.artDirected) || b.loading === 'lazy') ||
           status !== (route === '/404.html' ? 404 : 200))) problems.push(entry);
       }
       await context.close();

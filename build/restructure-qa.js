@@ -10,47 +10,42 @@ const html = (url) => fs.readFileSync(path.join(dist, url.replace(/^\//, ''), 'i
 assert.equal(pages.size, allPages.length, 'Canonical routes must be unique');
 assert.equal(surgical.length, 9);
 assert.equal(nonsurgical.length, 10);
-assert.deepEqual(site.nav.map((n) => n.label), ['Home', 'Surgical Breast Enlargement', 'Non-Surgical Breast Enlargement', 'Meet Dr. Vikas Singh', 'Blogs', 'Locations', 'About', 'Contact us']);
-const vikasNav = site.nav.find((n) => n.label === 'Meet Dr. Vikas Singh');
-assert(vikasNav && vikasNav.href === '/doctors/dr-vikas-singh/', 'Primary navigation must link to the Dr. Vikas Singh profile');
+assert.deepEqual(site.nav.map((n) => n.label), ['Home', 'Surgical Breast Enlargement', 'Non-Surgical Breast Enlargement', 'Dr. Vikas Singh', 'Meet Doctors', 'Blogs', 'Gallery', 'Locations', 'Contact us']);
+const doctorsNav = site.nav.find((n) => n.label === 'Dr. Vikas Singh');
+assert(doctorsNav && doctorsNav.href === '/doctors/dr-vikas-singh/', 'Primary navigation must link to the Dr. Vikas Singh profile page');
 assert(!site.nav.some((n) => n.href === '/education-research/'), 'Education & Research must not remain in the primary navigation');
-assert(!pages.has('/doctors/') && !pages.has('/leadership/dr-sunitha-devaraj/'), 'Doctor directory and leadership must be consolidated into About');
-assert(redirects.some((r) => r.from === '/doctors/' && r.to === '/about-us/#our-doctors'));
-assert(redirects.some((r) => r.from === '/leadership/dr-sunitha-devaraj/' && r.to === '/about-us/#leadership'));
-const aboutHtml = html('/about-us/');
-assert(aboutHtml.includes('id="our-doctors"'), 'About must contain the doctors directory');
-assert(aboutHtml.includes('id="leadership"'), 'About must contain the leadership reference');
-assert(aboutHtml.includes('id="contact"') && aboutHtml.includes('href="/contact/">Contact us</a>'), 'About must end with a website-contact CTA');
-assert.equal((aboutHtml.match(/class="qh-card qh-doctor-card"/g) || []).length, 8, 'About must retain all eight doctor cards');
-assert.equal((aboutHtml.match(/<h4>Profile-listed expertise<\/h4>/g) || []).length, 8, 'Each doctor card must label supplied expertise');
-assert.equal((aboutHtml.match(/<h4>Profile-listed qualifications<\/h4>/g) || []).length, 8, 'Each doctor card must label supplied qualifications');
+assert(pages.has('/gallery/'), 'Approved media gallery must have a canonical route');
+assert(html('/gallery/').includes('data-media-gallery'), 'Gallery route must render the dynamic media gallery shell');
+assert(!pages.has('/doctors/') && !pages.has('/leadership/dr-sunitha-devaraj/'), 'Doctor directory must live at /doctors/dr-vikas-singh/ and leadership must be consolidated into Meet Doctors');
+assert(redirects.some((r) => r.from === '/doctors/' && r.to === '/doctors/dr-vikas-singh/'));
+assert(redirects.some((r) => r.from === '/about-us/' && r.to === '/meet-doctors/'));
+assert(redirects.some((r) => r.from === '/leadership/dr-sunitha-devaraj/' && r.to === '/meet-doctors/#leadership'));
+const aboutHtml = html('/meet-doctors/');
+assert(aboutHtml.includes('id="our-doctors"'), 'Meet Doctors must contain the doctors directory');
+assert(aboutHtml.includes('id="leadership"'), 'Meet Doctors must contain the leadership reference');
+assert(aboutHtml.includes('id="contact"') && aboutHtml.includes('href="/contact/">Contact us</a>'), 'Meet Doctors must end with a website-contact CTA');
+assert.equal((aboutHtml.match(/class="qh-card qh-doctor-card"/g) || []).length, 10, 'Meet Doctors must retain all doctor cards');
 const { doctors } = require('./quantum-health');
-const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 for (const doctor of doctors) {
   assert(aboutHtml.includes(doctor.name), 'Doctor name missing from About: ' + doctor.name);
   assert(aboutHtml.includes('href="' + doctor.profileUrl + '"'), 'Doctor profile link missing from About: ' + doctor.profileUrl);
-  const expertise = (doctor.specialisations && doctor.specialisations.length ? doctor.specialisations : [doctor.designation])
-    .flatMap((item) => String(item || '').split('|')).map((item) => item.trim()).filter((item) => item && !/\bexpert\b/i.test(item));
-  expertise.forEach((item) => assert(aboutHtml.includes(escapeHtml(item)), 'Profile-listed expertise missing from About: ' + item));
-  const qualifications = doctor.qualifications.length ? doctor.qualifications : (doctor.suppliedQualifications || []);
-  qualifications.forEach((item) => assert(aboutHtml.includes(escapeHtml(item)), 'Profile-listed qualification missing from About: ' + item));
+  assert(aboutHtml.includes('aria-label="View ' + doctor.name + '&#39;s profile"'), 'Specific accessible profile link missing for ' + doctor.name);
 }
 for (const phrase of [
+  'Reference profiles', 'Profile-listed expertise', 'Profile-listed qualifications',
+  'No qualifications are listed in the supplied profile.', 'Qualifications listed in promotional material',
   'OUR DOCTORS PANEL', 'EXPERTISE. EXPERIENCE. EXCEPTIONAL CARE.', 'LOOK BETTER',
   'FEEL SEXIER', 'BE MORE CONFIDENT', 'A GLOBAL TEAM FOR A BEAUTIFUL, HEALTHIER YOU',
   'Founder &amp; CEO', 'Executive Director, Quantum Health',
   '38 Years Experience', 'Over 10 Years', 'BOOK CONSULTATION',
   'QUANTUM HEALTH STEMCELL RESORT', 'Approved professional portrait pending',
   'verification pending'
-]) assert(!aboutHtml.includes(phrase), 'Unapproved About-page material remains: ' + phrase);
-assert(aboutHtml.includes('does not provide treatment or medical consultations'), 'About must align with the educational-site purpose');
-assert(aboutHtml.includes('not been independently verified'), 'Profile-listed details must not be presented as verified facts');
-assert(aboutHtml.includes('does not represent or endorse the clinicians listed'), 'Doctor links must be framed as non-endorsing references');
+]) assert(!aboutHtml.includes(phrase), 'Unapproved Meet-Doctors material remains: ' + phrase);
+assert(!aboutHtml.includes('Names, profile-listed expertise, and qualifications are transcribed from supplied profiles for reference only.'), 'Removed doctor-profile disclaimer remains');
 const nanditaHtml = html('/doctors/dr-nandita/');
-assert(nanditaHtml.includes('Portrait of Dr. Nandita'), 'Dr. Nandita must show her supplied portrait');
-assert(!nanditaHtml.includes('qh-portrait--initials'), 'Dr. Nandita must not use the initials fallback');
+assert(nanditaHtml.includes('Portrait not available for Dr. Nandita'), 'Dr. Nandita must use the intentional no-photo state');
 const subraminiHtml = html('/doctors/dr-subramini/');
-assert(subraminiHtml.includes('Portrait of Dr. Subramini'), 'Dr. Subramini must show his supplied portrait');
+assert(subraminiHtml.includes('alt="Dr. Subramini"'), 'Dr. Subramini must show his supplied portrait');
 assert(!subraminiHtml.includes('qh-portrait--initials'), 'Dr. Subramini must not use the initials fallback');
 const homeHtml = html('/');
 assert(!homeHtml.includes('qh-home__'), 'Clinic-oriented promotional panel must not appear on the education-site homepage');
@@ -75,7 +70,7 @@ for (const category of ['All Articles', 'Breast Enlargement Education', 'Patient
   assert(blogIndexHtml.includes('data-blog-filter="' + category + '"'), 'Blog category filter missing: ' + category);
 }
 const vikasHtml = html('/doctors/dr-vikas-singh/');
-for (const phrase of ['ABOUT DR. VIKAS SINGH', 'An International Medical Presence', 'Indian Clinical Network', 'Bengaluru locations', 'Contact & Enquiries', 'drvikas090909@gmail.com']) {
+for (const phrase of ['Dr. Vikas Singh', 'Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.', 'Contact the team to confirm current information']) {
   assert(vikasHtml.includes(phrase), 'Dr. Vikas Singh profile missing: ' + phrase);
 }
 for (const article of articles) {
@@ -83,7 +78,7 @@ for (const article of articles) {
   assert(articleHtml.includes('· ' + article.readingMinutes + ' min read'), 'Calculated reading time missing: ' + article.slug);
   assert(articleHtml.includes('"timeRequired":"PT' + article.readingMinutes + 'M"'), 'Schema reading time missing: ' + article.slug);
   assert(blogIndexHtml.includes(article.date + ' · ' + article.readingMinutes + ' min read'), 'Calculated card reading time missing: ' + article.slug);
-  if (article.perspective) assert(articleHtml.includes('Illustrative scenario:'), 'Fictional-scenario disclosure missing: ' + article.slug);
+  if (article.perspective) assert(articleHtml.includes('Fictional educational scenario — not a real patient testimonial.'), 'Fictional-scenario disclosure missing: ' + article.slug);
 }
 assert(!blogIndexHtml.includes('8 min read'), 'The blog index must not retain a fixed reading-time label');
 const titles = new Set();
@@ -96,8 +91,8 @@ for (const p of allPages) {
   titles.add(p.seoTitle);
   const doc = html(p.url);
   const main = doc.match(/<main[^>]*>([\s\S]*?)<\/main>/)[1];
-  if (!p.url.startsWith('/doctors/')) assert(main.replace(/<[^>]+>/g, '').trim().length > 100, 'Empty page: ' + p.url);
-  if (p.url !== '/about-us/' && !p.url.startsWith('/doctors/')) {
+  if (!p.url.startsWith('/doctors/') && p.url !== '/meet-doctors/') assert(main.replace(/<[^>]+>/g, '').trim().length > 100, 'Empty page: ' + p.url);
+  if (p.url !== '/meet-doctors/' && !p.url.startsWith('/doctors/')) {
     assert(!/MedicHorizon|Dr\.\s*Vikas|\bour clinic\b|editorial draft/i.test(main), 'Unrelated branding or placeholder: ' + p.url);
   }
   const ids = [...doc.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
@@ -122,7 +117,7 @@ for (const [i, entries] of [surgical, nonsurgical, education].entries()) {
 }
 const vercel = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'vercel.json')));
 const csp = vercel.headers[0].headers.find((header) => header.key === 'Content-Security-Policy').value;
-assert(csp.includes("script-src 'self' 'sha256-DamCoPgB/VkDCPsu0R6X4sJsz1c66vGlUGBXLu04Yxg='"), 'CSP must allow only the hashed progressive-enhancement bootstrap');
+assert(csp.includes("script-src 'self' 'sha256-0J0RsGwLZayEXDRx+sgvWKXPOoYRvfRKOkUvovNIKxw='"), 'CSP must allow only the hashed progressive-enhancement bootstrap');
 assert(!csp.includes("script-src 'self' 'unsafe-inline'"), 'CSP must not broadly allow inline scripts');
 assert.deepEqual(vercel.redirects, redirects.map((r) => ({ source: r.from, destination: r.to, permanent: true })), 'Run node build/sync-redirects.js');
 console.log('Canonical migration QA: ' + allPages.length + ' retained routes, ' + redirects.length + ' redirects; titles, content, topic membership, direct internal links, anchors and sitemap verified.');

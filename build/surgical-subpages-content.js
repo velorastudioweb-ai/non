@@ -39,7 +39,10 @@ const pages = [
     seoTitle: 'Who Is a Good Candidate for Breast Augmentation? | Quantum Health',
     seoDescription: 'Understand who may be suitable for breast augmentation, who may need to wait, and the health and expectation factors a surgeon assesses.',
     bannerLead: 'Suitability is about health, anatomy and motivation as much as size. A good consultation includes an honest discussion of when surgery is not the right step.',
-    imageKey: 'breastAugmentation',
+    imageKey: 'breastAugmentationCandidacy',
+    // Pages that use an authored bannerImage need an explicit alt: the fallback
+    // describes generated abstract artwork, which would misdescribe this image.
+    bannerAlt: 'Illustration of a woman considering breast augmentation beside assessment and preparation icons: a clinician consultation, a health checklist with blood-sample tubes, medication, a no-smoking symbol, a breast outline on a planning card, recovery pillows and towels, and a support bra',
     related: [
       ['/surgical/breast-augmentation/', 'Breast augmentation', 'The parent guide to planning, surgery and recovery.'],
       ['/breast-augmentation-consultation-checklist/', 'Consultation checklist', 'Questions and information to prepare before you decide.'],
@@ -109,6 +112,19 @@ const pages = [
           '<p>Not every augmentation follows the same pathway. The facility, anaesthetic team, implant choice, use of drains, garment, follow-up schedule and arrangements for complications can all differ. Ask who performs the operation, who provides anaesthesia, what is included in the quoted cost, and what happens if you need unplanned care. A lower price may exclude follow-up or revision. These details matter more than a hotel-style brochure.</p>' +
           '<h2>7. Follow-up and long-term care</h2>' +
           '<p>Check-ups monitor healing and implant position. Ask how many are included, how to reach the team out of hours, and what monitoring is advised for your implant type. Keep your implant card and report any new change in shape, size or comfort.</p>'
+      },
+      {
+        type: 'figure',
+        alt: true,
+        eyebrow: 'Visual overview',
+        heading: 'The breast augmentation journey at a glance',
+        lead: 'The journey runs from the first consultation through pre-operative assessment, anaesthesia and the operation, then into recovery and follow-up. The illustration below summarises those stages so you can see how they connect before reading the detail above.',
+        src: siteImages.breastAugmentationProcedure.src,
+        width: siteImages.breastAugmentationProcedure.width,
+        height: siteImages.breastAugmentationProcedure.height,
+        alt: 'Illustration of the breast augmentation journey: consultation with a surgeon, anaesthesia, the operation, recovery and a follow-up appointment',
+        caption: 'Illustrative overview of the usual stages of breast augmentation, from consultation and anaesthesia to the operation, recovery and follow-up.',
+        note: 'Educational illustration; individual pathways, timings and follow-up schedules are set by your own surgical team.'
       },
       {
         type: 'notice',
@@ -184,7 +200,7 @@ const pages = [
     seoTitle: 'Preparing for Breast Augmentation: A Practical Checklist | Quantum Health',
     seoDescription: 'How to prepare for breast augmentation, covering medical checks, medicines, smoking, home preparation and what to arrange for recovery.',
     bannerLead: 'Good preparation can reduce stress and may help recovery. Always follow your surgeon’s own instructions where they differ from this general guide.',
-    imageKey: 'surgicalConsultationPreparation',
+    imageKey: 'breastAugmentationPreparation',
     related: [
       ['/surgical/breast-augmentation-procedure/', 'The procedure step by step', 'What happens from anaesthesia to follow-up.'],
       ['/breast-augmentation-consultation-checklist/', 'Consultation checklist', 'Questions to ask before committing to surgery.'],
@@ -233,7 +249,8 @@ const pages = [
     seoTitle: 'Breast Augmentation Results Over Time: Year One and Beyond | Quantum Health',
     seoDescription: 'How breast augmentation results change from the first weeks to years later, including swelling, settling, ageing and weight change.',
     bannerLead: 'Augmentation is not a one-off event with a fixed result. Swelling, healing, ageing and body change all affect how the breasts look.',
-    imageKey: 'breastAugmentation',
+    imageKey: 'breastAugmentationResults',
+    bannerAlt: 'Timeline illustration of breast augmentation results from the first one to two weeks through settling at one to three months, stabilisation at six to twelve months and the long term years later',
     related: [
       ['/surgical/implant-longevity/', 'How long implants last', 'Replacement, revision and long-term monitoring.'],
       ['/surgical/breast-augmentation/', 'Breast augmentation', 'The parent guide to planning and recovery.'],
@@ -260,6 +277,19 @@ const pages = [
           '<p>Possible later changes include visible rippling, altered firmness, displacement and a wish for a different size. Some people need further surgery, such as a lift or revision. See <a href="/surgical/implant-longevity/">how long implants last</a>.</p>' +
           '<h2>Looking after the result</h2>' +
           '<ul><li>Attend follow-up visits and any recommended imaging.</li><li>Wear supportive bras as advised.</li><li>Maintain a stable weight where possible.</li><li>Protect scars from sun.</li><li>Report any new change promptly.</li></ul>'
+      },
+      {
+        type: 'figure',
+        alt: true,
+        eyebrow: 'Visual overview',
+        heading: 'Results over time at a glance',
+        lead: 'The infographic below summarises the timeline covered above: the first one to two weeks, settling over one to three months, stabilisation around six to twelve months, and the long term as ageing, weight and body change continue to shape the result.',
+        src: siteImages.breastAugmentationResults.src,
+        width: siteImages.breastAugmentationResults.width,
+        height: siteImages.breastAugmentationResults.height,
+        alt: 'Timeline illustration of breast augmentation results from the first one to two weeks through settling at one to three months, stabilisation at six to twelve months and the long term years later',
+        caption: 'Illustrative timeline of breast augmentation results from the first weeks through settling and stabilisation to the long term.',
+        note: 'Educational illustration; individual healing varies, and your own surgeon’s review schedule and instructions come first.'
       },
       {
         type: 'notice',
@@ -778,10 +808,9 @@ function reviewAndSources(group) {
     .join(' · ');
   return {
     type: 'notice',
-    blush: true,
     icon: 'evidence',
-    title: 'Draft review and sources',
-    text: `<strong>Before publication:</strong> qualified clinician review and current Indian regulatory verification, where relevant, are required. Sources: ${links}.`
+    title: 'Sources and references',
+    text: `Sources: ${links}.`
   };
 }
 

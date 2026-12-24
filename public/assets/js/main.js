@@ -8,18 +8,10 @@
  'use strict';
  var $ = function (s,c){ return (c || document).querySelector(s); };
  var $$ = function (s,c){ return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
- /* Keep the initial loading screen brief: the document is usable as soon as
-    its DOM is ready, so it must not wait for below-the-fold images. */
-  var preLoader = $('.pre-loader');
-  var markPageReady = function () {
-   window.requestAnimationFrame(function () {
-    document.documentElement.classList.add('page-ready');
-    if (preLoader) preLoader.setAttribute('aria-hidden','true');
-   });
-  };
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', markPageReady, { once: true });
-  else markPageReady();
-  window.addEventListener('pageshow', markPageReady);
+ /* Content is marked ready synchronously in <head>; keep the class present
+    after bfcache restores so animations never hide content. */
+  document.documentElement.classList.add('page-ready');
+  window.addEventListener('pageshow', function () { document.documentElement.classList.add('page-ready'); });
  // Incoming source-library links reveal their collapsed collection.
  function revealSourceHash(){
   var id;
@@ -73,6 +65,27 @@
   document.addEventListener('click',function (e){ if (!nav.contains(e.target)) closeAll(null); });
   document.addEventListener('keydown',function (e){ if (e.key === 'Escape') closeAll(null); });
  })();
+ /* ---------------- Lazy Google Maps ----------------
+    The map is not requested until a visitor explicitly chooses Show map.
+    The anchor remains a normal Google Maps link when JavaScript is absent. */
+ $$('[data-map-load]').forEach(function (link) {
+  link.addEventListener('click', function (event) {
+   if (link.getAttribute('data-map-loaded') === 'true') return;
+   event.preventDefault();
+   var frame = document.createElement('iframe');
+   frame.src = link.getAttribute('data-map-load') || '';
+   frame.title = link.getAttribute('data-map-label') || 'Google map';
+   frame.loading = 'lazy';
+   frame.referrerPolicy = 'no-referrer-when-downgrade';
+   frame.setAttribute('allowfullscreen', '');
+   var maps = link.closest('.location-card__maps');
+   if (!maps) return;
+   maps.appendChild(frame);
+   link.setAttribute('data-map-loaded', 'true');
+   link.setAttribute('aria-expanded', 'true');
+   link.querySelector('span').textContent = 'Map loaded below';
+  });
+ });
  /* ---------------- Header scroll state ---------------- */
  var header = $('.site-header');
  if (header){
@@ -82,7 +95,7 @@
    wasScrolled = scrolled;
    header.classList.toggle('is-scrolled', scrolled);
   };
-  if ('IntersectionObserver' in window){
+   if ('IntersectionObserver' in window){
    var marker = document.createElement('span');
    marker.setAttribute('aria-hidden','true');
    marker.style.cssText = 'position:absolute;top:40px;left:0;width:1px;height:1px;pointer-events:none';
@@ -91,13 +104,16 @@
     var entry = entries[0];
     setHeaderScrolled(!entry.isIntersecting && entry.boundingClientRect.top < 0);
    });
-   headerObserver.observe(marker);
-  }else{
+    headerObserver.observe(marker);
+   }
+   // Keep an explicit scroll fallback as well as the marker observer. This
+   // avoids stale header state when a browser restores or programmatically
+   // changes the scroll position without delivering the observer callback.
    var onScroll = function (){ setHeaderScrolled(window.scrollY > 40); };
    window.addEventListener('scroll',onScroll,{ passive: true });
    window.addEventListener('pageshow',onScroll);
+   onScroll();
   }
- }
  /* ---------------- Mobile navigation ---------------- */
  var toggle = $('.nav-toggle');
  var drawer = $('#mobile-nav');
@@ -262,7 +278,8 @@
   var blogHub = $('.blog-hub');
   if (blogHub){
   var blogSearch = $('#blog-search',blogHub);
-  var blogResults = $('#blog-results',blogHub);
+   var blogResults = $('#blog-results',blogHub);
+   var blogEmpty = $('#blog-empty',blogHub);
    var blogCards = $$('.blog-card',blogHub);
    var blogFilters = $$('[data-blog-filter]',blogHub);
    var activeBlogFilter = 'All Articles';
@@ -300,16 +317,27 @@
     card.hidden = true;
    }
    });
-   if (blogResults) blogResults.textContent = visible + ' ' + blogPlural(visible) + (query || activeBlogFilter !== 'All Articles' ? ' matching your filters' : '');
+    if (blogResults) blogResults.textContent = visible + ' ' + blogPlural(visible) + (query || activeBlogFilter !== 'All Articles' ? ' matching your filters' : '');
+    if (blogEmpty) blogEmpty.hidden = visible !== 0;
    hasAppliedBlogFilter = true;
    }
-  blogFilters.forEach(function (button){
-  button.addEventListener('click',function (){
-  activeBlogFilter = button.getAttribute('data-blog-filter') || 'All Articles';
-  blogFilters.forEach(function (item){ item.setAttribute('aria-pressed',item === button ? 'true' : 'false'); });
-  applyBlogFilter();
-  });
-  });
+   function selectBlogFilter(button){
+   activeBlogFilter = button.getAttribute('data-blog-filter') || 'All Articles';
+   blogFilters.forEach(function (item){ item.setAttribute('aria-selected',item === button ? 'true' : 'false'); item.setAttribute('tabindex',item === button ? '0' : '-1'); });
+   applyBlogFilter();
+   }
+   blogFilters.forEach(function (button, index){
+   button.addEventListener('click',function (){
+   selectBlogFilter(button);
+   });
+   button.addEventListener('keydown',function (event){
+    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft' && event.key !== 'Home' && event.key !== 'End') return;
+    event.preventDefault();
+    var next = event.key === 'Home' ? 0 : event.key === 'End' ? blogFilters.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + blogFilters.length) % blogFilters.length;
+    blogFilters[next].focus();
+    selectBlogFilter(blogFilters[next]);
+   });
+   });
   if (blogSearch) blogSearch.addEventListener('input',applyBlogFilter);
   applyBlogFilter();
   }
@@ -318,7 +346,8 @@
  if (form){
  var status = $('[data-status]',form);
  var submitBtn = $('[type="submit"]',form);
- var endpoint = form.getAttribute('data-endpoint') || '';
+  var endpoint = form.getAttribute('data-endpoint') || '';
+  var fallbackEmail = form.getAttribute('data-fallback-email') || '';
  var countrySelect = $('#cf-preferred-country',form);
  var branchSelect = $('#cf-preferred-branch',form);
  var dateInput = $('#cf-date',form);
@@ -336,6 +365,7 @@
   preferred_branch: function (v){ return v !== '' || 'Please choose your preferred branch.'; },
   topic: function (v){ return v !== '' || 'Please choose a treatment or consultation topic.'; },
   preferred_date: function (v){
+    if (!v) return true;
    if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) return 'Please choose a preferred date.';
    var today = new Date();
    var todayUtc = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
@@ -343,7 +373,7 @@
    var dateUtc = Date.UTC(parts[0], parts[1] - 1, parts[2]);
    return dateUtc >= todayUtc || 'Please choose a date from today onwards.';
   },
-  preferred_time: function (v){ return v !== '' || 'Please choose a preferred time.'; },
+  preferred_time: function (){ return true; },
  consent: function (v){ return v === true || v === 'on' || 'Please confirm you agree to be contacted.'; }
  };
  function fieldWrap(input){ return input.closest('.field') || input.closest('.checkbox'); }
@@ -359,14 +389,32 @@
  var e = $('.field__error',w); if (e) e.textContent = '';
  input.removeAttribute('aria-invalid');
  }
- function validateField(input){
- var rule = validators[input.name]; if (!rule) return true;
- var val = input.type === 'checkbox' ? input.checked : input.value;
- var res = rule(val);
- if (res !== true){ showError(input,res); return false; }
- clearError(input); return true;
- }
- $$('input,select,textarea',form).forEach(function (input){
+  function validateField(input){
+  var rule = validators[input.name]; if (!rule) return true;
+  var val = input.type === 'checkbox' ? input.checked : input.value;
+  var res = rule(val);
+  if (res !== true){ showError(input,res); return false; }
+  clearError(input); return true;
+  }
+  function filterBranches(){
+   if (!countrySelect || !branchSelect) return;
+   var country = countrySelect.value;
+   $$('option',branchSelect).forEach(function (option){
+    if (!option.value || option.value === 'no-preference'){
+     option.hidden = false;
+     option.disabled = false;
+     return;
+    }
+    var available = !country || option.getAttribute('data-country') === country;
+    option.hidden = !available;
+    option.disabled = !available;
+   });
+   var selected = branchSelect.options[branchSelect.selectedIndex];
+   if (selected && selected.disabled) branchSelect.value = '';
+  }
+  if (countrySelect) countrySelect.addEventListener('change',filterBranches);
+  filterBranches();
+  $$('input,select,textarea',form).forEach(function (input){
  if (!validators[input.name]) return;
  input.addEventListener('blur',function (){ validateField(input); });
  input.addEventListener('input',function (){ if (fieldWrap(input).classList.contains('field--error')) validateField(input); });
@@ -392,7 +440,7 @@
   // No delivery service configured — do NOT fake success.
    setStatus('err',
    'This message form is not connected yet, so your enquiry has not been sent. ' +
-   'Please email enquiries@nonsurgicalbreastenlargement.in instead.');
+    'Please email ' + fallbackEmail + ' instead.');
   return;
   }
  var payload = {
@@ -435,15 +483,14 @@
     var first = $('.field--error input, .field--error select, .field--error textarea',form);
     if (first) first.focus();
    }
-   setStatus('err',message || 'We could not send your enquiry right now. Please try again or email enquiries@nonsurgicalbreastenlargement.in.');
+    setStatus('err',message || 'We could not send your enquiry right now. Please try again or email ' + fallbackEmail + '.');
    return;
   }
-  var preferredContact = $('[name="contact_method"]:checked',form);
-  setStatus('ok','Thank you — your website enquiry has been received. We will follow up by ' + (preferredContact ? preferredContact.value.toLowerCase() : 'your selected contact method') + '.');
+  setStatus('ok','Thank you — your enquiry has been received. The team will follow up using the contact details you provided.');
  form.reset();
  })
  .catch(function (){
-  setStatus('err','We could not send your enquiry right now. Please try again or email enquiries@nonsurgicalbreastenlargement.in.');
+   setStatus('err','We could not send your enquiry right now. Please try again or email ' + fallbackEmail + '.');
  })
  .then(function (){
  submitBtn.classList.remove('is-loading');

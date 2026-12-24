@@ -52,6 +52,12 @@
   --gold-light:      #EAD7DD;             /* secondary text accent              */
   --gold-dark:       #B89267;             /* deeper accent                      */
 
+  /* Metallic gold used by the navbar glow effects (premium maroon + gold) */
+  --nav-gold:        #D4AF37;             /* metallic gold hover / underline     */
+  --nav-gold-light:  #F0D58B;             /* light gold highlight                */
+  --nav-gold-dark:   #9C7628;             /* dark gold shadow grounding          */
+  --nav-ivory:       #FFF8EF;             /* ivory on maroon header              */
+
   /* Ivory family (typography) */
   --ivory:           #FFF8F3;              /* requested primary text             */
   --ivory-soft:      rgba(255, 248, 243, 0.88);
@@ -243,12 +249,11 @@
   --blur-reduced: 6px;
   --grain-opacity: .035;
 
-  /* ruby / orchid duotone for photography — luminous, never muddy brown */
-  --img-tint: brightness(.70) contrast(1.08) saturate(.92) hue-rotate(-6deg);
-  --img-tint-soft: brightness(.86) contrast(1.05) saturate(.96) hue-rotate(-4deg);
-
-  /* no-image tint on hero portrait — keep the editorial portrait intact */
-  --img-tint-hero: contrast(1.02) saturate(1.02);
+  /* Photographs are shown without colour or brightness filters so the source
+     image quality and colour remain intact. */
+  --img-tint: none;
+  --img-tint-soft: none;
+  --img-tint-hero: none;
 
   --ease: cubic-bezier(.22,.61,.36,1);
   --dur: .4s;
@@ -280,3 +285,7 @@
    --z-loader: 2700;
    --z-skip: 2600;
 }
+
+/* Wide-viewport container scaling */
+@media (min-width: 1600px) { :root { --container: 1320px; } }
+@media (min-width: 2560px) { :root { --container: 1600px; } }

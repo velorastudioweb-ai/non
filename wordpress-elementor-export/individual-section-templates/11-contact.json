@@ -1,0 +1,759 @@
+{
+  "version": "0.4",
+  "title": "Dr. Vikas Singh — Contact and locations",
+  "type": "container",
+  "content": [
+    {
+      "id": "c673459",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": "1248",
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "gap": {
+          "unit": "px",
+          "size": "0",
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "24",
+          "bottom": "88",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "72",
+          "right": "20",
+          "bottom": "72",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "18",
+          "bottom": "52",
+          "left": "18",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#300A19",
+        "_element_id": "contact",
+        "_css_classes": "qh-section qh-panel"
+      },
+      "elements": [
+        {
+          "id": "a7e961f",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_direction_tablet": "column",
+            "flex_direction_mobile": "column",
+            "align_items": "start",
+            "gap": {
+              "unit": "px",
+              "size": "54",
+              "sizes": []
+            },
+            "gap_mobile": {
+              "unit": "px",
+              "size": "30",
+              "sizes": []
+            },
+            "_css_classes": "qh-contact-wrap"
+          },
+          "elements": [
+            {
+              "id": "b76a222",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "14",
+                  "sizes": []
+                },
+                "_css_classes": "qh-contact-body"
+              },
+              "elements": [
+                {
+                  "id": "d62bd2b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Contact &amp; locations",
+                    "header_size": "p",
+                    "align": "left",
+                    "title_color": "#D8B58A",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "11",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "11",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.6",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "3.1",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-eyebrow"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "5549c9f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Begin with a conversation",
+                    "header_size": "h2",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "48",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "40",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "32",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-h2"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "a611be4",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Whether you are considering hair restoration, skin rejuvenation or a broader aesthetic plan, the first step is a personal consultation with Dr. Vikas Singh and the Kosmedixx team.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "15",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-lead"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ee84963",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<h3>India head office</h3><p>No. 37, First Floor, Ashoka Pillar Road, 10th Main Road, 2nd Block, Jayanagar, Bengaluru, Karnataka – 56001, India.</p>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "15",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-contact-block"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "7438227",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<h3>Hong Kong</h3><p>Lepont Apartment, Gold Coast, 99 So Kwun Wat Road, Tuen Mun, New Territories, Hong Kong.</p>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "15",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-contact-block"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "33970b5",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<h3>Speak with the team</h3><p>India: <a href=\"tel:+919148717036\">+91 91487 17036</a> · <a href=\"tel:+91799619116\">+91 79961 9116</a> · <a href=\"tel:+919535946916\">+91 95359 46916</a><br>Email: <a href=\"mailto:drvikas090909@gmail.com\">drvikas090909@gmail.com</a></p>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "15",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-contact-block"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "926e4ba",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<a href=\"https://drvikassingh.co.in/our-locations/\">All clinic locations →</a> <a href=\"https://www.instagram.com/drvikassingh/\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram · @drvikassingh ↗</a>",
+                    "align": "left",
+                    "text_color": "#EAD7DD",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "11",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-contact-links"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "aa97f3c",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "12",
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "30",
+                  "bottom": "32",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "_css_classes": "qh-consult"
+              },
+              "elements": [
+                {
+                  "id": "108f066",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span>Aesthetics with ethics</span>",
+                    "align": "left",
+                    "text_color": "#D8B58A",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "30",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "29",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "28",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-script"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ab4a741",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Request a consultation",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "30",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "25",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "27",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-consult-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "1330715",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Share your goals with the team and we will help you choose the right next step.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "13.6",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "13",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "13",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "9e45d64",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Book an Appointment",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/appointment/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#1F0307",
+                    "background_background": "classic",
+                    "background_color": "#F21B59",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "30",
+                      "bottom": "15",
+                      "left": "30",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "dc2ceaa",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Call the India Office",
+                    "link": {
+                      "url": "tel:+919148717036",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#FFF8F3",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": false
+                    },
+                    "border_color": "#D8B58A",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "30",
+                      "bottom": "15",
+                      "left": "30",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-btn-outline"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "b8487ff",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Email the Clinic",
+                    "link": {
+                      "url": "mailto:drvikas090909@gmail.com",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#FFF8F3",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": false
+                    },
+                    "border_color": "#D8B58A",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "30",
+                      "bottom": "15",
+                      "left": "30",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-btn-outline"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "f5f3132",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Appointment requests are confirmed by the clinical team. Please do not share sensitive medical details by email.",
+                    "align": "left",
+                    "text_color": "#C5A8B7",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10.8",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.6",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-consult-note"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {}
+}

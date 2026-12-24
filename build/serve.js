@@ -11,6 +11,7 @@ const { execFileSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
+try { process.loadEnvFile(path.join(ROOT, '.env.local')); } catch (e) { /* no local env file */ }
 const WATCH = process.argv.includes('--watch');
 const redirects = new Map(require('./structure').redirects.map((r) => [r.from, r.to]));
 
@@ -30,7 +31,10 @@ const TYPES = {
   '.jpeg': 'image/jpeg',
   '.webp': 'image/webp',
   '.ico': 'image/x-icon',
-  '.woff2': 'font/woff2'
+  '.woff2': 'font/woff2',
+  '.mp4': 'video/mp4',
+  '.webm': 'video/webm',
+  '.m4v': 'video/mp4'
 };
 
 function resolveFile(urlPath) {
@@ -44,10 +48,31 @@ function resolveFile(urlPath) {
   return null;
 }
 
-function send(res, file, status) {
+function send(res, file, status, req) {
   const ext = path.extname(file).toLowerCase();
+  const size = fs.statSync(file).size;
+  const range = req && req.headers.range;
+  if (range && /^bytes=\d*-\d*$/.test(range)) {
+    const [startText, endText] = range.replace('bytes=', '').split('-');
+    const start = startText ? Number(startText) : 0;
+    const end = endText ? Math.min(Number(endText), size - 1) : size - 1;
+    if (start <= end && start < size) {
+      res.writeHead(206, {
+        'Content-Type': TYPES[ext] || 'application/octet-stream',
+        'Content-Length': end - start + 1,
+        'Content-Range': `bytes ${start}-${end}/${size}`,
+        'Accept-Ranges': 'bytes',
+        'Cache-Control': 'no-cache'
+      });
+      return fs.createReadStream(file, { start, end }).pipe(res);
+    }
+    res.writeHead(416, { 'Content-Range': `bytes */${size}` });
+    return res.end();
+  }
   res.writeHead(status || 200, {
     'Content-Type': TYPES[ext] || 'application/octet-stream',
+    'Content-Length': size,
+    'Accept-Ranges': 'bytes',
     'Cache-Control': 'no-cache'
   });
   fs.createReadStream(file).pipe(res);
@@ -56,12 +81,27 @@ function send(res, file, status) {
 const server = http.createServer((req, res) => {
   const urlPath = decodeURIComponent(req.url.split('?')[0]);
   if (urlPath === '/api/contact') return require('../api/contact')(req, res);
+  if (urlPath.startsWith('/api/qh/')) {
+    const u = new URL(req.url, 'http://localhost');
+    req.query = Object.fromEntries(u.searchParams);
+    const rel = urlPath.replace('/api/qh/', '');
+    if (rel === 'content') return require('../api/qh/content')(req, res);
+    if (rel === 'content/') return require('../api/qh/content')(req, res);
+     if (rel === 'admin' || rel === 'admin/') return require('../api/qh/admin')(req, res);
+     if (rel === 'gallery' || rel === 'gallery/') return require('../api/qh/gallery')(req, res);
+    if (rel.startsWith('file/')) { req.query.name = rel.slice(5).split('/'); return require('../api/qh/file/[...name]')(req, res); }
+    res.statusCode = 404; return res.end('{"error":"Unknown endpoint"}');
+  }
+  if (urlPath === '/admin' || urlPath === '/admin/') {
+    const adminFile = path.join(DIST, 'admin', 'index.html');
+    if (fs.existsSync(adminFile)) return send(res, adminFile);
+  }
   const target = redirects.get(req.url.split('?')[0]);
   if (target) { res.writeHead(301, { Location: target }); return res.end(); }
   const file = resolveFile(req.url);
-  if (file) return send(res, file);
+  if (file) return send(res, file, undefined, req);
   const notFound = path.join(DIST, '404.html');
-  if (fs.existsSync(notFound)) return send(res, notFound, 404);
+  if (fs.existsSync(notFound)) return send(res, notFound, 404, req);
   res.writeHead(404, { 'Content-Type': 'text/plain' });
   res.end('404 Not Found');
 });

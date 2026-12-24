@@ -1,0 +1,2045 @@
+{
+  "version": "0.4",
+  "title": "Dr. Vikas Singh — Areas of expertise",
+  "type": "container",
+  "content": [
+    {
+      "id": "190add4",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": "1248",
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "gap": {
+          "unit": "px",
+          "size": "0",
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "24",
+          "bottom": "88",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "72",
+          "right": "20",
+          "bottom": "72",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "18",
+          "bottom": "52",
+          "left": "18",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#4A0F24",
+        "_element_id": "expertise",
+        "_css_classes": "qh-section"
+      },
+      "elements": [
+        {
+          "id": "3724028",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "gap": {
+              "unit": "px",
+              "size": "12",
+              "sizes": []
+            },
+            "_css_classes": "qh-section-head"
+          },
+          "elements": [
+            {
+              "id": "8ebf068",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Areas of expertise",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#D8B58A",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garamond",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "11",
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "11",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "10",
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.6",
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "3.1",
+                  "sizes": []
+                },
+                "_css_classes": "qh-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "047a811",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Advanced hair, skin and aesthetic medicine",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#FFF8F3",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garamond",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "48",
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "40",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "32",
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.12",
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "0.3",
+                  "sizes": []
+                },
+                "_css_classes": "qh-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "7546e1f",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "Physician-led treatments spanning hair restoration, facial rejuvenation, body contouring and regenerative medicine — each planned around the individual.",
+                "align": "left",
+                "text_color": "#E1C9D4",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "16",
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "16",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "15",
+                  "sizes": []
+                },
+                "typography_font_weight": "300",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.75",
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "0.2",
+                  "sizes": []
+                },
+                "_css_classes": "qh-lead"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "872c81b",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "gap": {
+              "unit": "px",
+              "size": "20",
+              "sizes": []
+            },
+            "gap_mobile": {
+              "unit": "px",
+              "size": "16",
+              "sizes": []
+            },
+            "_css_classes": "qh-service-grid"
+          },
+          "elements": [
+            {
+              "id": "780d6ea",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "8",
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_css_classes": "qh-service-card"
+              },
+              "elements": [
+                {
+                  "id": "48e8281",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Micro-Bio-FUE-Hair-Transplant.png",
+                      "id": "",
+                      "alt": "Micro Bio-FUE hair transplant treatment illustration",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-service-img"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "b2bdfb9",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span class=\"qh-service-index\">01</span>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "8",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-index-wrap"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "6044773",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Micro Bio-FUE Hair Transplant",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "21",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "a5f52ee",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "An advanced hair restoration procedure focused on natural-looking density and careful graft handling.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12.8",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.7",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-text"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "8929469",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Learn more  →",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/micro-bio-fue-hair-transplant/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#D8B58A",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-card-link"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "4cee4a0",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "8",
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_css_classes": "qh-service-card"
+              },
+              "elements": [
+                {
+                  "id": "42d37f6",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0PRP-GFC-Hair-Therapy.png",
+                      "id": "",
+                      "alt": "PRP and GFC hair therapy treatment illustration",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-service-img"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0f54706",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span class=\"qh-service-index\">02</span>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "8",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-index-wrap"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "bade87e",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "PRP & GFC Hair Therapy",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "21",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c8e5b4f",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Regenerative, non-surgical support for hair thinning and early hair loss.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12.8",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.7",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-text"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "8115c5e",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Learn more  →",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/%e2%81%a0prp-gfc-hair-therapy/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#D8B58A",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-card-link"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "4e55da8",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "8",
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_css_classes": "qh-service-card"
+              },
+              "elements": [
+                {
+                  "id": "b07770f",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Botox-Fillers.png",
+                      "id": "",
+                      "alt": "Botox and dermal filler treatment illustration",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-service-img"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "930548d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span class=\"qh-service-index\">03</span>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "8",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-index-wrap"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "9765fb6",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Botox & Fillers",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "21",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "7ed7f8f",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Soften visible lines and restore facial volume with precise, physician-led treatment.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12.8",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.7",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-text"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "71fe453",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Learn more  →",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/botox-fillers/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#D8B58A",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-card-link"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "5890369",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "8",
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_css_classes": "qh-service-card"
+              },
+              "elements": [
+                {
+                  "id": "795e348",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/PDO-Threads.png",
+                      "id": "",
+                      "alt": "PDO thread lift treatment illustration",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-service-img"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "396ec21",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span class=\"qh-service-index\">04</span>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "8",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-index-wrap"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "789f2c7",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "PDO Threads",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "21",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "16f144a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "A minimally invasive option for lifting and firming the skin without surgery.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12.8",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.7",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-text"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "024d3cd",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Learn more  →",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/pdo-threads/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#D8B58A",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-card-link"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "24052e9",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "8",
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_css_classes": "qh-service-card"
+              },
+              "elements": [
+                {
+                  "id": "78a8c84",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Exosome-Facial-Therapy.png",
+                      "id": "",
+                      "alt": "Exosome facial therapy treatment illustration",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-service-img"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "f0bbaba",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span class=\"qh-service-index\">05</span>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "8",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-index-wrap"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d1f4ccb",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Exosome Facial Therapy",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "21",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "053a204",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Advanced skin rejuvenation that supports cellular repair and a healthy glow.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12.8",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.7",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-text"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "6efed97",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Learn more  →",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/exosome-facial-therapy/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#D8B58A",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-card-link"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "e1e5091",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "8",
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_css_classes": "qh-service-card"
+              },
+              "elements": [
+                {
+                  "id": "d425ad3",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/%E2%81%A0Body-Contouring-Double-Chin-Reduction.png",
+                      "id": "",
+                      "alt": "Body contouring and double chin reduction treatment illustration",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-service-img"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "f51f720",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span class=\"qh-service-index\">06</span>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "8",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-index-wrap"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "21d2320",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Body Contouring & Double Chin",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "21",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "621e016",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Target stubborn fat pockets and refine the jawline without invasive surgery.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12.8",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.7",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-text"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0c2be09",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Learn more  →",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/%e2%81%a0body-contouring-double-chin-reduction/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#D8B58A",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-card-link"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "de9708c",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "8",
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_css_classes": "qh-service-card"
+              },
+              "elements": [
+                {
+                  "id": "c401845",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Skin-Laser-Rejuvenation.png",
+                      "id": "",
+                      "alt": "Skin laser rejuvenation treatment illustration",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-service-img"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "3517082",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span class=\"qh-service-index\">07</span>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "8",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-index-wrap"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d0d7244",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Skin Laser Rejuvenation",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "21",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "b9add0b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Improve tone, texture and pigmentation with tailored laser protocols.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12.8",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.7",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-text"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "00113ed",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Learn more  →",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/skin-laser-rejuvenation/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#D8B58A",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-card-link"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "b44a9e1",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "8",
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_css_classes": "qh-service-card"
+              },
+              "elements": [
+                {
+                  "id": "871966b",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/Non-Surgical-Breast-Lift.png",
+                      "id": "",
+                      "alt": "Non-surgical breast lift treatment illustration",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-service-img"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "de21cd0",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span class=\"qh-service-index\">08</span>",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "8",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-index-wrap"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d0b84b1",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Non-Surgical Breast Lift",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "21",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "53c852b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "A youthful lift and improved contour without invasive surgery.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12.8",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.7",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-service-text"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "e8bd0cd",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Learn more  →",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/non-surgical-breast-lift/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#D8B58A",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-card-link"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "3809b81",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "View All Treatments  →",
+            "link": {
+              "url": "https://drvikassingh.co.in/contact/",
+              "is_external": "",
+              "nofollow": ""
+            },
+            "align": "left",
+            "size": "md",
+            "button_text_color": "#D8B58A",
+            "background_background": "classic",
+            "background_color": "rgba(0,0,0,0)",
+            "hover_color": "#1F0307",
+            "button_background_hover_color": "#F21B59",
+            "border_border": "",
+            "border_radius": {
+              "unit": "px",
+              "top": "999",
+              "right": "999",
+              "bottom": "999",
+              "left": "999",
+              "isLinked": true
+            },
+            "text_padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": "12",
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": "12",
+              "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_letter_spacing": {
+              "unit": "px",
+              "size": "1.8",
+              "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "_css_classes": "qh-card-link qh-section-cta"
+          },
+          "elements": []
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {}
+}

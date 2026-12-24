@@ -5,7 +5,7 @@ const { CONTACT_EMAIL, WHATSAPP, locations } = require('./locations');
 
 /* =============================================================================
    Site content — Breast Enlargement Guide (nonsurgicalbreastenlargement.in)
-   An independent, evidence-based educational resource about breast enlargement:
+   A patient-education resource about breast enlargement:
    non-surgical options, surgical options, the published evidence and safety.
    The site is NOT a clinic and does not provide treatment, consultations or
    diagnoses. No doctor, clinic, medical team or physical location is presented
@@ -20,11 +20,11 @@ const SITE_URL = (process.env.SITE_URL || 'https://nonsurgicalbreastenlargement.
 const site = {
   name: 'Quantum Health',
   shortName: 'Quantum Health',
-  tagline: 'Independent, evidence-based education on non-surgical and surgical breast enlargement.',
+  tagline: 'Quantum Health patient education on surgical and non-surgical breast enlargement.',
   domain: SITE_URL.replace(/^https?:\/\//, ''),
   url: SITE_URL,
   base: '/',
-  defaultOg: '/assets/img/og-cover.svg',
+  defaultOg: '/images/banners/og-cover.png',
   contact: {
     // Central contact details. Global addresses and branch numbers live in
     // ./locations.js so the header, footer, contact page, locations page,
@@ -43,15 +43,18 @@ const site = {
     // credentials are absent and never reports a false success.
     formEndpoint: '/api/contact'
   },
-  footerBlurb: 'Independent, evidence-based education about breast enlargement — what works, what does not, the published evidence and the safety questions to ask. Quantum Health’s international locations and enquiry contacts are listed for patients who wish to speak to the team. Clinical availability is confirmed directly.',
+  footerBlurb: 'Quantum Health provides this website and the enquiry and location information shown here. Confirm current services and practitioner availability directly with the team.',
   medicalDisclaimerShort: '',
   nav: [
     { label: 'Home', href: '/' },
-    { label: 'Surgical Breast Enlargement', href: '/surgical-breast-enlargement/' },
-    { label: 'Non-Surgical Breast Enlargement', href: '/non-surgical-breast-enlargement/' },
-    { label: 'Education & Research', href: '/education-research/' },
+    { label: 'Surgical Breast Enlargement', shortLabel: 'Surgical', href: '/surgical-breast-enlargement/' },
+    { label: 'Non-Surgical Breast Enlargement', shortLabel: 'Non-surgical', href: '/non-surgical-breast-enlargement/' },
+    { label: 'Education & Research', shortLabel: 'Research', href: '/education-research/' },
+    { label: 'Blogs', href: '/blogs/' },
+    { label: 'Gallery', href: '/gallery/' },
     { label: 'Locations', href: '/locations/' },
-    { label: 'About', href: '/about-us/' }
+    { label: 'Meet Doctors', shortLabel: 'Doctors', href: '/meet-doctors/' },
+    { label: 'Contact Us', shortLabel: 'Contact', href: '/contact/' }
   ],
   navSecondary: [],
   footerExplore: [
@@ -64,7 +67,7 @@ const site = {
     { label: 'What works: evidence guide', href: '/breast-enlargement-without-surgery/' }
   ],
   footerPatient: [
-    { label: 'About this website', href: '/about-us/' },
+    { label: 'Meet Doctors', href: '/meet-doctors/' },
     { label: 'Breast anatomy', href: '/breast-anatomy/' },
     { label: 'Safety & candidacy', href: '/breast-enlargement-safety/' },
     { label: 'Breast implant safety', href: '/breast-implant-safety/' },
@@ -82,9 +85,7 @@ const site = {
   ],
   footerContact: [
     { label: 'Contact & appointment enquiry', href: '/contact/' },
-    { label: 'Our global locations', href: '/locations/' },
-    { label: 'Email the team', href: 'mailto:' + CONTACT_EMAIL },
-    { label: 'WhatsApp enquiries', href: 'https://wa.me/' + WHATSAPP.number }
+    { label: 'Our global locations', href: '/locations/' }
   ],
   footerLegal: [
     { label: 'Privacy policy', href: '/privacy-policy/' },
@@ -98,6 +99,7 @@ const site = {
 const stdCta = (over) => Object.assign({
   type: 'cta',
   eyebrow: 'Your journey starts with information',
+  id: 'journey-cta',
   heading: 'Keep exploring the evidence',
   text: 'Use the guides, comparisons and research libraries on this website to prepare your questions — then discuss them with a qualified, registered healthcare professional who can assess you in person.',
   button: { label: 'Make an appointment enquiry', href: '/contact/#appointment' }
@@ -110,7 +112,7 @@ const home = {
   url: '/', slug: 'home', h1: '', showBanner: false,
   seoTitle: 'Breast Enlargement: Non-Surgical & Surgical Options Explained',
   seoDescription:
-    'Independent, evidence-based education about surgical and non-surgical breast enlargement — what works, what does not, the risks, and the questions to ask before any decision.',
+    'Patient education about surgical and non-surgical breast enlargement — what works, what does not, the risks, and the questions to ask before any decision.',
   schema: [
     {
       '@context': 'https://schema.org', '@type': 'WebSite',
@@ -120,13 +122,13 @@ const home = {
   blocks: [
     {
       type: 'hero',
-      eyebrow: 'Independent Patient Education',
+      eyebrow: 'Patient Education',
       title: 'A More Informed Approach to <em class="accent-rose">Breast Enhancement</em>',
       uppercase: 'Confidence begins with clear, honest information.',
       lead: 'Understand surgical and non-surgical breast enlargement options through clear explanations, published evidence and realistic limitations — before you speak to any clinic.',
       actions: [
-        { label: 'Trending Options For Non-Surgical Breast Enlargement', href: '/non-surgical/trending-options/', style: 'primary' },
-        { label: 'Explore treatments', href: '#treatments', style: 'outline' }
+        { label: 'Start with the evidence guide', href: '/breast-enlargement-without-surgery/', style: 'primary' },
+        { label: 'Explore treatment options', href: '#treatments', style: 'outline' }
       ],
       slot: 'Hero portrait'
     },
@@ -241,13 +243,15 @@ const NS = 'Non-surgical treatment information';
 const SG = 'Surgical treatment information';
 
 function treatmentPage(o) {
+  const image = o.imageKey ? siteImages[o.imageKey] : null;
   return {
     url: o.url, slug: o.slug, h1: o.h1,
     seoTitle: o.seoTitle, seoDescription: o.seoDescription,
     bannerEyebrow: o.bannerEyebrow, bannerLead: o.bannerLead,
     breadcrumb: o.breadcrumb,
+    ...(image ? { bannerImage: image.src, bannerWidth: image.width, bannerHeight: image.height, bannerAlt: o.bannerAlt || image.alt } : {}),
     schema: [{ '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: o.h1, url: site.url + o.url, isPartOf: { '@type': 'WebSite', name: site.name, url: site.url + '/' } }],
-    blocks: [].concat(o.blocks, [stdCta({ heading: o.ctaHeading || "Discuss whether this option may be appropriate for you" })])
+    blocks: [].concat(o.blocks, o.includeCta === false ? [] : [stdCta({ heading: o.ctaHeading || "Discuss whether this option may be appropriate for you" })])
   };
 }
 
@@ -261,6 +265,9 @@ pages.push({
   seoDescription: 'Explore non-surgical breast enhancement options — dermal fillers, PRP, threads, Sculptra and biostimulators — with their evidence, limitations and safety considerations.',
   bannerEyebrow: NS,
   bannerLead: 'Non-surgical treatments differ widely in their intended effects, evidence and regulatory status. This section explains those differences clearly, without advertising claims.',
+  bannerImage: siteImages.nonSurgicalEnhancement.src,
+  bannerWidth: siteImages.nonSurgicalEnhancement.width,
+  bannerHeight: siteImages.nonSurgicalEnhancement.height,
   breadcrumb: [{ label: 'Non-surgical' }],
   schema: [{ '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: 'Non-Surgical Breast Enhancement', url: site.url + '/non-surgical/' }],
   blocks: [
@@ -318,39 +325,31 @@ pages.push({
 /* ---------- Individual non-surgical treatment pages ---------- */
 pages.push(treatmentPage({
   url: '/non-surgical/dermal-fillers/', slug: 'dermal-fillers',
-  h1: 'Breast Dermal Fillers: Safety, Evidence & Alternatives',
-  seoTitle: 'Breast Fillers: Safety, Evidence & Alternatives | Breast Enlargement Guide',
-  seoDescription: 'An evidence-aware overview of injectable dermal fillers and breast enhancement: approved uses, serious safety concerns, FDA advice and evidence-based alternatives.',
+  imageKey: 'dermalFillers',
+  h1: 'Breast fillers: understand the risks',
+  seoTitle: 'Breast Fillers: Understand the Risks | Breast Enlargement Guide',
+  seoDescription: 'Clear, patient-friendly information about breast fillers, their uncertain safety, possible risks and questions to ask before treatment.',
   bannerEyebrow: 'Non-surgical · Injectable fillers',
-  bannerLead: 'Dermal fillers are injectable products used for certain approved aesthetic indications. Their use for breast enlargement is a different matter and is not established, approved or routine.',
+  bannerLead: 'Understand what breast fillers are, why the treatment can sound appealing, the possible risks and what to ask before treatment.',
   breadcrumb: [{ label: 'Non-surgical', href: '/non-surgical/' }, { label: 'Dermal fillers' }],
   blocks: [
-    { type: 'notice', icon: 'info', title: 'Regulatory position',
-      text: 'The FDA advises against using dermal fillers or other injectable fillers to increase breast size. Serious complications from inappropriate body injections can include infection, persistent pain, tissue damage, scarring, deformity and potentially life-threatening events.' },
     { type: 'prose', html:
-      '<h2 class="h3">What dermal fillers are</h2>' +
-      '<p>Dermal fillers are injectable products used for certain approved aesthetic indications, depending on the product and the jurisdiction. Different products have different compositions, behaviours and licensed uses.</p>' +
-      '<h2 class="h3">Why breast use is different</h2>' +
-      '<p>An approval for facial use does not imply suitability for injection into the breasts. The breast is a different anatomical site with different considerations, and the consequences of complications can be more difficult to manage. Because of this, breast filler injections should not be advertised or presented as a routine breast-enlargement service.</p>' },
-    { type: 'icon-grid', eyebrow: 'What this page should help you understand', heading: 'Safety and decision points', cols: 3,
-      items: [
-        { icon: 'safety', title: 'Potential complications', text: 'The difficulty of managing some injected materials, and why complications can be serious or persistent.' },
-        { icon: 'evidence', title: 'Evidence-based alternatives', text: 'Options for people seeking increased breast volume that are supported by clearer evidence.' },
-        { icon: 'personalised', title: 'Independent advice', text: 'The importance of independent medical advice before considering any advertised treatment.' }
-      ]
-    },
-    { type: 'faq', alt: true, id: 'df', eyebrow: 'Questions', heading: 'Dermal filler FAQs',
-      items: [
-        { q: 'Are breast fillers approved?', a: '<p>Dermal fillers are not approved for breast enlargement. Regulators advise against using them for this purpose because of potentially serious complications.</p>' },
-        { q: 'What alternatives exist for added volume?', a: '<p>Alternatives with clearer evidence for increasing breast volume include surgical options such as implants or, in selected cases, autologous fat transfer. Suitability depends on individual factors and should be assessed by an appropriately qualified clinician.</p>' }
-      ]
+      '<h2 class="h3">What are breast fillers?</h2>' +
+      '<p>Fillers are gel-like materials injected into the body. Some fillers are used for specific facial treatments. Using filler to enlarge the breasts is different: the safety and results of injecting large amounts into the breasts are not well established. Approval rules vary by country. In the United States, the FDA has not approved fillers for breast enlargement.</p>' +
+      '<h2 class="h3">Why can the treatment sound appealing?</h2>' +
+      '<p>It may be described as quick and non-surgical. But “non-surgical” does not mean risk-free. A promised result, such as a particular cup-size increase, should not be treated as guaranteed. Claims that breast filler is easily reversible or safer than surgery need careful checking against the specific product and reliable evidence.</p>' +
+      '<h2 class="h3">What are the possible risks?</h2>' +
+      '<p>Problems can include pain, swelling, infection, lumps, inflammation, uneven appearance, or filler moving from the injection area. A blocked blood vessel can cause tissue damage. Some filler materials may be difficult to remove, and complications can appear later. Injectable silicone can cause severe and lasting harm.</p>' +
+      '<h2 class="h3">Questions to ask before treatment</h2>' +
+      '<p>Ask the clinician for the exact product name, whether it is approved for breast use in your country, what evidence supports its use, how much would be injected, and what would happen if a complication occurred. Ask for this information in writing and take time to consider it.</p>'
     }
   ],
-  ctaHeading: 'Prefer an evidence-based conversation?'
+  includeCta: false
 }));
 
 pages.push(treatmentPage({
   url: '/non-surgical/prp/', slug: 'prp',
+  imageKey: 'prp',
   h1: 'PRP and Breast Enhancement: What the Evidence Says',
   seoTitle: 'PRP and Breast Enhancement: Evidence Explained | Breast Enlargement Guide',
   seoDescription: 'How platelet-rich plasma (PRP) is prepared, what it is intended to do, and why evidence and regulatory requirements matter for any breast-enhancement claim.',
@@ -382,6 +381,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/breast-threads/', slug: 'breast-threads',
+  imageKey: 'threadProcedures',
   h1: 'Breast Thread Procedures: Uses & Limitations',
   seoTitle: 'Breast Thread Procedures: Uses & Limitations | Breast Enlargement Guide',
   seoDescription: 'PDO cog threads and thread-based aesthetic procedures: intended effects, product-specific indications, limitations and potential risks.',
@@ -412,6 +412,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/mono-threads/', slug: 'mono-threads',
+  imageKey: 'monoThreads',
   h1: 'Mono Threads: Design, Effect & Limitations',
   seoTitle: 'Mono Threads: Uses and Limitations | Breast Enlargement Guide',
   seoDescription: 'What mono threads are, how they differ from cog threads in design and intended mechanical effect, and why breast-enlargement claims require evidence.',
@@ -434,6 +435,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/regenerative-medicine/', slug: 'regenerative-medicine',
+  imageKey: 'regenerativeMedicine',
   h1: 'Stem Cells & Regenerative Medicine: An Honest Overview',
   seoTitle: 'Stem Cells and Regenerative Medicine | Breast Enlargement Guide',
   seoDescription: 'Stem cells and regenerative products are the subject of ongoing research. What “regenerative” does and does not establish, and why regulatory status matters.',
@@ -457,6 +459,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/sculptra-plla/', slug: 'sculptra-plla',
+  imageKey: 'sculptraBiostimulators',
   h1: 'Sculptra and PLLA: Uses, Safety & Evidence',
   seoTitle: 'Sculptra and PLLA: Uses, Safety & Evidence | Breast Enlargement Guide',
   seoDescription: 'Sculptra and poly-L-lactic acid injectables: intended approved uses, the difference between collagen-stimulation claims and breast augmentation, and key safety points.',
@@ -480,6 +483,7 @@ pages.push(treatmentPage({
 
 pages.push(treatmentPage({
   url: '/non-surgical/biostimulators/', slug: 'biostimulators',
+  imageKey: 'biostimulators',
   h1: 'Biostimulators: Collagen-Stimulating Treatments Explained',
   seoTitle: 'Biostimulators: Collagen-Stimulating Treatments | Breast Enlargement Guide',
   seoDescription: 'Biostimulators are a broad category intended to stimulate a tissue response for selected indications. Their ingredients, authorised uses and safety profiles vary.',
@@ -516,7 +520,7 @@ pages.push({
   schema: [{ '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: 'Surgical Breast Enhancement', url: site.url + '/surgical-breast-enhancement/' }],
   blocks: [
     { type: 'split', id: 'surgical-augmentation-overview', alt: true,
-      eyebrow: 'Surgical breast enlargement',
+       eyebrow: 'Start with the basics',
       heading: 'A personal decision that needs careful planning',
       body: '<p>Breast augmentation is a surgical option for increasing breast volume or changing breast shape. It may involve implants or, for selected people, their own fat.</p>' +
         '<p>People may consider it for greater fullness, a change in proportions, or restoration of volume after pregnancy or weight change.</p>' +
@@ -534,7 +538,7 @@ pages.push({
       items: [
         { title: 'Breast revision', text: 'Implant exchange, removal or repair when a previous operation needs attention.', href: '/surgical/breast-revision/', slot: 'Revision surgery imagery' },
         { title: 'Breast reduction', text: 'Reducing breast size and weight to relieve physical symptoms and restore proportion.', href: '/surgical/breast-reduction/', slot: 'Breast reduction imagery' },
-        { title: 'Breast lift (mastopexy)', text: 'Reshaping and raising sagging breasts without adding volume.', href: '/surgical/breast-lift/', slot: 'Mastopexy planning imagery' },
+        { title: 'Breast Lift Surgery (Mastopexy): Shape, Scars & Longevity', text: 'Breast lift (mastopexy): what it changes — sagging skin, nipple position and breast shape — how it differs from augmentation, scarring, longevity and combination options.', href: '/surgical/breast-lift/', media: topicImage('elegantPinkBeautyLiftBanner', { alt: 'Elegant pink beauty lift banner artwork for breast lift surgery' }) },
         { title: 'Mastectomy & chest surgery', text: 'Removal of breast tissue for chest contouring, risk reduction or treatment.', href: '/surgical/mastectomy-chest-surgery/', slot: 'Chest surgery imagery' },
         { title: 'Breast filler removal', text: 'Corrective surgery for injected fillers and liquid silicone that have caused problems.', href: '/surgical/breast-filler-removal/', slot: 'Corrective surgery imagery' }
       ]
@@ -779,14 +783,22 @@ pages.push(treatmentPage({
         { icon: 'info', title: 'Breastfeeding', text: 'Future breastfeeding ability can be affected; this is discussed in advance.' }
       ]
     },
+    { type: 'figure', eyebrow: 'Benefits overview', heading: 'Benefits of breast reduction at a glance',
+      lead: 'Many people consider reduction because of physical symptoms: neck, shoulder and back strain, bra-strap grooves, skin irritation and practical difficulties with activity. The infographic summarises commonly discussed benefits and the shape of the operation.',
+      src: siteImages.breastReductionBenefits.src,
+      width: siteImages.breastReductionBenefits.width,
+      height: siteImages.breastReductionBenefits.height,
+      alt: 'Breast reduction benefits infographic: relief from back, neck and shoulder strain, improved posture and proportion, and reduction of breast volume and weight with surgery',
+      caption: 'Illustrative overview of commonly discussed benefits of breast reduction surgery.',
+      note: 'Educational illustration; not a promise of outcome. Symptom relief and suitability are assessed individually.' },
     { type: 'figure', eyebrow: 'Techniques', heading: 'Incisions, tissue removal and reshaping',
       lead: 'Reduction removes glandular tissue, fat and skin, then reshapes the remaining breast and repositions the nipple–areola complex. The incision pattern depends on how much tissue is removed and how much lift is needed.',
-      art: 'qh-reduction-incisions', src: '/assets/img/qh-reduction-incisions-card.svg',
+      art: 'qh-reduction-incisions', src: '/images/surgical/qh-reduction-incisions-card.svg',
       caption: 'Schematic areolar, vertical and inframammary incision patterns. Scars are permanent, although they usually fade and flatten over time.',
       note: 'Conceptual educational illustration; not a patient, treatment result or clinical recommendation.' },
     { type: 'figure', alt: true, eyebrow: 'Recovery', heading: 'A gradual return to activity',
       lead: 'The first weeks focus on wound care, support and avoiding heavy lifting. Light daily activity usually resumes before strenuous exercise, and your surgeon’s aftercare instructions take priority over any general timeline.',
-      art: 'qh-reduction-recovery', src: '/assets/img/qh-reduction-recovery-card.svg',
+      art: 'qh-reduction-recovery', src: '/images/surgical/qh-reduction-recovery-card.svg',
       caption: 'Conceptual recovery stages: early support and rest, a gradual return to light activity, then a phased return to exercise.',
       note: 'Individual healing, follow-up and activity restrictions vary; discuss them with your surgeon.' },
     { type: 'faq', id: 'red', eyebrow: 'Questions', heading: 'Breast reduction FAQs',
@@ -927,6 +939,9 @@ pages.push({
   seoDescription: 'An evidence-based scorecard of more than 20 popular breast enlargement methods — what adds real volume, what only changes appearance, and what to avoid.',
   bannerEyebrow: 'Evidence guide · Scorecard',
   bannerLead: 'What works, what doesn’t — a verdict for every popular method, with the evidence, the risks and the red flags behind it.',
+  bannerImage: siteImages.withoutSurgery.src,
+  bannerWidth: siteImages.withoutSurgery.width,
+  bannerHeight: siteImages.withoutSurgery.height,
   breadcrumb: [{ label: 'Evidence guide' }],
   schema: [{ '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: 'Breast Enlargement Without Surgery: What Works and What Doesn’t', url: site.url + '/breast-enlargement-without-surgery/' }],
   blocks: [
@@ -1178,30 +1193,16 @@ pages.push({
   ]
 });
 
-/* ---------- About ---------- */
+/* ---------- Meet Doctors ---------- */
+/* ---------- Meet Doctors ---------- */
 pages.push({
-  url: '/about-us/', slug: 'about-us',
-  h1: 'About this website',
-  seoTitle: 'About this website | Breast Enlargement Guide',
-  seoDescription: 'Independent, evidence-based education about breast enlargement — non-surgical and surgical options, risks, limitations, and sources.',
-  bannerEyebrow: 'Independent education',
-  bannerLead: 'Clear, balanced information about breast enlargement options — what works, what does not, and what to ask.',
-  breadcrumb: [{ label: 'Home', href: '/' }, { label: 'About' }],
-  schema: [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'About this website', url: site.url + '/about-us/' }],
-  blocks: [
-    { type: 'prose', html:
-      '<p>This website is an independent educational resource about breast enlargement. It aims to explain surgical and non-surgical options clearly, describe what the published evidence does — and does not — show, and set realistic expectations about benefits, limitations and risks.</p>' +
-      '<p>There is no clinic, medical practice, doctor, team or physical address promoted here. Content is written to help readers prepare informed questions for a qualified, registered healthcare professional who can assess them in person.</p>' +
-      '<p>Where possible, explanations are grounded in published research, peer-reviewed literature and guidance from recognised regulators and public-health bodies. Marketing claims are not accepted uncritically: terms like "regenerative", "natural" or "permanent" are explained by what evidence supports them.</p>' +
-      '<p>This site does not sell treatments, products or procedures. Links to external sources are provided for verification. For decisions about your health, speak to an appropriately qualified clinician.</p>' },
-    { type: 'cta',
-      eyebrow: 'Learn and compare',
-      heading: 'Start with the evidence',
-      text: 'Use the treatment guides, comparison page and research libraries to prepare questions before any consultation.',
-      button: { label: 'View treatment comparison', href: '/breast-enhancement-comparison/' }
-    }
-  ]
+  url: '/meet-doctors/', slug: 'meet-doctors',
+  h1: 'Meet Doctors',
+  seoTitle: 'Meet Doctors | Breast Enlargement Guide',
+   seoDescription: 'Learn about this patient-education website on breast-enlargement options, evidence, limitations, and safety.',
+  blocks: []
 });
+
 /* ---------- FAQ page ---------- */
 pages.push({
   url: '/faqs/', slug: 'faqs',

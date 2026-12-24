@@ -1458,6 +1458,12 @@ button.gallery-item .gallery-item__cap {
 }
 
 /* ================================ cta band =============================== */
+#journey-cta.cta-band {
+  background: linear-gradient(160deg, #30271f, #191511);
+}
+#journey-cta.cta-band::before {
+  background: radial-gradient(ellipse at top right, rgba(214, 184, 117, 0.16), transparent 70%);
+}
 .cta-band {
   background: linear-gradient(160deg, var(--burgundy) 0%, var(--burgundy-deep) 100%);
   color: var(--ivory);
@@ -1474,6 +1480,12 @@ button.gallery-item .gallery-item__cap {
     radial-gradient(55% 55% at 100% 100%, rgba(201, 0, 75, 0.28), transparent 70%),
     radial-gradient(50% 50% at 62% 10%,  rgba(255, 215, 130, 0.12), transparent 72%);
   z-index: 0;
+}
+#locations-enquiry.cta-band {
+  background: linear-gradient(160deg, #30271f, #191511);
+}
+#locations-enquiry.cta-band::before {
+  background: radial-gradient(ellipse at top right, rgba(214, 184, 117, 0.16), transparent 70%);
 }
 .cta-band > * { position: relative; z-index: 1; }
 .cta-band .ornament--cta { color: var(--gold); }
@@ -1685,7 +1697,7 @@ button.gallery-item .gallery-item__cap {
   }
   .nav__list {
     display: flex; align-items: center;
-    gap: clamp(.3rem, .65vw, .55rem);
+    gap: clamp(.18rem, .42vw, .4rem);
     list-style: none; margin: 0; padding: 0;
   }
   .nav__item { position: relative; }
@@ -1731,9 +1743,9 @@ button.gallery-item .gallery-item__cap {
     min-height: var(--tap);
     padding: .55em .05em;
     white-space: nowrap;
-     font-size: clamp(.68rem, .74vw, .78rem);
+     font-size: clamp(.64rem, .68vw, .74rem);
      font-weight: var(--w-body-mid);
-     letter-spacing: .045em;
+     letter-spacing: .035em;
     text-transform: uppercase;
     color: var(--ivory-soft);
     transition: color var(--dur-fast) var(--ease);
@@ -1771,7 +1783,7 @@ button.gallery-item .gallery-item__cap {
   }
   .hero__credit { left: 14px; }
   .feature-strip__inner { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--sp-3); }
-  .footer-top { grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: var(--sp-5); }
+  .footer-top { grid-template-columns: 1.3fr repeat(4, minmax(0, 1fr)); gap: var(--sp-4); }
   .page-banner__figure {
     display: block;
     position: absolute; right: -4%; bottom: -12%;
@@ -2379,6 +2391,7 @@ body.nav-open .mobile-quickbar { display: none; }
   aspect-ratio: auto;
 }
 .educational-visual .editorial-picture img { width: 100%; }
+.educational-visual img[src^="/png/"] { aspect-ratio: 16 / 9; height: auto; object-fit: contain; }
 .educational-visual figcaption { padding: 1rem 1.25rem; color: var(--ivory-soft); font-size: var(--fs-sm); line-height: 1.6; }
 /* Wide explanatory figures: readable infographics that need the full column. */
 .figure-feature { max-width: 1100px; margin-inline: auto; border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; background: #4A0D24; }
@@ -2432,8 +2445,8 @@ body.nav-open .mobile-quickbar { display: none; }
   transition: border-color var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
 }
 .blog-tabs button:hover,
-.blog-tabs button[aria-pressed="true"] { border-color: var(--gold); background: var(--rose); color: var(--ivory); }
-.blog-tabs button[aria-pressed="true"] { box-shadow: 0 8px 22px -14px rgba(255, 22, 138, .72); }
+.blog-tabs button[aria-selected="true"] { border-color: var(--gold); background: var(--rose); color: var(--ivory); }
+.blog-tabs button[aria-selected="true"] { box-shadow: 0 8px 22px -14px rgba(255, 22, 138, .72); }
 .blog-tabs button:active { transform: scale(.97); }
 .blog-tools input:focus-visible,
 .blog-tabs button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
@@ -2463,14 +2476,30 @@ body.nav-open .mobile-quickbar { display: none; }
   from { opacity: 0; transform: translateY(.85rem); }
   to { opacity: 1; transform: translateY(0); }
 }
-.blog-card > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: var(--burgundy-darker); }
+.blog-card__image { display: block; }
+.blog-card__image img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: var(--burgundy-darker); }
 .blog-card > div { display: flex; flex: 1; flex-direction: column; min-width: 0; padding: clamp(1rem, 2vw, 1.35rem); }
 .blog-card .eyebrow { color: var(--gold); }
 .blog-card h2 { margin: .45rem 0 .65rem; font-size: clamp(1.35rem, 2vw, 1.65rem); line-height: 1.13; }
 .blog-card h2 a { color: var(--ivory); text-decoration: none; }
 .blog-card h2 a:hover { color: var(--rose-light); }
 .blog-card .text-link { margin-top: auto; padding-top: var(--sp-3); color: var(--gold-light); }
+.blog-card__disclosure {
+  margin: .65rem 0 .2rem;
+  color: var(--gold-light);
+  font-size: var(--fs-small);
+  line-height: 1.45;
+}
+.blog-card__disclosure strong { font-weight: var(--w-label); }
 .blog-meta { color: var(--muted); font-size: var(--fs-small); }
+.blog-empty {
+  margin: var(--sp-5) 0;
+  padding: var(--sp-4);
+  border: var(--hairline) solid var(--border-soft);
+  border-radius: var(--radius);
+  color: var(--ivory-soft);
+  background: var(--glass);
+}
 .blog-disclosure,
 .blog-toc {
   margin: var(--sp-4) 0;
@@ -2494,6 +2523,7 @@ body.nav-open .mobile-quickbar { display: none; }
   background: var(--burgundy-darker);
 }
 .blog-article__figure img { display: block; width: 100%; max-height: min(58vw, 34rem); object-fit: contain; }
+.blog-article__figure-btn { display: block; width: 100%; height: 100%; padding: 0; border: none; background: none; cursor: zoom-in; }
 @media (max-width: 800px) { .blog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .blog-grid { grid-template-columns: 1fr; } }
 
@@ -2556,6 +2586,33 @@ body .qh .qh-card {
 }
 body .qh .qh-card ul { padding-left: 1.2rem; }
 body .qh .qh-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
+/* Enhanced professional-profile components */
+body .qh .qh-enhanced-card { min-height: 100%; }
+body .qh .qh-card__meta { color: var(--gold-light) !important; font-size: .85rem; letter-spacing: .04em; }
+body .qh .qh-timeline { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--gold-line-solid); }
+body .qh .qh-timeline__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  padding: 0 0 clamp(1.5rem, 4vw, 2.5rem) clamp(1.25rem, 3vw, 2rem);
+}
+body .qh .qh-timeline__item:last-child { padding-bottom: 0; }
+body .qh .qh-timeline__item::before {
+  content: "";
+  position: absolute;
+  left: -5px; top: .35rem;
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+body .qh .qh-timeline__year { color: var(--gold-light) !important; font-size: 1.05rem; letter-spacing: .1em; text-transform: uppercase; }
+body .qh .qh-timeline__category { color: var(--ivory-faint) !important; font-size: .85rem; }
+body .qh .qh-team-card img.qh-portrait-image { max-height: 240px; width: auto; margin-inline: auto; object-fit: contain; }
+@media (max-width: 760px) {
+  body .qh .qh-timeline__item { grid-template-columns: 1fr; gap: .4rem; }
+  body .qh .qh-grid { grid-template-columns: 1fr; }
+}
 body .qh .qh-btn {
   display: inline-flex;
   align-items: center;
@@ -2605,6 +2662,14 @@ body .qh .qh-note { padding: .8rem 1rem; border-left: 3px solid var(--gold); bor
 body .qh .qh-quote { color: var(--gold-light) !important; font: italic clamp(1.25rem, 2vw, 1.4rem)/1.4 var(--font-heading); }
 body .qh .qh-tags { display: flex; flex-wrap: wrap; gap: .6rem; }
 body .qh .qh-tags span { padding: .4rem .7rem; border: var(--hairline) solid var(--border-soft); border-color: var(--border-soft) !important; color: var(--gold-light) !important; }
+body .qh .qh-credential-list {
+  display: grid;
+  gap: .75rem;
+  max-width: 78ch;
+  margin-top: 1rem;
+  padding-left: 1.2rem;
+}
+body .qh .qh-credential-list li { padding-left: 1.15rem; overflow-wrap: anywhere; }
 body .qh .qh-table-wrap { overflow-x: auto; }
 body .qh .qh-table { width: 100%; border-collapse: collapse; border: var(--hairline) solid var(--border-soft); border-color: var(--border-soft) !important; }
 body .qh .qh-table th,
@@ -2647,20 +2712,70 @@ body.page-doctors-dr-vikas-singh .qh-breadcrumb {
   margin-inline: auto;
   padding: clamp(.9rem, 2.6vw, 1.5rem) clamp(1.2rem, 4vw, 4rem) clamp(.6rem, 1.6vw, 1rem);
 }
-body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner { gap: 0; padding: 0; }
+body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner {
+  position: relative;
+  display: block;
+  gap: 0;
+  padding: 0;
+  min-height: min(82vh, 820px);
+  isolation: isolate;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg,
+    rgba(24, 0, 9, .94) 0%,
+    rgba(28, 0, 11, .88) 32%,
+    rgba(34, 0, 13, .58) 58%,
+    rgba(40, 0, 16, .08) 100%),
+    linear-gradient(0deg, rgba(18, 0, 7, .45), transparent 55%);
+}
 body.page-doctors-dr-vikas-singh .qh-vikas-banner {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
   width: 100%;
-  max-height: min(82vh, 900px);
-  aspect-ratio: 1600 / 753;
+  height: 100%;
+  max-height: none;
+  aspect-ratio: auto;
   border: 0;
   border-radius: 0;
   object-fit: cover;
-  object-position: center;
+  object-position: center right;
 }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: min(82vh, 820px);
   width: min(100%, 1180px);
   margin-inline: auto;
-  padding: clamp(2rem, 5vw, 3.5rem) clamp(1.2rem, 4vw, 4rem) clamp(2.2rem, 6vw, 4rem);
+  padding: clamp(1.25rem, 3.5vw, 2.5rem) clamp(1.2rem, 4vw, 4rem);
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy h1 {
+  font-size: clamp(2.25rem, 5vw, 4.25rem) !important;
+  margin: .2em 0 !important;
+  line-height: 1.05 !important;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy h2 {
+  font-size: clamp(1.35rem, 2.7vw, 2.25rem) !important;
+  margin: .35em 0 !important;
+  line-height: 1.15 !important;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy p { margin: .35em 0 !important; }
+body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-note { font-size: .8rem !important; }
+body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-actions { margin-top: .8rem !important; }
+@media (max-width: 650px) {
+  body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner { min-height: 640px; }
+  body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy { min-height: 640px; padding-block: clamp(2rem, 10vw, 3rem); }
+  body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner::after {
+    background: linear-gradient(0deg, rgba(24, 0, 9, .95) 0%, rgba(28, 0, 11, .78) 52%, rgba(40, 0, 16, .32) 100%);
+  }
+  body.page-doctors-dr-vikas-singh .qh-vikas-banner { object-position: center; }
 }
 body.page-doctors-dr-vikas-singh .qh-wrap > section {
   width: min(100%, 1180px);
@@ -2698,14 +2813,20 @@ body .qh .qh-breadcrumb a { color: var(--gold-light) !important; }
 body .page-about-us .qh-about .qh-about-hero,
 body .page-about-us .qh-about .qh-about-leadership,
 body .page-about-us .qh-about .qh-about-contact { border-color: var(--border-soft) !important; background: var(--ruby-aurora-soft), var(--panel-gradient-alt) !important; }
-/* Doctor portraits arrive at slightly different aspect ratios. Let each one keep
-   its own proportions instead of forcing a 4:5 crop, which used to letterbox the
-   wider photographs inside a fixed 220px frame. */
+/* Keep every portrait slot intentional and consistent. */
 body.page-about-us .qh-about .qh-doctor-card__image {
   width: 100%;
-  height: auto;
-  aspect-ratio: auto;
-  object-fit: contain !important;
+  height: 180px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover !important;
+  object-position: center top;
+}
+body.page-about-us .qh-about .qh-doctor-card__status {
+  flex: 1;
+  margin: .5rem 0 0;
+  color: #E9CBD3;
+  font-size: .9rem;
+  line-height: 1.6;
 }
 @media (max-width: 900px) {
   body .qh .qh-vikas-hero:not(.qh-vikas-hero--banner) { grid-template-columns: minmax(0, 1fr) minmax(250px, 320px); }
@@ -2917,6 +3038,10 @@ body.page-about-us .qh-about .qh-doctor-card__image {
   background: #EBD79E;
   color: #1F0307 !important;
 }
+.page-about-us .qh-about a:focus-visible {
+  outline: 2px solid #EBD79E;
+  outline-offset: 4px;
+}
 .page-about-us .qh-about .qh-about-note {
   max-width: 75ch;
   color: #E9CBD3;
@@ -2973,6 +3098,11 @@ body.page-about-us .qh-about .qh-doctor-card__image {
   .page-about-us .qh-about .qh-about-leadership { grid-template-columns: 1fr; }
   .page-about-us .qh-about .qh-about-leadership > .eyebrow { grid-column: auto; }
   .page-about-us .qh-about .qh-about-leadership .qh-portrait { width: 6rem; }
+}
+@media (min-width: 1100px) and (max-width: 1350px) {
+  .nav { gap: .5rem; }
+  .nav__list { gap: .2rem; }
+  .nav__link { font-size: .64rem; letter-spacing: .02em; }
 }
 /* ========== end profile styles ========== *//* ========== Dubai and Bengaluru consultation panels ==========
    The supplied artwork already draws its own neon frame, title rule and
@@ -3095,4 +3225,126 @@ body.page-about-us .qh-about .qh-doctor-card__image {
 @media (min-width: 1024px) {
   .nav__link { white-space: normal; max-width: 16rem; text-align: center; line-height: 1.4; }
   .header-cta { display: none; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .header-inner { gap: .65rem; }
+  .brand__tag { display: none; }
+  .nav { gap: .35rem; min-width: 0; }
+  .nav__list { gap: .08rem; }
+  .nav__link {
+    max-width: none;
+    padding-inline: .22rem;
+    font-size: clamp(.57rem, .68vw, .68rem);
+    letter-spacing: .015em;
+  }
+}
+
+/* ============================ gold navbar effects =========================
+   Premium metallic-gold hover, glow, shadow and animated underline states for
+   the desktop navbar, dropdowns and mobile navigation. Colours resolve from
+   --nav-gold tokens in tokens.css so the Appearance settings can retune them.
+   -------------------------------------------------------------------------- */
+.nav__link {
+  transition:
+    color .3s ease,
+    text-shadow .3s ease;
+}
+.nav__link:hover,
+.nav__link[aria-current="page"] {
+  color: var(--nav-gold);
+  text-shadow:
+    0 0 8px rgba(212, 175, 55, .55),
+    0 0 18px rgba(212, 175, 55, .25);
+}
+.nav__link::after {
+  background: linear-gradient(90deg, var(--nav-gold-dark), var(--nav-gold), var(--nav-gold-light));
+  height: 2px;
+  box-shadow: 0 0 10px rgba(212, 175, 55, .8);
+}
+.nav__link:hover::after,
+.nav__link[aria-current="page"]::after { right: 0; transform: scaleX(1); }
+.nav__dropdown-toggle:hover,
+.nav__dropdown-toggle:focus-visible { color: var(--nav-gold); text-shadow: 0 0 8px rgba(212, 175, 55, .45); }
+.nav__menu a:hover,
+.nav__menu a:focus-visible {
+  color: var(--nav-gold-light);
+  background: rgba(212, 175, 55, .12);
+  text-shadow: 0 0 8px rgba(212, 175, 55, .35);
+}
+.nav__menu a[aria-current="page"] { color: var(--nav-gold); background: rgba(212, 175, 55, .14); }
+.nav__menu-title { color: var(--nav-gold); }
+.nav__overview:hover { color: var(--nav-gold-light); }
+.btn--header {
+  transition:
+    color .3s ease,
+    border-color .3s ease,
+    box-shadow .3s ease,
+    text-shadow .3s ease;
+}
+.btn--header:hover,
+.btn--header:focus-visible {
+  color: var(--nav-gold-light);
+  border-color: var(--nav-gold);
+  box-shadow: 0 0 14px rgba(212, 175, 55, .35), inset 0 0 8px rgba(212, 175, 55, .18);
+  text-shadow: 0 0 8px rgba(212, 175, 55, .45);
+}
+.mobile-nav__link:hover,
+.mobile-nav__link[aria-current="page"],
+.mobile-nav__topic-link:hover { color: var(--nav-gold); text-shadow: 0 0 8px rgba(212, 175, 55, .4); }
+.mobile-nav__topics summary:hover { color: var(--nav-gold-light); }
+@media (prefers-reduced-motion: reduce) {
+  .nav__link,
+  .nav__link::after,
+  .btn--header { transition: none; }
+}
+
+/* ===================== per-number WhatsApp contact links ===================
+   Small metallic-gold WhatsApp badge rendered beside numbers confirmed to
+   support WhatsApp. The plain number keeps its tel: link; the badge opens
+   wa.me in a new tab with the prefilled enquiry message.
+   -------------------------------------------------------------------------- */
+.location-card__phones li { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; }
+.location-card__wa,
+.city-panel__wa {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.9rem; height: 1.9rem; flex: none;
+  border-radius: 999px; border: var(--hairline) solid var(--nav-gold-dark);
+  background: rgba(212, 175, 55, .12); color: var(--nav-gold);
+  transition: background var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+.location-card__wa svg,
+.city-panel__wa svg { width: 1.05rem; height: 1.05rem; }
+.location-card__wa:hover, .location-card__wa:focus-visible,
+.city-panel__wa:hover, .city-panel__wa:focus-visible {
+  background: rgba(212, 175, 55, .24); color: var(--nav-gold-light);
+  box-shadow: 0 0 10px rgba(212, 175, 55, .45);
+}
+@media (prefers-reduced-motion: reduce) {
+  .location-card__wa, .city-panel__wa { transition: none; }
+}
+
+/* Mobile / touch performance: disable the heaviest paint effects on devices
+   where they cost the most battery and main-thread time. The design stays
+   intact because these are subtle tints and blurs that are hard to see at
+   small sizes or on lower-resolution screens. */
+@media (hover: none), (pointer: coarse), (max-width: 767px) {
+  .site-header.is-scrolled {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .hero__bg img,
+  .page-banner__art img,
+  .media-frame img,
+  .card__media img,
+  .gallery-item img,
+  .figure-feature__media img,
+  .location-card__image {
+    filter: none !important;
+  }
+  .lightbox,
+  .mobile-nav,
+  .nav__item--has-menu.is-open .nav__menu {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }

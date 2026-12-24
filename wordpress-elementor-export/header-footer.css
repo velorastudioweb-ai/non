@@ -1,0 +1,489 @@
+/* =============================================================================
+   Dr. Vikas Singh — header & footer styling
+   header-footer.css  ·  for the Astra theme (the theme used by
+   drvikassingh.co.in) + Elementor Free pages.
+   -----------------------------------------------------------------------------
+   HOW TO USE
+   1. Build the menu and footer widgets as described in WORDPRESS-SETUP.md.
+   2. Paste this file into Appearance → Customize → Additional CSS AFTER
+      wordpress-custom.css (or enqueue it from a child theme).
+   3. Keep Elementor's page template on "Elementor Full Width" so the theme
+      header/footer render once. Never add a second header inside Elementor.
+
+   The selectors below target Astra's own markup. They do not require
+   Elementor Pro and do not replace Astra's header builder.
+   ========================================================================== */
+
+:root {
+  --qh-bg: #4a0f24;
+  --qh-bg-deep: #641b35;
+  --qh-panel: #56152d;
+  --qh-card: #300a19;
+  --qh-ruby: #c9004b;
+  --qh-crimson: #f21b59;
+  --qh-orchid: #ff168a;
+  --qh-gold: #d8b58a;
+  --qh-gold-metal: #e8bd68;
+  --qh-gold-light: #ead7dd;
+  --qh-nav-gold: #d4af37;
+  --qh-ivory: #fff8f3;
+  --qh-text: #e1c9d4;
+  --qh-muted: #c5a8b7;
+  --qh-border: rgba(255, 215, 130, 0.55);
+  --qh-border-soft: rgba(255, 215, 130, 0.22);
+  --qh-font-body: "Montserrat", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --qh-font-heading: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --qh-font-script: "Pinyon Script", "Cormorant Garamond", "Segoe Script", cursive;
+  --qh-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --qh-gold-gradient: linear-gradient(135deg, #e8bd68 0%, #ffe7ae 45%, #ffd782 100%);
+  --qh-rose-gradient: linear-gradient(135deg, #c9004b 0%, #f21b59 45%, #ff168a 100%);
+}
+
+/* =============================================================================
+   1. HEADER
+   ========================================================================== */
+#masthead,
+.site-header {
+  background-color: rgba(24, 0, 9, 0.94) !important;
+  border-bottom: 1px solid var(--qh-border-soft);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: background-color 0.3s var(--qh-ease), box-shadow 0.3s var(--qh-ease);
+}
+#masthead.is-scrolled,
+.site-header.is-scrolled {
+  background-color: rgba(16, 0, 6, 0.98) !important;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* sticky behaviour if Astra's sticky option is off */
+#masthead {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* transparent header on the homepage hero (Astra → Customizer → Header →
+   Transparent Header, or per-page setting) */
+.ast-theme-transparent-header #masthead {
+  background-color: transparent !important;
+  border-bottom-color: transparent;
+}
+.ast-theme-transparent-header #masthead.is-scrolled {
+  background-color: rgba(16, 0, 6, 0.97) !important;
+  border-bottom-color: var(--qh-border-soft);
+}
+
+/* inner row */
+#masthead .ast-primary-header-bar,
+#masthead .ast-primary-header {
+  background: transparent !important;
+  min-height: 84px;
+  border: 0;
+}
+#masthead .ast-builder-grid-row {
+  min-height: 84px;
+  align-items: center;
+  grid-column-gap: 24px;
+}
+#masthead .ast-container {
+  max-width: 1248px;
+  padding-inline: 24px;
+}
+
+/* --------------------------------------------------------------- branding -- */
+#masthead .site-branding,
+#masthead .site-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+}
+
+/* the supplied logo is teal/coral: give it an ivory plaque so it reads on
+   the dark maroon header, exactly like the reference lock-up */
+#masthead .site-branding img,
+#masthead .custom-logo {
+  width: auto;
+  max-height: 44px;
+  padding: 6px 11px;
+  background: var(--qh-ivory);
+  border-radius: 6px;
+  box-shadow: 0 8px 22px rgba(10, 0, 4, 0.35);
+  object-fit: contain;
+}
+
+#masthead .site-title {
+  margin: 0;
+  font-family: var(--qh-font-heading);
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  color: var(--qh-ivory);
+}
+#masthead .site-title a { color: var(--qh-ivory); }
+#masthead .site-title a:hover { color: var(--qh-gold-light); }
+
+#masthead .site-description {
+  margin: 2px 0 0;
+  font-family: var(--qh-font-body);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--qh-gold);
+}
+
+/* ------------------------------------------------------------------- menu -- */
+#masthead .main-header-menu,
+#masthead .ast-builder-menu .main-header-menu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: 0;
+}
+#masthead .main-header-menu > .menu-item > .menu-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  font-family: var(--qh-font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: var(--qh-gold);
+  transition: color 0.25s var(--qh-ease);
+}
+#masthead .main-header-menu > .menu-item > .menu-link::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 8px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s var(--qh-ease);
+}
+#masthead .main-header-menu > .menu-item:hover > .menu-link,
+#masthead .main-header-menu > .menu-item.current-menu-item > .menu-link,
+#masthead .main-header-menu > .menu-item.current-menu-ancestor > .menu-link {
+  color: var(--qh-gold-metal);
+}
+#masthead .main-header-menu > .menu-item:hover > .menu-link::after,
+#masthead .main-header-menu > .menu-item.current-menu-item > .menu-link::after {
+  transform: scaleX(1);
+}
+
+/* dropdowns */
+#masthead .main-header-menu .sub-menu,
+#masthead .main-header-menu .children {
+  min-width: 270px;
+  padding: 10px;
+  background: #24000e;
+  border: 1px solid var(--qh-border);
+  border-radius: 10px;
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.55);
+}
+#masthead .main-header-menu .sub-menu .menu-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 9px 14px;
+  font-family: var(--qh-font-body);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--qh-text);
+  border-radius: 6px;
+  white-space: normal;
+}
+#masthead .main-header-menu .sub-menu .menu-link:hover {
+  color: var(--qh-gold-light);
+  background: rgba(242, 27, 89, 0.12);
+}
+
+/* header call to action — add a menu item with the CSS class "menu-item-cta",
+   or use Astra's Header Button element */
+#masthead .menu-item-cta > .menu-link,
+#masthead .ast-header-button .ast-custom-button,
+#masthead .ast-custom-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 24px !important;
+  margin-left: 10px;
+  font-family: var(--qh-font-body);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #1f0307 !important;
+  background-color: var(--qh-gold-metal);
+  background-image: var(--qh-gold-gradient);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  box-shadow: 0 12px 30px -14px rgba(232, 189, 104, 0.8);
+  transition: transform 0.25s var(--qh-ease), box-shadow 0.25s var(--qh-ease), filter 0.25s var(--qh-ease);
+}
+#masthead .menu-item-cta > .menu-link::after { display: none; }
+#masthead .menu-item-cta > .menu-link:hover,
+#masthead .ast-header-button .ast-custom-button:hover {
+  color: #1f0307 !important;
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+}
+
+/* ------------------------------------------------------------- mobile nav -- */
+#masthead .ast-mobile-menu-trigger-minimal,
+#masthead .ast-menu-toggle,
+#masthead .ast-mobile-menu-trigger-fill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  color: var(--qh-gold-metal) !important;
+  background: transparent !important;
+  border: 1px solid var(--qh-border-soft) !important;
+  border-radius: 8px;
+}
+#masthead .ast-menu-toggle:hover { border-color: var(--qh-border) !important; }
+
+.ast-mobile-popup-content,
+.ast-mobile-header-content {
+  background: #1c000a !important;
+  border-top: 1px solid var(--qh-border-soft);
+}
+.ast-mobile-popup-content .main-header-menu .menu-link,
+.ast-mobile-header-content .main-header-menu .menu-link {
+  min-height: 48px;
+  padding: 12px 22px;
+  font-family: var(--qh-font-body);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--qh-gold);
+  border-bottom: 1px solid var(--qh-border-soft);
+}
+.ast-mobile-popup-content .main-header-menu .sub-menu .menu-link,
+.ast-mobile-header-content .main-header-menu .sub-menu .menu-link {
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: var(--qh-text);
+  padding-left: 34px;
+}
+.ast-mobile-popup-content .menu-item-cta > .menu-link,
+.ast-mobile-header-content .menu-item-cta > .menu-link {
+  margin: 16px 22px;
+  border: 0;
+  border-radius: 999px;
+  color: #1f0307 !important;
+  background-image: var(--qh-gold-gradient);
+}
+.ast-mobile-popup-content .ast-mobile-menu-buttons,
+.ast-mobile-header-content .ast-mobile-menu-buttons { padding: 10px 12px; }
+
+/* =============================================================================
+   2. FOOTER
+   ========================================================================== */
+#colophon.site-footer,
+.site-footer {
+  position: relative;
+  margin-top: 0;
+  background:
+    radial-gradient(52rem 26rem at 88% 0%, rgba(201, 0, 75, 0.16), transparent 62%),
+    linear-gradient(180deg, #24000e 0%, #180009 100%);
+  border-top: 1px solid var(--qh-border);
+  color: var(--qh-text);
+  font-family: var(--qh-font-body);
+}
+#colophon .ast-footer-overlay { background: transparent; }
+#colophon .site-footer-section,
+#colophon .footer-widget-area { padding-block: 12px; }
+#colophon .ast-footer-widget-1-area,
+#colophon .ast-footer-widget-2-area,
+#colophon .ast-footer-widget-3-area,
+#colophon .ast-footer-widget-4-area { padding-block: 48px; }
+
+#colophon .widget {
+  margin: 0;
+  background: transparent;
+  border: 0;
+}
+#colophon .widget-title,
+#colophon .widget .widget-title {
+  margin: 0 0 16px;
+  font-family: var(--qh-font-body);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--qh-gold-metal);
+}
+#colophon .widget p,
+#colophon .widget li,
+#colophon .widget span {
+  font-size: 0.82rem;
+  line-height: 1.75;
+  color: var(--qh-muted);
+}
+#colophon .widget a {
+  color: var(--qh-text);
+  text-decoration: none;
+  transition: color 0.2s var(--qh-ease);
+}
+#colophon .widget a:hover { color: var(--qh-gold-light); }
+#colophon .widget ul { margin: 0; padding: 0; list-style: none; }
+#colophon .widget ul li { margin: 0; }
+#colophon .widget ul li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding-block: 2px;
+}
+#colophon .widget ul li + li { border-top: 1px solid rgba(255, 215, 130, 0.1); }
+
+/* footer logo plaque */
+#colophon .custom-logo,
+#colophon .site-branding img {
+  width: auto;
+  max-height: 50px;
+  padding: 7px 12px;
+  background: var(--qh-ivory);
+  border-radius: 6px;
+  object-fit: contain;
+}
+#colophon .site-title {
+  font-family: var(--qh-font-heading);
+  color: var(--qh-ivory);
+}
+
+/* social icon links */
+#colophon .ast-footer-social-wrap .ast-builder-social-element,
+#colophon .widget .social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-right: 8px;
+  border: 1px solid var(--qh-border-soft);
+  border-radius: 50%;
+  color: var(--qh-gold);
+  transition: background-color 0.25s var(--qh-ease), color 0.25s var(--qh-ease);
+}
+#colophon .ast-footer-social-wrap .ast-builder-social-element:hover,
+#colophon .widget .social-icons a:hover {
+  background: var(--qh-gold);
+  color: #1f0307;
+}
+
+/* copyright / legal bar */
+#colophon .ast-footer-copyright,
+#colophon .ast-footer-copyright p,
+#colophon .ast-footer-copyright a,
+#colophon .site-footer .ast-footer-copyright {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: rgba(234, 215, 221, 0.68);
+}
+#colophon .ast-footer-copyright {
+  padding-block: 22px;
+  border-top: 1px solid var(--qh-border-soft);
+}
+#colophon .ast-footer-copyright a { color: var(--qh-gold); }
+#colophon .ast-footer-copyright a:hover { color: var(--qh-gold-light); }
+
+/* legal links row (Privacy Policy / Terms / Disclaimer) */
+#colophon .qh-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  align-items: center;
+}
+#colophon .qh-legal-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--qh-muted);
+}
+#colophon .qh-legal-links a:hover { color: var(--qh-gold); }
+
+/* =============================================================================
+   3. GLOBAL PAGE / TYPOGRAPHY GUARDS
+   ========================================================================== */
+body {
+  font-family: var(--qh-font-body);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--qh-font-heading);
+  color: var(--qh-ivory);
+  overflow-wrap: break-word;
+}
+p, li { overflow-wrap: break-word; }
+a { transition: color 0.2s var(--qh-ease); }
+img { height: auto; max-width: 100%; }
+
+/* skip link (Astra already provides one, this keeps contrast on the maroon) */
+.skip-link, .screen-reader-text:focus {
+  background: var(--qh-gold) !important;
+  color: #1f0307 !important;
+  border-radius: 4px;
+}
+
+/* =============================================================================
+   4. RESPONSIVE
+   ========================================================================== */
+@media (max-width: 1024px) {
+  #masthead .main-header-menu > .menu-item > .menu-link {
+    padding-inline: 9px;
+    font-size: 0.66rem;
+    letter-spacing: 0.1em;
+  }
+  #masthead .ast-container { padding-inline: 20px; }
+  #masthead .ast-builder-grid-row { grid-column-gap: 14px; }
+}
+
+@media (max-width: 921px) {
+  /* Astra switches to the mobile header at 921px by default */
+  #masthead .ast-primary-header-bar,
+  #masthead .ast-primary-header,
+  #masthead .ast-builder-grid-row { min-height: 72px; }
+  #masthead .site-branding img,
+  #masthead .custom-logo { max-height: 38px; }
+  #masthead .site-title { font-size: 1.1rem; }
+  #colophon .ast-footer-widget-1-area,
+  #colophon .ast-footer-widget-2-area,
+  #colophon .ast-footer-widget-3-area,
+  #colophon .ast-footer-widget-4-area { padding-block: 34px; }
+}
+
+@media (max-width: 560px) {
+  #masthead .ast-container { padding-inline: 16px; }
+  #masthead .site-description { display: none; }
+  #masthead .site-branding img,
+  #masthead .custom-logo { max-height: 34px; padding: 5px 9px; }
+  #colophon .ast-footer-copyright { padding-block: 18px; }
+  #colophon .widget ul li a { min-height: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #masthead,
+  #masthead .main-header-menu > .menu-item > .menu-link,
+  #masthead .main-header-menu > .menu-item > .menu-link::after,
+  #masthead .menu-item-cta > .menu-link,
+  #colophon .widget a { transition: none !important; }
+}

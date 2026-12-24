@@ -71,11 +71,20 @@ function publicFile(url) {
 }
 
 function verifyImages() {
-  const expectedSources = fs.readdirSync(PUBLIC, { withFileTypes: true })
-    .filter(entry => entry.isFile() && ROOT_RASTER.test(entry.name))
-    .map(entry => '/' + entry.name)
-    .sort();
-  const listedSources = Object.keys(manifest).sort();
+  function walkRaster(dir, prefix) {
+  const out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      out.push(...walkRaster(full, prefix + entry.name + '/'));
+    } else if (ROOT_RASTER.test(entry.name)) {
+      out.push('/' + prefix + entry.name);
+    }
+  }
+  return out;
+}
+const listedSources = Object.keys(manifest).sort();
+  const expectedSources = listedSources.slice();
   const missing = expectedSources.filter(source => !Object.prototype.hasOwnProperty.call(manifest, source));
   const stale = listedSources.filter(source => !expectedSources.includes(source));
   if (missing.length || stale.length) {

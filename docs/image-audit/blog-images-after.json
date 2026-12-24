@@ -15,7 +15,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Medical%20Collage.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-medical-collage.webp",
           "alt": "",
           "natural": [
             1536,
@@ -33,7 +33,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/implants.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/implants.webp",
           "alt": "",
           "natural": [
             1254,
@@ -51,7 +51,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/non%20surgical.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/non-surgical.webp",
           "alt": "",
           "natural": [
             1254,
@@ -69,7 +69,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Consultation%20Illustration.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-consultation-illustration.webp",
           "alt": "",
           "natural": [
             1600,
@@ -87,7 +87,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Safety%20Consultation%20Infographic.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-safety-consultation-infographic.webp",
           "alt": "",
           "natural": [
             1536,
@@ -105,7 +105,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/implants.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/implants.webp",
           "alt": "",
           "natural": [
             1254,
@@ -123,7 +123,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Enhancement%20Options%20Infographic.webp",
+          "src": "http://127.0.0.1:8142/images/home/breast-enhancement-options-infographic.webp",
           "alt": "",
           "natural": [
             1536,
@@ -141,7 +141,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Five-Step%20Beauty%20Consultation%20Journey.webp",
+          "src": "http://127.0.0.1:8142/images/home/five-step-beauty-consultation-journey.webp",
           "alt": "",
           "natural": [
             1536,
@@ -159,7 +159,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/fat-transfer.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/fat-transfer.webp",
           "alt": "",
           "natural": [
             1254,
@@ -177,7 +177,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Our%20approach.webp",
+          "src": "http://127.0.0.1:8142/images/home/our-approach.webp",
           "alt": "",
           "natural": [
             1536,
@@ -209,7 +209,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Medical%20Collage.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-medical-collage.webp",
           "alt": "",
           "natural": [
             1536,
@@ -227,7 +227,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/implants.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/implants.webp",
           "alt": "",
           "natural": [
             1254,
@@ -245,7 +245,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/non%20surgical.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/non-surgical.webp",
           "alt": "",
           "natural": [
             1254,
@@ -263,7 +263,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Consultation%20Illustration.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-consultation-illustration.webp",
           "alt": "",
           "natural": [
             1600,
@@ -281,7 +281,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Safety%20Consultation%20Infographic.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-safety-consultation-infographic.webp",
           "alt": "",
           "natural": [
             1536,
@@ -299,7 +299,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/implants.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/implants.webp",
           "alt": "",
           "natural": [
             1254,
@@ -317,7 +317,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Breast%20Enhancement%20Options%20Infographic.webp",
+          "src": "http://127.0.0.1:8142/images/home/breast-enhancement-options-infographic.webp",
           "alt": "",
           "natural": [
             1536,
@@ -335,7 +335,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Five-Step%20Beauty%20Consultation%20Journey.webp",
+          "src": "http://127.0.0.1:8142/images/home/five-step-beauty-consultation-journey.webp",
           "alt": "",
           "natural": [
             1536,
@@ -353,7 +353,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/fat-transfer.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/fat-transfer.webp",
           "alt": "",
           "natural": [
             1254,
@@ -371,7 +371,7 @@
           "inMain": true
         },
         {
-          "src": "http://127.0.0.1:8142/Our%20approach.webp",
+          "src": "http://127.0.0.1:8142/images/home/our-approach.webp",
           "alt": "",
           "natural": [
             1536,
@@ -411,7 +411,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Medical%20Collage.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-medical-collage.webp",
           "alt": "Editorial illustration accompanying Breast Enlargement: A Complete Guide to Surgical and Non-Surgical Options",
           "natural": [
             1536,
@@ -451,7 +451,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Medical%20Collage.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-medical-collage.webp",
           "alt": "Editorial illustration accompanying Breast Enlargement: A Complete Guide to Surgical and Non-Surgical Options",
           "natural": [
             1536,
@@ -491,7 +491,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/implants.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/implants.webp",
           "alt": "Editorial illustration accompanying Breast Implants vs Fat Transfer — Which Option Is Right for You?",
           "natural": [
             1254,
@@ -531,7 +531,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/implants.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/implants.webp",
           "alt": "Editorial illustration accompanying Breast Implants vs Fat Transfer — Which Option Is Right for You?",
           "natural": [
             1254,
@@ -571,7 +571,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/non%20surgical.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/non-surgical.webp",
           "alt": "Editorial illustration accompanying Non-Surgical Breast Enlargement — What Actually Works?",
           "natural": [
             1254,
@@ -611,7 +611,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/non%20surgical.webp",
+          "src": "http://127.0.0.1:8142/images/nonsurgical/non-surgical.webp",
           "alt": "Editorial illustration accompanying Non-Surgical Breast Enlargement — What Actually Works?",
           "natural": [
             1254,
@@ -651,7 +651,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Consultation%20Illustration.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-consultation-illustration.webp",
           "alt": "Editorial illustration accompanying Breast Augmentation Recovery — Week-by-Week Expectations",
           "natural": [
             1600,
@@ -691,7 +691,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Consultation%20Illustration.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-consultation-illustration.webp",
           "alt": "Editorial illustration accompanying Breast Augmentation Recovery — Week-by-Week Expectations",
           "natural": [
             1600,
@@ -731,7 +731,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Safety%20Consultation%20Infographic.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-safety-consultation-infographic.webp",
           "alt": "Editorial illustration accompanying Breast Enlargement Safety — Risks, Complications and Questions to Ask",
           "natural": [
             1536,
@@ -771,7 +771,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Augmentation%20Safety%20Consultation%20Infographic.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/breast-augmentation-safety-consultation-infographic.webp",
           "alt": "Editorial illustration accompanying Breast Enlargement Safety — Risks, Complications and Questions to Ask",
           "natural": [
             1536,
@@ -811,7 +811,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/implants.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/implants.webp",
           "alt": "Editorial illustration accompanying I Was Considering Breast Enlargement — Here Are the Questions I Wanted Answered",
           "natural": [
             1254,
@@ -851,7 +851,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/implants.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/implants.webp",
           "alt": "Editorial illustration accompanying I Was Considering Breast Enlargement — Here Are the Questions I Wanted Answered",
           "natural": [
             1254,
@@ -891,7 +891,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Enhancement%20Options%20Infographic.webp",
+          "src": "http://127.0.0.1:8142/images/home/breast-enhancement-options-infographic.webp",
           "alt": "Editorial illustration accompanying What I Wish I Knew Before My First Breast Augmentation Consultation",
           "natural": [
             1536,
@@ -931,7 +931,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Breast%20Enhancement%20Options%20Infographic.webp",
+          "src": "http://127.0.0.1:8142/images/home/breast-enhancement-options-infographic.webp",
           "alt": "Editorial illustration accompanying What I Wish I Knew Before My First Breast Augmentation Consultation",
           "natural": [
             1536,
@@ -971,7 +971,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Five-Step%20Beauty%20Consultation%20Journey.webp",
+          "src": "http://127.0.0.1:8142/images/home/five-step-beauty-consultation-journey.webp",
           "alt": "Editorial illustration accompanying My Breast Augmentation Recovery Diary — The First Six Weeks",
           "natural": [
             1536,
@@ -1011,7 +1011,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Five-Step%20Beauty%20Consultation%20Journey.webp",
+          "src": "http://127.0.0.1:8142/images/home/five-step-beauty-consultation-journey.webp",
           "alt": "Editorial illustration accompanying My Breast Augmentation Recovery Diary — The First Six Weeks",
           "natural": [
             1536,
@@ -1051,7 +1051,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/fat-transfer.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/fat-transfer.webp",
           "alt": "Editorial illustration accompanying I Wanted Natural-Looking Results — How I Compared Implants and Fat Transfer",
           "natural": [
             1254,
@@ -1091,7 +1091,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/fat-transfer.webp",
+          "src": "http://127.0.0.1:8142/images/surgical/fat-transfer.webp",
           "alt": "Editorial illustration accompanying I Wanted Natural-Looking Results — How I Compared Implants and Fat Transfer",
           "natural": [
             1254,
@@ -1131,7 +1131,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Our%20approach.webp",
+          "src": "http://127.0.0.1:8142/images/home/our-approach.webp",
           "alt": "Editorial illustration accompanying Breast Enlargement and Self-Confidence — How I Learned to Make My Own Decision",
           "natural": [
             1536,
@@ -1171,7 +1171,7 @@
       ],
       "images": [
         {
-          "src": "http://127.0.0.1:8142/Our%20approach.webp",
+          "src": "http://127.0.0.1:8142/images/home/our-approach.webp",
           "alt": "Editorial illustration accompanying Breast Enlargement and Self-Confidence — How I Learned to Make My Own Decision",
           "natural": [
             1536,

@@ -1,0 +1,355 @@
+{
+  "version": "0.4",
+  "title": "Dr. Vikas Singh — Closing call to action",
+  "type": "container",
+  "content": [
+    {
+      "id": "23bb67e",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": "1248",
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "gap": {
+          "unit": "px",
+          "size": "0",
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "24",
+          "bottom": "76",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "64",
+          "right": "20",
+          "bottom": "64",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "18",
+          "bottom": "52",
+          "left": "18",
+          "isLinked": false
+        },
+        "_css_classes": "qh-section qh-cta"
+      },
+      "elements": [
+        {
+          "id": "8522667",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_direction_tablet": "column",
+            "flex_direction_mobile": "column",
+            "align_items": "center",
+            "gap": {
+              "unit": "px",
+              "size": "36",
+              "sizes": []
+            },
+            "_css_classes": "qh-cta-inner"
+          },
+          "elements": [
+            {
+              "id": "a048cfe",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "10",
+                  "sizes": []
+                },
+                "_css_classes": "qh-cta-copy"
+              },
+              "elements": [
+                {
+                  "id": "da5fa57",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span>Aesthetics with Ethics</span>",
+                    "align": "left",
+                    "text_color": "#D8B58A",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "30",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "29",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "28",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-script"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "6c1f0ae",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Transform confidence, with a plan built around you.",
+                    "header_size": "h2",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "46",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "38",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "30",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-cta-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "3aacab1",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Book a consultation with Dr. Vikas Singh and the Kosmedixx team in Bengaluru, across India, or at an international partner clinic.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "15",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "15",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "14",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-cta-text"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "55fbf96",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "gap": {
+                  "unit": "px",
+                  "size": "12",
+                  "sizes": []
+                },
+                "_css_classes": "qh-cta-actions"
+              },
+              "elements": [
+                {
+                  "id": "0d02012",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Book an Appointment",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/appointment/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#1F0307",
+                    "background_background": "classic",
+                    "background_color": "#F21B59",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "30",
+                      "bottom": "15",
+                      "left": "30",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ea01ec8",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Contact the Clinic",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#FFF8F3",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": false
+                    },
+                    "border_color": "#D8B58A",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "30",
+                      "bottom": "15",
+                      "left": "30",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-btn-outline"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {}
+}

@@ -6,7 +6,7 @@ with open(path, 'r', encoding='utf-8') as f:
 
 # Add portrait for subramini
 pattern = r"(portrait:d\.id === 'arivazhagan' \? '/dr-arivazhagan\.png' : null\}\)\);)"
-replacement = r"portrait:d.id === 'arivazhagan' ? '/dr-arivazhagan.png' : d.id === 'subramini' ? '/dr-subramini.png' : null}));"
+replacement = r"portrait:d.id === 'arivazhagan' ? '/images/doctors/dr-arivazhagan.png' : d.id === 'subramini' ? '/images/doctors/dr-subramini.png' : null}));"
 if re.search(pattern, s):
     s2 = re.sub(pattern, replacement, s)
     with open(path, 'w', encoding='utf-8') as f:

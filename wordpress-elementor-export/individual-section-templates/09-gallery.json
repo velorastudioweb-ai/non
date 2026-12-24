@@ -1,0 +1,760 @@
+{
+  "version": "0.4",
+  "title": "Dr. Vikas Singh — Media gallery",
+  "type": "container",
+  "content": [
+    {
+      "id": "7c4f68f",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": "1248",
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "gap": {
+          "unit": "px",
+          "size": "0",
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "24",
+          "bottom": "88",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "72",
+          "right": "20",
+          "bottom": "72",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "18",
+          "bottom": "52",
+          "left": "18",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#300A19",
+        "_element_id": "gallery",
+        "_css_classes": "qh-section qh-panel"
+      },
+      "elements": [
+        {
+          "id": "05bcc61",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "gap": {
+              "unit": "px",
+              "size": "12",
+              "sizes": []
+            },
+            "_css_classes": "qh-section-head"
+          },
+          "elements": [
+            {
+              "id": "cfea478",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Media gallery",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#D8B58A",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garamond",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "11",
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "11",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "10",
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.6",
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "3.1",
+                  "sizes": []
+                },
+                "_css_classes": "qh-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "7259d58",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Inside the clinics",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#FFF8F3",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garamond",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "48",
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "40",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "32",
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.12",
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "0.3",
+                  "sizes": []
+                },
+                "_css_classes": "qh-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "7fb1f78",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "A selection of images from Dr. Vikas Singh's practice and clinic network.",
+                "align": "left",
+                "text_color": "#E1C9D4",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "16",
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "16",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "15",
+                  "sizes": []
+                },
+                "typography_font_weight": "300",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.75",
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "0.2",
+                  "sizes": []
+                },
+                "_css_classes": "qh-lead"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "4f9cefc",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "gap": {
+              "unit": "px",
+              "size": "16",
+              "sizes": []
+            },
+            "gap_mobile": {
+              "unit": "px",
+              "size": "12",
+              "sizes": []
+            },
+            "_css_classes": "qh-gallery-grid"
+          },
+          "elements": [
+            {
+              "id": "22196e4",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "0",
+                  "sizes": []
+                },
+                "_css_classes": "qh-gallery-item"
+              },
+              "elements": [
+                {
+                  "id": "e1d8a93",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/1.png",
+                      "id": "",
+                      "alt": "Kosmedixx clinic gallery photograph 1",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-gallery-img",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/our-gallery/",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "e5a9840",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Clinic gallery · 01",
+                    "align": "left",
+                    "text_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.6",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-gallery-cap"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "c97861d",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "0",
+                  "sizes": []
+                },
+                "_css_classes": "qh-gallery-item"
+              },
+              "elements": [
+                {
+                  "id": "36639be",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/2.png",
+                      "id": "",
+                      "alt": "Kosmedixx clinic gallery photograph 2",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-gallery-img",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/our-gallery/",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "1520b80",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Clinic gallery · 02",
+                    "align": "left",
+                    "text_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.6",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-gallery-cap"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "9e452e7",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "0",
+                  "sizes": []
+                },
+                "_css_classes": "qh-gallery-item"
+              },
+              "elements": [
+                {
+                  "id": "3bce9dc",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/3.png",
+                      "id": "",
+                      "alt": "Kosmedixx clinic gallery photograph 3",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-gallery-img",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/our-gallery/",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "9f60bcd",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Clinic gallery · 03",
+                    "align": "left",
+                    "text_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.6",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-gallery-cap"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "e7d38db",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "0",
+                  "sizes": []
+                },
+                "_css_classes": "qh-gallery-item"
+              },
+              "elements": [
+                {
+                  "id": "cdc0159",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/4.png",
+                      "id": "",
+                      "alt": "Kosmedixx clinic gallery photograph 4",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-gallery-img",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/our-gallery/",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "f1d34d4",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Clinic gallery · 04",
+                    "align": "left",
+                    "text_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.6",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-gallery-cap"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "3eeb045",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "0",
+                  "sizes": []
+                },
+                "_css_classes": "qh-gallery-item"
+              },
+              "elements": [
+                {
+                  "id": "7c9fdcd",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/5.png",
+                      "id": "",
+                      "alt": "Kosmedixx clinic gallery photograph 5",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-gallery-img",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/our-gallery/",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "69494de",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Clinic gallery · 05",
+                    "align": "left",
+                    "text_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.6",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-gallery-cap"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "aef0068",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "0",
+                  "sizes": []
+                },
+                "_css_classes": "qh-gallery-item"
+              },
+              "elements": [
+                {
+                  "id": "ef13d77",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/6.png",
+                      "id": "",
+                      "alt": "Kosmedixx clinic gallery photograph 6",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-gallery-img",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/our-gallery/",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "036093a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Clinic gallery · 06",
+                    "align": "left",
+                    "text_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "9",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.6",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-gallery-cap"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "4e3b255",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "View the Full Gallery",
+            "link": {
+              "url": "https://drvikassingh.co.in/our-gallery/",
+              "is_external": "",
+              "nofollow": ""
+            },
+            "align": "left",
+            "size": "md",
+            "button_text_color": "#FFF8F3",
+            "background_background": "classic",
+            "background_color": "rgba(0,0,0,0)",
+            "hover_color": "#1F0307",
+            "button_background_hover_color": "#F21B59",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#D8B58A",
+            "border_radius": {
+              "unit": "px",
+              "top": "999",
+              "right": "999",
+              "bottom": "999",
+              "left": "999",
+              "isLinked": true
+            },
+            "text_padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "30",
+              "bottom": "15",
+              "left": "30",
+              "isLinked": false
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": "12",
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": "12",
+              "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_letter_spacing": {
+              "unit": "px",
+              "size": "1.8",
+              "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "_css_classes": "qh-btn-outline qh-section-cta"
+          },
+          "elements": []
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {}
+}

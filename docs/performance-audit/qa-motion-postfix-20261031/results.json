@@ -128,7 +128,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-education-research-banner-640.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-education-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -177,7 +177,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-website-enquiries-banner-640.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-website-enquiries-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -215,7 +215,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-external-research-library-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -378,7 +378,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-education-research-banner-640.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-education-research-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -427,7 +427,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-website-enquiries-banner-640.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-website-enquiries-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -465,7 +465,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-external-research-library-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -628,7 +628,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-education-research-banner-960.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-education-research-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -677,7 +677,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-website-enquiries-banner-960.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-website-enquiries-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -715,7 +715,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-external-research-library-banner-960.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-external-research-library-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -878,7 +878,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-education-research-banner-1600.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-education-research-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -927,7 +927,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-website-enquiries-banner-1600.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-website-enquiries-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -965,7 +965,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:50805/assets/img/qh-external-research-library-banner-1600.webp",
+          "src": "http://127.0.0.1:50805/images/banners/qh-external-research-library-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {

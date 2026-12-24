@@ -90,7 +90,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Non-Surgical%20Breast%20Enhancement%20Infographic.png",
+          "src": "http://127.0.0.1:56214/images/nonsurgical/non-surgical-breast-enhancement-infographic.png",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -128,7 +128,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Cosmetic%20Implant%20Infographic%20in%20Burgundy.png",
+          "src": "http://127.0.0.1:56214/images/surgical/cosmetic-implant-infographic-in-burgundy.png",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -166,7 +166,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Breast%20Implant%20Safety%20Infographic.png",
+          "src": "http://127.0.0.1:56214/images/surgical/breast-implant-safety-infographic.png",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -204,7 +204,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/hero-banner.webp",
+          "src": "http://127.0.0.1:56214/images/banners/hero-banner.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -242,7 +242,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Breast%20Augmentation%20Consultation%20Illustration.webp",
+          "src": "http://127.0.0.1:56214/images/surgical/breast-augmentation-consultation-illustration.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -280,7 +280,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Non-Surgical%20Breast%20Enhancement%20Infographic.png",
+          "src": "http://127.0.0.1:56214/images/nonsurgical/non-surgical-breast-enhancement-infographic.png",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -318,7 +318,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Cosmetic%20Implant%20Infographic%20in%20Burgundy.png",
+          "src": "http://127.0.0.1:56214/images/surgical/cosmetic-implant-infographic-in-burgundy.png",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -356,7 +356,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Breast%20Implant%20Safety%20Infographic.png",
+          "src": "http://127.0.0.1:56214/images/surgical/breast-implant-safety-infographic.png",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -394,7 +394,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/hero-banner.webp",
+          "src": "http://127.0.0.1:56214/images/banners/hero-banner.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -432,7 +432,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Breast%20Augmentation%20Consultation%20Illustration.webp",
+          "src": "http://127.0.0.1:56214/images/surgical/breast-augmentation-consultation-illustration.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -470,7 +470,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Non-Surgical%20Breast%20Enhancement%20Infographic.png",
+          "src": "http://127.0.0.1:56214/images/nonsurgical/non-surgical-breast-enhancement-infographic.png",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -508,7 +508,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Cosmetic%20Implant%20Infographic%20in%20Burgundy.png",
+          "src": "http://127.0.0.1:56214/images/surgical/cosmetic-implant-infographic-in-burgundy.png",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -546,7 +546,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:56214/Breast%20Implant%20Safety%20Infographic.png",
+          "src": "http://127.0.0.1:56214/images/surgical/breast-implant-safety-infographic.png",
           "loaded": true,
           "fit": "contain",
           "box": {

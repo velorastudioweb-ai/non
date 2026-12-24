@@ -65,7 +65,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:65278/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:65278/images/banners/qh-external-research-library-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -141,7 +141,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:65278/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:65278/images/banners/qh-external-research-library-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -217,7 +217,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:65278/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:65278/images/banners/qh-external-research-library-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -293,7 +293,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:65278/assets/img/qh-external-research-library-banner-640.webp",
+          "src": "http://127.0.0.1:65278/images/banners/qh-external-research-library-banner-640.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -369,7 +369,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:65278/assets/img/qh-external-research-library-banner-960.webp",
+          "src": "http://127.0.0.1:65278/images/banners/qh-external-research-library-banner-960.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -445,7 +445,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:65278/assets/img/qh-external-research-library-banner-1600.webp",
+          "src": "http://127.0.0.1:65278/images/banners/qh-external-research-library-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -483,7 +483,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:65278/hero-banner.webp",
+          "src": "http://127.0.0.1:65278/images/banners/hero-banner.webp",
           "loaded": true,
           "fit": "cover",
           "box": {
@@ -521,7 +521,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:65278/assets/img/qh-external-research-library-banner-1600.webp",
+          "src": "http://127.0.0.1:65278/images/banners/qh-external-research-library-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {
@@ -559,7 +559,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:65278/hero-banner.webp",
+          "src": "http://127.0.0.1:65278/images/banners/hero-banner.webp",
           "loaded": true,
           "fit": "cover",
           "box": {
@@ -597,7 +597,7 @@
       "overflow": 0,
       "banners": [
         {
-          "src": "http://127.0.0.1:65278/assets/img/qh-external-research-library-banner-1600.webp",
+          "src": "http://127.0.0.1:65278/images/banners/qh-external-research-library-banner-1600.webp",
           "loaded": true,
           "fit": "contain",
           "box": {

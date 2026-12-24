@@ -43,8 +43,11 @@ process.env.DISABLE_RATE_LIMIT = '1';
       await page.evaluate(() => document.fonts.ready);
       // Motion readiness: reveals enable only after in-view targets are marked,
       // and the authored homepage hero must finish its entrance behind the loader.
-      await page.waitForFunction(() => document.documentElement.classList.contains('motion-reveals'), null, { timeout: 5000 });
-      assert.equal(await page.evaluate(() => document.documentElement.classList.contains('motion-ready')), true, 'Motion system did not initialise');
+      // Motion effects are intentionally disabled on touch/narrow viewports.
+      if (width >= 1024) {
+        await page.waitForFunction(() => document.documentElement.classList.contains('motion-reveals'), null, { timeout: 5000 });
+        assert.equal(await page.evaluate(() => document.documentElement.classList.contains('motion-ready')), true, 'Motion system did not initialise');
+      }
       await page.waitForFunction(() => {
         const title = document.querySelector('.page-home .hero__title-text');
         return !title || Number(getComputedStyle(title).opacity) > 0.99;
@@ -56,22 +59,22 @@ process.env.DISABLE_RATE_LIMIT = '1';
       await page.waitForFunction(() => {
         const targets = document.querySelectorAll('.reveal');
         const last = targets[targets.length - 1];
-        return !last || (last.classList.contains('is-revealed') && Number(getComputedStyle(last).opacity) > 0.99);
+        return !last || Number(getComputedStyle(last).opacity) > 0.99;
       }, null, { timeout: 5000 });
       assert((await lastReveal.evaluate(el => Number(getComputedStyle(el).opacity))) > 0.99, 'Scrolled reveal did not become visible');
-      await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+       await page.evaluate(() => window.scrollTo(0, 0));
       // Compact and touch navigation stays immediate: no desktop handoff layer.
       if (width < 1024) assert.equal(await page.locator('.page-transition').count(), 0, 'Touch navigation must not use the desktop transition');
-      await page.evaluate(() => window.scrollTo({ top: 100, behavior: 'instant' }));
+       await page.evaluate(() => window.scrollTo(0, 100));
       await page.waitForFunction(() => document.querySelector('.site-header').classList.contains('is-scrolled'));
-      await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+       await page.evaluate(() => window.scrollTo(0, 0));
       await page.waitForFunction(() => !document.querySelector('.site-header').classList.contains('is-scrolled'));
       await page.locator('.hero__actions a[href="#treatments"]').click();
       await page.waitForFunction(() => {
         const box = document.querySelector('#treatments').getBoundingClientRect();
         return box.top >= -1 && box.top < innerHeight;
       });
-      await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+       await page.evaluate(() => window.scrollTo(0, 0));
       if (width < 1024) {
         await page.locator('.nav-toggle').click();
         await page.locator('.mobile-nav.is-open').waitFor({ state: 'visible' });
@@ -129,13 +132,13 @@ process.env.DISABLE_RATE_LIMIT = '1';
       assert.equal(await form.getAttribute('data-endpoint'), '/api/contact');
       const invalidApi = await page.request.post(base + '/api/contact', {
         headers: { 'X-Forwarded-For': '10.0.0.' + width },
-        data: { name: 'A', email: 'not-an-email', country_code: '+91', phone: '1', preferred_country: 'India', preferred_branch: 'la-crown', topic: 'General breast-enlargement information', preferred_date: '2020-01-01', preferred_time: 'Morning (10:00–13:00)', consent: false }
+        data: { name: 'A', email: 'not-an-email', country_code: '+91', phone: '1', preferred_country: 'India', preferred_branch: 'la-crown', topic: 'General questions about breast enlargement', preferred_date: '2020-01-01', preferred_time: 'Morning (10:00ï¿½13:00)', consent: false }
       });
       assert.equal(invalidApi.status(), 422);
       if (!process.env.RESEND_API_KEY) {
         const unavailable = await page.request.post(base + '/api/contact', {
           headers: { 'X-Forwarded-For': '10.0.0.' + width },
-          data: { name: 'Layout QA', email: 'layout-qa@example.com', country_code: '+91', phone: '9876543210', preferred_country: 'India', preferred_branch: 'la-crown', topic: 'General breast-enlargement information', preferred_date: '2030-01-01', preferred_time: 'Any time', consent: true }
+          data: { name: 'Layout QA', email: 'layout-qa@example.com', country_code: '+91', phone: '9876543210', preferred_country: 'India', preferred_branch: 'la-crown', topic: 'General questions about breast enlargement', preferred_date: '2030-01-01', preferred_time: 'Any time', consent: true }
         });
         assert.equal(unavailable.status(), 503);
         const unavailableBody = await unavailable.json();

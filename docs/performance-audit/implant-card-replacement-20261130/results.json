@@ -1,0 +1,48 @@
+{
+  "base": "http://127.0.0.1:56010",
+  "label": "implant-card-replacement-20261130",
+  "allowDesktopCover": true,
+  "checks": 1,
+  "desktopCrops": [],
+  "problems": [],
+  "results": [
+    {
+      "route": "/surgical-breast-enlargement/",
+      "width": 320,
+      "status": 200,
+      "errors": [],
+      "overflow": 0,
+      "banners": [
+        {
+          "src": "http://127.0.0.1:56010/assets/responsive/breast-augmentation-consultation-illustration-ac5493578cf0-320.webp",
+          "loaded": true,
+          "fit": "contain",
+          "box": {
+            "left": 0,
+            "top": 526.8125,
+            "right": 320,
+            "bottom": 646.8125,
+            "width": 320,
+            "height": 120
+          },
+          "text": {
+            "left": 24,
+            "top": 71.390625,
+            "right": 296,
+            "bottom": 526.8125,
+            "width": 272,
+            "height": 455.421875
+          },
+          "uncropped": true,
+          "separate": true,
+          "artOpacity": "1",
+          "loading": "eager",
+          "priority": "high"
+        }
+      ],
+      "broken": [],
+      "outside": [],
+      "images": 42
+    }
+  ]
+}

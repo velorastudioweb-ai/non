@@ -30,13 +30,13 @@ function head(page, site) {
   const url = site.url + page.url;
   const og = page.og || site.defaultOg;
   const noindex = page.noindex ? '\n<meta name="robots" content="noindex, nofollow">' : '';
-  const hero = page.url === '/' ? imageInfo('/hero-banner.webp') : null;
+  const hero = page.url === '/' ? imageInfo('/images/banners/hero-banner.webp') : null;
   const types = new Set();
   const collect = blocks => blocks.forEach(b => { types.add(b.type); if (b.blocks) collect(b.blocks); });
   collect(page.blocks || []);
   const isBlog = page.url === '/blogs/' || page.url.startsWith('/blogs/');
-  const isProfile = page.url === '/about-us/' || page.url.startsWith('/doctors/');
-  const componentStyles = ['form', 'gallery', ...(page.url === '/research/' ? ['research'] : []), ...(isBlog ? ['blog'] : []), ...(isProfile ? ['profiles'] : [])]
+  const isProfile = page.url === '/meet-doctors/' || page.url.startsWith('/doctors/');
+  const componentStyles = ['form', 'gallery', ...(types.has('media-gallery') ? ['media-gallery'] : []), ...(page.url === '/research/' ? ['research'] : []), ...(isBlog ? ['blog'] : []), ...(isProfile ? ['profiles'] : [])]
     .filter(name => name === 'form' ? (types.has('form') || types.has('appointment')) : (['research', 'blog', 'profiles'].includes(name) || types.has(name)))
     .map(name => `<link rel="stylesheet" href="${assets.href(name + '.css')}">`).join('\n');
   const schema = (page.schema || []).map((s) =>
@@ -46,7 +46,7 @@ function head(page, site) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>document.documentElement.className += ' js';</script>
+  <script>document.documentElement.className += ' js'; document.documentElement.classList.add('page-ready');</script>
 <title>${esc(page.seoTitle)}</title>
 <meta name="description" content="${esc(page.seoDescription)}">${noindex}
 <link rel="canonical" href="${url}">
@@ -56,10 +56,10 @@ function head(page, site) {
 <meta property="og:title" content="${esc(page.seoTitle)}">
 <meta property="og:description" content="${esc(page.seoDescription)}">
 <meta property="og:url" content="${url}">
-  <meta property="og:image" content="${site.url}/assets/img/og-cover.png">
+  <meta property="og:image" content="${site.url}/images/banners/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Quantum Health — independent patient education">
+  <meta property="og:image:alt" content="Quantum Health — patient education">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(page.seoTitle)}">
 <meta name="twitter:description" content="${esc(page.seoDescription)}">
@@ -70,6 +70,7 @@ ${componentStyles}
 <link rel="stylesheet" href="${assets.href('site.css')}">
   <script src="${assets.href('smooth-scroll.js')}" defer></script>
   <script src="${assets.href('motion.js')}" defer></script>
+  ${types.has('media-gallery') ? `<script src="${assets.href('media-gallery.js')}" defer></script>` : ''}
 
 ${schema}
 </head>`;
@@ -80,7 +81,7 @@ function navLink(item, activeUrl, currentUrl) {
   const menuId = 'topics-' + item.href.replace(/[^a-z0-9]+/gi, '-');
   return `<li class="nav__item${item.children ? ' nav__item--has-menu' : ''}">
     <div class="nav__parent">
-      <a class="nav__link" href="${item.href}"${active ? ' aria-current="page"' : ''}${item.shortLabel ? ` title="${esc(item.label)}" aria-label="${esc(item.label)}"` : ''}>${esc(item.shortLabel || item.label)}</a>
+      <a class="nav__link" href="${item.href}"${active ? ' aria-current="page"' : ''}${item.shortLabel ? ` title="${esc(item.label)}"` : ''}>${esc(item.shortLabel || item.label)}</a>
       ${item.children ? `<button class="nav__dropdown-toggle" type="button" aria-expanded="false" aria-controls="${menuId}" aria-label="Browse ${esc(item.label)} topics"><svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>` : ''}
     </div>
     ${item.children ? `<div class="nav__menu" id="${menuId}"><p class="nav__menu-title">${esc(item.label)}</p><a class="nav__overview" href="${item.href}">Section overview</a><ul>${item.children.map((child) => `<li><a href="${child.href}"${currentUrl === child.href ? ' aria-current="page"' : ''}>${esc(child.label)}</a></li>`).join('')}</ul></div>` : ''}
@@ -95,11 +96,11 @@ return `<li class="mobile-nav__item"><a class="mobile-nav__link" href="${i.href}
   return `<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="container header-inner">
-<a class="brand" href="${site.base}" aria-label="${esc(site.name)} Independent patient education — home">
-<span class="brand__ico" aria-hidden="true"><img class="brand__logo" src="/assets/img/quantum-health-logo-mark.webp" width="320" height="320" alt="" loading="eager" decoding="async"></span>
+<a class="brand" href="${site.base}">
+<span class="brand__ico" aria-hidden="true"><img class="brand__logo" src="/images/home/quantum-health-logo-mark.webp" width="320" height="320" alt="" loading="eager" decoding="async"></span>
 <span class="brand__text">
 <span class="brand__name">${esc(site.name)}</span>
-<span class="brand__tag">Independent patient education</span>
+<span class="brand__tag">Patient education</span>
 </span>
 </a>
 <nav class="nav" aria-label="Primary"><ul class="nav__list">
@@ -144,38 +145,27 @@ ${items.map((i) => `<li><a href="${i.href}"${/^https?:/.test(i.href) ? ' target=
 </ul></div>`;
   const locationItems = (site.contact.locations || []).map((location) => `<li class="footer-location">
 <a href="${site.base}locations/#${location.id}">${esc(location.shortName)}</a>
-<span>${esc(location.role)}${location.phones.length ? ' · ' + esc(location.phones[0].display) : ''}</span>
+<span>${esc(location.role)}</span>
 </li>`).join('\n      ');
-  const contactLinks = (site.footerContact || []).map((i) => `<li><a href="${i.href}"${/^https?:/.test(i.href) ? ' target="_blank" rel="noopener"' : ''}>${esc(i.label)}</a></li>`).join('\n      ');
   return `<footer class="site-footer">
   <div class="container">
 <div class="footer-top">
 <div class="footer-brand">
 <a class="brand" href="${site.base}">
-<span class="brand__ico" aria-hidden="true"><img class="brand__logo" src="/assets/img/quantum-health-logo-mark.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></span>
-<span class="brand__text"><span class="brand__name">${esc(site.name)}</span><span class="brand__tag">Independent patient education</span></span>
+<span class="brand__ico" aria-hidden="true"><img class="brand__logo" src="/images/home/quantum-health-logo-mark.webp" width="320" height="320" alt="" loading="lazy" decoding="async"></span>
+<span class="brand__text"><span class="brand__name">${esc(site.name)}</span><span class="brand__tag">Patient education</span></span>
 </a>
 <p>${esc(site.footerBlurb)}</p>
-<p class="footer-brand__note">Location details are supplied by Quantum Health. Clinical services, practitioner availability and opening hours are confirmed directly by the team.</p>
 </div>
 ${col('Explore', site.footerExplore)}
+${col('Patient resources', site.footerPatient)}
+${col('Contact', site.footerContact)}
 <div class="footer-col footer-col--locations">
 <h3>Global locations</h3>
 <ul class="footer-locations">
 ${locationItems}
 </ul>
 <a class="footer-locations__all" href="${site.base}locations/">All locations &amp; directions ${icon('arrow')}</a>
-</div>
-<div class="footer-col footer-col--contact">
-<h3>Contact</h3>
-<ul class="footer-links">
-${contactLinks}
-</ul>
-<ul class="footer-contact-details">
-<li><a href="${telHref(site.contact.phoneTel || site.contact.phone)}">${esc(site.contact.phoneDisplay || site.contact.phone)}</a></li>
-<li><a href="https://wa.me/${esc(site.contact.whatsapp)}" target="_blank" rel="noopener">WhatsApp ${esc(site.contact.whatsappDisplay || '')}</a></li>
-<li><a href="mailto:${esc(site.contact.email)}">${esc(site.contact.email)}</a></li>
-</ul>
 </div>
 </div>
 ${site.medicalDisclaimerShort ? `<div class="footer-disclaimer">
@@ -249,7 +239,7 @@ function renderCards(b) {
   const sizes = '(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-width: 1300px) ' + Math.round(100 / cols) + 'vw, ' +
     Math.floor(1240 / cols) + 'px';
   const cards = b.items.map((it, i) => `<article class="card${it.href ? ' card--interactive' : ''} reveal reveal--card" data-delay="${(i % cols) + 1}">
-${visualPlan.showCardImages(b) ? `<div class="card__media ${esc(cardRatio)}">${it.media ? responsiveMarkup(it.media, sizes) : media(it, { sizes, alt: it.imgAlt }, cardRatio)}</div>` : ''}
+${visualPlan.showCardImages(b) ? `<div class="card__media ${esc(it.ratio || cardRatio)}">${it.media ? responsiveMarkup(it.media, sizes) : media(it, { sizes, alt: it.imgAlt }, it.ratio || cardRatio)}</div>` : ''}
 <div class="card__body">
 ${it.kicker ? `<p class="card__kicker">${esc(it.kicker)}</p>` : ''}
 <h3 class="card__title">${esc(it.title)}</h3>
@@ -392,6 +382,14 @@ ${(b.caption || b.note || b.src) ? `<figcaption>${b.caption ? `<span class="figu
   </figure>
 </div>`;
 }
+function renderStaticMediaGalleryItems(items) {
+  return (Array.isArray(items) ? items : []).map((it, i) => `<article class="media-gallery__card${i === 0 ? ' is-featured' : ''}">
+${it.kind === 'video'
+  ? `<div class="media-gallery__video"><span class="media-gallery__play" aria-hidden="true">▶</span><video controls preload="metadata" src="${esc(it.src)}" aria-label="${esc('Play video: ' + (it.title || 'gallery video'))}" title="${esc(it.title || 'Gallery video')}" aria-describedby="media-caption-${i}"></video><p class="media-gallery__video-error" role="alert" hidden>Video could not be loaded. <button type="button" data-video-retry>Retry</button></p></div>`
+  : `<button type="button" data-gallery-open="${i}" aria-label="${esc('Open ' + (it.title || 'gallery image'))}"><img loading="lazy" decoding="async" src="${esc(it.src)}" data-full="${esc(it.src)}" alt="${esc(it.alt || it.title || '')}"></button>`}
+<div class="media-gallery__caption" id="media-caption-${i}"><strong>${esc(it.title || 'Quantum Health clinic')}</strong>${it.caption && it.caption !== it.title ? `<span>${esc(it.caption)}</span>` : ''}</div>
+</article>`).join('');
+}
 function renderCta(b) {
   return `<div class="container">
   <span class="ornament ornament--cta" aria-hidden="true">${divider}</span>
@@ -409,13 +407,23 @@ function renderForm(b, site) {
   const interests = (b.interests || []).map((o) => `<option value="${esc(o)}">${esc(o)}</option>`).join('\n          ');
   const contacts = (b.contactMethods || ['Phone', 'Email']).map((m, i) => `<label><input type="radio" name="contact_method" value="${esc(m)}"${i === 0 ? ' checked' : ''}> ${esc(m)}</label>`).join('\n        ');
   const countryCodes = [
-    ['+91', 'India (+91)'], ['+1', 'United States / Canada (+1)'], ['+44', 'United Kingdom (+44)'],
-    ['+971', 'United Arab Emirates (+971)'], ['+61', 'Australia (+61)'], ['+65', 'Singapore (+65)'],
-    ['+64', 'New Zealand (+64)'], ['+27', 'South Africa (+27)'], ['+353', 'Ireland (+353)'],
-    ['+49', 'Germany (+49)'], ['+33', 'France (+33)'], ['+31', 'Netherlands (+31)'],
+    ['+91', 'India (+91)'], ['+852', 'Hong Kong (+852)'], ['+971', 'United Arab Emirates (+971)'],
+    ['+1', 'United States / Canada (+1)'], ['+44', 'United Kingdom (+44)'],
+    ['+61', 'Australia (+61)'], ['+65', 'Singapore (+65)'], ['+64', 'New Zealand (+64)'],
+    ['+27', 'South Africa (+27)'], ['+353', 'Ireland (+353)'], ['+49', 'Germany (+49)'],
+    ['+33', 'France (+33)'], ['+31', 'Netherlands (+31)'], ['+39', 'Italy (+39)'],
+    ['+34', 'Spain (+34)'], ['+41', 'Switzerland (+41)'], ['+43', 'Austria (+43)'],
+    ['+32', 'Belgium (+32)'], ['+45', 'Denmark (+45)'], ['+46', 'Sweden (+46)'],
+    ['+47', 'Norway (+47)'], ['+358', 'Finland (+358)'], ['+48', 'Poland (+48)'],
     ['+966', 'Saudi Arabia (+966)'], ['+974', 'Qatar (+974)'], ['+973', 'Bahrain (+973)'],
-    ['+968', 'Oman (+968)'], ['+965', 'Kuwait (+965)'], ['+880', 'Bangladesh (+880)'],
-    ['+92', 'Pakistan (+92)'], ['+94', 'Sri Lanka (+94)']
+    ['+968', 'Oman (+968)'], ['+965', 'Kuwait (+965)'], ['+962', 'Jordan (+962)'],
+    ['+961', 'Lebanon (+961)'], ['+20', 'Egypt (+20)'], ['+254', 'Kenya (+254)'],
+    ['+234', 'Nigeria (+234)'], ['+880', 'Bangladesh (+880)'], ['+92', 'Pakistan (+92)'],
+    ['+94', 'Sri Lanka (+94)'], ['+977', 'Nepal (+977)'], ['+960', 'Maldives (+960)'],
+    ['+66', 'Thailand (+66)'], ['+62', 'Indonesia (+62)'], ['+60', 'Malaysia (+60)'],
+    ['+63', 'Philippines (+63)'], ['+84', 'Vietnam (+84)'], ['+86', 'China (+86)'],
+    ['+81', 'Japan (+81)'], ['+82', 'South Korea (+82)'], ['+90', 'Turkey (+90)'],
+    ['+7', 'Russia / Kazakhstan (+7)'], ['+380', 'Ukraine (+380)'], ['+972', 'Israel (+972)']
   ].map(([code, label]) => `<option value="${esc(code)}"${code === '+91' ? ' selected' : ''}>${esc(label)}</option>`).join('\n          ');
   const sidebar = b.points ? `<ul class="stack">${b.points.map((p) => `<li style="display:flex;gap:.7rem;align-items:flex-start"><span style="color:var(--accent-ink);flex:none">${icon('check')}</span><span>${esc(p)}</span></li>`).join('')}</ul>` : '';
   return `<div class="container">
@@ -504,7 +512,7 @@ function renderLocations(b, site) {
     : '';
   const cards = (b.locations || []).map((location, i) => {
     const phones = (preview ? location.phones.slice(0, 1) : location.phones)
-      .map((phone) => `<li><a href="${telHref(phone.tel)}">${esc(phone.display)}</a></li>`).join('\n          ');
+      .map((phone) => `<li><a href="${telHref(phone.tel)}">${esc(phone.display)}</a>${phone.whatsappUrl && !preview ? `<a class="location-card__wa" href="${esc(phone.whatsappUrl)}" target="_blank" rel="noopener" aria-label="WhatsApp enquiry on ${esc(phone.display)}" title="WhatsApp: ${esc(phone.display)}">${icon('whatsapp')}<span class="sr-only">WhatsApp</span></a>` : ''}</li>`).join('\n          ');
     const whatsapp = location.whatsappUrl
       ? `<li><a class="location-card__whatsapp" href="${esc(location.whatsappUrl)}" target="_blank" rel="noopener">${icon('whatsapp')} WhatsApp enquiry</a></li>`
       : '';
@@ -512,7 +520,7 @@ function renderLocations(b, site) {
       ? `<address class="location-card__address">${location.addressLines.map((line) => `<span>${esc(line)}</span>`).join('')}</address>`
       : '<p class="location-card__address location-card__address--note">Telephone contact only. No street address or walk-in office has been supplied.</p>';
     const mapLinks = location.mapUrl && !preview
-      ? `<div class="location-card__maps">${location.embedUrl ? `<button class="map-lazy__btn" type="button" data-map-load="${esc(location.embedUrl)}" data-map-label="${esc('Google map of ' + location.name)}">${icon('pin')} Show map<span>Google Maps loads only when requested</span></button>` : ''}<a href="${esc(location.mapUrl)}" target="_blank" rel="noopener">Open in Google Maps</a><a href="${esc(location.directionsUrl)}" target="_blank" rel="noopener">Directions</a></div>`
+      ? `<div class="location-card__maps">${location.embedUrl ? `<a class="map-lazy__btn" href="${esc(location.mapUrl)}" target="_blank" rel="noopener" data-map-load="${esc(location.embedUrl)}" data-map-label="${esc('Google map of ' + location.name)}" aria-label="${esc('Show map of ' + location.name)}">${icon('pin')} Show map<span>Google Maps loads only when requested</span></a>` : ''}<a href="${esc(location.mapUrl)}" target="_blank" rel="noopener" aria-label="${esc('Open ' + location.name + ' in Google Maps')}">Open in Google Maps</a><a href="${esc(location.directionsUrl)}" target="_blank" rel="noopener" aria-label="${esc('Get directions to ' + location.name)}">Directions</a></div>`
       : '';
     return `<article class="location-card${location.kind === 'contact' ? ' location-card--contact' : ''} reveal reveal--card" id="${esc(location.id)}" data-delay="${(i % 2) + 1}">
 <header class="location-card__head">
@@ -525,8 +533,9 @@ ${phones}
 ${preview ? '' : whatsapp}
 </ul>
 ${preview ? '' : `<p class="location-card__email"><a href="mailto:${esc((site.contact && site.contact.email) || '')}">${icon('mail')} Email the team</a></p>`}
+${mapLinks}
 <p class="location-card__note">${esc(location.note)}</p>
-${preview ? `<a class="link-arrow location-card__link" href="/locations/#${esc(location.id)}">View location ${icon('arrow')}</a>` : `<div class="location-card__actions"><a class="btn btn--primary" href="/contact/?branch=${esc(location.id)}#appointment">Appointment enquiry</a></div>${mapLinks}`}
+${preview ? `<a class="link-arrow location-card__link" href="/locations/#${esc(location.id)}">View location ${icon('arrow')}</a>` : `<div class="location-card__actions"><a class="btn btn--primary" href="/contact/?branch=${esc(location.id)}#appointment" aria-label="Make an appointment enquiry for ${esc(location.name)}">Appointment enquiry</a></div>`}
     </article>`;
   }).join('\n    ');
   return `<div class="container">
@@ -555,7 +564,7 @@ function renderCityPanels(b) {
   const panels = (b.panels || []).map((panel, i) => {
     const image = panel.image;
     const phones = (panel.phones || [])
-      .map((phone) => `<a href="${telHref(phone.tel)}">${esc(phone.display)}</a>`).join(' · ');
+      .map((phone) => `<a href="${telHref(phone.tel)}">${esc(phone.display)}</a>${phone.whatsappUrl ? `<a class="city-panel__wa" href="${esc(phone.whatsappUrl)}" target="_blank" rel="noopener" aria-label="WhatsApp enquiry on ${esc(phone.display)}">${icon('whatsapp')}</a>` : ''}`).join(' ');
     return `<article class="city-panel reveal reveal--card" data-delay="${(i % 2) + 1}">
   <div class="city-panel__frame" style="--city-panel-ratio:${(image.width / image.height).toFixed(4)}">
     <div class="city-panel__media">
@@ -595,10 +604,19 @@ function renderAppointment(b, site) {
     ['+1', 'United States / Canada (+1)'], ['+44', 'United Kingdom (+44)'],
     ['+61', 'Australia (+61)'], ['+65', 'Singapore (+65)'], ['+64', 'New Zealand (+64)'],
     ['+27', 'South Africa (+27)'], ['+353', 'Ireland (+353)'], ['+49', 'Germany (+49)'],
-    ['+33', 'France (+33)'], ['+31', 'Netherlands (+31)'], ['+966', 'Saudi Arabia (+966)'],
-    ['+974', 'Qatar (+974)'], ['+973', 'Bahrain (+973)'], ['+968', 'Oman (+968)'],
-    ['+965', 'Kuwait (+965)'], ['+880', 'Bangladesh (+880)'], ['+92', 'Pakistan (+92)'],
-    ['+94', 'Sri Lanka (+94)']
+    ['+33', 'France (+33)'], ['+31', 'Netherlands (+31)'], ['+39', 'Italy (+39)'],
+    ['+34', 'Spain (+34)'], ['+41', 'Switzerland (+41)'], ['+43', 'Austria (+43)'],
+    ['+32', 'Belgium (+32)'], ['+45', 'Denmark (+45)'], ['+46', 'Sweden (+46)'],
+    ['+47', 'Norway (+47)'], ['+358', 'Finland (+358)'], ['+48', 'Poland (+48)'],
+    ['+966', 'Saudi Arabia (+966)'], ['+974', 'Qatar (+974)'], ['+973', 'Bahrain (+973)'],
+    ['+968', 'Oman (+968)'], ['+965', 'Kuwait (+965)'], ['+962', 'Jordan (+962)'],
+    ['+961', 'Lebanon (+961)'], ['+20', 'Egypt (+20)'], ['+254', 'Kenya (+254)'],
+    ['+234', 'Nigeria (+234)'], ['+880', 'Bangladesh (+880)'], ['+92', 'Pakistan (+92)'],
+    ['+94', 'Sri Lanka (+94)'], ['+977', 'Nepal (+977)'], ['+960', 'Maldives (+960)'],
+    ['+66', 'Thailand (+66)'], ['+62', 'Indonesia (+62)'], ['+60', 'Malaysia (+60)'],
+    ['+63', 'Philippines (+63)'], ['+84', 'Vietnam (+84)'], ['+86', 'China (+86)'],
+    ['+81', 'Japan (+81)'], ['+82', 'South Korea (+82)'], ['+90', 'Turkey (+90)'],
+    ['+7', 'Russia / Kazakhstan (+7)'], ['+380', 'Ukraine (+380)'], ['+972', 'Israel (+972)']
   ].map(([code, label]) => `<option value="${esc(code)}"${code === '+91' ? ' selected' : ''}>${esc(label)}</option>`).join('\n          ');
   const points = (b.points || []).map((p) => `<li>${icon('check')}<span>${esc(p)}</span></li>`).join('');
   return `<div class="container">
@@ -671,18 +689,18 @@ ${topics}
 </div>
 <div class="form-row">
 <div class="field">
-<label for="cf-date">Preferred date <span class="req" aria-hidden="true">*</span></label>
-<input id="cf-date" name="preferred_date" type="date" required aria-describedby="cf-date-hint cf-date-err">
-<span class="field__hint" id="cf-date-hint">Choose a date from today onwards. The team will confirm availability.</span>
+<label for="cf-date">Preferred date <span class="field__hint">(optional request)</span></label>
+<input id="cf-date" name="preferred_date" type="date" aria-describedby="cf-date-hint cf-date-err">
+<span class="field__hint" id="cf-date-hint">If useful, choose a date from today onwards. The team must confirm availability.</span>
 <span class="field__error" id="cf-date-err" role="alert"></span>
 </div>
 <div class="field">
-<label for="cf-time">Preferred time <span class="req" aria-hidden="true">*</span></label>
-<select id="cf-time" name="preferred_time" required aria-describedby="cf-time-hint cf-time-err">
+<label for="cf-time">Preferred time <span class="field__hint">(optional request)</span></label>
+<select id="cf-time" name="preferred_time" aria-describedby="cf-time-hint cf-time-err">
 <option value="">Please choose…</option>
 ${times}
 </select>
-<span class="field__hint" id="cf-time-hint">Local time at your preferred branch. Exact appointment times are confirmed by the team.</span>
+<span class="field__hint" id="cf-time-hint">If useful, choose a preferred time. The team must confirm the location and time.</span>
 <span class="field__error" id="cf-time-err" role="alert"></span>
 </div>
 </div>
@@ -703,7 +721,7 @@ ${times}
 </div>
 <div class="form__submit">
 <button class="btn btn--primary" type="submit">${esc(b.submitLabel || 'Send appointment enquiry')} ${icon('arrow')}</button>
-<span class="field__hint">Your information is handled confidentially. No appointment is confirmed until the team replies.</span>
+<span class="field__hint">Do not include medical records, symptoms or images. No appointment is confirmed until the team replies.</span>
 </div>
 <div class="form__status" data-status role="status" aria-live="polite"></div>
 </form>
@@ -728,9 +746,9 @@ function renderHero(b, site) {
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>`;
   }).join('\n          ');
-  const bgBlock = `<div class="hero__bg" aria-hidden="true">${responsiveMarkup('<img class="hero__image" src="/hero-banner.webp" alt="" width="1599" height="893" loading="eager" fetchpriority="high" decoding="sync">', '100vw')}</div>`;
+  const bgBlock = `<div class="hero__bg" aria-hidden="true" style="position:absolute;inset:0;z-index:0;width:100%;height:100%;overflow:hidden">${responsiveMarkup('<img class="hero__image" src="/images/banners/hero-banner.webp" alt="" width="1599" height="893" loading="eager" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center">', '100vw')}</div>`;
   const strip = b.featureStrip ? renderFeatureStrip(b.featureStrip) : '';
-  return `<section class="hero petals">
+  return `<section class="hero petals" style="position:relative;min-height:80vh;min-height:80dvh;overflow:hidden;isolation:isolate">
   <span class="hero__rose hero__rose--tl" aria-hidden="true"></span>
   <span class="hero__rose hero__rose--bl" aria-hidden="true"></span>
   <span class="hero__rose hero__rose--tr" aria-hidden="true"></span>
@@ -756,7 +774,7 @@ function renderHero(b, site) {
     </svg>
   </div>
   ${strip}
-  <a class="hero__scroll-cue" href="#treatments" aria-label="Scroll to explore your treatment options">Explore</a>
+  <a class="hero__scroll-cue" href="#treatments">Explore</a>
 </section>`;
 }
 /* ---------- SECTION WRAPPER ---------- */
@@ -774,6 +792,7 @@ case 'notice': return `<section${sid} class="section section--tight">${renderNot
 case 'table': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderTable(b)}</section>`;
 case 'faq': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderFaq(b)}</section>`;
 case 'gallery': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderGallery(b)}</section>`;
+case 'media-gallery': return `<section${sid} class="section section--media-gallery"><div class="container"><div class="media-gallery" data-media-gallery><div class="media-gallery__intro"><h2>${esc(b.heading || 'Clinic spaces and media')}</h2><p>${esc(b.lead || 'View public images and videos of clinic spaces.')}</p></div><div class="media-gallery__tools"><div class="media-gallery__tabs" role="tablist" aria-label="Filter media by type"><button type="button" class="is-active" data-media-filter="all" role="tab" aria-selected="true" tabindex="0">All media</button></div><label class="media-gallery__search">Search gallery<input type="search" data-media-search placeholder="Search gallery" aria-label="Search gallery"></label></div><div class="media-gallery__categories" data-media-categories role="tablist" aria-label="Filter gallery by category"></div><div class="media-gallery__counts" data-media-counts>10 images · 6 videos · 16 total</div><div class="media-gallery__status" data-media-status role="status" aria-live="polite">Showing 16 public media items.</div><div class="media-gallery__grid" data-media-grid>${renderStaticMediaGalleryItems(b.items)}</div><button type="button" class="btn btn--outline media-gallery__load" data-media-load hidden>Load more</button><script type="application/json" data-media-initial>${JSON.stringify(b.items).replace(/</g, '\\u003c')}</script></div></div></section>`;
 case 'figure': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderFigure(b)}</section>`;
 case 'form': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderForm(b, site)}</section>`;
 case 'locations': return `<section${sid} class="section${b.alt ? ' section--alt' : ''}">${renderLocations(b, site)}</section>`;
@@ -796,23 +815,14 @@ function layout(page, site) {
   return `${head(page, site)}
 <body class="page-${(page.slug || 'home')}">
 ${header(page, site)}
-<div class="pre-loader" aria-label="Preparing Quantum Health" role="status">
-  <div class="loader-inner">
-    <span class="loader-mark" aria-hidden="true">${icon('lotus')}</span>
-    <span class="loader-name" aria-hidden="true">${esc(site.name)}</span>
-    <span class="loader-line" aria-hidden="true"><span></span></span>
-  </div>
-</div>
 <main id="main" tabindex="-1">
 ${banner}
 ${body}
 </main>
 ${footer(page, site)}
 <script src="${assets.href('main.js')}" defer></script>
+<script src="${assets.href('qh-cms.js')}" defer></script>
 </body>
 </html>`;
 }
 module.exports = { layout, head, header, footer, icon, media, renderFeatureStrip, esc, raw };
-
-
-

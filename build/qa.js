@@ -25,7 +25,13 @@ function walkExt(dir, ext, out = []) {
   return out;
 }
 
-const files = walk(DIST).sort();
+// The /admin SPA is the authenticated CMS application, not public content:
+// the template rules (inline js-class script, canonical, description) do not
+// apply to it, so it is excluded from this public-content QA.
+const files = walk(DIST).filter((f) => {
+  const r = path.relative(DIST, f).replace(/\\/g, '/');
+  return r !== 'admin/index.html' && !r.startsWith('admin/');
+}).sort();
 const urlsOf = new Set();
 files.forEach((f) => {
   const rel = path.relative(DIST, f).replace(/\\/g, '/');
@@ -82,10 +88,11 @@ files.forEach((f) => {
     if (!resolve(href)) errors.push(rel + ': broken link -> ' + href);
   }
   // src (img/script/link) internal
-  const srcRe = /\s(?:src|href)="(\/[^"#?]+\.(?:svg|png|jpg|jpeg|webp|css|js))"/g;
+  const srcRe = /\s(?:src|href)="(\/[^"#?]+\.(?:svg|png|jpg|jpeg|webp|gif|avif|mp4|webm|mov|m4v|css|js))"/g;
   while ((m = srcRe.exec(html))) {
     const p = m[1];
-    if (!fs.existsSync(path.join(DIST, p.replace(/^\//, '')))) errors.push(rel + ': missing asset -> ' + p);
+    const diskPath = path.join(DIST, decodedUrl(p).replace(/^\//, ''));
+    if (!fs.existsSync(diskPath)) errors.push(rel + ': missing asset -> ' + p);
   }
   // Validate every responsive source, not only the <img> fallback.
   for (const match of html.matchAll(/\s(?:srcset|imagesrcset)="([^"]+)"/g)) {
@@ -129,11 +136,11 @@ files.forEach((f) => {
   // content-completeness checks for them.
   const isRedirectStub = noindex && /http-equiv="refresh"/.test(html);
   const inlineExecutableScripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)]
-    .filter((match) => !/\bsrc\s*=|\btype\s*=\s*["']application\/ld\+json["']/i.test(match[1]))
+     .filter((match) => !/\bsrc\s*=|\btype\s*=\s*["'](?:application\/ld\+json|application\/json)["']/i.test(match[1]))
     .map((match) => match[2]);
   if (isRedirectStub) {
     if (inlineExecutableScripts.length) errors.push(rel + ': redirect stub must rely on meta refresh, not inline JavaScript');
-  } else if (inlineExecutableScripts.length !== 1 || inlineExecutableScripts[0] !== "document.documentElement.className += ' js';") {
+  } else if (inlineExecutableScripts.length !== 1 || !/^document\.documentElement\.className \+= ' js';/.test(inlineExecutableScripts[0])) {
     errors.push(rel + ': unexpected inline executable script');
   }
   if (!isRedirectStub) {

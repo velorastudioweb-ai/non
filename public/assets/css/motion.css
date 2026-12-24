@@ -257,7 +257,7 @@
 .motion-reveals .reveal--card .card__media img {
   transition: transform 1.2s var(--ease-out-expo);
 }
-.blog-card > img,
+.blog-card__image img,
 .gallery-item > img,
 .gallery-item > picture img,
 .gallery-item > .editorial-picture img {

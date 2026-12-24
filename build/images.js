@@ -10,6 +10,47 @@
    (pendingFrame) — no generated artwork stands in for a real case.
    ============================================================================= */
 const visualPlan = require('./visual-plan');
+const { siteImages } = require('./site-images');
+
+/* Non-surgical cards use the supplied PNG artwork from public/png/ instead of
+   the generated abstract illustrations used elsewhere on the site. */
+const SITE_IMAGE_BY_HREF = {
+  '/non-surgical-breast-enlargement/': 'nonSurgicalHero',
+  '/non-surgical/trending-options/': 'nonSurgicalSafety',
+  '/breast-enlargement-without-surgery/': 'withoutSurgery',
+  '/non-surgical/': 'nonSurgicalEnhancement',
+  '/non-surgical/dermal-fillers/': 'dermalFillers',
+  '/non-surgical/breast-threads/': 'threadProcedures',
+  '/non-surgical/mono-threads/': 'monoThreads',
+  '/non-surgical/prp/': 'prp',
+  '/non-surgical/biostimulators/': 'biostimulators',
+  '/non-surgical/sculptra-plla/': 'sculptraBiostimulators',
+  '/non-surgical/regenerative-medicine/': 'regenerativeMedicine'
+};
+const SITE_IMAGE_BY_SLOT = {
+  'Dermal filler imagery': 'dermalFillers',
+  'PRP preparation imagery': 'prp',
+  'Thread procedure imagery': 'threadProcedures',
+  'Mono thread imagery': 'monoThreads',
+  'PLLA product imagery': 'sculptraBiostimulators',
+  'Biostimulator imagery': 'biostimulators',
+  'Regenerative research imagery': 'regenerativeMedicine',
+  'Evidence guide imagery': 'withoutSurgery',
+  'Non-surgical treatment imagery': 'nonSurgicalEnhancement',
+  'Consultation imagery': 'nonSurgicalEnhancement'
+};
+const SITE_IMAGE_BY_KEY = {
+  'qh-non-surgical-evidence': 'nonSurgicalHero',
+  'qh-without-surgery-evidence': 'withoutSurgery',
+  'qh-non-surgical-safety-review': 'nonSurgicalSafety',
+  'qh-filler-product-caution': 'dermalFillers',
+  'qh-cog-suture-material': 'threadProcedures',
+  'qh-smooth-suture-material': 'monoThreads',
+  'qh-prp-preparation-tube': 'prp',
+  'qh-biostimulator-research': 'biostimulators',
+  'qh-plla-material-concept': 'sculptraBiostimulators',
+  'qh-regenerative-laboratory-research': 'regenerativeMedicine'
+};
 
 /* name -> { widths:[w,h]..., alt }  (heights are the real exported dimensions) */
 const IMAGES = {
@@ -107,7 +148,7 @@ const BANNERS = {
   '/breast-enhancement-comparison/': 'banner-comparison',
   '/choosing-a-surgeon/': 'banner-surgeon',
   '/breast-enlargement-safety/': 'banner-safety',
-  '/about-us/': 'banner-about',
+  '/meet-doctors/': 'banner-about',
   '/faqs/': 'banner-faqs',
   '/glossary/': 'banner-glossary',
   '/references/': 'banner-references',
@@ -198,7 +239,7 @@ const ROUTES = {
   '/references/': 'glass-bottles',
   '/research/': 'glass-bottles',
   '/contact/': 'care-hands',
-  '/about-us/': 'clinic',
+  '/meet-doctors/': 'clinic',
   '/faqs/': 'notebook',
   '/blogs/': 'books',
   '/blogs/surgical-vs-non-surgical-breast-enhancement/': 'books',
@@ -210,7 +251,19 @@ const ROUTES = {
 
 /* Editorial fallbacks, cycled for any slot/route we have not mapped. */
 const FALLBACK = ['qh-external-research-library', 'qh-scientific-source-references', 'qh-medical-terms-reference', 'qh-shared-questions', 'qh-safety-informed-choice', 'qh-understanding-options'];
-const BASE = '/assets/img/';
+const BASE = '/images/';
+function folderFor(key, variant) {
+  const lower = String(key || '').toLowerCase();
+  if (variant === 'banner') return 'banners';
+  if (/dr[-_ ]|doctor|portrait|vikas|surindher|amod|arivazhagan|sekhar|alisha|subramini|nandita|sunitha/.test(lower)) return 'doctors';
+  if (/banner|hero/.test(lower)) return 'banners';
+  if (/dubai|bengaluru|bangalore|city|location|clinic-panel|neon-cityscape|skyline/.test(lower)) return 'locations';
+  if (/blog/.test(lower)) return 'blogs';
+  if (/non[-_ ]?surg|filler|prp|thread|sculptra|biostim|regenerative|plla/.test(lower)) return 'nonsurgical';
+  if (/surg|augment|implant|lift|mastopexy|reduction|fat[-_ ]?transfer|revision|mastectomy|incision|complication|breast-anatomy|education-breast-anatomy/.test(lower)) return 'surgical';
+  return 'home';
+}
+function baseFor(key, variant) { return BASE + folderFor(key, variant) + '/'; }
 
 function hash(str) {
   let h = 0;
@@ -221,16 +274,19 @@ function hash(str) {
 /* Resolve a content slot label (and optional route) to an image key.
    Returns null when the content is deliberately unpublished. */
 function keyFor(item) {
+  const href = item && item.href ? item.href.split('#')[0] : '';
+  if (href && SITE_IMAGE_BY_HREF[href]) return SITE_IMAGE_BY_HREF[href];
+  const slot = item && item.slot;
+  if (slot && SITE_IMAGE_BY_SLOT[slot]) return SITE_IMAGE_BY_SLOT[slot];
   const planned = visualPlan.forItem(item);
   if (planned) return planned;
-  const slot = item && item.slot;
   if (slot) {
     if (Object.prototype.hasOwnProperty.call(SLOTS, slot)) return SLOTS[slot];
     return FALLBACK[hash(slot) % FALLBACK.length];
   }
-  const href = item && item.href;
-  if (href && Object.prototype.hasOwnProperty.call(ROUTES, href)) return ROUTES[href];
-  if (href) return FALLBACK[hash(href) % FALLBACK.length];
+  const rawHref = item && item.href;
+  if (rawHref && Object.prototype.hasOwnProperty.call(ROUTES, rawHref)) return ROUTES[rawHref];
+  if (rawHref) return FALLBACK[hash(rawHref) % FALLBACK.length];
   return FALLBACK[0];
 }
 
@@ -242,13 +298,21 @@ function esc(s) {
 /* <img> markup with srcset, intrinsic size and an accurate alt attribute. */
 function picture(key, opts) {
   const o = opts || {};
+  const resolvedKey = SITE_IMAGE_BY_KEY[key] || key;
+  const siteImage = siteImages[resolvedKey];
+  if (siteImage) {
+    const alt = o.alt != null ? o.alt : siteImage.alt;
+    const eager = o.eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy" decoding="async"';
+    const cls = o.className ? ' class="' + esc(o.className) + '"' : '';
+    return '<img' + cls + ' src="' + esc(siteImage.src) + '" width="' + siteImage.width + '" height="' + siteImage.height + '" alt="' + esc(alt) + '"' + eager + '>';
+  }
   const meta = IMAGES[key];
   if (!meta) return '';
   if (meta.editorial) {
     const variant = o.variant || 'card';
     const dims = variant === 'banner' ? [[640, 256], [960, 384], [1600, 640]] : variant === 'portrait' ? [[480, 600], [960, 1200]] : meta.dims;
     const largest = dims[dims.length - 1];
-    const prefix = BASE + key + '-' + variant;
+    const prefix = baseFor(key, variant) + key + '-' + variant;
     const srcset = dims.map(([w]) => prefix + '-' + w + '.webp ' + w + 'w').join(', ');
     const sizes = o.sizes || '100vw';
     return '<picture class="editorial-picture"><source type="image/webp" srcset="' + srcset + '" sizes="' + esc(sizes) + '">' +
@@ -257,8 +321,8 @@ function picture(key, opts) {
   }
   const dims = meta.dims;
   const largest = dims[dims.length - 1];
-  const src = BASE + key + '-' + largest[0] + '.jpg';
-  const srcset = dims.map((d) => BASE + key + '-' + d[0] + '.jpg ' + d[0] + 'w').join(', ');
+  const src = baseFor(key) + key + '-' + largest[0] + '.jpg';
+  const srcset = dims.map((d) => baseFor(key) + key + '-' + d[0] + '.jpg ' + d[0] + 'w').join(', ');
   const eager = o.eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy" decoding="async"';
   const cls = o.className ? ' class="' + esc(o.className) + '"' : '';
   const sizes = o.sizes ? ' sizes="' + esc(o.sizes) + '"' : '';
@@ -276,7 +340,7 @@ function pictureFor(item, opts) {
   const key = keyFor(item);
   if (!key) return '';
   return picture(key, Object.assign({}, opts, {
-    alt: (opts && opts.alt) || (item && item.alt) || IMAGES[key].alt
+    alt: (opts && opts.alt) || (item && item.alt) || (siteImages[key] ? siteImages[key].alt : IMAGES[key].alt)
   }));
 }
 
@@ -303,12 +367,12 @@ function srcFor(key) {
   if (!meta) return '';
   const d = meta.dims[meta.dims.length - 1];
   if (key === 'homepage-hero-photoreal') {
-    return BASE + key + '-' + d[0] + '.jpg';
+    return baseFor(key) + key + '-' + d[0] + '.jpg';
   }
   if (key === 'consultation-illustrative' || key === 'recovery-illustrative') {
-    return BASE + key + '-' + d[0] + '.jpg';
+    return baseFor(key) + key + '-' + d[0] + '.jpg';
   }
-  return BASE + key + '-' + d[0] + '.jpg';
+  return baseFor(key) + key + '-' + d[0] + '.jpg';
 }
 
 module.exports = { IMAGES, SLOTS, ROUTES, BANNERS, bannerFor, keyFor, picture, pictureFor, pendingFrame, srcFor, esc };

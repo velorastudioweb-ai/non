@@ -1,0 +1,1143 @@
+{
+  "version": "0.4",
+  "title": "Dr. Vikas Singh — Awards and recognition",
+  "type": "container",
+  "content": [
+    {
+      "id": "1a3b460",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": "1248",
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "gap": {
+          "unit": "px",
+          "size": "0",
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "24",
+          "bottom": "88",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "72",
+          "right": "20",
+          "bottom": "72",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "18",
+          "bottom": "52",
+          "left": "18",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#300A19",
+        "_element_id": "awards",
+        "_css_classes": "qh-section qh-panel"
+      },
+      "elements": [
+        {
+          "id": "5255cf2",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_direction_tablet": "column",
+            "flex_direction_mobile": "column",
+            "align_items": "center",
+            "gap": {
+              "unit": "px",
+              "size": "56",
+              "sizes": []
+            },
+            "gap_mobile": {
+              "unit": "px",
+              "size": "30",
+              "sizes": []
+            },
+            "_css_classes": "qh-split"
+          },
+          "elements": [
+            {
+              "id": "d95ae5d",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "0",
+                  "sizes": []
+                },
+                "_css_classes": "qh-split-media"
+              },
+              "elements": [
+                {
+                  "id": "71813ce",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://drvikassingh.co.in/wp-content/uploads/2025/07/Kosmedix-Award-1024x563.png",
+                      "id": "",
+                      "alt": "Kosmedix award presented at an aesthetic medicine ceremony",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "_css_classes": "qh-award-photo"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "48ac927",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "14",
+                  "sizes": []
+                },
+                "_css_classes": "qh-split-body"
+              },
+              "elements": [
+                {
+                  "id": "e040d09",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Awards & recognition",
+                    "header_size": "p",
+                    "align": "left",
+                    "title_color": "#D8B58A",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "11",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "11",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.6",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "3.1",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-eyebrow"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "1ea7d44",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Recognition for clinical excellence",
+                    "header_size": "h2",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "48",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "40",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "32",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-h2"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "03994bf",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Awards and appointments that reflect a commitment to safe, evidence-led aesthetic medicine.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "15",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-lead"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "9b2307c",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "flex_wrap": "wrap",
+                    "gap": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-awards-grid"
+                  },
+                  "elements": [
+                    {
+                      "id": "ffc809d",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "gap": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "17",
+                          "right": "0",
+                          "bottom": "17",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_css_classes": "qh-award"
+                      },
+                      "elements": [
+                        {
+                          "id": "85533f3",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "settings": {
+                            "image": {
+                              "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/award.png",
+                              "id": "",
+                              "alt": "",
+                              "source": "library"
+                            },
+                            "image_size": "full",
+                            "align": "center",
+                            "width": {
+                              "unit": "px",
+                              "size": "30",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-icon"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "bc12ca9",
+                          "elType": "container",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "gap": {
+                              "unit": "px",
+                              "size": "3",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-body"
+                          },
+                          "elements": [
+                            {
+                              "id": "5adeadb",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "settings": {
+                                "title": "Best Cosmetic Physician South India 2023",
+                                "header_size": "h3",
+                                "align": "left",
+                                "title_color": "#FFF8F3",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "14",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "12",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "600",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.5",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "0.4",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-title"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "a9668ae",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "settings": {
+                                "editor": "Recognition · 2023",
+                                "align": "left",
+                                "text_color": "#E8BD68",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "9",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.75",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "1",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-sub"
+                              },
+                              "elements": []
+                            }
+                          ],
+                          "isInner": true
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "3be7a2f",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "gap": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "17",
+                          "right": "0",
+                          "bottom": "17",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_css_classes": "qh-award"
+                      },
+                      "elements": [
+                        {
+                          "id": "0005528",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "settings": {
+                            "image": {
+                              "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/award.png",
+                              "id": "",
+                              "alt": "",
+                              "source": "library"
+                            },
+                            "image_size": "full",
+                            "align": "center",
+                            "width": {
+                              "unit": "px",
+                              "size": "30",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-icon"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "447ea9a",
+                          "elType": "container",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "gap": {
+                              "unit": "px",
+                              "size": "3",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-body"
+                          },
+                          "elements": [
+                            {
+                              "id": "91e410d",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "settings": {
+                                "title": "Global Impact Award in Aesthetic Medicine",
+                                "header_size": "h3",
+                                "align": "left",
+                                "title_color": "#FFF8F3",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "14",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "12",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "600",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.5",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "0.4",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-title"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "020e6f2",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "settings": {
+                                "editor": "India Health Congress",
+                                "align": "left",
+                                "text_color": "#E8BD68",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "9",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.75",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "1",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-sub"
+                              },
+                              "elements": []
+                            }
+                          ],
+                          "isInner": true
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "0c33ef0",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "gap": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "17",
+                          "right": "0",
+                          "bottom": "17",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_css_classes": "qh-award"
+                      },
+                      "elements": [
+                        {
+                          "id": "aa5f3da",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "settings": {
+                            "image": {
+                              "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/award.png",
+                              "id": "",
+                              "alt": "",
+                              "source": "library"
+                            },
+                            "image_size": "full",
+                            "align": "center",
+                            "width": {
+                              "unit": "px",
+                              "size": "30",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-icon"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "c07d7bd",
+                          "elType": "container",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "gap": {
+                              "unit": "px",
+                              "size": "3",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-body"
+                          },
+                          "elements": [
+                            {
+                              "id": "605157e",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "settings": {
+                                "title": "Rising Star Award in Injectables",
+                                "header_size": "h3",
+                                "align": "left",
+                                "title_color": "#FFF8F3",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "14",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "12",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "600",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.5",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "0.4",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-title"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "4a3a390",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "settings": {
+                                "editor": "WCD",
+                                "align": "left",
+                                "text_color": "#E8BD68",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "9",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.75",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "1",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-sub"
+                              },
+                              "elements": []
+                            }
+                          ],
+                          "isInner": true
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "ac9668f",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "gap": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "17",
+                          "right": "0",
+                          "bottom": "17",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_css_classes": "qh-award"
+                      },
+                      "elements": [
+                        {
+                          "id": "b91858e",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "settings": {
+                            "image": {
+                              "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/award.png",
+                              "id": "",
+                              "alt": "",
+                              "source": "library"
+                            },
+                            "image_size": "full",
+                            "align": "center",
+                            "width": {
+                              "unit": "px",
+                              "size": "30",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-icon"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "93ced72",
+                          "elType": "container",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "gap": {
+                              "unit": "px",
+                              "size": "3",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-body"
+                          },
+                          "elements": [
+                            {
+                              "id": "456ab3e",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "settings": {
+                                "title": "Featured in Elle &amp; Vogue's “Top 6 Doctors to Watch”",
+                                "header_size": "h3",
+                                "align": "left",
+                                "title_color": "#FFF8F3",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "14",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "12",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "600",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.5",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "0.4",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-title"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "412a3f7",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "settings": {
+                                "editor": "Press feature",
+                                "align": "left",
+                                "text_color": "#E8BD68",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "9",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.75",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "1",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-sub"
+                              },
+                              "elements": []
+                            }
+                          ],
+                          "isInner": true
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "004032c",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "gap": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "17",
+                          "right": "0",
+                          "bottom": "17",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_css_classes": "qh-award"
+                      },
+                      "elements": [
+                        {
+                          "id": "3626481",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "settings": {
+                            "image": {
+                              "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/award.png",
+                              "id": "",
+                              "alt": "",
+                              "source": "library"
+                            },
+                            "image_size": "full",
+                            "align": "center",
+                            "width": {
+                              "unit": "px",
+                              "size": "30",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-icon"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "1dbf201",
+                          "elType": "container",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "gap": {
+                              "unit": "px",
+                              "size": "3",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-body"
+                          },
+                          "elements": [
+                            {
+                              "id": "6e608be",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "settings": {
+                                "title": "Leadership Award",
+                                "header_size": "h3",
+                                "align": "left",
+                                "title_color": "#FFF8F3",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "14",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "12",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "600",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.5",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "0.4",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-title"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "7b45004",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "settings": {
+                                "editor": "Times Group &amp; Ministry of Health",
+                                "align": "left",
+                                "text_color": "#E8BD68",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "9",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.75",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "1",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-sub"
+                              },
+                              "elements": []
+                            }
+                          ],
+                          "isInner": true
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "bf19a2e",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "gap": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "17",
+                          "right": "0",
+                          "bottom": "17",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_css_classes": "qh-award"
+                      },
+                      "elements": [
+                        {
+                          "id": "3275525",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "settings": {
+                            "image": {
+                              "url": "https://drvikassingh.co.in/wp-content/uploads/2025/06/award.png",
+                              "id": "",
+                              "alt": "",
+                              "source": "library"
+                            },
+                            "image_size": "full",
+                            "align": "center",
+                            "width": {
+                              "unit": "px",
+                              "size": "30",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-icon"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "c0c5deb",
+                          "elType": "container",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "gap": {
+                              "unit": "px",
+                              "size": "3",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-award-body"
+                          },
+                          "elements": [
+                            {
+                              "id": "93b81d4",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "settings": {
+                                "title": "Medical Advisor — NMC India Cosmetic Guidelines Taskforce",
+                                "header_size": "h3",
+                                "align": "left",
+                                "title_color": "#FFF8F3",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "14",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "12",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "600",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.5",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "0.4",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-title"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "0af4c15",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "settings": {
+                                "editor": "Government appointment",
+                                "align": "left",
+                                "text_color": "#E8BD68",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_tablet": {
+                                  "unit": "px",
+                                  "size": "10",
+                                  "sizes": []
+                                },
+                                "typography_font_size_mobile": {
+                                  "unit": "px",
+                                  "size": "9",
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": "1.75",
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": "1",
+                                  "sizes": []
+                                },
+                                "_css_classes": "qh-award-sub"
+                              },
+                              "elements": []
+                            }
+                          ],
+                          "isInner": true
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {}
+}
