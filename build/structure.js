@@ -362,12 +362,6 @@ const landings = [
       html: '<p class="lead">“Non-surgical breast enlargement” is not one treatment category. Some approaches may briefly change shape, skin feel or the way the breasts look; that does not necessarily mean added or lasting breast volume. Evidence, risks and regulatory status depend on the exact product, procedure, body area and country.</p>' +
         '<p>Use the sections below to find one main guide for each topic. No option on this page should be assumed to be effective, safe, permanent or suitable for you without an individual assessment.</p>'
     },
-    {
-      type: 'notice',
-      icon: 'evidence',
-      title: 'Appearance is not the same as volume',
-      text: 'A visible change can come from posture, clothing, swelling, skin quality or temporary support. A claim of lasting enlargement needs reliable evidence that measures breast volume for the exact product and procedure. Approval for a different body area does not establish breast use.'
-    },
     cards([
       ['/non-surgical/dermal-fillers/', 'Injected fillers', 'What breast filler claims mean, why facial filler evidence does not transfer automatically, and the safety and imaging concerns.'],
       ['/non-surgical/sculptra-plla/', 'Sculptra and other biostimulators', 'What poly-L-lactic acid and similar collagen-stimulating products do, and why a collagen claim is not proof of breast-volume increase.']
