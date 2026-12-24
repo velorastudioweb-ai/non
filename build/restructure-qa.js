@@ -13,6 +13,7 @@ assert.equal(nonsurgical.length, 10);
 assert.deepEqual(site.nav.map((n) => n.label), ['Home', 'Surgical Breast Enlargement', 'Non-Surgical Breast Enlargement', 'Dr. Vikas Singh', 'Meet Doctors', 'Blogs', 'Gallery', 'Locations', 'Contact us']);
 const doctorsNav = site.nav.find((n) => n.label === 'Dr. Vikas Singh');
 assert(doctorsNav && doctorsNav.href === '/doctors/dr-vikas-singh/', 'Primary navigation must link to the Dr. Vikas Singh profile page');
+assert(!doctorsNav.children, 'Dr. Vikas Singh must not have a header dropdown');
 assert(!site.nav.some((n) => n.href === '/education-research/'), 'Education & Research must not remain in the primary navigation');
 assert(pages.has('/gallery/'), 'Approved media gallery must have a canonical route');
 assert(html('/gallery/').includes('data-media-gallery'), 'Gallery route must render the dynamic media gallery shell');
