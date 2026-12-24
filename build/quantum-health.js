@@ -1,6 +1,6 @@
 'use strict';
 
-const { doctorPortraits, siteImages } = require('./site-images');
+const { doctorPortraits } = require('./site-images');
 const { locations: globalLocations } = require('./locations');
 const { site } = require('./content');
 const vikasData = require('./vikas-profile-data');
@@ -39,7 +39,7 @@ const doctors = [
   { id:'alisha', name:'Dr. Alisha Khan', designation:'Aesthetic Healer & Cosmetologist', specialisations:['Aesthetic Treatments | Cosmetology | Skin | Hair | Laser | Wellness | Training & Education'], experience:'Over 10 Years', qualifications:[], slug:'dr-alisha-khan', profile:true },
   { id:'madhusudhan', name:'Dr. Madhusudhan V.L', designation:'Plastic Surgeon', qualifications:['MBBS','MS - General Surgery','MCh - Plastic Surgery'], experience:'15 Years Experience Overall (7 years as specialist)', slug:'dr-madhusudhan-vl' },
   { id:'rutuja', name:'Dr. Rutuja R. Athawale', designation:'Senior Obstetrician, Gynaecologist & Fertility/IVF Specialist', specialisations:['Obstetrician','Gynecologist','Infertility Specialist','Minimal Access Surgeon'], qualifications:['MBBS','DGO (Diploma in Gynecology & Obstetrics)','CCGDM','Fellowship/Super-specialisation in Gynecological Endoscopy'], slug:'dr-rutuja-r-athawale' }
-].map(d => ({ ...d, profileUrl: '/doctors/' + d.slug + '/', consultationLink: '/contact/', portrait: doctorPortraits[d.id] || null }));
+].map(d => ({ ...d, profileUrl: '/doctors/' + d.slug + '/', consultationLink: '/contact/', portrait: d.id === 'vikas' ? null : (doctorPortraits[d.id] || null) }));
 
 const sunitha = {
   name:'DR. SUNITHA DEVARAJ', designation:'EXECUTIVE DIRECTOR — QUANTUM HEALTH',
@@ -151,7 +151,7 @@ function vClinical() {
    galleries ever appear on the public site. */
 function vApprovedPortrait() {
   const item = vPublished(vikasData.mediaApproval).find((m) => m.category === 'Professional portraits' && m.local_path);
-  return item ? `<img class="qh-vikas-banner" src="${esc(item.local_path)}" alt="${esc(item.title)}" width="1440" height="810" loading="eager" fetchpriority="high" decoding="async">` : '';
+  return item ? `<img class="qh-vikas-profile-image" src="${esc(item.local_path)}" alt="${esc(item.title)}" width="960" height="1200" loading="eager" fetchpriority="high" decoding="async">` : '';
 }
 function vApprovedGallery() {
   const items = vPublished(vikasData.mediaApproval).filter((m) => m.local_path && m.category !== 'Professional portraits');
@@ -185,7 +185,8 @@ function vikasBody(){
   const qualifications=section('Qualifications and affiliations',`<p>Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here. Contact the team to confirm current information. This profile does not list degrees, fellowships, memberships, registrations or awards because exact documentary wording and issuing organisations were not available in the approved sources reviewed for this page.</p>`);
   const practice=section('Areas of practice',`<p>The clinic website lists hair restoration and aesthetic skin treatments among its services. This is a description of the source website, not a recommendation, outcome claim or confirmation that Dr. Singh will provide a particular treatment.</p>`);
   const internalLinks=section('Related educational resources',`<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article><article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article><article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>`);
-  return `<nav class="qh-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Dr. Vikas Singh</span></nav><header class="qh-hero qh-vikas-hero qh-vikas-hero--banner"><div class="qh-vikas-hero__copy"><p class="eyebrow">QUANTUM HEALTH · AESTHETICS | REGENERATIVE | WELLNESS</p><h1>DR. VIKAS SINGH</h1><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.professionalTitle)}</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div><img class="qh-vikas-banner" src="${esc(siteImages.vikasBanner.src)}" alt="" aria-hidden="true" width="${siteImages.vikasBanner.width}" height="${siteImages.vikasBanner.height}" loading="eager" fetchpriority="high" decoding="async"></header>${section('About Dr. Vikas Singh',vikasProfile.biography.map(p=>`<p>${esc(p)}</p>`).join(''))}${qualifications}${availability}${practice}${contact}${internalLinks}`;
+  const heroPortrait = vApprovedPortrait() || `<div class="qh-portrait qh-portrait--initials qh-vikas-profile-placeholder" role="img" aria-label="Portrait not available for Dr. Vikas Singh"><span aria-hidden="true">VS</span></div>`;
+  return `<nav class="qh-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Dr. Vikas Singh</span></nav><header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><p class="eyebrow">QUANTUM HEALTH · AESTHETICS | REGENERATIVE | WELLNESS</p><h1>DR. VIKAS SINGH</h1><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.professionalTitle)}</p><p class="qh-vikas-hero__intro">${esc(vikasProfile.biography[0])}</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${section('About Dr. Vikas Singh',vikasProfile.biography.map(p=>`<p>${esc(p)}</p>`).join(''))}${qualifications}${availability}${practice}${contact}${internalLinks}`;
 }
 const profilePages=doctors.map(d=>{const body=`<header class="qh-hero">${portrait(d,true)}<h1>${esc(d.name)}</h1><p>This profile is part of an educational directory. Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.</p></header><div class="qh-actions"><a class="qh-btn" href="/contact/">Contact the team to confirm current information</a></div>`;return page(d.profileUrl, d.name, 'Educational directory profile for '+d.name+'. Current details require confirmation with the clinic team.',body);});
 const alishaPage = profilePages.find(p => p.url === '/doctors/dr-alisha-khan/');
@@ -199,29 +200,10 @@ if (arivazhaganPage) arivazhaganPage.blocks[0].html = arivazhaganPage.blocks[0].
 const vikasPage = profilePages.find(p => p.url === '/doctors/dr-vikas-singh/');
 if (vikasPage) {
   vikasPage.schema = [
-    { '@context': 'https://schema.org', '@type': 'Physician', name: 'Dr. Vikas Singh', url: site.url + '/doctors/dr-vikas-singh/', image: site.url + '/images/doctors/luxury-burgundy-suit-editorial-portrait.png', description: 'Professional profile of Dr. Vikas Singh.' },
+    { '@context': 'https://schema.org', '@type': 'Physician', name: 'Dr. Vikas Singh', url: site.url + '/doctors/dr-vikas-singh/', description: 'Professional profile of Dr. Vikas Singh.' },
     { '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Dr. Vikas Singh', url: site.url + '/doctors/dr-vikas-singh/' }
   ];
-}
-const vikas = doctors.find(d => d.id === 'vikas');
-const vikasCredentials = '';
-const vikasMemberships = '';
-const vikasCertifications = '';
-const vikasAwards = '';
-const vikasMediaVideo = {
-  src: '/assets/video/dr-vikas-singh-zee-business-times.mp4',
-  poster: '/images/doctors/dr-vikas-singh-media-poster.webp',
-  width: 1280,
-  height: 720
-};
-const vikasMedia = '';
-const vikasBlogs = section('Blogs', '<p><a href="https://drvikassingh.co.in/blog/" target="_blank" rel="noopener noreferrer">Read published blog articles</a></p>');
-if (vikasPage) {
-  vikasPage.blocks[0].html = vikasPage.blocks[0].html
-    .replace('<div class="qh-portrait" role="img" aria-label="Approved professional portrait of Dr. Vikas Singh pending">Approved professional portrait pending — provide an authentic, approved image</div>', vApprovedPortrait() || `<img class="qh-vikas-banner" src="${esc(siteImages.vikasBanner.src)}" alt="${esc(siteImages.vikasBanner.alt)}" width="${siteImages.vikasBanner.width}" height="${siteImages.vikasBanner.height}" loading="eager" fetchpriority="high" decoding="async">`)
-    .replace(/<section><h2>Previously Supplied Professional Specialisations<\/h2>[\s\S]*?<\/section><section><h2>Previously Supplied Qualifications<\/h2>[\s\S]*?<\/section>(?=<section><h2>Professional Profile at a Glance)/, `${vikasCredentials}${vikasMemberships}${vikasCertifications}`)
-    .replace(/<section><h2>Awards, Achievements and Professional Affiliations<\/h2>[\s\S]*?<\/section>(?=<section><h2>Professional Philosophy)/, vikasAwards)
-    .replace('<section><h2>Professional Philosophy</h2>', `${vikasMedia}<section><h2>Professional Philosophy</h2>`);
+  vikasPage.blocks[0].html = `<main class="qh"><div class="qh-wrap">${vikasBody()}</div></main>`;
 }
 const pages=[page('/meet-doctors/','Meet Doctors','Meet the Quantum Health doctors and executive leadership team, with supplied profiles, qualifications, experience and consultation locations.',directoryBody),...profilePages,page('/leadership/dr-sunitha-devaraj/','Dr. Sunitha Devaraj — Executive Director','Executive Director of Quantum Health: nutrition, aesthetics, regenerative medicine and longevity.',sunithaBody)];
 module.exports={doctors,sunitha,alisha,vikasProfile,pages,doctorPortraits};

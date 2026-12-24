@@ -2679,82 +2679,37 @@ body .qh .qh-table tbody th,
 body .qh .qh-location-number { color: var(--gold-light) !important; }
 body .qh .qh-specialty p { color: var(--ivory) !important; font-family: var(--font-heading) !important; }
 body .qh .qh-vikas-hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(250px, .75fr); gap: clamp(1.5rem, 4vw, 2.5rem); align-items: center; }
-/* Dr. Vikas Singh page banner. The supplied artwork keeps its subject on the
-   right third, so it is published at its own aspect ratio above the profile
-   copy instead of being stretched behind it: stretching cropped the subject and
-   blew the 1600px source up to nearly three times its width. */
-body .qh .qh-vikas-hero--banner {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: clamp(1rem, 2.6vw, 1.6rem);
+/* Dr. Vikas Singh uses a balanced, approval-safe profile hero. The portrait
+   slot stays intentionally neutral until an authentic, approved photo exists. */
+body.page-doctors-dr-vikas-singh .qh-vikas-hero {
+  grid-template-columns: minmax(0, 1.12fr) minmax(260px, .68fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  min-height: 0;
+  padding-block: clamp(2rem, 5vw, 4.5rem);
 }
-body .qh .qh-vikas-banner {
-  order: -1;
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1600 / 753;
-  object-fit: cover;
+body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy { min-width: 0; }
+body.page-doctors-dr-vikas-singh .qh-vikas-hero__intro {
+  max-width: 58ch;
+  margin-top: 1.25rem;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-profile-placeholder {
+  width: min(100%, 360px);
+  aspect-ratio: 4 / 5;
+  min-height: 0;
+  margin: 0 auto;
   border: var(--hairline) solid var(--border-soft);
   border-radius: var(--radius-md);
 }
-body .qh .qh-vikas-hero__copy { min-width: 0; }
-/* The Dr. Vikas Singh profile banner is a full-screen hero: edge to edge across
-   the viewport, with the profile copy and page sections returned to the normal
-   centred reading width. Previously the artwork sat inside the padded profile
-   column, so it read as an inset card rather than a hero banner. */
-body.page-doctors-dr-vikas-singh > main > .section { padding-top: 0; }
-body.page-doctors-dr-vikas-singh .section > .container { width: 100%; margin-inline: 0; }
-body.page-doctors-dr-vikas-singh .qh { width: 100%; padding: 0; }
-body.page-doctors-dr-vikas-singh .qh-wrap { width: 100%; max-width: none; }
-body.page-doctors-dr-vikas-singh .qh-breadcrumb {
-  width: min(100%, 1180px);
-  margin-inline: auto;
-  padding: clamp(.9rem, 2.6vw, 1.5rem) clamp(1.2rem, 4vw, 4rem) clamp(.6rem, 1.6vw, 1rem);
-}
-body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner {
-  position: relative;
+body.page-doctors-dr-vikas-singh .qh-vikas-profile-image {
   display: block;
-  gap: 0;
-  padding: 0;
-  min-height: min(82vh, 820px);
-  isolation: isolate;
-}
-body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(90deg,
-    rgba(24, 0, 9, .94) 0%,
-    rgba(28, 0, 11, .88) 32%,
-    rgba(34, 0, 13, .58) 58%,
-    rgba(40, 0, 16, .08) 100%),
-    linear-gradient(0deg, rgba(18, 0, 7, .45), transparent 55%);
-}
-body.page-doctors-dr-vikas-singh .qh-vikas-banner {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  width: 100%;
-  height: 100%;
-  max-height: none;
-  aspect-ratio: auto;
-  border: 0;
-  border-radius: 0;
+  width: min(100%, 360px);
+  aspect-ratio: 4 / 5;
+  height: auto;
+  margin: 0 auto;
+  border: var(--hairline) solid var(--border-soft);
+  border-radius: var(--radius-md);
   object-fit: cover;
-  object-position: center right;
-}
-body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  min-height: min(82vh, 820px);
-  width: min(100%, 1180px);
-  margin-inline: auto;
-  padding: clamp(1.25rem, 3.5vw, 2.5rem) clamp(1.2rem, 4vw, 4rem);
+  object-position: center;
 }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy h1 {
   font-size: clamp(2.25rem, 5vw, 4.25rem) !important;
@@ -2769,21 +2724,18 @@ body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy h2 {
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy p { margin: .35em 0 !important; }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-note { font-size: .8rem !important; }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-actions { margin-top: .8rem !important; }
-@media (max-width: 650px) {
-  body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner { min-height: 640px; }
-  body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy { min-height: 640px; padding-block: clamp(2rem, 10vw, 3rem); }
-  body.page-doctors-dr-vikas-singh .qh-vikas-hero--banner::after {
-    background: linear-gradient(0deg, rgba(24, 0, 9, .95) 0%, rgba(28, 0, 11, .78) 52%, rgba(40, 0, 16, .32) 100%);
+body.page-doctors-dr-vikas-singh .qh-breadcrumb { max-width: 1180px; margin-inline: auto; }
+body.page-doctors-dr-vikas-singh .qh-wrap > section { max-width: 1180px; margin-inline: auto; }
+@media (max-width: 760px) {
+  body.page-doctors-dr-vikas-singh .qh-vikas-hero {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    padding-block: 2rem 3rem;
   }
-  body.page-doctors-dr-vikas-singh .qh-vikas-banner { object-position: center; }
-}
-body.page-doctors-dr-vikas-singh .qh-wrap > section {
-  width: min(100%, 1180px);
-  margin-inline: auto;
-  padding-inline: clamp(1.2rem, 4vw, 4rem);
-}
-@media (max-width: 650px) {
-  body.page-doctors-dr-vikas-singh .qh { padding: 0 !important; }
+  body.page-doctors-dr-vikas-singh .qh-vikas-profile-placeholder {
+    order: -1;
+    width: min(100%, 280px);
+  }
 }
 /* Supplied Zee Business / Times Magazine coverage. */
 body .qh .qh-video { margin: 1.25rem 0 0; }
