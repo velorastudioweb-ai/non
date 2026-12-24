@@ -8,13 +8,11 @@ const html = fs.readFileSync(path.join(__dirname, '..', 'dist', 'doctors', 'dr-v
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 for (const heading of ['About Dr. Vikas Singh', 'Career and organizations', 'Areas of professional focus',
   'Education and qualifications', 'Memberships and affiliations', 'Certifications and participation',
-  'Awards and recognition', 'Services', 'Clinic locations', 'Appointment and contact',
-  'Related educational resources', 'Sources and verification note']) {
+  'Awards and recognition', 'Services', 'Related educational resources']) {
   assert(headings.includes(heading), 'Missing profile heading: ' + heading);
 }
 for (const id of ['profile-about', 'profile-career', 'profile-focus', 'profile-education',
-  'profile-memberships', 'profile-training', 'profile-recognition', 'profile-services',
-  'profile-locations', 'profile-contact']) {
+  'profile-memberships', 'profile-training', 'profile-recognition', 'profile-services']) {
   assert(html.includes('id="' + id + '"') && html.includes('href="#' + id + '"'), 'Broken profile navigation: ' + id);
 }
 assert(html.includes('require confirmation'), 'Profile must qualify source-reported details');
@@ -32,9 +30,9 @@ assert(html.includes('Cosmetic Physician &amp; Hair Transplant Surgeon'), 'Profe
 assert(html.includes('Doctor Transform'), 'Known-as detail missing');
 assert(html.includes('English and Hindi'), 'Language detail missing');
 assert(html.includes('Aesthetic Physician Fellowship'), 'Fellowship detail missing');
-assert(html.includes('Koramangala'), 'Clinic location missing');
-assert(html.includes('drvikas090909@gmail.com'), 'Contact detail missing');
-assert(html.includes('Clinictor biography'), 'Source link missing');
+assert(!html.includes('Clinic locations'), 'Removed clinic locations section remains');
+assert(!html.includes('Appointment and contact'), 'Removed appointment section remains');
+assert(!html.includes('Sources and verification note'), 'Removed sources section remains');
 assert(html.includes('alt="Dr. Vikas Singh"'), 'Missing portrait alt text');
 assert(html.includes('/images/doctors/dr-vikas-singh-profile-480.webp') && html.includes('/images/doctors/dr-vikas-singh-profile-960.webp'), 'Missing responsive portrait');
 assert(fs.statSync(path.join(__dirname, '..', 'dist', 'images', 'doctors', 'dr-vikas-singh-profile-480.webp')).size > 1000, 'Mobile portrait file is empty');
