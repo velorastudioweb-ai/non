@@ -8,7 +8,7 @@ const html = fs.readFileSync(path.join(__dirname, '..', 'dist', 'doctors', 'dr-v
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 for (const heading of ['About Dr. Vikas Singh', 'Education', 'Memberships and affiliations',
   'Certifications and participation', 'Career and organizations', 'Awards and recognition',
-  'Areas of practice', 'Related educational resources']) {
+  'Services', 'Related educational resources']) {
   assert(headings.includes(heading), 'Missing profile heading: ' + heading);
 }
 assert(html.includes('https://drvikassingh.co.in/about-us/'), 'Missing source attribution');
