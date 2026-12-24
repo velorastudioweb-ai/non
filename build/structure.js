@@ -562,7 +562,6 @@ function blogIndexMarkup() {
   return `<div class="blog-hub">
     <p class="eyebrow">Patient education</p>
     <h1>Breast Enlargement Blogs</h1>
-    <p class="lead">Clear, evidence-aware articles about options, safety, recovery and decision-making. Patient-perspective pieces are fictional educational scenarios, never testimonials.</p>
      <div class="blog-tools">
        <label for="blog-search">Search articles</label>
        <input id="blog-search" type="search" placeholder="Search by topic or keyword" autocomplete="off">

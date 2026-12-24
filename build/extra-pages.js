@@ -45,20 +45,6 @@ const contact = {
   ],
   blocks: [
     {
-      type: 'prose',
-      wide: true,
-      html:
-        '<div class="contact-intro">' +
-         '<p class="lead">Choose a location for directions and local telephone numbers, or send one appointment enquiry. The Quantum Health team will route your request to the appropriate contact.</p>' +
-          '<div class="contact-intro__actions">' +
-            '<a class="btn btn--primary" href="#appointment">Appointment enquiry ' + arrow + '</a>' +
-            '<a class="btn btn--outline" href="mailto:' + site.contact.email + '">' + mailIcon + ' Email the team</a>' +
-            '<a class="btn btn--outline" href="' + whatsappUrl + '" target="_blank" rel="noopener">' + whatsappIcon + ' WhatsApp enquiries</a>' +
-          '</div>' +
-          '<p class="contact-intro__note">Official email: <a href="mailto:' + site.contact.email + '">' + site.contact.email + '</a> · WhatsApp: <a href="' + whatsappUrl + '" target="_blank" rel="noopener">' + site.contact.whatsappDisplay + '</a></p>' +
-        '</div>'
-    },
-    {
       type: 'appointment',
       id: 'appointment',
       eyebrow: 'Appointment enquiry',

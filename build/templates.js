@@ -591,10 +591,6 @@ ${b.eyebrow ? `<p class="eyebrow">${esc(b.eyebrow)}</p>` : ''}
 ${b.lead ? `<p class="lead">${esc(b.lead)}</p>` : ''}
 <hr class="rule">
 <ul class="appointment__points">${points}</ul>
-<div class="appointment__note">
-<p><strong>This is an enquiry, not a confirmed appointment.</strong> The team will review your preferred location, date and time and contact you to confirm what is available. Please do not book travel until you have confirmation.</p>
-<p>For urgent symptoms — including fever, spreading redness, a new lump or chest pain — contact a clinician or emergency service immediately rather than using this form.</p>
-</div>
 </div>
 <div class="appointment__form reveal reveal--right" data-delay="1">
 <form class="form form--appointment" method="post" action="${esc(b.endpoint || site.contact.formEndpoint)}" data-consult-form data-endpoint="${esc(b.endpoint || site.contact.formEndpoint)}" data-fallback-email="${esc(site.contact.email)}" novalidate>

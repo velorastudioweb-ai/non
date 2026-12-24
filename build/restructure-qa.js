@@ -59,7 +59,6 @@ assert(contactHtml.includes('id="cf-preferred-branch" name="preferred_branch"'),
 assert(contactHtml.includes('id="cf-topic" name="topic"'), 'Contact form must collect a treatment or consultation topic');
 assert(contactHtml.includes('id="cf-date" name="preferred_date" type="date"'), 'Contact form must collect a preferred date');
 assert(contactHtml.includes('id="cf-time" name="preferred_time"'), 'Contact form must collect a preferred time');
-assert(contactHtml.includes('No appointment is confirmed until the team replies.'), 'Contact form must not imply an appointment is confirmed');
 assert(contactHtml.includes('data-fallback-email="' + site.contact.email + '"'), 'Contact form must expose the fallback mailbox');
 assert(!contactHtml.includes('Preferred consultation location') && !contactHtml.includes('To be confirmed by the clinic'), 'Clinic-specific location fields must not appear on the education-site contact form');
 const { articles } = require('./published-blogs');
