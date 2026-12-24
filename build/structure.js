@@ -530,15 +530,12 @@ const aboutDoctorCards = quantumHealth.doctors.map((doctor) => {
 const aboutBody = `
   <section id="our-doctors" aria-labelledby="our-doctors-heading">
     <div class="qh-about-section-head"><div><p class="eyebrow">Educational directory</p><h2 id="our-doctors-heading">Our Doctors</h2></div></div>
-     <p class="qh-about-note">This educational directory does not confirm current specialty, qualifications, affiliations, location or appointment availability. Check each profile and contact the team to confirm current information.</p>
-     <div class="qh-grid">${aboutDoctorCards}</div>
+      <div class="qh-grid">${aboutDoctorCards}</div>
   </section>
   <section id="leadership" class="qh-about-leadership" aria-labelledby="leadership-heading">
-     <p class="eyebrow">Profile note</p>${quantumHealth.doctorPortraits.sunitha ? `<img class="qh-portrait-image" src="${escapeAboutText(quantumHealth.doctorPortraits.sunitha.src)}" alt="Dr. Sunitha Devaraj" width="${quantumHealth.doctorPortraits.sunitha.width}" height="${quantumHealth.doctorPortraits.sunitha.height}" loading="lazy" decoding="async">` : `<div class="qh-portrait qh-portrait--initials" role="img" aria-label="Portrait not available for Dr. Sunitha Devaraj"><span aria-hidden="true">SD</span></div>`}<div><h2 id="leadership-heading">Dr. Sunitha Devaraj</h2><p class="qh-about-note">This listing is retained as an informational profile only. A current role, credentials, professional affiliation and appointment availability have not been confirmed.</p><p class="qh-about-note">There is no separate public profile route for this listing.</p></div>
+      <p class="eyebrow">Profile note</p>${quantumHealth.doctorPortraits.sunitha ? `<img class="qh-portrait-image" src="${escapeAboutText(quantumHealth.doctorPortraits.sunitha.src)}" alt="Dr. Sunitha Devaraj" width="${quantumHealth.doctorPortraits.sunitha.width}" height="${quantumHealth.doctorPortraits.sunitha.height}" loading="lazy" decoding="async">` : `<div class="qh-portrait qh-portrait--initials" role="img" aria-label="Portrait not available for Dr. Sunitha Devaraj"><span aria-hidden="true">SD</span></div>`}<div><h2 id="leadership-heading">Dr. Sunitha Devaraj</h2></div>
   </section>
-  <section id="contact" class="qh-about-contact" aria-labelledby="about-contact-heading">
-    <div><p class="eyebrow">Stay in touch</p><h2 id="about-contact-heading">Questions or corrections?</h2><p class="qh-about-note">Contact us about website content, sources, or accessibility.</p></div><a class="qh-btn" href="/contact/">Contact us</a>
-  </section>`;
+   `;
 const about = {
   url: '/meet-doctors/',
   slug: 'meet-doctors',

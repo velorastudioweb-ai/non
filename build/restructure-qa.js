@@ -23,7 +23,7 @@ assert(redirects.some((r) => r.from === '/leadership/dr-sunitha-devaraj/' && r.t
 const aboutHtml = html('/meet-doctors/');
 assert(aboutHtml.includes('id="our-doctors"'), 'Meet Doctors must contain the doctors directory');
 assert(aboutHtml.includes('id="leadership"'), 'Meet Doctors must contain the leadership reference');
-assert(aboutHtml.includes('id="contact"') && aboutHtml.includes('href="/contact/">Contact us</a>'), 'Meet Doctors must end with a website-contact CTA');
+assert(!aboutHtml.includes('Stay in touch') && !aboutHtml.includes('Questions or corrections'), 'Meet Doctors must not contain the removed contact notice');
 assert.equal((aboutHtml.match(/class="qh-card qh-doctor-card"/g) || []).length, 10, 'Meet Doctors must retain all doctor cards');
 const { doctors } = require('./quantum-health');
 for (const doctor of doctors) {

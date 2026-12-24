@@ -28,11 +28,11 @@ for (const doctor of doctors) {
   assert(directory.includes(`href="${doctor.profileUrl}"`), 'Directory card missing profile link: ' + doctor.name);
 }
 assert(directory.includes('Dr. Sunitha Devaraj'));
-assert(directory.includes('There is no separate public profile route for this listing.'));
 assert(!directory.includes('href="/leadership/dr-sunitha-devaraj/"'), 'Sunitha must retain the honest no-separate-route label');
-assert(directory.includes('This educational directory does not confirm current specialty'));
+assert(!directory.includes('This educational directory does not confirm current specialty'));
 assert(!directory.includes('qh-doctor-card__status'), 'Repeated directory notice should be replaced by one introduction');
-assert(directory.includes('href="/contact/"'));
+assert(!directory.includes('Stay in touch'));
+assert(!directory.includes('Questions or corrections'));
 for (const doctor of doctors.filter((doctor) => !doctor.portrait)) {
   assert(directory.includes(`Portrait not available for ${doctor.name}`), 'Missing neutral portrait fallback: ' + doctor.name);
 }
