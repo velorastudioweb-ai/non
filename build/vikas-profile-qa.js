@@ -7,7 +7,7 @@ const path = require('path');
 const html = fs.readFileSync(path.join(__dirname, '..', 'dist', 'doctors', 'dr-vikas-singh', 'index.html'), 'utf8');
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 for (const heading of ['About Dr. Vikas Singh', 'Career and organizations', 'Areas of professional focus',
-  'Education', 'Memberships and affiliations', 'Certifications and participation',
+  'Education and qualifications', 'Memberships and affiliations', 'Certifications and participation',
   'Awards and recognition', 'Services', 'Related educational resources']) {
   assert(headings.includes(heading), 'Missing profile heading: ' + heading);
 }
@@ -21,8 +21,15 @@ assert(html.includes('over 20 years'), 'Reported experience missing');
 assert(html.includes('Bengaluru'), 'Reported base missing');
 assert(html.includes('Kosmedixx Global Aesthetic Institute'), 'Organization missing');
 assert(html.includes('Micro Bio FUE'), 'Service/training detail missing');
+assert(html.includes('KMC 71830'), 'Registration detail missing');
+assert(html.includes('European Federation of Aesthetic Medicine and Surgery'), 'EFAMS detail missing');
+assert(html.includes('Kosmedixx Global Aesthetic Institute'), 'Organization detail missing');
+assert(html.includes('Clinical Dermatology'), 'Education detail missing');
+assert(html.includes('Botox'), 'Services detail missing');
 assert(html.includes('alt="Dr. Vikas Singh"'), 'Missing portrait alt text');
 assert(html.includes('/images/doctors/dr-vikas-singh-profile-480.webp') && html.includes('/images/doctors/dr-vikas-singh-profile-960.webp'), 'Missing responsive portrait');
+assert(fs.statSync(path.join(__dirname, '..', 'dist', 'images', 'doctors', 'dr-vikas-singh-profile-480.webp')).size > 1000, 'Mobile portrait file is empty');
+assert(fs.statSync(path.join(__dirname, '..', 'dist', 'images', 'doctors', 'dr-vikas-singh-profile-960.webp')).size > 1000, 'Desktop portrait file is empty');
 assert(!html.includes('Portrait of Dr. Vikas Singh not available'), 'Portrait fallback remains');
 assert.equal((html.match(/<main\b/gi) || []).length, 1, 'Expected one main landmark');
 assert.equal((html.match(/<h1\b/gi) || []).length, 1, 'Expected one H1');
