@@ -70,7 +70,7 @@ for (const category of ['All Articles', 'Breast Enlargement Education', 'Patient
   assert(blogIndexHtml.includes('data-blog-filter="' + category + '"'), 'Blog category filter missing: ' + category);
 }
 const vikasHtml = html('/doctors/dr-vikas-singh/');
-for (const phrase of ['Dr. Vikas Singh', 'Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.', 'Contact the team to confirm current information']) {
+for (const phrase of ['Dr. Vikas Singh', 'About Dr. Vikas Singh', 'Send an appointment enquiry']) {
   assert(vikasHtml.includes(phrase), 'Dr. Vikas Singh profile missing: ' + phrase);
 }
 for (const article of articles) {
