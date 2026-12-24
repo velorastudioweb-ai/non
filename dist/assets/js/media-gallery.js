@@ -2,7 +2,7 @@
 (function () {
   var root = document.querySelector('[data-media-gallery]');
   if (!root) return;
-  var grid = root.querySelector('[data-media-grid]'), status = root.querySelector('[data-media-status]');
+  var grid = root.querySelector('[data-media-grid]');
   var load = root.querySelector('[data-media-load]'), search = root.querySelector('[data-media-search]'), currentType = 'all', currentCategory = 'all', query = '', page = 0, pageSize = 12, items = [];
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' })[c]; }); }
   function filtered() { return items.filter(function (x) { var text = [x.title, x.caption, x.description, x.category].join(' ').toLowerCase(); return (currentType === 'all' || x.kind === currentType) && (currentCategory === 'all' || x.category === currentCategory) && (!query || text.indexOf(query) >= 0); }); }
@@ -57,9 +57,6 @@
       var caption = x.caption || x.description || x.category || '';
       return '<article class="media-gallery__card' + (x.featured ? ' is-featured' : '') + '">' + media + '<div class="media-gallery__caption" id="media-caption-' + i + '"><strong>' + esc(x.title) + '</strong>' + (caption && caption !== x.title ? '<span>' + esc(caption) + '</span>' : '') + (x.featured ? '<em>Featured</em>' : '') + '</div></article>';
     }).join('');
-    status.textContent = list.length ? 'Showing ' + visible.length + ' of ' + list.length + ' public media item' + (list.length === 1 ? '' : 's') : 'No public media matches this filter.';
-    var counts = root.querySelector('[data-media-counts]');
-    if (counts) counts.textContent = list.filter(function (x) { return x.kind === 'image'; }).length + ' images · ' + list.filter(function (x) { return x.kind === 'video'; }).length + ' videos · ' + list.length + ' total in this view';
     load.hidden = visible.length >= list.length;
     bindVideoStates();
   }
