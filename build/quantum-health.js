@@ -215,29 +215,47 @@ const vEnhancedSections = '';
 
 function vikasBody(){
   const about = section('About Dr. Vikas Singh',
-    '<p>Dr. Vikas Singh’s professional website describes him as a cosmetic physician and hair-transplant practitioner and identifies him as the founder of Kosmedixx Clinics.</p>' +
-    '<p>His website describes an interest in aesthetic medicine, hair restoration and professional education. The details below are reported by the reference site and should be confirmed with the relevant institution before being relied on as credentials.</p>');
+    '<p>Dr. Vikas Singh’s professional website identifies him as the founder of Kosmedixx Clinics and describes his work in aesthetic medicine and hair restoration. Its About page dates the founding of Kosmedixx to 2005.</p>' +
+    '<p>The site describes a focus on individualized care, professional education and transparency. The information on this page is drawn from the professional website and supplied training references. Current roles and credentials should be confirmed with the clinic.</p>', 'profile-about');
+  const career = section('Career and organizations',
+    '<p>The reference biography names the following organizations in connection with Dr. Singh’s work. Current roles and operating relationships require confirmation.</p>' +
+    '<div class="qh-grid">' +
+    vCard('Kosmedixx Clinics', '<p>The biography identifies Dr. Singh as its founder and dates its establishment to 2005.</p>') +
+    vCard('Bodyline Clinic', '<p>The biography identifies Dr. Singh as a founder of this clinic.</p>') +
+    vCard('Ree Age Clinic', '<p>The biography identifies Dr. Singh as a founder of this clinic.</p>') +
+    vCard('Kosmedixx Global Aesthetic Institute', '<p>The biography names this institute among the organizations he established. Its current programs and accreditation require confirmation.</p>') +
+    '</div>', 'profile-career');
+  const focus = section('Areas of professional focus',
+    '<p>The professional website describes the following areas. Its treatment listings do not establish that Dr. Singh personally performs every procedure or that a service is available at every location.</p>' +
+    '<div class="qh-grid">' +
+    vCard('Hair restoration', '<p>The site lists Micro Bio FUE and DHI hair transplantation, alongside PRP and GFC hair therapy.</p>') +
+    vCard('Skin care and lasers', '<p>Its treatment directory includes acne, pigmentation and scar care, skin laser treatments, and laser hair reduction.</p>') +
+    vCard('Injectables and facial procedures', '<p>The directory lists botulinum toxin and fillers, PDO threads, and microneedling radiofrequency treatments.</p>') +
+    vCard('Body and breast procedures', '<p>The site lists body contouring, double-chin reduction, cosmetic surgery and non-surgical breast lift. Suitability and risks need individual clinical assessment.</p>') +
+    '</div>', 'profile-focus');
   const education = section('Education',
-    '<p>Degree titles and awarding institutions are being confirmed. Contact the clinic for current qualifications and registration details.</p>');
+    '<p>Degree titles and awarding institutions are being confirmed. Contact the clinic for current qualifications and registration details.</p>', 'profile-education');
   const memberships = section('Memberships and affiliations',
-    '<p>The reference site mentions an association with the European Federation of Aesthetic Medicine and Surgery. The exact role and current membership status require confirmation.</p>');
+    '<p>The reference biography mentions an association with the European Federation of Aesthetic Medicine and Surgery (EFAMS). The exact role and current membership status require confirmation.</p>', 'profile-affiliations');
   const certifications = section('Certifications and participation',
     '<p>The following training and organization references were supplied for this profile. Course titles, providers and current status require confirmation.</p>' +
     '<ul class="qh-credential-list"><li>Micro Bio FUE hair transplant — ISHRS</li><li>Non-surgical breast dermal filler — AAAM (USA)</li><li>AAA stem cell therapy — Adistem (Australia)</li><li>Sculptra — Galderma (Switzerland)</li></ul>' +
-    '<p class="qh-note">Product training does not by itself establish professional accreditation or approval for a particular use.</p>');
-  const career = section('Career and organizations',
-    '<p>The reference site reports that Kosmedixx Clinics began in 2005 and identifies Dr. Singh with Bodyline Clinic, Ree Age Clinic and the Kosmedixx Global Aesthetic Institute. Current roles and institutional relationships require confirmation.</p>' +
-    '<h3>Approach to care</h3><p>The reference site describes an emphasis on ethics, transparency, education and individualized care.</p>');
+    '<p class="qh-note">Product training does not by itself establish professional accreditation or approval for a particular use.</p>', 'profile-training');
   const awards = section('Awards and recognition',
-    '<p>The reference site lists the following recognitions and appointment. Awarding bodies, dates and appointment status should be confirmed against primary records.</p>' +
-    '<ul class="qh-credential-list"><li>Best Cosmetic Physician, South India (2023)</li><li>Global Impact Award in Aesthetic Medicine — India Health Congress</li><li>Rising Star Award in Injectables — WCD</li><li>Elle and Vogue feature, “Top 6 Doctors to Watch”</li><li>Leadership Award — Times Group and Ministry of Health</li><li>Reported NMC India Cosmetic Guidelines Taskforce advisory role</li></ul>');
+    '<p>The reference website lists the following recognitions and a reported appointment. Awarding bodies, dates and appointment status should be confirmed against primary records.</p>' +
+    '<ul class="qh-credential-list"><li>Best Cosmetic Physician, South India (2023)</li><li>Global Impact Award in Aesthetic Medicine — India Health Congress</li><li>Rising Star Award in Injectables — WCD</li><li>Elle and Vogue feature, “Top 6 Doctors to Watch”</li><li>Leadership Award — Times Group and Ministry of Health</li><li>Reported NMC India Cosmetic Guidelines Taskforce advisory role</li></ul>', 'profile-recognition');
   const services = section('Services',
-    '<p>The reference website describes hair transplantation, PRP and GFC hair therapy, skin and aesthetic treatments, fillers and thread procedures. Contact the clinic to confirm current services, practitioner involvement and suitability.</p>');
+    '<p>For information about current services, practitioner involvement and suitability, contact the clinic. Any procedure requires a discussion of alternatives, risks and expected outcomes with a qualified clinician.</p>' +
+    '<div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div>', 'profile-services');
   const resources = section('Related educational resources',
-    '<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article><article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article><article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>' +
-    '<p><a href="https://drvikassingh.co.in/about-us/" rel="noopener">Read the reference biography</a></p>');
+    '<div class="qh-grid">' +
+    vCard('Non-surgical breast options', '<p><a href="/non-surgical/treatments-at-a-glance/">Read the treatment overview</a></p>') +
+    vCard('Regenerative medicine', '<p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p>') +
+    vCard('PRP', '<p><a href="/non-surgical/prp/">Read the evidence overview</a></p>') +
+    '</div><p>Reference sources: <a href="https://drvikassingh.co.in/about-us/" rel="noopener">Professional biography</a> and <a href="https://drvikassingh.co.in/" rel="noopener">professional website and treatment directory</a>.</p>', 'profile-resources');
   const heroPortrait = `<div class="qh-portrait qh-portrait--initials qh-vikas-profile-placeholder" role="img" aria-label="Portrait of Dr. Vikas Singh not available"><span aria-hidden="true">VS</span></div>`;
-  return `<header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><h1>DR. VIKAS SINGH</h1><h2>Professional profile</h2><p class="qh-vikas-hero__intro">Aesthetic medicine and hair restoration</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${about}${education}${memberships}${certifications}${career}${awards}${services}${resources}`;
+  const contents = '<nav aria-label="On this profile" class="qh-actions"><a href="#profile-about">About</a><a href="#profile-career">Career</a><a href="#profile-focus">Focus areas</a><a href="#profile-training">Training</a><a href="#profile-recognition">Recognition</a></nav>';
+  return `<header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><h1>DR. VIKAS SINGH</h1><h2>Professional profile</h2><p class="qh-vikas-hero__intro">Aesthetic medicine and hair restoration</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${contents}${about}${career}${focus}${education}${memberships}${certifications}${awards}${services}${resources}`;
 }
 const profilePages=doctors.map(d=>{const body=`<header class="qh-hero">${portrait(d,true)}<h1>${esc(d.name)}</h1><p>This profile is part of an educational directory. Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.</p></header><div class="qh-actions"><a class="qh-btn" href="/contact/">Contact the team to confirm current information</a></div>`;return page(d.profileUrl, d.name, 'Educational directory profile for '+d.name+'. Current details require confirmation with the clinic team.',body);});
 const alishaPage = profilePages.find(p => p.url === '/doctors/dr-alisha-khan/');
