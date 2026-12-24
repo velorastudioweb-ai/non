@@ -8,11 +8,19 @@ const html = fs.readFileSync(path.join(__dirname, '..', 'dist', 'doctors', 'dr-v
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 for (const heading of ['About Dr. Vikas Singh', 'Education', 'Memberships and affiliations',
   'Certifications and participation', 'Career and organizations', 'Awards and recognition',
-  'Services', 'Related educational resources']) {
+  'Services', 'Related educational resources', 'Areas of professional focus']) {
   assert(headings.includes(heading), 'Missing profile heading: ' + heading);
 }
 assert(html.includes('https://drvikassingh.co.in/about-us/'), 'Missing source attribution');
 assert(html.includes('require confirmation'), 'Missing qualification of reported details');
+for (const title of ['Kosmedixx Clinics', 'Bodyline Clinic', 'Ree Age Clinic',
+  'Kosmedixx Global Aesthetic Institute', 'Hair restoration', 'Skin care and lasers',
+  'Injectables and facial procedures', 'Body and breast procedures']) {
+  assert(html.includes(title), 'Missing sourced profile detail: ' + title);
+}
+for (const id of ['profile-about', 'profile-career', 'profile-focus', 'profile-training', 'profile-recognition']) {
+  assert(html.includes('id="' + id + '"') && html.includes('href="#' + id + '"'), 'Broken profile navigation: ' + id);
+}
 assert(html.includes('Product training does not by itself establish professional accreditation'), 'Missing training qualification');
 assert(html.includes('Portrait of Dr. Vikas Singh not available'), 'Missing neutral portrait fallback');
 assert(!html.includes('AIIMS (Bangalore Medical College'), 'Ambiguous degree wording is public');
