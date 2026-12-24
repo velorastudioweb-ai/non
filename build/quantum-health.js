@@ -27,6 +27,26 @@ const vikasCertificationList = [
   'AAA Stem Cell Therapy — Adistem (Australia)',
   'Sculptra — Galderma (Switzerland)'
 ];
+const vikasServices = [
+  'Micro Bio-FUE Hair Transplant',
+  'PRP & GFC Hair Therapy',
+  'Botox & Fillers',
+  'PDO Threads',
+  'Exosome Facial Therapy',
+  'Body Contouring & Double Chin Reduction',
+  'Stem Cell Anti-Aging Therapy',
+  'Acne, Pigmentation and Scar Repair',
+  'Skin Laser Rejuvenation',
+  'Morpheus MNRF',
+  'DHI in Hair Transplant',
+  'Sexual Wellness',
+  'Cosmetic Surgery',
+  'Non-Surgical Breast Lift',
+  'Laser Hair Reduction',
+  'IV Vitamin Therapy',
+  'EECP-ECMR',
+  'Chelation / Ozone Therapy'
+];
 
 // Structured Quantum Health content. The supplied Dr. Vikas Singh portrait is
 // published from the local image registry; other clinician portraits remain
@@ -115,17 +135,29 @@ const vPublished = vikasData.published;
 const vCard = (title, body) => `<article class="qh-card qh-enhanced-card"><h3>${esc(title)}</h3>${body}</article>`;
 
 function vTimeline() {
-  const items = vPublished(vikasData.careerMilestones).map((m) =>
-    `<li class="qh-timeline__item"><span class="qh-timeline__year">${esc(m.year || 'Undated')}</span><div><h3>${esc(m.title)}</h3><p>${esc(m.description)}</p><p class="qh-timeline__category">${esc(m.category)}</p></div></li>`
+  const items = vikasData.careerMilestones.map((m) =>
+    `<li class="qh-timeline__item"><span class="qh-timeline__year">${esc(m.year || 'Undated')}</span><div><h3>${esc(m.title)}</h3><p>${esc(m.description)}</p><p class="qh-timeline__category">${esc(m.category)}</p><p class="qh-note">Source-reported profile information${m.publication_status !== 'Published' || m.verification_status === 'Pending' ? ' — confirmation pending.' : '.'}</p></div></li>`
   ).join('');
   return `<ol class="qh-timeline">${items}</ol>`;
 }
 
 function vVentures() {
-  return `<div class="qh-grid qh-ventures">${vPublished(vikasData.institutions).map((i) => {
+  return `<div class="qh-grid qh-ventures">${vikasData.institutions.map((i) => {
     const meta = [i.category, i.role, i.founded ? 'Founded ' + i.founded : null].filter(Boolean).map(esc).join(' · ');
-    return vCard(i.title, `<p class="qh-card__meta">${meta}</p><p>${esc(i.description)}</p>`);
+    return vCard(i.title, `<p class="qh-card__meta">${meta}</p><p>${esc(i.description)}</p><p class="qh-note">Source-reported information; role and current status require confirmation.</p>`);
   }).join('')}</div>`;
+}
+
+function vAwards() {
+  return `<div class="qh-grid">${vikasData.recognitions.map((award) =>
+    vCard(award.title, `<p class="qh-card__meta">${[award.awarding_organization, award.year].filter(Boolean).map(esc).join(' · ')}</p><p class="qh-note">Source-reported award or recognition; not independently verified on this page.</p>`)
+  ).join('')}</div>`;
+}
+
+function vLocations() {
+  return `<div class="qh-grid">${globalLocations.map((location) =>
+    vCard(location.name, `<address>${location.addressLines.map((line) => `<span>${esc(line)}</span>`).join('<br>')}</address><ul>${location.phones.map((phone) => `<li><a href="tel:${esc(phone.tel)}">${esc(phone.display)}</a></li>`).join('')}</ul><p class="qh-note">${esc(location.note || 'Confirm the exact meeting point and availability before travelling.')}</p>`)
+  ).join('')}</div>`;
 }
 
 function vContributions() {
@@ -184,15 +216,23 @@ const vEnhancedSections = '';
 
 function vikasBody(){
   const contact=section('Contact and enquiries',`<p>This profile is published by Quantum Health. The <a href="/contact/#appointment">appointment enquiry form</a> sends your request to the Quantum Health appointment team; it is an enquiry, not a confirmed appointment. The team replies to confirm what is available before any appointment or travel is arranged.</p><p>Official email: <a href="mailto:${esc(site.contact.email)}">${esc(site.contact.email)}</a>. You can also review <a href="${vikasProfile.reference}" target="_blank" rel="noopener noreferrer">Dr. Singh's reference website</a>.</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a><a class="qh-btn secondary" href="${vikasProfile.reference}" target="_blank" rel="noopener noreferrer">Dr. Singh's website</a></div>`);
-  const availability=section('Locations and availability',`<p>Quantum Health lists contact points in Hong Kong, Bengaluru and Dubai on its <a href="/locations/">locations page</a>. This profile does not state that Dr. Singh practices, consults or accepts patients at any of those locations. Ask the Quantum Health team to confirm the practitioner, location and availability for your enquiry.</p>`);
-  const qualifications=section('Qualifications and affiliations',`<p>Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here. Contact the team to confirm current information. This profile does not list degrees, fellowships, memberships, registrations or awards because exact documentary wording and issuing organisations were not available in the approved sources reviewed for this page.</p>`);
+  const about=section('About Dr. Vikas Singh',`${vikasProfile.biography.map(p=>`<p>${esc(p)}</p>`).join('')}<p><strong>Source-reported positioning:</strong> ${vikasData.professionalProfile.positioning.map(esc).join(' · ')}</p><p><strong>Mission:</strong> ${esc(vikasData.professionalProfile.mission)}</p><p><strong>Vision:</strong> ${esc(vikasData.professionalProfile.vision)}</p><p><strong>Guiding philosophy:</strong> ${esc(vikasData.professionalProfile.guidingPhilosophy)}</p><p class="qh-note">${esc(vikasData.professionalProfile.note)}</p>`);
+  const education=section('Education',`${list(vikasEducation)}<p class="qh-note">Source-reported education information; certificates, institutions and current status should be confirmed directly.</p>`);
+  const memberships=section('Memberships and affiliations',`${list(vikasMembershipList)}<p class="qh-note">Source-reported memberships and affiliations; current membership status is unconfirmed.</p>`);
   const certifications=section('Certifications and participation',`<h3>Certifications and training</h3>${list(vikasCertificationList)}<h3>Professional participation</h3>${list(vikasMembershipList)}<p class="qh-note">These items are supplied profile information and should be confirmed directly with the clinic team, including current validity and issuing-organisation details.</p>`);
-  const practice=section('Areas of practice',`<p>The clinic website lists hair restoration and aesthetic skin treatments among its services. This is a description of the source website, not a recommendation, outcome claim or confirmation that Dr. Singh will provide a particular treatment.</p>`);
+  const career=section('Career and organizations',`${vTimeline()}${vVentures()}`);
+  const awards=section('Awards and recognition',`${vAwards()}`);
+  const services=section('Services',`<div class="qh-grid">${vikasServices.map((service)=>vCard(service, '<p>Service listed on the source website.</p>')).join('')}</div><p class="qh-note">These are source-reported service listings, not a recommendation, outcome claim or confirmation of practitioner availability.</p>`);
+  const locations=section('Clinic locations and addresses',`<p>These contact locations are supplied in the Quantum Health contact registry. They should not be read as confirmation that Dr. Singh personally practices at every location.</p>${vLocations()}<p class="qh-note"><a href="/locations/">View the full locations page</a> for directions and appointment enquiries.</p>`);
+  const phones=section('Phone numbers and email',`<ul>${globalLocations.flatMap((location)=>location.phones.map((phone)=>`<li>${esc(location.shortName)}: <a href="tel:${esc(phone.tel)}">${esc(phone.display)}</a></li>`)).join('')}</ul><p><a href="mailto:${esc(site.contact.email)}">${esc(site.contact.email)}</a></p><p class="qh-note">Contact details are source-supplied and should be confirmed before travel or an appointment.</p>`);
+  const social=section('Social media links',`<ul><li><a href="https://www.instagram.com/drvikassingh/" target="_blank" rel="noopener noreferrer">Instagram — @drvikassingh</a></li></ul><p class="qh-note">Instagram is the only verified destination link retained from the source page. Facebook, X/Twitter and YouTube labels were present there without usable destination URLs.</p>`);
+  const availability=section('Locations and availability',`<p>Location listings and availability can change. This profile does not state that Dr. Singh practices, consults or accepts patients at any particular location. Ask the Quantum Health team to confirm the practitioner, location and availability for your enquiry.</p>`);
+  const qualifications=section('Qualifications and affiliations',`<p>Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here. Contact the team to confirm current information. The education, membership and certification lists on this page are source-reported and are not presented as independently verified credentials.</p>`);
   const internalLinks=section('Related educational resources',`<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article><article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article><article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>`);
   const heroPortrait = doctorPortraits.vikas
     ? `<img class="qh-vikas-profile-image" src="${esc(doctorPortraits.vikas.src)}" alt="${esc(doctorPortraits.vikas.alt || 'Portrait of Dr. Vikas Singh')}" width="${doctorPortraits.vikas.width}" height="${doctorPortraits.vikas.height}" loading="eager" fetchpriority="high" decoding="async">`
     : `<div class="qh-portrait qh-portrait--initials qh-vikas-profile-placeholder" role="img" aria-label="Portrait not available for Dr. Vikas Singh"><span aria-hidden="true">VS</span></div>`;
-  return `<nav class="qh-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Dr. Vikas Singh</span></nav><header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><p class="eyebrow">QUANTUM HEALTH · AESTHETICS | REGENERATIVE | WELLNESS</p><h2>DR. VIKAS SINGH</h2><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.professionalTitle)}</p><p class="qh-vikas-hero__intro">${esc(vikasProfile.biography[0])}</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${section('About Dr. Vikas Singh',vikasProfile.biography.map(p=>`<p>${esc(p)}</p>`).join(''))}${qualifications}${certifications}${availability}${practice}${contact}${internalLinks}`;
+  return `<nav class="qh-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Dr. Vikas Singh</span></nav><header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><p class="eyebrow">QUANTUM HEALTH · AESTHETICS | REGENERATIVE | WELLNESS</p><h2>DR. VIKAS SINGH</h2><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.professionalTitle)}</p><p class="qh-vikas-hero__intro">${esc(vikasProfile.biography[0])}</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${about}${education}${memberships}${certifications}${career}${awards}${services}${locations}${phones}${social}${qualifications}${availability}${contact}${internalLinks}`;
 }
 const profilePages=doctors.map(d=>{const body=`<header class="qh-hero">${portrait(d,true)}<h1>${esc(d.name)}</h1><p>This profile is part of an educational directory. Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.</p></header><div class="qh-actions"><a class="qh-btn" href="/contact/">Contact the team to confirm current information</a></div>`;return page(d.profileUrl, d.name, 'Educational directory profile for '+d.name+'. Current details require confirmation with the clinic team.',body);});
 const alishaPage = profilePages.find(p => p.url === '/doctors/dr-alisha-khan/');
