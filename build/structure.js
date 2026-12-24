@@ -529,7 +529,7 @@ const aboutDoctorCards = quantumHealth.doctors.map((doctor) => {
 }).join('');
 const aboutBody = `
   <section id="our-doctors" aria-labelledby="our-doctors-heading">
-    <div class="qh-about-section-head"><div><p class="eyebrow">Educational directory</p><h2 id="our-doctors-heading">Our Doctors</h2></div><p class="qh-about-note">This is an educational directory, not a list of doctors currently available for consultation. The names and profile links are provided for information; current specialties, qualifications, affiliations, locations and availability must be confirmed with the clinic team.</p></div>
+    <div class="qh-about-section-head"><div><p class="eyebrow">Educational directory</p><h2 id="our-doctors-heading">Our Doctors</h2></div></div>
     <div class="qh-grid">${aboutDoctorCards}</div>
   </section>
   <section id="leadership" class="qh-about-leadership" aria-labelledby="leadership-heading">
