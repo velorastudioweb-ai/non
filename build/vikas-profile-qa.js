@@ -30,6 +30,9 @@ assert(html.includes('Cosmetic Physician &amp; Hair Transplant Surgeon'), 'Profe
 assert(html.includes('Doctor Transform'), 'Known-as detail missing');
 assert(html.includes('English and Hindi'), 'Language detail missing');
 assert(html.includes('Aesthetic Physician Fellowship'), 'Fellowship detail missing');
+assert(!html.includes('Reported languages are English and Hindi'), 'Removed language notice remains');
+assert(!html.includes('Medical registration is reported as KMC 71830'), 'Removed registration notice remains');
+assert(!html.includes('The following education and qualification records are reported'), 'Removed education notice remains');
 assert(!html.includes('Clinic locations'), 'Removed clinic locations section remains');
 assert(!html.includes('Appointment and contact'), 'Removed appointment section remains');
 assert(!html.includes('Sources and verification note'), 'Removed sources section remains');
