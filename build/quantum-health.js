@@ -197,31 +197,125 @@ if (amodPage) amodPage.blocks[0].html = amodPage.blocks[0].html.replace('<div cl
 const arivazhaganPage = profilePages.find(p => p.url === '/doctors/dr-arivazhagan/');
 if (arivazhaganPage) arivazhaganPage.blocks[0].html = arivazhaganPage.blocks[0].html.replace('<div class="qh-portrait" role="img" aria-label="Professional portrait pending for Dr. Arivazhagan">Approved professional portrait pending</div>', portrait(doctors.find(d => d.id === 'arivazhagan'), true));
 const vikasPage = profilePages.find(p => p.url === '/doctors/dr-vikas-singh/');
+const vikas = doctors.find(d => d.id === 'vikas');
+const vikasTraining = Array.from(new Set(vikasCertificationList.concat([
+  'Non-surgical breast dermal filler — AAAM (USA)',
+  'AAA stem cell therapy — ADISTEM (Australia)'
+])));
+const vikasServices = [
+  'Micro Bio-FUE hair transplant',
+  'DHI hair transplant',
+  'PRP and GFC hair therapy',
+  'Botox and fillers',
+  'PDO threads',
+  'Exosome facial therapy',
+  'Body contouring and double-chin reduction',
+  'Mounjaro and Ozempic weight-loss programme',
+  'Stem-cell anti-aging therapy',
+  'Acne, pigmentation and scar repair',
+  'Skin laser rejuvenation',
+  'Morpheus MNRF',
+  'Sexual wellness',
+  'Cosmetic surgery',
+  'Non-surgical breast lift',
+  'Laser hair reduction',
+  'IV vitamin therapy',
+  'EECP and ECMR',
+  'Chelation and ozone therapy'
+];
+const vikasOrganizations = [
+  ['Kosmedixx Clinics', 'The source website identifies Dr. Singh as founder and CEO and says the clinic was founded in 2005.'],
+  ['Bodyline Clinic', 'Named on the source website as an associated venture.'],
+  ['Ree Age Clinic', 'Named on the source website as an associated venture.'],
+  ['Kosmedixx Global Aesthetic Institute', 'Named on the source website as an education initiative.'],
+  ['European Federation of Aesthetic Medicine and Surgery (EFAMS)', 'The source website mentions an affiliation; exact role and current status need confirmation.']
+];
+const vikasRecognitionCards = vikasData.recognitions.map(r => [
+  r.title,
+  [r.awarding_organization, r.year].filter(Boolean).join(' · ') || r.category
+]);
+const vikasLocations = [
+  ['Koramangala, Bengaluru', '52, Koramangala 4th Block, near Sony World signal, 3rd floor, Bengaluru, Karnataka 560034'],
+  ['Jayanagar, Bengaluru', 'No. 37, First Floor, Ashoka Pillar Road, 10th Main Road, 2nd Block, Bengaluru, Karnataka 560011'],
+  ['Frazer Town, Bengaluru', '8, Mosque Road, Cleveland Town, Frazer Town, Bengaluru, Karnataka 560005'],
+  ['Indiranagar, Bengaluru', 'No. 221, 1st Floor, Indiranagar, 1st Main Road, Stage 2, Domlur, Bengaluru, Karnataka 560071'],
+  ['HBR Layout, Bengaluru', 'The source page does not provide a complete street address.'],
+  ['Banashankari, Bengaluru', '3rd Floor, No. 241, 7th A Cross Road, opposite Kamakya Theatre, 6th Block, 3rd Phase, Bengaluru, Karnataka 560085'],
+  ['Hong Kong', '55–65 Lung Mun Road, Tuen Mun, Hong Kong, according to the locations page. The contact-page footer gives a different Hong Kong address.'],
+  ['Bangkok, Thailand', 'JLK Tower, 129 Sukhumvit Road, Khlong Toei Nuea, Watthana, Bangkok 10110, Thailand'],
+  ['Bahrain', '7J62+X92, Shaikh Isa Causeway, Al Sayh, Bahrain'],
+  ['OMBR Layout, Bengaluru', 'The source page says the clinic is opposite Shiva Parvathi Kalyana Mandapa; no full street address is shown.']
+];
+const vikasContactItems = [
+  'Email: drvikas090909@gmail.com',
+  'India: +91 91487 17036; +91 95359 46916; +91 76762 10310',
+  'Hong Kong: +852 4464 4381; +852 6082 3699',
+  'Philippines: +63 966 168 8381'
+];
+function vikasProfileMarkup() {
+  const locationList = '<ul>' + vikasLocations.map(([name, address]) =>
+    '<li><strong>' + esc(name) + ':</strong> ' + esc(address) + '</li>'
+  ).join('') + '</ul>';
+  const socialLinks = '<p><a href="https://www.instagram.com/drvikassingh/" target="_blank" rel="noopener noreferrer">Instagram: @drvikassingh</a></p>' +
+    '<p class="qh-note">Facebook, Twitter and YouTube are named on the source website, but their current links are blank there.</p>';
+  const contactList = list(vikasContactItems) +
+    '<p class="qh-note">The source site also lists “799619116”; it appears incomplete, so it is not presented as a callable number.</p>';
+  const awards = cards(vikasRecognitionCards) +
+    '<p class="qh-note">These recognitions and appointments are listed on the source website and have not been independently verified on this page.</p>';
+  return '<nav class="qh-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Dr. Vikas Singh</span></nav>' +
+    '<header class="qh-hero qh-vikas-hero">' + portrait(vikas, true) +
+      '<div class="qh-vikas-hero__copy"><p class="eyebrow">QUANTUM HEALTH · PROFESSIONAL PROFILE</p>' +
+      '<h1>DR. VIKAS SINGH</h1><h2>Aesthetic medicine and hair restoration</h2>' +
+      '<p>The source website identifies Dr. Singh as the founder and CEO of Kosmedixx Clinics.</p>' +
+      '<div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Contact the Quantum Health team</a>' +
+      '<a class="qh-btn secondary" href="https://drvikassingh.co.in/" target="_blank" rel="noopener noreferrer">Visit Dr. Singh’s website</a></div></div></header>' +
+    section('About Dr. Vikas Singh',
+      '<p>Dr. Singh’s website describes his work in aesthetic medicine and hair restoration and lists more than two decades of experience. It names Micro Bio-FUE hair transplantation, PRP and stem-cell therapies, and a range of skin and aesthetic services among its offerings.</p>' +
+      '<p>The same website describes Kosmedixx as a clinic network founded in 2005 and uses “Aesthetics with Ethics” as its guiding phrase.</p>' +
+      '<p class="qh-note"><strong>Source note:</strong> This profile summarizes information published on <a href="https://drvikassingh.co.in/" target="_blank" rel="noopener noreferrer">drvikassingh.co.in</a> and details supplied for this profile. It does not independently verify qualifications, registrations, awards, affiliations or current appointment availability. Confirm current information with the team.</p>'
+    ) +
+    section('Education listed on the source website',
+      list(vikasEducation) +
+      '<p class="qh-note">The source combines “AIIMS” and “Bangalore Medical College and Research Centre” in the MBBS line. The institution wording should be confirmed before it is treated as a verified qualification.</p>'
+    ) +
+    section('Memberships and affiliations listed',
+      list(vikasMembershipList) +
+      '<p class="qh-note">Current membership and affiliation status has not been independently checked.</p>'
+    ) +
+    section('Certifications and professional training listed',
+      list(vikasTraining) +
+      '<p class="qh-note">Some product and institution spellings follow the source wording. Confirm certificate titles, issuers and dates against the original documents. These entries are not a statement of medical registration.</p>'
+    ) +
+    section('Career and organizations',
+      cards(vikasOrganizations)
+    ) +
+    section('Awards and professional recognition listed',
+      awards
+    ) +
+    section('Services listed on Dr. Singh’s website',
+      '<p>These are services advertised by the source website; this profile does not confirm that Dr. Singh personally provides each one or that any service is currently available through Quantum Health.</p>' +
+      '<div class="qh-tags">' + vikasServices.map(x => '<span>' + esc(x) + '</span>').join('') + '</div>'
+    ) +
+    section('Locations listed on the source website',
+      locationList +
+      '<p class="qh-note">The homepage also names Hyderabad, Delhi, Pune, Mangalore, Chennai, Visakhapatnam, Mumbai, UAE and Manila. The detailed locations page does not provide complete addresses for all of these. Check the <a href="https://drvikassingh.co.in/our-locations/" target="_blank" rel="noopener noreferrer">current source locations page</a> before travelling; its Hong Kong address differs from the contact-page footer.</p>'
+    ) +
+    section('Contact and social media',
+      contactList + socialLinks +
+      '<p><a href="https://drvikassingh.co.in/contact/" target="_blank" rel="noopener noreferrer">Open the source contact page</a></p>'
+    ) +
+    section('Related patient-education resources',
+      '<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article>' +
+      '<article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article>' +
+      '<article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>'
+    );
+}
 if (vikasPage) {
   vikasPage.schema = [
-    { '@context': 'https://schema.org', '@type': 'Physician', name: 'Dr. Vikas Singh', url: site.url + '/doctors/dr-vikas-singh/', image: site.url + '/images/doctors/luxury-burgundy-suit-editorial-portrait.png', description: 'Professional profile of Dr. Vikas Singh.' },
+    { '@context': 'https://schema.org', '@type': 'Physician', name: 'Dr. Vikas Singh', url: site.url + '/doctors/dr-vikas-singh/', description: 'Professional profile summarizing information published on Dr. Singh’s website.' },
     { '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Dr. Vikas Singh', url: site.url + '/doctors/dr-vikas-singh/' }
   ];
-}
-const vikas = doctors.find(d => d.id === 'vikas');
-const vikasCredentials = '';
-const vikasMemberships = '';
-const vikasCertifications = '';
-const vikasAwards = '';
-const vikasMediaVideo = {
-  src: '/assets/video/dr-vikas-singh-zee-business-times.mp4',
-  poster: '/images/doctors/dr-vikas-singh-media-poster.webp',
-  width: 1280,
-  height: 720
-};
-const vikasMedia = '';
-const vikasBlogs = section('Blogs', '<p><a href="https://drvikassingh.co.in/blog/" target="_blank" rel="noopener noreferrer">Read published blog articles</a></p>');
-if (vikasPage) {
-  vikasPage.blocks[0].html = vikasPage.blocks[0].html
-    .replace('<div class="qh-portrait" role="img" aria-label="Approved professional portrait of Dr. Vikas Singh pending">Approved professional portrait pending — provide an authentic, approved image</div>', vApprovedPortrait() || `<img class="qh-vikas-banner" src="${esc(siteImages.vikasBanner.src)}" alt="${esc(siteImages.vikasBanner.alt)}" width="${siteImages.vikasBanner.width}" height="${siteImages.vikasBanner.height}" loading="eager" fetchpriority="high" decoding="async">`)
-    .replace(/<section><h2>Previously Supplied Professional Specialisations<\/h2>[\s\S]*?<\/section><section><h2>Previously Supplied Qualifications<\/h2>[\s\S]*?<\/section>(?=<section><h2>Professional Profile at a Glance)/, `${vikasCredentials}${vikasMemberships}${vikasCertifications}`)
-    .replace(/<section><h2>Awards, Achievements and Professional Affiliations<\/h2>[\s\S]*?<\/section>(?=<section><h2>Professional Philosophy)/, vikasAwards)
-    .replace('<section><h2>Professional Philosophy</h2>', `${vikasMedia}<section><h2>Professional Philosophy</h2>`);
+  vikasPage.blocks[0].html = vikasProfileMarkup();
 }
 const pages=[page('/meet-doctors/','Meet Doctors','Meet the Quantum Health doctors and executive leadership team, with supplied profiles, qualifications, experience and consultation locations.',directoryBody),...profilePages,page('/leadership/dr-sunitha-devaraj/','Dr. Sunitha Devaraj — Executive Director','Executive Director of Quantum Health: nutrition, aesthetics, regenerative medicine and longevity.',sunithaBody)];
 module.exports={doctors,sunitha,alisha,vikasProfile,pages,doctorPortraits};
