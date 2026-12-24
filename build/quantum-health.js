@@ -62,7 +62,7 @@ const doctors = [
   { id:'alisha', name:'Dr. Alisha Khan', designation:'Aesthetic Healer & Cosmetologist', specialisations:['Aesthetic Treatments | Cosmetology | Skin | Hair | Laser | Wellness | Training & Education'], experience:'Over 10 Years', qualifications:[], slug:'dr-alisha-khan', profile:true },
   { id:'madhusudhan', name:'Dr. Madhusudhan V.L', designation:'Plastic Surgeon', qualifications:['MBBS','MS - General Surgery','MCh - Plastic Surgery'], experience:'15 Years Experience Overall (7 years as specialist)', slug:'dr-madhusudhan-vl' },
   { id:'rutuja', name:'Dr. Rutuja R. Athawale', designation:'Senior Obstetrician, Gynaecologist & Fertility/IVF Specialist', specialisations:['Obstetrician','Gynecologist','Infertility Specialist','Minimal Access Surgeon'], qualifications:['MBBS','DGO (Diploma in Gynecology & Obstetrics)','CCGDM','Fellowship/Super-specialisation in Gynecological Endoscopy'], slug:'dr-rutuja-r-athawale' }
-].map(d => ({ ...d, profileUrl: '/doctors/' + d.slug + '/', consultationLink: '/contact/', portrait: doctorPortraits[d.id] || null }));
+].map(d => ({ ...d, profileUrl: '/doctors/' + d.slug + '/', consultationLink: '/contact/', portrait: d.id === 'vikas' ? null : (doctorPortraits[d.id] || null) }));
 
 const sunitha = {
   name:'DR. SUNITHA DEVARAJ', designation:'EXECUTIVE DIRECTOR — QUANTUM HEALTH',
@@ -144,13 +144,13 @@ function vTimeline() {
 function vVentures() {
   return `<div class="qh-grid qh-ventures">${vikasData.institutions.map((i) => {
     const meta = [i.category, i.role, i.founded ? 'Founded ' + i.founded : null].filter(Boolean).map(esc).join(' · ');
-    return vCard(i.title, `<p class="qh-card__meta">${meta}</p><p>${esc(i.description)}</p><p class="qh-note">Source-reported information; role and current status require confirmation.</p>`);
+    return vCard(i.title, `<p class="qh-card__meta">${meta}</p><p>${esc(i.description)}</p>`);
   }).join('')}</div>`;
 }
 
 function vAwards() {
   return `<div class="qh-grid">${vikasData.recognitions.map((award) =>
-    vCard(award.title, `<p class="qh-card__meta">${[award.awarding_organization, award.year].filter(Boolean).map(esc).join(' · ')}</p><p class="qh-note">Source-reported award or recognition; not independently verified on this page.</p>`)
+    vCard(award.title, `<p class="qh-card__meta">${[award.awarding_organization, award.year].filter(Boolean).map(esc).join(' · ')}</p>`)
   ).join('')}</div>`;
 }
 
@@ -215,7 +215,6 @@ function vApprovedInstitutionalContributions() {
 const vEnhancedSections = '';
 
 function vikasBody(){
-  const contact=section('Contact and enquiries',`<p>This profile is published by Quantum Health. The <a href="/contact/#appointment">appointment enquiry form</a> sends your request to the Quantum Health appointment team; it is an enquiry, not a confirmed appointment. The team replies to confirm what is available before any appointment or travel is arranged.</p><p>Official email: <a href="mailto:${esc(site.contact.email)}">${esc(site.contact.email)}</a>. You can also review <a href="${vikasProfile.reference}" target="_blank" rel="noopener noreferrer">Dr. Singh's reference website</a>.</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a><a class="qh-btn secondary" href="${vikasProfile.reference}" target="_blank" rel="noopener noreferrer">Dr. Singh's website</a></div>`);
   const about=section('About Dr. Vikas Singh',`${vikasProfile.biography.map(p=>`<p>${esc(p)}</p>`).join('')}<p><strong>Source-reported positioning:</strong> ${vikasData.professionalProfile.positioning.map(esc).join(' · ')}</p><p><strong>Mission:</strong> ${esc(vikasData.professionalProfile.mission)}</p><p><strong>Vision:</strong> ${esc(vikasData.professionalProfile.vision)}</p><p><strong>Guiding philosophy:</strong> ${esc(vikasData.professionalProfile.guidingPhilosophy)}</p>`);
   const education=section('Education',`${list(vikasEducation)}`);
   const memberships=section('Memberships and affiliations',`${list(vikasMembershipList)}`);
@@ -224,10 +223,8 @@ function vikasBody(){
   const awards=section('Awards and recognition',`${vAwards()}`);
   const services=section('Services',`<div class="qh-grid">${vikasServices.map((service)=>vCard(service, '<p>Service listed on the source website.</p>')).join('')}</div>`);
   const internalLinks=section('Related educational resources',`<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article><article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article><article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>`);
-  const heroPortrait = doctorPortraits.vikas
-    ? `<img class="qh-vikas-profile-image" src="${esc(doctorPortraits.vikas.src)}" alt="${esc(doctorPortraits.vikas.alt || 'Portrait of Dr. Vikas Singh')}" width="${doctorPortraits.vikas.width}" height="${doctorPortraits.vikas.height}" loading="eager" fetchpriority="high" decoding="async">`
-    : `<div class="qh-portrait qh-portrait--initials qh-vikas-profile-placeholder" role="img" aria-label="Portrait not available for Dr. Vikas Singh"><span aria-hidden="true">VS</span></div>`;
-  return `<header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><h2>DR. VIKAS SINGH</h2><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.professionalTitle)}</p><p class="qh-vikas-hero__intro">${esc(vikasProfile.biography[0])}</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${about}${education}${memberships}${certifications}${career}${awards}${services}${contact}${internalLinks}`;
+  const heroPortrait = vApprovedPortrait() || `<div class="qh-portrait qh-portrait--initials qh-vikas-profile-placeholder" role="img" aria-label="Portrait not available for Dr. Vikas Singh"><span aria-hidden="true">VS</span></div>`;
+  return `<header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><h1>DR. VIKAS SINGH</h1><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.professionalTitle)}</p><p class="qh-vikas-hero__intro">${esc(vikasProfile.biography[0])}</p></div>${heroPortrait}</header>${about}${education}${memberships}${certifications}${career}${awards}${services}${internalLinks}`;
 }
 const profilePages=doctors.map(d=>{const body=`<header class="qh-hero">${portrait(d,true)}<h1>${esc(d.name)}</h1><p>This profile is part of an educational directory. Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.</p></header><div class="qh-actions"><a class="qh-btn" href="/contact/">Contact the team to confirm current information</a></div>`;return page(d.profileUrl, d.name, 'Educational directory profile for '+d.name+'. Current details require confirmation with the clinic team.',body);});
 const alishaPage = profilePages.find(p => p.url === '/doctors/dr-alisha-khan/');
@@ -240,13 +237,7 @@ const arivazhaganPage = profilePages.find(p => p.url === '/doctors/dr-arivazhaga
 if (arivazhaganPage) arivazhaganPage.blocks[0].html = arivazhaganPage.blocks[0].html.replace('<div class="qh-portrait" role="img" aria-label="Professional portrait pending for Dr. Arivazhagan">Approved professional portrait pending</div>', portrait(doctors.find(d => d.id === 'arivazhagan'), true));
 const vikasPage = profilePages.find(p => p.url === '/doctors/dr-vikas-singh/');
 if (vikasPage) {
-  vikasPage.showBanner = true;
-  vikasPage.bannerEyebrow = 'Dr. Vikas Singh · Professional profile';
-  vikasPage.bannerLead = 'A concise reference profile from Quantum Health.';
-  vikasPage.bannerImage = siteImages.vikasBanner.src;
-  vikasPage.bannerWidth = siteImages.vikasBanner.width;
-  vikasPage.bannerHeight = siteImages.vikasBanner.height;
-  vikasPage.bannerAlt = siteImages.vikasBanner.alt;
+  vikasPage.showBanner = false;
   vikasPage.schema = [
     { '@context': 'https://schema.org', '@type': 'Physician', name: 'Dr. Vikas Singh', url: site.url + '/doctors/dr-vikas-singh/', description: 'Professional profile of Dr. Vikas Singh.' },
     { '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Dr. Vikas Singh', url: site.url + '/doctors/dr-vikas-singh/' }
