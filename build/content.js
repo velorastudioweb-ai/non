@@ -15,7 +15,7 @@ const { CONTACT_EMAIL, WHATSAPP, locations } = require('./locations');
    effective", "no surgery, no scars") have been removed or neutralised.
    ============================================================================= */
 
-const SITE_URL = (process.env.SITE_URL || 'https://nonsurgicalbreastenlargement.in').replace(/\/+$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://www.breastenlargementclinic.co.in').replace(/\/+$/, '');
 
 const site = {
   name: 'Quantum Health',
