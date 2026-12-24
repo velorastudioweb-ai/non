@@ -231,7 +231,7 @@ function vikasBody(){
   const awards = section('Awards and recognition',
     '<p>The reference site lists the following recognitions and appointment. Awarding bodies, dates and appointment status should be confirmed against primary records.</p>' +
     '<ul class="qh-credential-list"><li>Best Cosmetic Physician, South India (2023)</li><li>Global Impact Award in Aesthetic Medicine — India Health Congress</li><li>Rising Star Award in Injectables — WCD</li><li>Elle and Vogue feature, “Top 6 Doctors to Watch”</li><li>Leadership Award — Times Group and Ministry of Health</li><li>Reported NMC India Cosmetic Guidelines Taskforce advisory role</li></ul>');
-  const services = section('Areas of practice',
+  const services = section('Services',
     '<p>The reference website describes hair transplantation, PRP and GFC hair therapy, skin and aesthetic treatments, fillers and thread procedures. Contact the clinic to confirm current services, practitioner involvement and suitability.</p>');
   const resources = section('Related educational resources',
     '<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article><article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article><article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>' +
