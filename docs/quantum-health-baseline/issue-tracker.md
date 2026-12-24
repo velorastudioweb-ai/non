@@ -363,6 +363,181 @@ routes, and rendered fragment targets. Live external availability, redirect
 chains, security challenges, DOI title matches, PubMed title/PMID matches and
 the provenance of the sexarchive link remain reviewer checks.
 
+## Deployment and source reconciliation recheck
+
+Recheck date: 2026-12-24. The working branch is
+`review/restore-image-quality-and-secure-media` at `fa2f6184`
+(`Complete Quantum Health remediation and release QA`). After fetching the
+remote, `origin/main` is `eb9c39bbd6e7d51af0a602e91591ed1cb0d24f18`
+(`Keep profile confirmation details`). The review branch and `origin/main`
+diverge after common ancestor `86d078d2`; the live profile matches the
+`origin/main` generation, not the review branch. No open pull requests were
+returned by the repository's GitHub API query. No deployment Git SHA is
+exposed in the live response, so the `origin/main` mapping is evidence from
+content and repository history, not a provider assertion.
+
+The live site returned HTTP 200 for the homepage, sitemap and Dr. Vikas route.
+The live sitemap and robots file use
+`https://www.breastenlargementclinic.co.in/`. Live Vercel responses exposed
+deployment identifiers and timestamps but no commit SHA. The source fallback
+in `build/content.js` remains `https://nonsurgicalbreastenlargement.in`;
+this was not changed because the live host is supplied by deployment
+configuration and the intended production host still requires owner
+confirmation.
+
+The source renderer is `build/quantum-health.js`; generated pages are in
+`dist/`. The CMS overlay mechanism is `api/qh/content` plus the runtime
+`qh-cms` asset, with CMS documents stored through the Vercel Blob-backed
+actions layer. The live content endpoint for `/doctors/dr-vikas-singh/`
+returned `overlay: null`, so the observed live/source profile difference is
+not a published CMS overlay. It is a deployment revision difference. No CMS
+write, admin login, enquiry, email, call or message was performed.
+
+The named `Quantum_Health_Site_Audit.md` and
+`Quantum_Health_Link_Inventory.csv` remain unavailable. Historical 165-route
+mapping and added/removed-route claims therefore remain unverified. Current
+source QA records 169 registry routes, 165 sitemap routes, 37 redirects and
+four policy routes outside the sitemap. The one surgical overview redirect is
+`/surgical-breast-enhancement/` → `/surgical-breast-enlargement/`.
+
+The recheck tracks nine rejected contact topics and six draft recognition
+records as release risks. Contact QA covers all 21 currently accepted topics
+using synthetic requests and mocked delivery. Draft recognition records are
+now filtered from the local public profile renderer; draft career milestones
+are filtered there as well. Publication of any credentials, memberships,
+awards, dates, roles, locations or doctor-specific services still requires
+clinic/medical-owner approval.
+
+### Recheck evidence
+
+- `npm run build` — PASS; 170 generated HTML documents, 165 indexable pages
+  and 37 redirect stubs.
+- `npm run qa` — PASS; generated-output, image, link/asset and migration QA
+  returned zero errors and warnings.
+- `npm run qa:routes` — PASS; 169 registry routes, 165 sitemap routes, four
+  policy routes and 37 redirects; 1,420 external targets remain unconfirmed.
+- `npm run qa:contact` — PASS; 21 topics, validation, mocked delivery and
+  request-safety cases; no real enquiry was sent.
+- `npm run qa:vikas` — PASS; required profile structure, four source-reported
+  membership entries, portrait fallback and draft-record exclusion.
+- `npm run qa:headings` — PASS; 165 public pages.
+- `npm run qa:content-sections` — PASS; 10 doctors, four locations, 16 gallery
+  items and 10 blogs.
+- `npm run qa:references` — PASS; 12 datasets, 1,998 source URLs, 207
+  internal pages and 1,293 fragments.
+- `npm run qa:policy-security` — PASS; four policy routes, 165 public footer
+  pages, 37 redirects and synthetic unauthorised admin cases.
+- Local preview smoke — PASS; homepage, Dr. Vikas, contact, research, gallery,
+  locations and all four policy routes returned HTTP 200; the surgical
+  overview legacy route returned HTTP 301 to its relevant destination.
+- `git diff --check` — PASS.
+
+No fix was made to the host configuration or live CMS because neither is
+safe to alter without explicit owner/deployment authorization. The live
+revision, production `SITE_URL`, CMS store contents and policy indexability
+remain owner/provider verification items.
+
+## Contact validation and delivery recheck
+
+The contact path is `build/templates.js` → generated
+`dist/contact/index.html` → `public/assets/js/main.js` → `/api/contact`
+(`api/contact.js`). The form now uses `method="post"` and
+`action="/api/contact"`; its no-script notice explicitly describes the secure
+POST fallback and never places enquiry fields in a URL. The 21 displayed topic
+values are generated from `build/locations.js` and the server imports the same
+`appointmentTopics` definition, so the rendered and accepted values match
+exactly.
+
+Synthetic validation covers every current topic, including breast implants,
+breast implant safety, breast lift, breast revision, breast filler removal,
+breast reduction, mastectomy/chest contouring, mono threads and stem
+cells/regenerative medicine. It also covers unknown/missing topics, invalid
+email, missing consent, supported country codes, country/branch mismatch,
+past dates, invalid time windows, whitespace-only names, message boundaries,
+oversized bodies, malformed JSON, unsupported methods, same-site and
+untrusted origins, cache-control/security headers and non-echoing responses.
+
+The client preserves entered values on network/server failure, restores the
+submit control, focuses the first invalid field, announces status/errors and
+prevents duplicate submission while pending. The success message now reflects
+the server contract: email-sent, stored/email-pending and stored/email-failed
+responses are not presented as equivalent. Storage and email transports were
+mocked; no Resend, KV, Blob or clinic mailbox was contacted.
+
+The live contact page was inspected read-only and currently exposes the same
+POST action, endpoint and secure no-script notice. Its deployed revision is
+still inferred from the broader `origin/main` reconciliation; no live
+submission or delivery configuration test was performed. Production
+`RESEND_API_KEY`, storage credentials, sender verification, notification
+mailbox approval and shared rate limiting remain unverified. The limiter is
+process-local and requires shared infrastructure for deployment-wide
+protection.
+
+Contact recheck evidence:
+
+- `npm run build` — PASS; 170 generated documents, 165 indexable pages and 37
+  redirects.
+- `npm run qa:contact` — PASS; 21 rendered/validated topics, 12 validation
+  cases, five mocked delivery cases and six request-safety cases.
+- `npm run qa` — PASS; zero errors and warnings.
+- Synthetic local browser check — PASS at 390px and 1440px; POST/action
+  attributes, 21 options plus placeholder, invalid focus, pending-state
+  messaging, error value retention, button recovery and zero horizontal
+  overflow.
+- `git diff --check` — PASS.
+
+## Dr. Vikas Singh profile publication safeguards
+
+The public profile source is `build/quantum-health.js`; the editorial evidence
+layer is `build/vikas-profile-data.js`. The live profile previously observed
+matched the older deployment lineage and had no published CMS overlay. The
+local source render had a publication leak: profile cards read the recognition
+array directly, allowing six records whose default status is Draft/Pending to
+enter HTML. The renderer now filters editorial arrays through the published
+record helper, and the public profile intentionally publishes no unverified
+credential, recognition, organization, leadership or doctor-specific service
+list.
+
+The internal inventory retains the six recognition records for clinic review:
+their exact titles, bodies and dates must be checked against primary evidence.
+The internal education and membership lists also remain review material only.
+The combined `MBBS, AIIMS (Bangalore Medical College and Research Centre)` line
+is ambiguous and is not public. The Cardiff Clinical Dermatology wording,
+official organization names, current/historical membership status, ISHRS/AAAM/
+Adistem/Galderma references, product-training wording, award bodies/years,
+Kosmedixx founding date, Bodyline and Ree Age relationships, Kosmedixx Global
+Aesthetic Institute role, current leadership roles and doctor-specific service
+involvement all require clinic or issuing-body confirmation.
+
+The public profile keeps the stable URL and one H1, uses H2 profile sections
+and H3 subsections, retains the neutral portrait fallback with accurate
+`Portrait of Dr. Vikas Singh not available` text, and keeps only safe
+confirmation notices for education, affiliations, training, career,
+recognition and services. Structured data contains only the doctor's name,
+profile URL and generic profile description; no credentials or awards are
+included. The internal evidence layer, not public HTML, is the place for
+source URLs, media references, approval state and editorial notes.
+
+Profile safeguard evidence:
+
+- `npm run qa:vikas` — PASS; nine required sections, zero public membership
+  entries, zero public recognition entries, draft-title exclusion, schema
+  exclusion and portrait fallback.
+- `npm run qa:headings` — PASS; 165 public pages.
+- `npm run qa` — PASS; zero errors and warnings.
+- `npm run build` — PASS; 170 generated documents, 165 indexable pages and 37
+  redirects.
+- Local profile browser check — verifies one H1, stable canonical, no
+  horizontal overflow at 390px and 1440px, accessible portrait fallback and
+  keyboard focus on the contact link. No external requests or submissions.
+- `git diff --check` — PASS.
+
+The following remain pending clinic review: degree-awarding institution and
+exact degree title, Cardiff qualification, all memberships and affiliations,
+all training records, all six recognition records, career and organization
+relationships, current roles, service involvement, mission/vision wording and
+portrait identity/usage approval. No deployment or publication was performed.
+
 ## Privacy, security and indexing baseline
 
 Policy sources are declared in `build/extra-pages.js` and generated through
@@ -399,3 +574,268 @@ Owner/legal review remains required for the operator identity, consent wording,
 legal basis, cross-jurisdiction privacy obligations, retention schedule,
 inbox/storage deletion and correction workflow, administrator access policy,
 published contact details, and whether policy pages should remain noindex.
+
+## Heading and landmark recheck
+
+The source-rendered doctor pages had a reproduced nested-landmark issue:
+`build/quantum-health.js` wrapped profile content in an inner `<main>` even
+though the shared template already provides `main#main`. The inner wrappers
+are now neutral `<div class="qh">` containers. No heading text, clinical
+content, URL, branding or visual style was changed.
+
+`build/heading-accessibility-qa.js` now explicitly rejects multiple main
+landmarks and nested main elements, in addition to its existing checks for one
+H1, heading progression, duplicate IDs and the skip-link target.
+
+Evidence:
+
+- `npm run build` — PASS; 170 generated documents, 165 indexable pages.
+- `npm run qa:headings` — PASS; all 165 public pages have one main landmark,
+  one H1, no nested main, no duplicate IDs and no heading-level jumps.
+- `npm run qa` — PASS; image, link, asset and restructure checks report zero
+  errors and warnings.
+- `npm run qa:content-sections`, `npm run qa:vikas`, `npm run qa:references`
+  and `npm run qa:policy-security` — PASS.
+- `npm run qa:interactions` — partial; representative interaction checks
+  passed at 320, 375, 390, 430 and 768 pixels, then the existing script timed
+  out in a later `waitForFunction` check. No form submission occurred.
+- `git diff --check` — PASS.
+
+Manual assistive-technology testing remains required for screen-reader
+landmark announcements, heading navigation, browser zoom at 200%, and
+keyboard-only review across representative pages. No deployment or publishing
+was performed.
+
+## Surgical content verification
+
+The surgical source remains distributed across `build/content.js`,
+`build/surgical-subpages-content.js`, `build/surgical-subpages.js`,
+`build/expanded-content.js` and the research-library modules. The generated
+content currently covers 58 surgical routes grouped across augmentation,
+implants, fat transfer, lift, revision, reduction, chest surgery and filler
+removal.
+
+The previously flagged implant revision headline (`as high as 36%`) is absent
+from the implant and safety pages. Current copy instead says that published
+revision rates vary by device, patient group, definition and follow-up, and
+does not predict an individual result. The American Core rupture statement is
+qualified to its study population and 10-year follow-up. US FDA/ASPS material
+is labelled as US guidance and is not presented as India-specific clinical
+advice.
+
+The source content retains appropriate limits: no guaranteed cup size or fat
+retention, fat transfer is described as variable and often modest, implants
+are not lifetime devices, lift surgery is distinguished from added volume,
+filler removal is not universally complete, and warning-sign pages direct
+urgent cases to emergency care rather than the enquiry form.
+
+New regression assertions in `build/surgical-content-qa.js` cover those
+boundaries, source/jurisdiction labelling, required route groups and key
+augmentation, implant, fat-transfer and revision sections.
+
+Evidence:
+
+- `npm run qa:surgical-content` — PASS; 58 surgical routes and eight groups.
+- `npm run qa:references` — PASS; 12 datasets, 1,998 source URLs, 207 internal
+  pages and 1,293 internal fragments checked.
+- `npm run qa:headings` — PASS; 165 public pages.
+- `npm run qa` — PASS; zero image, link, asset or restructure errors.
+- `git diff --check` — PASS.
+
+Clinical review remains required for current Indian device rules, anaesthesia
+pathways, monitoring intervals, exact complication/revision rates, quoted
+ASPS/FDA statistics, costs, and any clinic-specific procedure, outcome or
+facility claims. No external sources were fetched as part of this review, and
+no deployment or publishing occurred.
+
+## Research and citation recheck
+
+The FDA replacement is already present in the source dataset and generated
+References/Research output: `Breast Implant Surgery`
+(`https://www.fda.gov/medical-devices/breast-implants/breast-implant-surgery`).
+The official FDA page was opened read-only with a bounded request and returned
+the expected surgery, consultation, mesh and patient-question sections. The
+site keeps the source title and the U.S. jurisdiction explicit.
+
+`build/reference-qa.js` now verifies that the replacement FDA URL and title
+appear on both `/references/` and `/research/`, in addition to checking source
+metadata dates, URL schemes, duplicate identifiers, required FDA dataset URLs,
+internal routes and fragments. Checks remain deterministic and do not depend
+on external availability.
+
+The historical link inventory was not present in the repository. Its reported
+13 errors, 37 intentionally skipped links and inaccessible `sexarchive.info`
+result therefore remain unconfirmed. No access controls were bypassed. PubMed
+search-count reproducibility remains unresolved because no saved export or
+record-ID list is available; the public copy does not assert the unsupported
+“77 unique records” count.
+
+Evidence:
+
+- `npm run build` — PASS; 170 generated documents, 165 indexable pages.
+- `npm run qa:references` — PASS; 12 datasets, 1,998 source URLs, 207 internal
+  pages and 1,293 fragments.
+- `npm run qa:routes` — PASS; 169 registry routes, 165 sitemap routes and zero
+  failures.
+- `npm run qa` — PASS; zero image, link, asset or restructure errors.
+- `npm run qa:nonsurgical-content` and `npm run qa:surgical-content` — PASS.
+- `git diff --check` — PASS.
+
+DOI/PMID title matching, source freshness, security challenges, the
+intentionally skipped external links, and clinician review of summarized
+clinical findings remain unresolved manual checks. No deployment, publishing,
+enquiry or external delivery occurred.
+
+## Non-surgical content and draft-label recheck
+
+The non-surgical source currently maps 57 `/non-surgical/` routes through
+`build/content.js`, `build/nonsurgical-subpages-content.js`,
+`build/nonsurgical-subpages-elaborations.js`, `build/batch4-subpages.js` and
+related source modules. The four previously flagged labels are now
+patient-facing in source and output:
+
+- “What to clarify before considering threads”
+- “What to clarify about mono threads”
+- “What to consider with PRP”
+- “What to clarify about biostimulators”
+
+`build/nonsurgical-content-qa.js` now checks both `build/content.js` and
+generated HTML for those headings and rejects the former editorial
+instruction/internal-note/TODO patterns. The runtime CMS API was checked
+read-only for all four routes: no overlay was returned, so the source render
+remains authoritative for this check. No CMS content was overwritten.
+
+The reviewed copy keeps evidence boundaries: threads and PRP are not presented
+as proven breast-enlargement methods; filler and biostimulator uses are
+product- and jurisdiction-specific; regenerative medicine is separated from
+established care; unsafe injections direct urgent concerns to clinical or
+emergency care; and no enquiry form is presented as emergency care.
+
+Evidence:
+
+- `npm run build` — PASS; 170 generated documents, 165 indexable pages.
+- `npm run qa:nonsurgical-content` — PASS; 57 routes and four corrected labels.
+- `npm run qa:references` — PASS; 12 datasets, 1,998 source URLs, 207 internal
+  pages and 1,293 internal fragments checked.
+- `npm run qa:headings` — PASS; 165 public pages.
+- `npm run qa` — PASS; zero image, link, asset or restructure errors.
+- `npm run qa:contact` — PASS using synthetic values and mocked delivery.
+- `git diff --check` — PASS.
+
+Clinician review remains required for current regulatory approvals by product,
+use and country; PRP, thread, filler, PLLA, biostimulator and stem-cell
+evidence; screening implications; numerical claims; and any clinic-specific
+availability or treatment statement. No deployment, publishing, enquiry or
+external delivery occurred.
+
+## Privacy, security and indexing recheck
+
+The four policy routes are generated by `build/extra-pages.js` and remain
+directly reachable but `noindex, nofollow`: `/privacy-policy/`,
+`/cookie-policy/`, `/terms-of-use/` and `/medical-disclaimer/`. They are
+excluded from the sitemap, linked in the shared footer, and use the configured
+canonical host. `/admin` and `/api/` remain disallowed in `robots.txt`;
+redirects and assets are excluded from the sitemap.
+
+The privacy notice matches the contact contract: the form collects the
+rendered name, email, country code and phone, preferred country and branch,
+topic, optional date/time, message and consent. It warns not to submit medical
+records, symptoms, test results or images. Stored enquiries are intended for
+authorised administrators; the implementation does not invent a deletion
+period. Storage and email have separate configuration and retention behavior.
+The consent checkbox is not preselected and server validation requires it.
+
+Synthetic security QA confirms unauthenticated enquiry reads and deletes return
+401, failed storage does not report success, stored-but-email-failed returns
+`storage: "stored"` with `delivery: "delivery-failed"`, and response headers
+include `Cache-Control: no-store` and `X-Content-Type-Options: nosniff`.
+Origin validation, request-size limits, rate limiting, validation and mocked
+delivery are covered by the contact QA suite. The limiter is process-local and
+may not provide shared protection across multiple serverless instances.
+
+The live clinic sitemap and robots file were checked read-only: sitemap URLs
+use `https://www.breastenlargementclinic.co.in/`, with no fallback host
+observed; robots points to the clinic-domain sitemap and disallows `/admin`
+and `/api/`. The live CMS privacy request returned no page overlay. The
+deployment revision and environment configuration remain unavailable.
+
+Security finding: an ignored, untracked `.env.local` exists in the workspace
+and contains credential-shaped environment values. No values are reproduced
+here and none were printed. It is not tracked by Git or included in generated
+output, but the owner should remove the local file when no longer needed and
+rotate any values that may have been exposed.
+
+Evidence:
+
+- `npm run qa:policy-security` — PASS; four policy routes, 165 public footer
+  pages, 37 redirects and two unauthorized-admin cases.
+- `npm run qa:contact` — PASS; synthetic validation, security and mocked
+  delivery cases.
+- `npm run qa:routes` — PASS; 169 registry routes, 165 sitemap routes and zero
+  failures.
+- `npm run qa` — PASS; zero image, link, asset or restructure errors.
+- `git diff --check` — PASS.
+
+Owner/legal review remains required for operator identity, consent wording,
+legal basis, retention/deletion workflow, administrator access policy,
+published contact details, policy indexing, production environment variables,
+and whether the four policy pages should remain excluded from search indexing.
+
+## Regression and release-readiness recheck
+
+Working tree review: the branch is
+`review/restore-image-quality-and-secure-media` at `fa2f6184`; existing
+uncommitted profile, contact, directory, heading, content and reference work
+was preserved. No reset, deploy, publish or CMS write was performed.
+
+Release scope is limited to source safeguards and deterministic QA:
+publication-status filtering for the Dr. Vikas profile, safe directory and
+location rendering, non-surgical and surgical draft-label checks, citation
+checks, policy/security checks, and generated static output. Stable routes and
+branding remain unchanged.
+
+Deterministic release evidence:
+
+- `npm run build` — PASS; 170 generated documents, 165 indexable pages and 37
+  redirects.
+- `npm run qa` — PASS; image registry, internal links/assets and restructure
+  checks report zero errors and warnings.
+- `npm run qa:routes` — PASS; 169 registry routes, 165 sitemap routes, four
+  policy routes and zero failures. The route report records 1,420 expected
+  external-target warnings as unconfirmed.
+- `npm run qa:contact` — PASS; all 21 displayed topics, unknown topics,
+  malformed requests, validation, origin, size, headers and mocked delivery.
+- `npm run qa:policy-security` — PASS; policy indexing/footer/canonical checks,
+  sitemap privacy checks, authorization boundaries and synthetic storage/email.
+- `npm run qa:vikas` — PASS; draft/pending recognition and milestone records
+  remain absent from public HTML/schema.
+- `npm run qa:content-sections` — PASS; ten doctors, four locations, 16 gallery
+  items, category filters and ten blog articles.
+- `npm run qa:nonsurgical-content` — PASS; 57 routes and four patient-facing
+  label safeguards.
+- `npm run qa:surgical-content` — PASS; 58 routes and eight surgical groups.
+- `npm run qa:references` — PASS; 12 datasets, 1,998 source URLs and internal
+  route/fragment checks.
+- `npm run qa:headings` — PASS; 165 public pages with one H1/main and no nested
+  main landmarks or heading jumps.
+- `git diff --check` — PASS.
+
+Browser/performance limitations:
+
+- `npm run qa:responsive -- --allow-desktop-cover` — FAIL at
+  `/non-surgical/what-is-prp/` with Chrome `ERR_INSUFFICIENT_RESOURCES`;
+  no content assertion was reported.
+- `npm run qa:interactions` — representative checks passed at 320, 375, 390,
+  430 and 768 pixels, then the existing wait-for-function check timed out.
+- `npm run qa:preserve` — default heap failed with JavaScript out-of-memory;
+  rerunning with a 4 GB heap failed with an ArrayBuffer allocation error.
+  These are environment/tooling failures, not release acceptance evidence.
+
+Release blockers remain owner decisions: canonical host/source `SITE_URL`
+parity, historical audit inputs, clinic/clinician verification of medical and
+doctor claims, external-link uncertainties, production environment and CMS
+configuration, policy indexing, legal wording/retention, and the ignored local
+`.env.local` credential exposure requiring rotation. The live deployment SHA
+and CMS overlay version were not exposed. A rollback should restore the
+previous verified deployment revision through the deployment provider; no new
+revision was published in this session.

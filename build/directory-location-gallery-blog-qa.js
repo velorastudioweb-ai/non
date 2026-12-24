@@ -29,9 +29,23 @@ for (const doctor of doctors) {
 }
 assert(directory.includes('Dr. Sunitha Devaraj'));
 assert(directory.includes('There is no separate public profile route for this listing.'));
+assert(!directory.includes('href="/leadership/dr-sunitha-devaraj/"'), 'Sunitha must retain the honest no-separate-route label');
 assert(directory.includes('This educational directory does not confirm current specialty'));
 assert(!directory.includes('qh-doctor-card__status'), 'Repeated directory notice should be replaced by one introduction');
 assert(directory.includes('href="/contact/"'));
+for (const doctor of doctors.filter((doctor) => !doctor.portrait)) {
+  assert(directory.includes(`Portrait not available for ${doctor.name}`), 'Missing neutral portrait fallback: ' + doctor.name);
+}
+for (const doctor of doctors.filter((doctor) => doctor.portrait)) {
+  assert(directory.includes(`alt="${doctor.name}"`), 'Portrait alt text does not match approved name: ' + doctor.name);
+  const portraitStem = path.basename(doctor.portrait.src, path.extname(doctor.portrait.src));
+  assert(directory.includes(portraitStem), 'Approved portrait is missing: ' + doctor.name);
+}
+for (const doctor of doctors) {
+  for (const claim of [doctor.designation, ...(doctor.qualifications || []), ...(doctor.specialisations || [])]) {
+    if (claim) assert(!directory.includes(claim), 'Unsupported directory claim remains public: ' + claim);
+  }
+}
 
 assert.equal(locations.length, 4, 'Expected four location records');
 for (const location of locations) {
@@ -56,6 +70,9 @@ for (const item of galleryItems) {
 }
 const categories = new Set(galleryItems.map((item) => item.category));
 assert(categories.has('Clinic Gallery') && categories.has('Awards and Recognition'));
+for (const category of categories) {
+  assert(galleryItems.some((item) => item.category === category), 'Gallery category has no source item: ' + category);
+}
 for (const item of galleryItems.filter((item) => item.kind === 'image')) {
   const local = path.join(__dirname, '..', 'public', decodeURIComponent(item.src).replace(/^\//, ''));
   assert(fs.existsSync(local), 'Gallery image source missing: ' + item.src);

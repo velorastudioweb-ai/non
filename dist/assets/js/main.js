@@ -487,7 +487,13 @@
     setStatus('err',message || 'We could not send your enquiry right now. Please try again or email ' + fallbackEmail + '.');
    return;
   }
-  setStatus('ok','Thank you — your enquiry has been received. The team will follow up using the contact details you provided.');
+   var successMessage = 'Thank you — your enquiry has been received. The team will follow up using the contact details you provided.';
+   if (result.body && result.body.storage === 'stored' && result.body.delivery === 'pending-email-configuration') {
+    successMessage = 'Your enquiry has been received and stored securely. Email notification is not configured on this deployment; the team must review the stored enquiry.';
+   } else if (result.body && result.body.storage === 'stored' && result.body.delivery === 'delivery-failed') {
+    successMessage = 'Your enquiry has been received and stored securely, but email notification failed. The team must review the stored enquiry.';
+   }
+   setStatus('ok',successMessage);
  form.reset();
  })
  .catch(function (){

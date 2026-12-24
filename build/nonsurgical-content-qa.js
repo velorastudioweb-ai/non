@@ -10,6 +10,7 @@ const path = require('path');
 const { allPages } = require('./structure');
 
 const dist = path.join(__dirname, '..', 'dist');
+const source = fs.readFileSync(path.join(__dirname, 'content.js'), 'utf8');
 const read = (route) => fs.readFileSync(
   path.join(dist, route.replace(/^\//, ''), 'index.html'),
   'utf8'
@@ -40,7 +41,9 @@ for (const [route, heading] of Object.entries(four)) {
   const body = visibleText(html);
   assert(body.includes(heading), `Patient-facing heading missing on ${route}`);
   assert(!/what this page should|editorial draft|internal note|TODO/i.test(body), `Editorial instruction remains on ${route}`);
+  assert(source.includes(`heading: '${heading}'`), `Source heading missing on ${route}`);
 }
+assert(!/what this page should|editorial draft|internal note|TODO/i.test(source), 'Editorial instruction remains in non-surgical source');
 
 for (const route of routes) {
   const body = visibleText(read(route));

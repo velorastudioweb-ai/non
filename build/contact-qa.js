@@ -88,6 +88,9 @@ async function main() {
   const renderedTopics = [...topicSelect.matchAll(/<option value="([^"]+)">([^<]+)<\/option>/g)]
     .map((match) => match[1])
     .filter((value) => value !== '');
+  assert(/<form[^>]+method="post"[^>]+action="\/api\/contact"/.test(contactHtml), 'Contact form must use a POST action');
+  assert(contactHtml.includes('JavaScript is unavailable') && contactHtml.includes('secure POST'), 'No-script fallback must explain secure POST behavior');
+  assert(!/<form[^>]+action="[^"]*\?/.test(contactHtml), 'Contact form action must not contain a query string');
   assert.deepEqual(renderedTopics, appointmentTopics, 'Rendered topics must match the shared definition');
 
   for (const topic of appointmentTopics) {
@@ -127,6 +130,21 @@ async function main() {
   assert.equal(fetchCalls.length, 1);
   assert.equal(fetchCalls[0].url, 'https://mock-kv.invalid');
 
+  fetchCalls = [];
+  global.fetch = async (url) => ({
+    ok: String(url) === 'https://mock-kv.invalid',
+    json: async () => ({})
+  });
+  result = await call(validInput(), {}, {
+    KV_REST_API_URL: 'https://mock-kv.invalid',
+    KV_REST_API_TOKEN: 'mock-kv-token',
+    RESEND_API_KEY: 'mock-resend-key'
+  });
+  assert.equal(result.status, 200);
+  assert.equal(result.body.storage, 'stored');
+  assert.equal(result.body.delivery, 'delivery-failed');
+  assert(!JSON.stringify(result.body).includes('Synthetic QA User'));
+
   global.fetch = async () => ({ ok: false, json: async () => ({}) });
   result = await call(validInput(), {}, { RESEND_API_KEY: 'mock-resend-key' });
   assert.equal(result.status, 502);
@@ -156,7 +174,7 @@ async function main() {
     renderedTopics: renderedTopics.length,
     topicsValidated: appointmentTopics.length,
     validationCases: 12,
-    deliveryCases: 4,
+    deliveryCases: 5,
     requestSafetyCases: 6,
     result: 'PASS'
   }, null, 2));

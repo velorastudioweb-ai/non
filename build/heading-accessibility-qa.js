@@ -27,7 +27,10 @@ for (const file of pages) {
   if (/<meta name="robots" content="noindex/.test(html)) continue;
   publicPages++;
   const route = '/' + path.relative(dist, file).replace(/\\/g, '/').replace(/\/index\.html$/, '');
+  const mainLandmarks = html.match(/<main\b/gi) || [];
+  if (mainLandmarks.length !== 1) failures.push(`${route}: expected one main landmark, found ${mainLandmarks.length}`);
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || '';
+  if (/<main\b/i.test(main)) failures.push(`${route}: nested main landmark`);
   const headings = [...main.matchAll(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi)]
     .map((match) => ({ level: Number(match[1]), text: strip(match[2]) }));
   const h1 = headings.filter((heading) => heading.level === 1);

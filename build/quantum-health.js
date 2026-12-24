@@ -79,7 +79,7 @@ const vikasProfile = {
   title:'Professional profile',
   biography:[
     'This page provides a concise reference profile for Dr. Vikas Singh. It is published by Quantum Health and is not a substitute for a clinical consultation.',
-    'Education, affiliations, awards, career roles and practitioner involvement are being confirmed with the clinic and are not stated here as verified facts.'
+    'The details below are transcribed from supplied/reference material. Education, affiliations, awards, career roles, services and practitioner involvement require confirmation with Quantum Health and the relevant awarding or professional bodies.'
   ],
   reference:'https://drvikassingh.co.in'
 };
@@ -118,7 +118,7 @@ function page(url, title, description, body) {
     seoTitle: title + ' | Quantum Health',
     seoDescription: description,
     showBanner: false,
-    blocks: [{ type: 'prose', wide: url === '/doctors/dr-vikas-singh/', html: `<main class="qh"><div class="qh-wrap">${body}</div></main>` }]
+    blocks: [{ type: 'prose', wide: url === '/doctors/dr-vikas-singh/', html: `<div class="qh"><div class="qh-wrap">${body}</div></div>` }]
   };
 }
 const directoryBody=`<header class="qh-hero"><p class="eyebrow">AESTHETICS | REGENERATIVE | WELLNESS</p><h1>MEET OUR DOCTORS</h1><p class="pink">EXPERTISE. EXPERIENCE. EXCEPTIONAL CARE.</p><h2>LOOK BETTER<br>FEEL SEXIER<br>BE MORE CONFIDENT</h2><h2>A GLOBAL TEAM FOR A BEAUTIFUL, HEALTHIER YOU</h2><p>Beauty • Science • Longevity</p><p>SCIENCE • ARTISTRY • CARE</p></header>${section('Doctors',`<div class="qh-grid">${doctors.map(profileCard).join('')}</div>`)}${section('Executive Leadership',`<div class="qh-grid"><article class="qh-card"><div class="qh-portrait${doctorPortraits.sunitha ? '' : ' qh-portrait--initials'}" role="img" aria-label="${doctorPortraits.sunitha ? 'Dr. Sunitha Devaraj' : 'Professional portrait pending for Dr. Sunitha Devaraj'}">${doctorPortraits.sunitha ? `<img class="qh-portrait-image" src="${doctorPortraits.sunitha.src}" alt="Portrait of Dr. Sunitha Devaraj" width="${doctorPortraits.sunitha.width}" height="${doctorPortraits.sunitha.height}" loading="lazy" decoding="async">` : `<span aria-hidden="true">SD</span>`}</div><h3>DR. SUNITHA DEVARAJ</h3><p>EXECUTIVE DIRECTOR — QUANTUM HEALTH</p><p>CLINICAL NUTRITIONIST | DIETICIAN · AESTHETICS & REGENERATIVE MEDICINE EXPERT · ANTI-AGING & LONGEVITY SPECIALIST</p><div class="qh-actions"><a class="qh-btn" href="/leadership/dr-sunitha-devaraj/">View Profile</a><a class="qh-btn secondary" href="/contact/">Book Consultation</a></div></article></div>`)}${section('Core Values',`<div class="qh-tags">${['AESTHETIC EXCELLENCE','REGENERATIVE MEDICINE','NATURAL RESULTS','SAFE & TRUSTED CARE','GLOBAL STANDARDS','MULTIDISCIPLINARY EXPERTISE','PERSONALISED TREATMENTS','ADVANCED TECHNOLOGY','NATURAL BEAUTY','LONG-TERM WELLNESS'].map(x=>`<span>${x}</span>`).join('')}</div>`)}${section('Closing Statement',`<p class="qh-quote">“A Team of Experts, United by a Shared Vision — To Help You Look Better, Feel Healthier and Live More Confidently.”</p>`)} `;
@@ -134,7 +134,7 @@ const vPublished = vikasData.published;
 const vCard = (title, body) => `<article class="qh-card qh-enhanced-card"><h3>${esc(title)}</h3>${body}</article>`;
 
 function vTimeline() {
-  const items = vikasData.careerMilestones.map((m) =>
+  const items = vPublished(vikasData.careerMilestones).map((m) =>
     `<li class="qh-timeline__item"><span class="qh-timeline__year">${esc(m.year || 'Undated')}</span><div><h3>${esc(m.title)}</h3><p>${esc(m.description)}</p><p class="qh-timeline__category">${esc(m.category)}</p></div></li>`
   ).join('');
   return `<ol class="qh-timeline">${items}</ol>`;
@@ -148,7 +148,7 @@ function vVentures() {
 }
 
 function vAwards() {
-  return `<div class="qh-grid">${vikasData.recognitions.map((award) =>
+  return `<div class="qh-grid">${vPublished(vikasData.recognitions).map((award) =>
     vCard(award.title, `<p class="qh-card__meta">${[award.awarding_organization, award.year].filter(Boolean).map(esc).join(' · ')}</p>`)
   ).join('')}</div>`;
 }
@@ -214,15 +214,16 @@ function vApprovedInstitutionalContributions() {
 const vEnhancedSections = '';
 
 function vikasBody(){
-  const about=section('About Dr. Vikas Singh',`${vikasProfile.biography.map(p=>`<p>${esc(p)}</p>`).join('')}`);
-  const education=section('Education',`<p>Education and degree-awarding institutions are pending documentary confirmation and are not published as verified credentials.</p>`);
-  const memberships=section('Memberships and affiliations',`<p>Membership names and current status are pending confirmation. No membership is presented as current here.</p>`);
-  const certifications=section('Certifications and participation',`<h3>Training and certificates</h3><p>Training records, product-course names and awarding institutions are pending exact-credential confirmation. Product training is not presented as professional accreditation.</p><h3>Professional participation</h3><p>Conference attendance and professional participation records are pending confirmation.</p>`);
-  const career=section('Career and organizations',`<p>Career dates, founding dates, organization relationships and current leadership roles are pending confirmation. No CEO, founder or other leadership title is published here.</p>`);
-  const awards=section('Awards and recognition',`<p>Award names, years and awarding bodies are pending primary-record confirmation. No award details are published here.</p>`);
-  const services=section('Services',`<p><strong>Clinic services listed in the supplied source:</strong> The following are a source-level inventory, not a verified list of procedures performed by Dr. Singh. Practitioner involvement, suitability and current availability must be confirmed directly with Quantum Health.</p><div class="qh-grid">${vikasServices.map((service)=>vCard(service, '<p>Clinic-level source listing only; not a doctor-specific claim.</p>')).join('')}</div>`);
+  const pendingNote = '<p class="qh-note">This information requires confirmation from Quantum Health and the relevant awarding, educational or professional body before it can be published as a public credential or claim.</p>';
+  const about=section('About Dr. Vikas Singh',`<p>${esc(vikasProfile.biography[0])}</p>${pendingNote}`);
+  const education=section('Education',`<p>Degree titles, awarding institutions and the Clinical Dermatology record are not published until documentary confirmation is supplied.</p>`);
+  const memberships=section('Memberships and affiliations',`<p>Membership names, official organization names and current or historical status are not published until confirmed by the relevant organizations.</p>`);
+  const certifications=section('Certifications and participation',`<h3>Certifications and training</h3><p>Product training and course records are not published as credentials until the exact wording, provider and evidence are confirmed. Product training is not professional accreditation.</p><h3>Professional participation</h3><p>Conference attendance and professional participation records are not published until independently confirmed.</p>`);
+  const career=section('Career and organizations',`<p>Career dates, organization relationships, founding dates and current leadership roles are not published until confirmed by the clinic. No CEO, founder or other leadership title is asserted here.</p>`);
+  const awards=section('Awards and recognition',`<p>Award names, awarding bodies, dates and media evidence are not published until verified against primary records.</p>`);
+  const services=section('Services',`<p>Clinic service availability and Dr. Singh’s involvement in any procedure require direct confirmation with Quantum Health. No doctor-specific service list, outcome claim or availability claim is published here.</p>`);
   const internalLinks=section('Related educational resources',`<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article><article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article><article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>`);
-  const heroPortrait = `<div class="qh-portrait qh-portrait--initials qh-vikas-profile-placeholder" role="img" aria-label="Approved portrait not available for Dr. Vikas Singh"><span aria-hidden="true">VS</span></div>`;
+  const heroPortrait = `<div class="qh-portrait qh-portrait--initials qh-vikas-profile-placeholder" role="img" aria-label="Portrait of Dr. Vikas Singh not available"><span aria-hidden="true">VS</span></div>`;
   return `<header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><h1>DR. VIKAS SINGH</h1><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.professionalTitle)}</p><p class="qh-vikas-hero__intro">${esc(vikasProfile.biography[0])}</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${about}${education}${memberships}${certifications}${career}${awards}${services}${internalLinks}`;
 }
 const profilePages=doctors.map(d=>{const body=`<header class="qh-hero">${portrait(d,true)}<h1>${esc(d.name)}</h1><p>This profile is part of an educational directory. Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.</p></header><div class="qh-actions"><a class="qh-btn" href="/contact/">Contact the team to confirm current information</a></div>`;return page(d.profileUrl, d.name, 'Educational directory profile for '+d.name+'. Current details require confirmation with the clinic team.',body);});
@@ -241,7 +242,7 @@ if (vikasPage) {
     { '@context': 'https://schema.org', '@type': 'Physician', name: 'Dr. Vikas Singh', url: site.url + '/doctors/dr-vikas-singh/', description: 'Professional profile of Dr. Vikas Singh.' },
     { '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Dr. Vikas Singh', url: site.url + '/doctors/dr-vikas-singh/' }
   ];
-  vikasPage.blocks[0].html = `<main class="qh"><div class="qh-wrap">${vikasBody()}</div></main>`;
+  vikasPage.blocks[0].html = `<div class="qh"><div class="qh-wrap">${vikasBody()}</div></div>`;
 }
 const pages=[page('/meet-doctors/','Meet Doctors','Meet the Quantum Health doctors and executive leadership team, with supplied profiles, qualifications, experience and consultation locations.',directoryBody),...profilePages,page('/leadership/dr-sunitha-devaraj/','Dr. Sunitha Devaraj — Executive Director','Executive Director of Quantum Health: nutrition, aesthetics, regenerative medicine and longevity.',sunithaBody)];
 module.exports={doctors,sunitha,alisha,vikasProfile,pages,doctorPortraits};

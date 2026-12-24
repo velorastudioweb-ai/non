@@ -62,6 +62,26 @@ assert(text(readPage('/surgical/breast-filler-removal/permanent-unknown/')).toLo
 const warningSigns = text(readPage('/surgical/breast-surgery-warning-signs/'));
 assert(warningSigns.includes('Seek emergency care'));
 assert(warningSigns.includes('A prompt call is better than waiting'));
+assert(!warningSigns.includes('submit an enquiry') && !warningSigns.includes('appointment form'), 'Warning-sign page must not imply the enquiry form handles emergencies');
+
+const fatTransfer = text(readPage('/surgical/fat-transfer-breast-augmentation/'));
+assert(fatTransfer.includes('proportion that remains over time, vary'));
+assert(fatTransfer.includes('more than one procedure may be needed'));
+assert(fatTransfer.includes('relatively small increase'));
+
+const revision = text(readPage('/surgical/breast-revision/'));
+assert(revision.includes('not lifetime devices'));
+assert(revision.includes('capsular contracture'));
+assert(revision.includes('implant exchange') && revision.includes('removal'));
+
+const implantChoice = text(readPage('/surgical/silicone-vs-saline-implants/'));
+assert(implantChoice.includes('US FDA') && implantChoice.includes('Ask your surgeon what is recommended where you live'));
+assert(implantChoice.includes('silicone elastomer shell'));
+
+assert(augmentation.includes('American Society of Plastic Surgeons'));
+assert(augmentation.includes('United States practice and regulation'));
+assert(augmentation.includes('does not replace assessment'));
+assert(!augmentation.includes('guarantee a specific cup size'));
 
 const source = fs.readFileSync(path.join(root, 'build', 'surgical-subpages-content.js'), 'utf8');
 assert(source.includes('draft for clinician review'));

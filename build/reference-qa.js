@@ -62,6 +62,13 @@ const fda = JSON.parse(fs.readFileSync(path.join(dataDir, 'fda-breast-enlargemen
 const fdaUrls = new Set([fda.sourceUrl, ...(fda.documents || []).map((doc) => doc.url)]);
 for (const url of expectedFda) assert(fdaUrls.has(url), `Required FDA URL missing: ${url}`);
 assert(!JSON.stringify(datasets).includes('periodic-safety-update-reports-breast-implants'));
+for (const route of ['/references/', '/research/']) {
+  const file = path.join(dist, route.replace(/^\//, ''), 'index.html');
+  const html = fs.readFileSync(file, 'utf8');
+  assert(html.includes('https://www.fda.gov/medical-devices/breast-implants/breast-implant-surgery'),
+    `FDA Breast Implant Surgery citation missing from ${route}`);
+  assert(html.includes('Breast Implant Surgery'), `FDA citation title missing from ${route}`);
+}
 
 const routes = new Set(allPages.map((page) => page.url).concat(redirects.map((redirect) => redirect.from)));
 const htmlFiles = [];

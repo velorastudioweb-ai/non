@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T08:56:34.869Z",
+ "generatedAt": "2026-12-24T13:25:26.443Z",
  "findings": [
   {
    "page": "/blogs/",
@@ -8,6 +8,11 @@
   },
   {
    "page": "/contact/",
+   "pattern": "placeholder-token",
+   "count": 1
+  },
+  {
+   "page": "/doctors/dr-vikas-singh/",
    "pattern": "placeholder-token",
    "count": 1
   },

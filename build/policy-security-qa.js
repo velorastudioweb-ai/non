@@ -54,11 +54,17 @@ for (const route of policies) {
     html.includes('Terms of use') && html.includes('Medical disclaimer'), `Policy footer links missing: ${route}`);
 }
 const sitemap = fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8');
+const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+assert.equal(new Set(sitemapUrls).size, sitemapUrls.length, 'Sitemap contains duplicate URLs');
+assert(!sitemapUrls.some((url) => /\/(?:admin|api|assets)(?:\/|$)/.test(new URL(url).pathname)), 'Private or asset path entered sitemap');
 for (const route of policies) assert(!sitemap.includes(site.url + route), `Noindex policy entered sitemap: ${route}`);
 assert(sitemap.includes(site.url + '/surgical-breast-enlargement/'));
 assert(!sitemap.includes(site.url + '/surgical-breast-enhancement/'));
 assert(fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8').includes('Disallow: /admin'));
 assert(fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8').includes('Disallow: /api/'));
+const contactPage = readRoute('/contact/');
+assert(/<input id="cf-consent"[^>]*type="checkbox"[^>]*required(?![^>]*checked)/.test(contactPage),
+  'Consent checkbox must be required and not preselected');
 
 const publicPages = allPages.filter((page) => !page.noindex);
 for (const page of publicPages) {
