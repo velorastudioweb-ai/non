@@ -35,6 +35,13 @@ These are source-reported statements, not independent clinical or credential ver
 - Whether Dr. Singh currently practices or accepts patients at any Quantum Health location, including Hong Kong, Bengaluru, Dubai, Bahrain, Thailand, Qatar, or other cities.
 - Any visiting schedules, consultation dates, clinic roles, or current employer/ hospital affiliations.
 - Source, attribution, event identity, and publication permission for the removed award-event video.
+- The additional owner-review bundle supplied on 2026-12-24: KMC 71830/Bikas
+  Singh identity matching, “over 20 years” experience, Bengaluru base,
+  education and training institutions, AAAM/IAAM/ASLMS/ISHRS/ADISTEM/EFAMS
+  relationships, awards, founder/co-founder roles, and the proposed
+  doctor-specific service list. These remain in `ownerReviewClaims` in
+  `build/vikas-profile-data.js` with `Pending`/`Draft` status and are not
+  rendered into HTML, schema, or the public records export.
 
 ## Deployment
 

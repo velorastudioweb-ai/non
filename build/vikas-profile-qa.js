@@ -21,6 +21,20 @@ for (const title of ['Kosmedixx Clinics', 'Bodyline Clinic', 'Ree Age Clinic',
 for (const id of ['profile-about', 'profile-career', 'profile-focus', 'profile-training', 'profile-recognition']) {
   assert(html.includes('id="' + id + '"') && html.includes('href="#' + id + '"'), 'Broken profile navigation: ' + id);
 }
+
+assert(html.includes('Portrait of Dr. Vikas Singh not available'));
+assert(html.includes('Professional profile'));
+assert(html.includes('Degree titles and awarding institutions are being confirmed'));
+assert(html.includes('Product training does not by itself establish professional accreditation'));
+for (const phrase of [
+  'KMC 71830',
+  'Over 20 years',
+  'Best Cosmetic Physician, South India, 2023',
+  'La Crown Aesthetic',
+  'PG Diploma in Clinical Dermatology'
+]) {
+  assert(!html.includes(phrase), 'Unapproved profile claim remains public: ' + phrase);
+}
 assert(html.includes('Product training does not by itself establish professional accreditation'), 'Missing training qualification');
 assert(html.includes('Portrait of Dr. Vikas Singh not available'), 'Missing neutral portrait fallback');
 assert(!html.includes('AIIMS (Bangalore Medical College'), 'Ambiguous degree wording is public');

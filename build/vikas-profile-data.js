@@ -188,6 +188,94 @@ const articles = [
   record('article-exosomes', { title: 'Emerging exosome research', category: 'Education draft', publication_status: 'Draft' })
 ];
 
+/*
+ * Additional claims supplied for possible profile expansion. These remain an
+ * owner-review bundle because the supplied wording includes reported,
+ * unspecified, or source-dependent assertions. The bundle is deliberately not
+ * rendered and is excluded from the public records export.
+ */
+const ownerReviewClaims = record('owner-review-vikas-additions', {
+  title: 'Additional Dr. Vikas Singh profile claims',
+  verification_status: 'Pending',
+  publication_status: 'Draft',
+  source: 'User-supplied profile additions, 2026-12-24',
+  notes: [
+    'Do not publish without clinic approval and documentary or first-party confirmation.',
+    'Confirm whether “Bikas Singh” on Apollo refers to the same practitioner before using the registration record.',
+    'Confirm exact legal names, roles, dates, issuing bodies, locations and current status.'
+  ],
+  identity: {
+    experience: 'Over 20 years',
+    based_in: 'Bengaluru, India',
+    areas_of_practice: ['Aesthetic Medicine', 'Hair Restoration', 'Cosmetic Dermatology'],
+    medical_registration: 'KMC 71830, listed on Apollo under the spelling Bikas Singh'
+  },
+  education: [
+    { qualification: 'MBBS', institution: 'RGUHS, Bengaluru, according to professional biographies', country: 'India' },
+    { qualification: 'Clinical Dermatology', institution: 'Cardiff University, Wales', country: 'UK' },
+    { qualification: 'PG Diploma in Clinical Dermatology', institution: 'Listed on Apollo; institution needs confirmation', country: null },
+    { qualification: 'Hair Transplant Surgery training', institution: 'ILAMED', country: 'Germany' },
+    { qualification: 'Aesthetic Medicine certification', institution: 'American Academy of Aesthetic Medicine (AAAM), according to listings', country: 'USA' },
+    { qualification: 'Cosmetic Dermatology training', institution: 'International Academy of Aesthetic Medicine, as named in the biography', country: 'USA' }
+  ],
+  certifications: [
+    { title: 'Micro Bio FUE Hair Transplant', organisation: 'ISHRS' },
+    { title: 'Non-Surgical Breast Dermal Filler', organisation: 'AAAM, USA' },
+    { title: 'AAA Stem Cell Therapy', organisation: 'ADISTEM, Australia' },
+    { title: 'Sculptra', organisation: 'Galderma, Switzerland' },
+    { title: 'Hair Transplant Surgery', organisation: 'ILAMED, Germany, according to professional listings' },
+    { title: 'Aesthetic Physician Training', organisation: 'International Academy of Aesthetic Medicine, according to professional listings' }
+  ],
+  training_topics: [
+    'Photodynamic therapy',
+    'Laser lipolysis',
+    'Lipodissolve Ultra and Mesoglow',
+    'Mesotherapy',
+    'Acoustic lipolysis',
+    'Cosmetic injectables',
+    'Dermal fillers',
+    'Fractional lasers',
+    'CO₂ and Er:YAG laser resurfacing',
+    'Chemical peels'
+  ],
+  memberships: [
+    { organisation: 'American Academy of Aesthetic Medicine (AAAM)', relationship: 'Member' },
+    { organisation: 'International Academy of Aesthetic Medicine (IAAM)', relationship: 'Member' },
+    { organisation: 'American Society for Laser Medicine and Surgery (ASLMS)', relationship: 'Fellow member, according to biography' },
+    { organisation: 'International Society of Hair Restoration Surgery (ISHRS)', relationship: 'Listed under memberships in faculty brochure' },
+    { organisation: 'International Medi Spa Association', relationship: 'Listed under memberships in faculty brochure' },
+    { organisation: 'ADISTEM, Australia', relationship: 'Listed under memberships/accreditations in brochure' },
+    { organisation: 'European Federation of Aesthetic Medicine and Surgery (EFAMS)', relationship: 'Co-founder, according to brochure' }
+  ],
+  recognitions: [
+    'Best Cosmetic Physician, South India, 2023',
+    'Global Impact Award in Aesthetic Medicine, India Health Congress',
+    'Rising Star Award in Injectables, WCD',
+    'Elle and Vogue, Top 6 Doctors to Watch feature',
+    'Leadership Award by Times Group and Ministry of Health',
+    'Appointed Medical Advisor, NMC India Cosmetic Guidelines Taskforce'
+  ],
+  organisations: [
+    { organisation: 'Kosmedixx Clinics', role: 'Founder & CEO' },
+    { organisation: 'Kosmedixx Global Aesthetic Institute', role: 'Founder' },
+    { organisation: 'Bodyline Clinic', role: 'Founder' },
+    { organisation: 'Ree Age Clinic', role: 'Founder' },
+    { organisation: 'European Federation of Aesthetic Medicine and Surgery', role: 'Co-founder, according to faculty brochure' },
+    { organisation: 'La Crown Aesthetic', role: 'Co-founder, according to faculty brochure' }
+  ],
+  affiliations: [
+    { organisation: 'European Federation of Aesthetic Medicine and Surgery (EFAMS)', relationship: 'Unspecified role' }
+  ],
+  services: [
+    { category: 'Hair Restoration', treatments: ['Micro Bio FUE', 'DHI hair transplant', 'PRP', 'GFC'] },
+    { category: 'Injectables', treatments: ['Botox', 'dermal fillers'] },
+    { category: 'Skin Treatments', treatments: ['Acne', 'pigmentation', 'scar repair', 'laser rejuvenation'] },
+    { category: 'Facial Treatments', treatments: ['PDO threads', 'HIFU', 'MNRF', 'exosome facial therapy'] },
+    { category: 'Body Treatments', treatments: ['Body contouring', 'double chin reduction'] },
+    { category: 'Other Services', treatments: ['Cosmetic surgery', 'non-surgical breast lift', 'laser hair reduction', 'IV vitamin therapy', 'EECP/ECMR', 'chelation/ozone therapy', 'sexual wellness', 'weight management', 'stem cell anti-ageing therapy'] }
+  ]
+});
+
 const clinicalDepartments = [
   record('dept-hair', { title: 'Hair and scalp health', description: 'Approved hair and scalp education.', publication_status: 'Published' }),
   record('dept-dermatology', { title: 'Dermatology', description: 'Approved dermatology education.', publication_status: 'Published' }),
@@ -285,6 +373,7 @@ module.exports = {
   partners,
   mediaCategories,
   articles,
+  ownerReviewClaims,
   clinicalDepartments,
   mediaApproval,
   awardMediaAssociations,
@@ -301,6 +390,7 @@ module.exports = {
     ...partners,
     ...mediaCategories,
     ...articles,
+    ownerReviewClaims,
     ...clinicalDepartments,
     ...mediaApproval,
     ...awardMediaAssociations
