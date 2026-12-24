@@ -214,17 +214,30 @@ function vApprovedInstitutionalContributions() {
 const vEnhancedSections = '';
 
 function vikasBody(){
-  const pendingNote = '<p class="qh-note">This information requires confirmation from Quantum Health and the relevant awarding, educational or professional body before it can be published as a public credential or claim.</p>';
-  const about=section('About Dr. Vikas Singh',`<p>${esc(vikasProfile.biography[0])}</p>${pendingNote}`);
-  const education=section('Education',`<p>Degree titles, awarding institutions and the Clinical Dermatology record are not published until documentary confirmation is supplied.</p>`);
-  const memberships=section('Memberships and affiliations',`<p>Membership names, official organization names and current or historical status are not published until confirmed by the relevant organizations.</p>`);
-  const certifications=section('Certifications and participation',`<h3>Certifications and training</h3><p>Product training and course records are not published as credentials until the exact wording, provider and evidence are confirmed. Product training is not professional accreditation.</p><h3>Professional participation</h3><p>Conference attendance and professional participation records are not published until independently confirmed.</p>`);
-  const career=section('Career and organizations',`<p>Career dates, organization relationships, founding dates and current leadership roles are not published until confirmed by the clinic. No CEO, founder or other leadership title is asserted here.</p>`);
-  const awards=section('Awards and recognition',`<p>Award names, awarding bodies, dates and media evidence are not published until verified against primary records.</p>`);
-  const services=section('Services',`<p>Clinic service availability and Dr. Singh’s involvement in any procedure require direct confirmation with Quantum Health. No doctor-specific service list, outcome claim or availability claim is published here.</p>`);
-  const internalLinks=section('Related educational resources',`<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article><article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article><article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>`);
+  const about = section('About Dr. Vikas Singh',
+    '<p>Dr. Vikas Singh’s professional website describes him as a cosmetic physician and hair-transplant practitioner and identifies him as the founder of Kosmedixx Clinics.</p>' +
+    '<p>His website describes an interest in aesthetic medicine, hair restoration and professional education. The details below are reported by the reference site and should be confirmed with the relevant institution before being relied on as credentials.</p>');
+  const education = section('Education',
+    '<p>Degree titles and awarding institutions are being confirmed. Contact the clinic for current qualifications and registration details.</p>');
+  const memberships = section('Memberships and affiliations',
+    '<p>The reference site mentions an association with the European Federation of Aesthetic Medicine and Surgery. The exact role and current membership status require confirmation.</p>');
+  const certifications = section('Certifications and participation',
+    '<p>The following training and organization references were supplied for this profile. Course titles, providers and current status require confirmation.</p>' +
+    '<ul class="qh-credential-list"><li>Micro Bio FUE hair transplant — ISHRS</li><li>Non-surgical breast dermal filler — AAAM (USA)</li><li>AAA stem cell therapy — Adistem (Australia)</li><li>Sculptra — Galderma (Switzerland)</li></ul>' +
+    '<p class="qh-note">Product training does not by itself establish professional accreditation or approval for a particular use.</p>');
+  const career = section('Career and organizations',
+    '<p>The reference site reports that Kosmedixx Clinics began in 2005 and identifies Dr. Singh with Bodyline Clinic, Ree Age Clinic and the Kosmedixx Global Aesthetic Institute. Current roles and institutional relationships require confirmation.</p>' +
+    '<h3>Approach to care</h3><p>The reference site describes an emphasis on ethics, transparency, education and individualized care.</p>');
+  const awards = section('Awards and recognition',
+    '<p>The reference site lists the following recognitions and appointment. Awarding bodies, dates and appointment status should be confirmed against primary records.</p>' +
+    '<ul class="qh-credential-list"><li>Best Cosmetic Physician, South India (2023)</li><li>Global Impact Award in Aesthetic Medicine — India Health Congress</li><li>Rising Star Award in Injectables — WCD</li><li>Elle and Vogue feature, “Top 6 Doctors to Watch”</li><li>Leadership Award — Times Group and Ministry of Health</li><li>Reported NMC India Cosmetic Guidelines Taskforce advisory role</li></ul>');
+  const services = section('Areas of practice',
+    '<p>The reference website describes hair transplantation, PRP and GFC hair therapy, skin and aesthetic treatments, fillers and thread procedures. Contact the clinic to confirm current services, practitioner involvement and suitability.</p>');
+  const resources = section('Related educational resources',
+    '<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article><article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article><article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>' +
+    '<p><a href="https://drvikassingh.co.in/about-us/" rel="noopener">Read the reference biography</a></p>');
   const heroPortrait = `<div class="qh-portrait qh-portrait--initials qh-vikas-profile-placeholder" role="img" aria-label="Portrait of Dr. Vikas Singh not available"><span aria-hidden="true">VS</span></div>`;
-  return `<header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><h1>DR. VIKAS SINGH</h1><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.professionalTitle)}</p><p class="qh-vikas-hero__intro">${esc(vikasProfile.biography[0])}</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${about}${education}${memberships}${certifications}${career}${awards}${services}${internalLinks}`;
+  return `<header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><h1>DR. VIKAS SINGH</h1><h2>Professional profile</h2><p class="qh-vikas-hero__intro">Aesthetic medicine and hair restoration</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${about}${education}${memberships}${certifications}${career}${awards}${services}${resources}`;
 }
 const profilePages=doctors.map(d=>{const body=`<header class="qh-hero">${portrait(d,true)}<h1>${esc(d.name)}</h1><p>This profile is part of an educational directory. Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.</p></header><div class="qh-actions"><a class="qh-btn" href="/contact/">Contact the team to confirm current information</a></div>`;return page(d.profileUrl, d.name, 'Educational directory profile for '+d.name+'. Current details require confirmation with the clinic team.',body);});
 const alishaPage = profilePages.find(p => p.url === '/doctors/dr-alisha-khan/');
