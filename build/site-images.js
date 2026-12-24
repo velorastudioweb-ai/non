@@ -88,9 +88,8 @@ const siteImages = Object.freeze({
 });
 
 const doctorPortraits = Object.freeze({
-  // No approved, identity-verified Dr. Vikas Singh portrait is documented.
-  // The profile therefore uses its neutral initials fallback.
-  vikas: null,
+  // Portrait from the professional website, stored locally for reliable delivery.
+  vikas: { src: '/images/doctors/dr-vikas-singh-profile-960.webp', width: 960, height: 1124 },
   surindher: { src: '/images/doctors/dr-surindher-dsa.png', width: 353, height: 317 },
   amod: { src: '/images/doctors/dr-amod-rao.png', width: 268, height: 342 },
   arivazhagan: { src: '/images/doctors/dr-arivazhagan.png', width: 367, height: 348 },
