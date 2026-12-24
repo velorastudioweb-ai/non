@@ -72,7 +72,8 @@ async function main() {
             const box = bounds(img), text = bounds(copy), css = getComputedStyle(img);
             const ratio = img.naturalWidth / img.naturalHeight;
             const art = img.closest('.hero__bg, .page-banner__art');
-            const artDirected = document.body.classList.contains('page-home') && section.classList.contains('hero');
+           const artDirected = (document.body.classList.contains('page-home') && section.classList.contains('hero'))
+             || document.body.classList.contains('page-contact');
             return { src: img.currentSrc, loaded: img.complete && img.naturalWidth > 0, fit: css.objectFit, box, text,
               uncropped: css.objectFit === 'contain' || Math.abs(box.width / box.height - ratio) / ratio < .01,
               separate: box.bottom <= text.top + 1 || text.bottom <= box.top + 1,
@@ -81,7 +82,7 @@ async function main() {
           const broken = [...document.images].filter(visible).filter(img => !img.complete || !img.naturalWidth).map(img => img.currentSrc || img.src);
           const outside = [];
           for (const el of document.querySelectorAll('h1,h2,h3,h4,p,li,label,button,a,img,.card,.container,.hero__inner')) {
-            if (!visible(el) || el.closest('.skip-link, .hp-field, .mobile-nav:not(.is-open), .page-banner__figure')) continue;
+             if (!visible(el) || el.closest('.skip-link, .hp-field, .mobile-nav:not(.is-open), .page-banner__figure, .lightbox, .media-lightbox')) continue;
             let scrollable = false;
             for (let p = el.parentElement; p && p !== document.body; p = p.parentElement) {
               if (['auto', 'scroll'].includes(getComputedStyle(p).overflowX) && p.scrollWidth > p.clientWidth) { scrollable = true; break; }

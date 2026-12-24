@@ -1,0 +1,419 @@
+{
+  "mobile-320": {
+    "vw": 320,
+    "scrollWidth": 320,
+    "bodyScrollWidth": 320,
+    "pageHeight": 21056,
+    "offenders": [],
+    "textOverflow": [],
+    "smallTaps": [
+      {
+        "text": "drvikas090909@gmail.com",
+        "h": 32,
+        "w": 284,
+        "cls": ""
+      },
+      {
+        "text": "+91 9148717036",
+        "h": 32,
+        "w": 284,
+        "cls": ""
+      },
+      {
+        "text": "+91 799619116",
+        "h": 32,
+        "w": 284,
+        "cls": ""
+      },
+      {
+        "text": "+91 9535946916",
+        "h": 32,
+        "w": 284,
+        "cls": ""
+      },
+      {
+        "text": "Crawlers Technologies",
+        "h": 14,
+        "w": 127,
+        "cls": ""
+      }
+    ],
+    "imgProblems": [],
+    "headerH": 71,
+    "heroH": 1360,
+    "navVisible": false,
+    "toggleVisible": true,
+    "h1Size": "35.2px",
+    "errors": []
+  },
+  "mobile-375": {
+    "vw": 375,
+    "scrollWidth": 375,
+    "bodyScrollWidth": 375,
+    "pageHeight": 20079,
+    "offenders": [],
+    "textOverflow": [],
+    "smallTaps": [
+      {
+        "text": "drvikas090909@gmail.com",
+        "h": 32,
+        "w": 339,
+        "cls": ""
+      },
+      {
+        "text": "+91 9148717036",
+        "h": 32,
+        "w": 339,
+        "cls": ""
+      },
+      {
+        "text": "+91 799619116",
+        "h": 32,
+        "w": 339,
+        "cls": ""
+      },
+      {
+        "text": "+91 9535946916",
+        "h": 32,
+        "w": 339,
+        "cls": ""
+      },
+      {
+        "text": "Crawlers Technologies",
+        "h": 14,
+        "w": 127,
+        "cls": ""
+      }
+    ],
+    "imgProblems": [],
+    "headerH": 71,
+    "heroH": 1338,
+    "navVisible": false,
+    "toggleVisible": true,
+    "h1Size": "35.2px",
+    "errors": []
+  },
+  "mobile-390": {
+    "vw": 390,
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "pageHeight": 20152,
+    "offenders": [],
+    "textOverflow": [],
+    "smallTaps": [
+      {
+        "text": "drvikas090909@gmail.com",
+        "h": 32,
+        "w": 354,
+        "cls": ""
+      },
+      {
+        "text": "+91 9148717036",
+        "h": 32,
+        "w": 354,
+        "cls": ""
+      },
+      {
+        "text": "+91 799619116",
+        "h": 32,
+        "w": 354,
+        "cls": ""
+      },
+      {
+        "text": "+91 9535946916",
+        "h": 32,
+        "w": 354,
+        "cls": ""
+      },
+      {
+        "text": "Crawlers Technologies",
+        "h": 14,
+        "w": 127,
+        "cls": ""
+      }
+    ],
+    "imgProblems": [],
+    "headerH": 71,
+    "heroH": 1375,
+    "navVisible": false,
+    "toggleVisible": true,
+    "h1Size": "37.6px",
+    "errors": []
+  },
+  "mobile-430": {
+    "vw": 430,
+    "scrollWidth": 430,
+    "bodyScrollWidth": 430,
+    "pageHeight": 20113,
+    "offenders": [],
+    "textOverflow": [],
+    "smallTaps": [
+      {
+        "text": "drvikas090909@gmail.com",
+        "h": 32,
+        "w": 394,
+        "cls": ""
+      },
+      {
+        "text": "+91 9148717036",
+        "h": 32,
+        "w": 394,
+        "cls": ""
+      },
+      {
+        "text": "+91 799619116",
+        "h": 32,
+        "w": 394,
+        "cls": ""
+      },
+      {
+        "text": "+91 9535946916",
+        "h": 32,
+        "w": 394,
+        "cls": ""
+      },
+      {
+        "text": "Crawlers Technologies",
+        "h": 14,
+        "w": 127,
+        "cls": ""
+      }
+    ],
+    "imgProblems": [],
+    "headerH": 71,
+    "heroH": 1396,
+    "navVisible": false,
+    "toggleVisible": true,
+    "h1Size": "40.85px",
+    "errors": []
+  },
+  "tablet-768": {
+    "vw": 768,
+    "scrollWidth": 768,
+    "bodyScrollWidth": 768,
+    "pageHeight": 15316,
+    "offenders": [],
+    "textOverflow": [],
+    "smallTaps": [
+      {
+        "text": "drvikas090909@gmail.com",
+        "h": 32,
+        "w": 720,
+        "cls": ""
+      },
+      {
+        "text": "+91 9148717036",
+        "h": 32,
+        "w": 720,
+        "cls": ""
+      },
+      {
+        "text": "+91 799619116",
+        "h": 32,
+        "w": 720,
+        "cls": ""
+      },
+      {
+        "text": "+91 9535946916",
+        "h": 32,
+        "w": 720,
+        "cls": ""
+      },
+      {
+        "text": "Crawlers Technologies",
+        "h": 14,
+        "w": 127,
+        "cls": ""
+      }
+    ],
+    "imgProblems": [],
+    "headerH": 77,
+    "heroH": 1339,
+    "navVisible": false,
+    "toggleVisible": true,
+    "h1Size": "41.6px",
+    "errors": []
+  },
+  "tablet-1024": {
+    "vw": 1024,
+    "scrollWidth": 1024,
+    "bodyScrollWidth": 1024,
+    "pageHeight": 14002,
+    "offenders": [],
+    "textOverflow": [],
+    "smallTaps": [
+      {
+        "text": "+91 9148717036",
+        "h": 32,
+        "w": 480,
+        "cls": ""
+      },
+      {
+        "text": "+91 799619116",
+        "h": 32,
+        "w": 480,
+        "cls": ""
+      },
+      {
+        "text": "+91 9535946916",
+        "h": 32,
+        "w": 480,
+        "cls": ""
+      },
+      {
+        "text": "Crawlers Technologies",
+        "h": 14,
+        "w": 127,
+        "cls": ""
+      }
+    ],
+    "imgProblems": [],
+    "headerH": 77,
+    "heroH": 1275,
+    "navVisible": false,
+    "toggleVisible": true,
+    "h1Size": "55.296px",
+    "errors": []
+  },
+  "desktop-1280": {
+    "vw": 1280,
+    "scrollWidth": 1280,
+    "bodyScrollWidth": 1280,
+    "pageHeight": 11324,
+    "offenders": [],
+    "textOverflow": [],
+    "smallTaps": [
+      {
+        "text": "drvikas090909@gmail.com",
+        "h": 32,
+        "w": 271,
+        "cls": ""
+      },
+      {
+        "text": "+91 9148717036",
+        "h": 32,
+        "w": 271,
+        "cls": ""
+      },
+      {
+        "text": "+91 799619116",
+        "h": 32,
+        "w": 271,
+        "cls": ""
+      },
+      {
+        "text": "+91 9535946916",
+        "h": 32,
+        "w": 271,
+        "cls": ""
+      },
+      {
+        "text": "Crawlers Technologies",
+        "h": 14,
+        "w": 127,
+        "cls": ""
+      }
+    ],
+    "imgProblems": [],
+    "headerH": 85,
+    "heroH": 1041,
+    "navVisible": true,
+    "toggleVisible": false,
+    "h1Size": "69.12px",
+    "errors": []
+  },
+  "desktop-1440": {
+    "vw": 1440,
+    "scrollWidth": 1440,
+    "bodyScrollWidth": 1440,
+    "pageHeight": 11626,
+    "offenders": [],
+    "textOverflow": [],
+    "smallTaps": [
+      {
+        "text": "drvikas090909@gmail.com",
+        "h": 32,
+        "w": 271,
+        "cls": ""
+      },
+      {
+        "text": "+91 9148717036",
+        "h": 32,
+        "w": 271,
+        "cls": ""
+      },
+      {
+        "text": "+91 799619116",
+        "h": 32,
+        "w": 271,
+        "cls": ""
+      },
+      {
+        "text": "+91 9535946916",
+        "h": 32,
+        "w": 271,
+        "cls": ""
+      },
+      {
+        "text": "Crawlers Technologies",
+        "h": 14,
+        "w": 127,
+        "cls": ""
+      }
+    ],
+    "imgProblems": [],
+    "headerH": 85,
+    "heroH": 1072,
+    "navVisible": true,
+    "toggleVisible": false,
+    "h1Size": "73.6px",
+    "errors": []
+  },
+  "desktop-1920": {
+    "vw": 1920,
+    "scrollWidth": 1920,
+    "bodyScrollWidth": 1920,
+    "pageHeight": 11433,
+    "offenders": [],
+    "textOverflow": [],
+    "smallTaps": [
+      {
+        "text": "drvikas090909@gmail.com",
+        "h": 32,
+        "w": 303,
+        "cls": ""
+      },
+      {
+        "text": "+91 9148717036",
+        "h": 32,
+        "w": 303,
+        "cls": ""
+      },
+      {
+        "text": "+91 799619116",
+        "h": 32,
+        "w": 303,
+        "cls": ""
+      },
+      {
+        "text": "+91 9535946916",
+        "h": 32,
+        "w": 303,
+        "cls": ""
+      },
+      {
+        "text": "Crawlers Technologies",
+        "h": 14,
+        "w": 127,
+        "cls": ""
+      }
+    ],
+    "imgProblems": [],
+    "headerH": 85,
+    "heroH": 1059,
+    "navVisible": true,
+    "toggleVisible": false,
+    "h1Size": "73.6px",
+    "errors": []
+  }
+}

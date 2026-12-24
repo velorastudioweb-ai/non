@@ -93,7 +93,7 @@ async function call(action, payload) {
   }
 
   /* enquiries via admin + via public form */
-  const en = await call('enquiries.create', { enquiry: { name: 'QA Test Enquiry', email: 'qa@example.org', countryCode: '+91', phone: '9876543210', preferredCountry: 'India', preferredBranch: 'la-crown', preferredBranchLabel: 'Bengaluru La Crown', topic: 'General breast-enlargement information', preferredDate: new Date().toISOString().slice(0, 10), preferredTime: 'Any time', message: 'automated verification', consent: true } });
+  const en = await call('enquiries.create', { enquiry: { name: 'QA Test Enquiry', email: 'qa@example.org', countryCode: '+91', phone: '9876543210', preferredCountry: 'India', preferredBranch: 'la-crown', preferredBranchLabel: 'Bengaluru La Crown', topic: 'General questions about breast enlargement', preferredDate: new Date().toISOString().slice(0, 10), preferredTime: 'Any time', message: 'automated verification', consent: true } });
   ok('enquiry stored via CMS', en.status === 200);
   const el = await (await call('enquiries.list')).json;
   const mine = el.items.find((x) => x.name === 'QA Test Enquiry');
@@ -102,7 +102,7 @@ async function call(action, payload) {
 
   const form = await fetch(BASE + '/api/contact', {
     method: 'POST', headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ name: 'Form Test', email: 'form@example.org', country_code: '+91', phone: '9876543210', preferred_country: 'India', preferred_branch: 'la-crown', topic: 'General breast-enlargement information', preferred_date: new Date().toISOString().slice(0, 10), preferred_time: 'Any time', message: 'form verification', consent: true })
+    body: JSON.stringify({ name: 'Form Test', email: 'form@example.org', country_code: '+91', phone: '9876543210', preferred_country: 'India', preferred_branch: 'la-crown', topic: 'General questions about breast enlargement', preferred_date: new Date().toISOString().slice(0, 10), preferred_time: 'Any time', message: 'form verification', consent: true })
   });
   const fj = await form.json().catch(() => ({}));
   const el2 = await (await call('enquiries.list')).json;

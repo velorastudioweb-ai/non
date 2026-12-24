@@ -1,0 +1,1694 @@
+{
+  "version": "0.4",
+  "title": "Dr. Vikas Singh — Experience and credentials",
+  "type": "container",
+  "content": [
+    {
+      "id": "6e3dba1",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": "1248",
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "gap": {
+          "unit": "px",
+          "size": "0",
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "24",
+          "bottom": "88",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "72",
+          "right": "20",
+          "bottom": "72",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "18",
+          "bottom": "52",
+          "left": "18",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#300A19",
+        "_element_id": "experience",
+        "_css_classes": "qh-section qh-panel"
+      },
+      "elements": [
+        {
+          "id": "684a0f7",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_direction_tablet": "column",
+            "flex_direction_mobile": "column",
+            "align_items": "center",
+            "gap": {
+              "unit": "px",
+              "size": "54",
+              "sizes": []
+            },
+            "gap_tablet": {
+              "unit": "px",
+              "size": "36",
+              "sizes": []
+            },
+            "gap_mobile": {
+              "unit": "px",
+              "size": "28",
+              "sizes": []
+            },
+            "_css_classes": "qh-split qh-split-reverse"
+          },
+          "elements": [
+            {
+              "id": "0a70032",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "14",
+                  "sizes": []
+                },
+                "gap_mobile": {
+                  "unit": "px",
+                  "size": "12",
+                  "sizes": []
+                },
+                "_css_classes": "qh-split-body qh-experience-body"
+              },
+              "elements": [
+                {
+                  "id": "f296b41",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Experience & credentials",
+                    "header_size": "p",
+                    "align": "left",
+                    "title_color": "#D8B58A",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "11",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "11",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "10",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.6",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "3.1",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-eyebrow"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "500618b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Two decades of building the field, not just practising in it",
+                    "header_size": "h2",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "44",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "38",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "30",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-h2"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "91071e6",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Since founding Kosmedixx in 2005, Dr. Vikas Singh has combined clinical practice with innovation, education and standards-setting across India and internationally.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "15",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-lead"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "49d64e0",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "gap": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "0",
+                      "bottom": "18",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_css_classes": "qh-credential"
+                  },
+                  "elements": [
+                    {
+                      "id": "f493dc6",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span>01</span>",
+                        "align": "left",
+                        "text_color": "#D8B58A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "13",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.75",
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": "0.2",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-credential-mark"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "aab2167",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "gap": {
+                          "unit": "px",
+                          "size": "4",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-credential-body"
+                      },
+                      "elements": [
+                        {
+                          "id": "71e7ec2",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Founder & CEO — Kosmedixx Clinics",
+                            "header_size": "h3",
+                            "align": "left",
+                            "title_color": "#FFF8F3",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "16",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "15",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "600",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.5",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.6",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-credential-title"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "e4e450c",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "A chain of advanced skin, hair and aesthetic wellness centres across India and overseas.",
+                            "align": "left",
+                            "text_color": "#E1C9D4",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "12",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "300",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.7",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.2",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-credential-text"
+                          },
+                          "elements": []
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "44d81ab",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "gap": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "0",
+                      "bottom": "18",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_css_classes": "qh-credential"
+                  },
+                  "elements": [
+                    {
+                      "id": "2495db8",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span>02</span>",
+                        "align": "left",
+                        "text_color": "#D8B58A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "13",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.75",
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": "0.2",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-credential-mark"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "4738e35",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "gap": {
+                          "unit": "px",
+                          "size": "4",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-credential-body"
+                      },
+                      "elements": [
+                        {
+                          "id": "b5c24fb",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Pioneer — LIPODISSOLVE Ultra &amp; laser inch-loss",
+                            "header_size": "h3",
+                            "align": "left",
+                            "title_color": "#FFF8F3",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "16",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "15",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "600",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.5",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.6",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-credential-title"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "5adc259",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "Among the first to introduce these non-invasive body-contouring treatments to Bangalore and India.",
+                            "align": "left",
+                            "text_color": "#E1C9D4",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "12",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "300",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.7",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.2",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-credential-text"
+                          },
+                          "elements": []
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "4f5b6f3",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "gap": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "0",
+                      "bottom": "18",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_css_classes": "qh-credential"
+                  },
+                  "elements": [
+                    {
+                      "id": "fa0757f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span>03</span>",
+                        "align": "left",
+                        "text_color": "#D8B58A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "13",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.75",
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": "0.2",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-credential-mark"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "4f08157",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "gap": {
+                          "unit": "px",
+                          "size": "4",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-credential-body"
+                      },
+                      "elements": [
+                        {
+                          "id": "6d6441a",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Founder — Bodyline Clinic &amp; Ree Age Clinic",
+                            "header_size": "h3",
+                            "align": "left",
+                            "title_color": "#FFF8F3",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "16",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "15",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "600",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.5",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.6",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-credential-title"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "984d161",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "Founder of both clinics, and of the Kosmedixx Global Aesthetic Institute.",
+                            "align": "left",
+                            "text_color": "#E1C9D4",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "12",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "300",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.7",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.2",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-credential-text"
+                          },
+                          "elements": []
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "9473128",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "gap": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "0",
+                      "bottom": "18",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_css_classes": "qh-credential"
+                  },
+                  "elements": [
+                    {
+                      "id": "c4b5b78",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span>04</span>",
+                        "align": "left",
+                        "text_color": "#D8B58A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "13",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.75",
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": "0.2",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-credential-mark"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "bd2cb0c",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "gap": {
+                          "unit": "px",
+                          "size": "4",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-credential-body"
+                      },
+                      "elements": [
+                        {
+                          "id": "b0b5fe7",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Key figure — EFAMS",
+                            "header_size": "h3",
+                            "align": "left",
+                            "title_color": "#FFF8F3",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "16",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "15",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "600",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.5",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.6",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-credential-title"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "685bd63",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "The European Federation of Aesthetic Medicine and Surgery.",
+                            "align": "left",
+                            "text_color": "#E1C9D4",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "12",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "300",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.7",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.2",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-credential-text"
+                          },
+                          "elements": []
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "40f3393",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "gap": {
+                      "unit": "px",
+                      "size": "16",
+                      "sizes": []
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "0",
+                      "bottom": "18",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_css_classes": "qh-credential"
+                  },
+                  "elements": [
+                    {
+                      "id": "0f378e4",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span>05</span>",
+                        "align": "left",
+                        "text_color": "#D8B58A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "13",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.75",
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": "0.2",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-credential-mark"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "854eb39",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "gap": {
+                          "unit": "px",
+                          "size": "4",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-credential-body"
+                      },
+                      "elements": [
+                        {
+                          "id": "12a29d1",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Medical Advisor — NMC India Cosmetic Guidelines Taskforce",
+                            "header_size": "h3",
+                            "align": "left",
+                            "title_color": "#FFF8F3",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "16",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "15",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "600",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.5",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.6",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-credential-title"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "5af19e8",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "Contributing clinical expertise to national cosmetic practice guidelines.",
+                            "align": "left",
+                            "text_color": "#E1C9D4",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "13",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "12",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "300",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.7",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.2",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-credential-text"
+                          },
+                          "elements": []
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "d841fa3",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Read the Full Profile",
+                    "link": {
+                      "url": "https://drvikassingh.co.in/about-us/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "size": "md",
+                    "button_text_color": "#FFF8F3",
+                    "background_background": "classic",
+                    "background_color": "rgba(0,0,0,0)",
+                    "hover_color": "#1F0307",
+                    "button_background_hover_color": "#F21B59",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": false
+                    },
+                    "border_color": "#D8B58A",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "999",
+                      "right": "999",
+                      "bottom": "999",
+                      "left": "999",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "30",
+                      "bottom": "15",
+                      "left": "30",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "12",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "1.8",
+                      "sizes": []
+                    },
+                    "typography_text_transform": "uppercase",
+                    "_css_classes": "qh-btn-outline"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "fe938e2",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": {
+                  "unit": "px",
+                  "size": "8",
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "36",
+                  "right": "34",
+                  "bottom": "36",
+                  "left": "34",
+                  "isLinked": false
+                },
+                "_css_classes": "qh-experience-panel"
+              },
+              "elements": [
+                {
+                  "id": "1a5c5c7",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<span>Two decades</span>",
+                    "align": "left",
+                    "text_color": "#D8B58A",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "38",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "37",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "36",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-script qh-panel-script"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0449fc0",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "of aesthetic medicine",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#FFF8F3",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cormorant Garamond",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "30",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "25",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "26",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.12",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.3",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-panel-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "969e191",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "From non-surgical body contouring to advanced hair restoration and regenerative medicine, the practice has grown into an international network of clinics and partner centres.",
+                    "align": "left",
+                    "text_color": "#E1C9D4",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": "14",
+                      "sizes": []
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": "14",
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": "13",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": "1.75",
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": "0.2",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-panel-text"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "7dc0f1d",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "settings": {
+                    "color": "rgba(255,215,130,0.32)",
+                    "weight": {
+                      "unit": "px",
+                      "size": "1",
+                      "sizes": []
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": "100",
+                      "sizes": []
+                    },
+                    "gap": {
+                      "unit": "px",
+                      "size": "20",
+                      "sizes": []
+                    },
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "007c7e6",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "flex_wrap": "wrap",
+                    "gap": {
+                      "unit": "px",
+                      "size": "18",
+                      "sizes": []
+                    },
+                    "_css_classes": "qh-mini-stats"
+                  },
+                  "elements": [
+                    {
+                      "id": "e8468d9",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "gap": {
+                          "unit": "px",
+                          "size": "4",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-mini-stat"
+                      },
+                      "elements": [
+                        {
+                          "id": "5f47376",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "2005",
+                            "header_size": "div",
+                            "align": "left",
+                            "title_color": "#D8B58A",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Cormorant Garamond",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "30",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "25",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "20",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "500",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.3",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-mini-num"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "2dcc3e1",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "Kosmedixx founded",
+                            "align": "left",
+                            "text_color": "#C5A8B7",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "9",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "9",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "8",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "300",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.75",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "1.4",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-mini-label"
+                          },
+                          "elements": []
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "4886c65",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "gap": {
+                          "unit": "px",
+                          "size": "4",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-mini-stat"
+                      },
+                      "elements": [
+                        {
+                          "id": "17142ac",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "8",
+                            "header_size": "div",
+                            "align": "left",
+                            "title_color": "#D8B58A",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Cormorant Garamond",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "30",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "25",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "20",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "500",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.3",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-mini-num"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "7337411",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "Indian locations",
+                            "align": "left",
+                            "text_color": "#C5A8B7",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "9",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "9",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "8",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "300",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.75",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "1.4",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-mini-label"
+                          },
+                          "elements": []
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "f5877da",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "gap": {
+                          "unit": "px",
+                          "size": "4",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-mini-stat"
+                      },
+                      "elements": [
+                        {
+                          "id": "4631e6f",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "5",
+                            "header_size": "div",
+                            "align": "left",
+                            "title_color": "#D8B58A",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Cormorant Garamond",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "30",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "25",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "20",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "500",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.3",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-mini-num"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "659342d",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "International markets",
+                            "align": "left",
+                            "text_color": "#C5A8B7",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "9",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "9",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "8",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "300",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.75",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "1.4",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-mini-label"
+                          },
+                          "elements": []
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "e9394f9",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "gap": {
+                          "unit": "px",
+                          "size": "4",
+                          "sizes": []
+                        },
+                        "_css_classes": "qh-mini-stat"
+                      },
+                      "elements": [
+                        {
+                          "id": "fcc8a6d",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "34",
+                            "header_size": "div",
+                            "align": "left",
+                            "title_color": "#D8B58A",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Cormorant Garamond",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "30",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "25",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "20",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "500",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "0.3",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-mini-num"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "d950a9a",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "Doctors trained",
+                            "align": "left",
+                            "text_color": "#C5A8B7",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": "9",
+                              "sizes": []
+                            },
+                            "typography_font_size_tablet": {
+                              "unit": "px",
+                              "size": "9",
+                              "sizes": []
+                            },
+                            "typography_font_size_mobile": {
+                              "unit": "px",
+                              "size": "8",
+                              "sizes": []
+                            },
+                            "typography_font_weight": "300",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": "1.75",
+                              "sizes": []
+                            },
+                            "typography_letter_spacing": {
+                              "unit": "px",
+                              "size": "1.4",
+                              "sizes": []
+                            },
+                            "_css_classes": "qh-mini-label"
+                          },
+                          "elements": []
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {}
+}

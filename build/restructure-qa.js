@@ -25,20 +25,15 @@ assert(aboutHtml.includes('id="our-doctors"'), 'Meet Doctors must contain the do
 assert(aboutHtml.includes('id="leadership"'), 'Meet Doctors must contain the leadership reference');
 assert(aboutHtml.includes('id="contact"') && aboutHtml.includes('href="/contact/">Contact us</a>'), 'Meet Doctors must end with a website-contact CTA');
 assert.equal((aboutHtml.match(/class="qh-card qh-doctor-card"/g) || []).length, 10, 'Meet Doctors must retain all doctor cards');
-assert.equal((aboutHtml.match(/<h4>Profile-listed expertise<\/h4>/g) || []).length, 10, 'Each doctor card must label supplied expertise');
-assert.equal((aboutHtml.match(/<h4>Profile-listed qualifications<\/h4>/g) || []).length, 10, 'Each doctor card must label supplied qualifications');
 const { doctors } = require('./quantum-health');
-const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 for (const doctor of doctors) {
   assert(aboutHtml.includes(doctor.name), 'Doctor name missing from About: ' + doctor.name);
   assert(aboutHtml.includes('href="' + doctor.profileUrl + '"'), 'Doctor profile link missing from About: ' + doctor.profileUrl);
-  const expertise = (doctor.specialisations && doctor.specialisations.length ? doctor.specialisations : [doctor.designation])
-    .flatMap((item) => String(item || '').split('|')).map((item) => item.trim()).filter((item) => item && !/\bexpert\b/i.test(item));
-  expertise.forEach((item) => assert(aboutHtml.includes(escapeHtml(item)), 'Profile-listed expertise missing from About: ' + item));
-  const qualifications = doctor.qualifications.length ? doctor.qualifications : (doctor.suppliedQualifications || []);
-  qualifications.forEach((item) => assert(aboutHtml.includes(escapeHtml(item)), 'Profile-listed qualification missing from About: ' + item));
+  assert(aboutHtml.includes('aria-label="View ' + doctor.name + '&#39;s profile"'), 'Specific accessible profile link missing for ' + doctor.name);
 }
 for (const phrase of [
+  'Reference profiles', 'Profile-listed expertise', 'Profile-listed qualifications',
+  'No qualifications are listed in the supplied profile.', 'Qualifications listed in promotional material',
   'OUR DOCTORS PANEL', 'EXPERTISE. EXPERIENCE. EXCEPTIONAL CARE.', 'LOOK BETTER',
   'FEEL SEXIER', 'BE MORE CONFIDENT', 'A GLOBAL TEAM FOR A BEAUTIFUL, HEALTHIER YOU',
   'Founder &amp; CEO', 'Executive Director, Quantum Health',
@@ -48,10 +43,9 @@ for (const phrase of [
 ]) assert(!aboutHtml.includes(phrase), 'Unapproved Meet-Doctors material remains: ' + phrase);
 assert(!aboutHtml.includes('Names, profile-listed expertise, and qualifications are transcribed from supplied profiles for reference only.'), 'Removed doctor-profile disclaimer remains');
 const nanditaHtml = html('/doctors/dr-nandita/');
-assert(nanditaHtml.includes('Portrait of Dr. Nandita'), 'Dr. Nandita must show her supplied portrait');
-assert(!nanditaHtml.includes('qh-portrait--initials'), 'Dr. Nandita must not use the initials fallback');
+assert(nanditaHtml.includes('Portrait not available for Dr. Nandita'), 'Dr. Nandita must use the intentional no-photo state');
 const subraminiHtml = html('/doctors/dr-subramini/');
-assert(subraminiHtml.includes('Portrait of Dr. Subramini'), 'Dr. Subramini must show his supplied portrait');
+assert(subraminiHtml.includes('alt="Dr. Subramini"'), 'Dr. Subramini must show his supplied portrait');
 assert(!subraminiHtml.includes('qh-portrait--initials'), 'Dr. Subramini must not use the initials fallback');
 const homeHtml = html('/');
 assert(!homeHtml.includes('qh-home__'), 'Clinic-oriented promotional panel must not appear on the education-site homepage');
@@ -76,7 +70,7 @@ for (const category of ['All Articles', 'Breast Enlargement Education', 'Patient
   assert(blogIndexHtml.includes('data-blog-filter="' + category + '"'), 'Blog category filter missing: ' + category);
 }
 const vikasHtml = html('/doctors/dr-vikas-singh/');
-for (const phrase of ['ABOUT DR. VIKAS SINGH', 'An International Medical Presence', 'Indian Clinical Network', 'Bengaluru locations', 'Contact & Enquiries', 'drvikas090909@gmail.com']) {
+for (const phrase of ['Dr. Vikas Singh', 'Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.', 'Contact the team to confirm current information']) {
   assert(vikasHtml.includes(phrase), 'Dr. Vikas Singh profile missing: ' + phrase);
 }
 for (const article of articles) {
@@ -84,7 +78,7 @@ for (const article of articles) {
   assert(articleHtml.includes('· ' + article.readingMinutes + ' min read'), 'Calculated reading time missing: ' + article.slug);
   assert(articleHtml.includes('"timeRequired":"PT' + article.readingMinutes + 'M"'), 'Schema reading time missing: ' + article.slug);
   assert(blogIndexHtml.includes(article.date + ' · ' + article.readingMinutes + ' min read'), 'Calculated card reading time missing: ' + article.slug);
-  if (article.perspective) assert(articleHtml.includes('Illustrative scenario:'), 'Fictional-scenario disclosure missing: ' + article.slug);
+  if (article.perspective) assert(articleHtml.includes('Fictional educational scenario — not a real patient testimonial.'), 'Fictional-scenario disclosure missing: ' + article.slug);
 }
 assert(!blogIndexHtml.includes('8 min read'), 'The blog index must not retain a fixed reading-time label');
 const titles = new Set();

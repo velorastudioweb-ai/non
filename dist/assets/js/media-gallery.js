@@ -35,33 +35,63 @@
   var touchStart = 0;
   lightbox.addEventListener('touchstart', function (event) { touchStart = event.changedTouches[0].screenX; }, { passive: true });
   lightbox.addEventListener('touchend', function (event) { var delta = event.changedTouches[0].screenX - touchStart; if (Math.abs(delta) > 45) showImage(lightboxIndex + (delta < 0 ? 1 : -1)); }, { passive: true });
+  function bindVideoStates() {
+    root.querySelectorAll('.media-gallery__video video').forEach(function (video) {
+      var message = video.parentNode.querySelector('.media-gallery__video-error');
+      var retry = message && message.querySelector('[data-video-retry]');
+      video.addEventListener('error', function () { if (message) message.hidden = false; });
+      if (retry) retry.addEventListener('click', function () {
+        if (message) message.hidden = true;
+        video.load();
+      });
+    });
+  }
   function render(reset) {
     var list = filtered(), visible = list.slice(0, (page + 1) * pageSize);
     if (reset) grid.innerHTML = '';
     grid.innerHTML = visible.map(function (x, i) {
       var imageIndex = x.kind === 'image' ? imageItems().indexOf(x) : i;
       var media = x.kind === 'video'
-        ? '<div class="media-gallery__video"><span class="media-gallery__play" aria-hidden="true">▶</span><video controls preload="none" poster="' + esc(x.poster || x.thumbnail || '') + '" src="' + esc(x.src) + '" aria-label="' + esc(x.title) + '"></video></div>'
+        ? '<div class="media-gallery__video"><span class="media-gallery__play" aria-hidden="true">▶</span><video controls preload="metadata" poster="' + esc(x.poster || x.thumbnail || '') + '" src="' + esc(x.src) + '" aria-label="Play video: ' + esc(x.title) + '" title="' + esc(x.title) + '" aria-describedby="media-caption-' + i + '"></video><p class="media-gallery__video-error" role="alert" hidden>Video could not be loaded. <button type="button" data-video-retry>Retry</button></p></div>'
         : '<button type="button" data-gallery-open="' + imageIndex + '" aria-label="Open ' + esc(x.title) + '"><img loading="lazy" decoding="async" src="' + esc(x.thumbnail || x.src) + '" data-full="' + esc(x.src) + '" alt="' + esc(x.alt || x.title || x.caption || '') + '"></button>';
-      return '<article class="media-gallery__card' + (x.featured ? ' is-featured' : '') + '">' + media + '<div class="media-gallery__caption"><strong>' + esc(x.title) + '</strong><span>' + esc(x.caption || x.description || x.category || '') + '</span>' + (x.featured ? '<em>Featured</em>' : '') + '</div></article>';
+      var caption = x.caption || x.description || x.category || '';
+      return '<article class="media-gallery__card' + (x.featured ? ' is-featured' : '') + '">' + media + '<div class="media-gallery__caption" id="media-caption-' + i + '"><strong>' + esc(x.title) + '</strong>' + (caption && caption !== x.title ? '<span>' + esc(caption) + '</span>' : '') + (x.featured ? '<em>Featured</em>' : '') + '</div></article>';
     }).join('');
-    status.textContent = list.length ? 'Showing ' + visible.length + ' of ' + list.length + ' approved item' + (list.length === 1 ? '' : 's') : 'No approved media in this filter yet.';
+    status.textContent = list.length ? 'Showing ' + visible.length + ' of ' + list.length + ' public media item' + (list.length === 1 ? '' : 's') : 'No public media matches this filter.';
     var counts = root.querySelector('[data-media-counts]');
-    if (counts) counts.textContent = items.filter(function (x) { return x.kind === 'image'; }).length + ' images · ' + items.filter(function (x) { return x.kind === 'video'; }).length + ' videos · ' + items.length + ' total';
+    if (counts) counts.textContent = list.filter(function (x) { return x.kind === 'image'; }).length + ' images · ' + list.filter(function (x) { return x.kind === 'video'; }).length + ' videos · ' + list.length + ' total in this view';
     load.hidden = visible.length >= list.length;
+    bindVideoStates();
   }
   function categories() {
     var names = Array.from(new Set(items.map(function (x) { return x.category; }).filter(Boolean))).sort();
-    root.querySelector('[data-media-categories]').innerHTML = ['all'].concat(names).map(function (name) { return '<button type="button" data-media-category="' + esc(name) + '" class="' + (name === 'all' ? 'is-active' : '') + '">' + esc(name === 'all' ? 'All categories' : name) + '</button>'; }).join('');
+    root.querySelector('[data-media-categories]').innerHTML = ['all'].concat(names).map(function (name, index) { return '<button type="button" role="tab" tabindex="' + (index === 0 ? '0' : '-1') + '" aria-selected="' + (index === 0 ? 'true' : 'false') + '" data-media-category="' + esc(name) + '" class="' + (name === 'all' ? 'is-active' : '') + '">' + esc(name === 'all' ? 'All categories' : name) + '</button>'; }).join('');
   }
   root.addEventListener('click', function (event) {
     var tab = event.target.closest('[data-media-filter]'), cat = event.target.closest('[data-media-category]');
     if (tab) { currentType = tab.getAttribute('data-media-filter'); root.querySelectorAll('[data-media-filter]').forEach(function (b) { var on = b === tab; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); }); page = 0; render(true); }
-    if (cat) { currentCategory = cat.getAttribute('data-media-category'); root.querySelectorAll('[data-media-category]').forEach(function (b) { b.classList.toggle('is-active', b === cat); }); page = 0; render(true); }
+    if (cat) { currentCategory = cat.getAttribute('data-media-category'); root.querySelectorAll('[data-media-category]').forEach(function (b) { var on = b === cat; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); b.setAttribute('tabindex', on ? '0' : '-1'); }); page = 0; render(true); }
     var imageButton = event.target.closest('[data-gallery-open]');
     if (imageButton) openImage(Number(imageButton.getAttribute('data-gallery-open')), imageButton);
   });
+  root.addEventListener('keydown', function (event) {
+    var tab = event.target.closest('[data-media-category]');
+    if (!tab || !['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(event.key)) return;
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('[data-media-category]')), index = tabs.indexOf(tab);
+    var next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+    event.preventDefault();
+    tabs[next].focus();
+    tabs[next].click();
+  });
   load.addEventListener('click', function () { page += 1; render(false); });
   if (search) search.addEventListener('input', function () { query = search.value.trim().toLowerCase(); page = 0; render(true); });
-  fetch('/api/qh/gallery/').then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); }).then(function (data) { items = Array.isArray(data.items) ? data.items : []; categories(); render(true); }).catch(function () { status.textContent = 'Showing 15 approved local gallery items.'; });
+  var initial = root.querySelector('[data-media-initial]');
+  try {
+    items = initial ? JSON.parse(initial.textContent || '[]') : [];
+    categories();
+    render(true);
+  } catch (e) {
+    items = [];
+  }
+  fetch('/api/qh/gallery/').then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); }).then(function (data) { items = Array.isArray(data.items) ? data.items : []; categories(); render(true); }).catch(function () { status.textContent = items.length ? 'Showing the public gallery from the local page catalog.' : 'Gallery media is temporarily unavailable. Please try again later.'; });
 }());

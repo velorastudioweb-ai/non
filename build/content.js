@@ -5,7 +5,7 @@ const { CONTACT_EMAIL, WHATSAPP, locations } = require('./locations');
 
 /* =============================================================================
    Site content — Breast Enlargement Guide (nonsurgicalbreastenlargement.in)
-   An independent, evidence-based educational resource about breast enlargement:
+   A patient-education resource about breast enlargement:
    non-surgical options, surgical options, the published evidence and safety.
    The site is NOT a clinic and does not provide treatment, consultations or
    diagnoses. No doctor, clinic, medical team or physical location is presented
@@ -20,7 +20,7 @@ const SITE_URL = (process.env.SITE_URL || 'https://nonsurgicalbreastenlargement.
 const site = {
   name: 'Quantum Health',
   shortName: 'Quantum Health',
-  tagline: 'Independent, evidence-based education on non-surgical and surgical breast enlargement.',
+  tagline: 'Quantum Health patient education on surgical and non-surgical breast enlargement.',
   domain: SITE_URL.replace(/^https?:\/\//, ''),
   url: SITE_URL,
   base: '/',
@@ -43,15 +43,18 @@ const site = {
     // credentials are absent and never reports a false success.
     formEndpoint: '/api/contact'
   },
-  footerBlurb: 'Independent, evidence-based education about breast enlargement — what works, what does not, the published evidence and the safety questions to ask. Quantum Health’s international locations and enquiry contacts are listed for patients who wish to speak to the team. Clinical availability is confirmed directly.',
+  footerBlurb: 'Quantum Health provides this website and the enquiry and location information shown here. Confirm current services and practitioner availability directly with the team.',
   medicalDisclaimerShort: '',
   nav: [
     { label: 'Home', href: '/' },
-    { label: 'Surgical Breast Enlargement', href: '/surgical-breast-enlargement/' },
-    { label: 'Non-Surgical Breast Enlargement', href: '/non-surgical-breast-enlargement/' },
-    { label: 'Education & Research', href: '/education-research/' },
+    { label: 'Surgical Breast Enlargement', shortLabel: 'Surgical', href: '/surgical-breast-enlargement/' },
+    { label: 'Non-Surgical Breast Enlargement', shortLabel: 'Non-surgical', href: '/non-surgical-breast-enlargement/' },
+    { label: 'Education & Research', shortLabel: 'Research', href: '/education-research/' },
+    { label: 'Blogs', href: '/blogs/' },
+    { label: 'Gallery', href: '/gallery/' },
     { label: 'Locations', href: '/locations/' },
-    { label: 'Meet Doctors', href: '/meet-doctors/' }
+    { label: 'Meet Doctors', shortLabel: 'Doctors', href: '/meet-doctors/' },
+    { label: 'Contact Us', shortLabel: 'Contact', href: '/contact/' }
   ],
   navSecondary: [],
   footerExplore: [
@@ -109,7 +112,7 @@ const home = {
   url: '/', slug: 'home', h1: '', showBanner: false,
   seoTitle: 'Breast Enlargement: Non-Surgical & Surgical Options Explained',
   seoDescription:
-    'Independent, evidence-based education about surgical and non-surgical breast enlargement — what works, what does not, the risks, and the questions to ask before any decision.',
+    'Patient education about surgical and non-surgical breast enlargement — what works, what does not, the risks, and the questions to ask before any decision.',
   schema: [
     {
       '@context': 'https://schema.org', '@type': 'WebSite',
@@ -119,13 +122,13 @@ const home = {
   blocks: [
     {
       type: 'hero',
-      eyebrow: 'Independent Patient Education',
+      eyebrow: 'Patient Education',
       title: 'A More Informed Approach to <em class="accent-rose">Breast Enhancement</em>',
       uppercase: 'Confidence begins with clear, honest information.',
       lead: 'Understand surgical and non-surgical breast enlargement options through clear explanations, published evidence and realistic limitations — before you speak to any clinic.',
       actions: [
-        { label: 'Trending Options For Non-Surgical Breast Enlargement', href: '/non-surgical/trending-options/', style: 'primary' },
-        { label: 'Explore treatments', href: '#treatments', style: 'outline' }
+        { label: 'Start with the evidence guide', href: '/breast-enlargement-without-surgery/', style: 'primary' },
+        { label: 'Explore treatment options', href: '#treatments', style: 'outline' }
       ],
       slot: 'Hero portrait'
     },
@@ -248,7 +251,7 @@ function treatmentPage(o) {
     breadcrumb: o.breadcrumb,
     ...(image ? { bannerImage: image.src, bannerWidth: image.width, bannerHeight: image.height, bannerAlt: o.bannerAlt || image.alt } : {}),
     schema: [{ '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: o.h1, url: site.url + o.url, isPartOf: { '@type': 'WebSite', name: site.name, url: site.url + '/' } }],
-    blocks: [].concat(o.blocks, [stdCta({ heading: o.ctaHeading || "Discuss whether this option may be appropriate for you" })])
+    blocks: [].concat(o.blocks, o.includeCta === false ? [] : [stdCta({ heading: o.ctaHeading || "Discuss whether this option may be appropriate for you" })])
   };
 }
 
@@ -323,35 +326,25 @@ pages.push({
 pages.push(treatmentPage({
   url: '/non-surgical/dermal-fillers/', slug: 'dermal-fillers',
   imageKey: 'dermalFillers',
-  h1: 'Breast Dermal Fillers: Safety, Evidence & Alternatives',
-  seoTitle: 'Breast Fillers: Safety, Evidence & Alternatives | Breast Enlargement Guide',
-  seoDescription: 'An evidence-aware overview of injectable dermal fillers and breast enhancement: approved uses, serious safety concerns, FDA advice and evidence-based alternatives.',
+  h1: 'Breast fillers: understand the risks',
+  seoTitle: 'Breast Fillers: Understand the Risks | Breast Enlargement Guide',
+  seoDescription: 'Clear, patient-friendly information about breast fillers, their uncertain safety, possible risks and questions to ask before treatment.',
   bannerEyebrow: 'Non-surgical · Injectable fillers',
-  bannerLead: 'Dermal fillers are injectable products used for certain approved aesthetic indications. Their use for breast enlargement is a different matter and is not established, approved or routine.',
+  bannerLead: 'Understand what breast fillers are, why the treatment can sound appealing, the possible risks and what to ask before treatment.',
   breadcrumb: [{ label: 'Non-surgical', href: '/non-surgical/' }, { label: 'Dermal fillers' }],
   blocks: [
-    { type: 'notice', icon: 'info', title: 'Regulatory position',
-      text: 'The FDA advises against using dermal fillers or other injectable fillers to increase breast size. Serious complications from inappropriate body injections can include infection, persistent pain, tissue damage, scarring, deformity and potentially life-threatening events.' },
     { type: 'prose', html:
-      '<h2 class="h3">What dermal fillers are</h2>' +
-      '<p>Dermal fillers are injectable products used for certain approved aesthetic indications, depending on the product and the jurisdiction. Different products have different compositions, behaviours and licensed uses.</p>' +
-      '<h2 class="h3">Why breast use is different</h2>' +
-      '<p>An approval for facial use does not imply suitability for injection into the breasts. The breast is a different anatomical site with different considerations, and the consequences of complications can be more difficult to manage. Because of this, breast filler injections should not be advertised or presented as a routine breast-enlargement service.</p>' },
-    { type: 'icon-grid', eyebrow: 'What this page should help you understand', heading: 'Safety and decision points', cols: 3,
-      items: [
-        { icon: 'safety', title: 'Potential complications', text: 'The difficulty of managing some injected materials, and why complications can be serious or persistent.' },
-        { icon: 'evidence', title: 'Evidence-based alternatives', text: 'Options for people seeking increased breast volume that are supported by clearer evidence.' },
-        { icon: 'personalised', title: 'Independent advice', text: 'The importance of independent medical advice before considering any advertised treatment.' }
-      ]
-    },
-    { type: 'faq', alt: true, id: 'df', eyebrow: 'Questions', heading: 'Dermal filler FAQs',
-      items: [
-        { q: 'Are breast fillers approved?', a: '<p>Dermal fillers are not approved for breast enlargement. Regulators advise against using them for this purpose because of potentially serious complications.</p>' },
-        { q: 'What alternatives exist for added volume?', a: '<p>Alternatives with clearer evidence for increasing breast volume include surgical options such as implants or, in selected cases, autologous fat transfer. Suitability depends on individual factors and should be assessed by an appropriately qualified clinician.</p>' }
-      ]
+      '<h2 class="h3">What are breast fillers?</h2>' +
+      '<p>Fillers are gel-like materials injected into the body. Some fillers are used for specific facial treatments. Using filler to enlarge the breasts is different: the safety and results of injecting large amounts into the breasts are not well established. Approval rules vary by country. In the United States, the FDA has not approved fillers for breast enlargement.</p>' +
+      '<h2 class="h3">Why can the treatment sound appealing?</h2>' +
+      '<p>It may be described as quick and non-surgical. But “non-surgical” does not mean risk-free. A promised result, such as a particular cup-size increase, should not be treated as guaranteed. Claims that breast filler is easily reversible or safer than surgery need careful checking against the specific product and reliable evidence.</p>' +
+      '<h2 class="h3">What are the possible risks?</h2>' +
+      '<p>Problems can include pain, swelling, infection, lumps, inflammation, uneven appearance, or filler moving from the injection area. A blocked blood vessel can cause tissue damage. Some filler materials may be difficult to remove, and complications can appear later. Injectable silicone can cause severe and lasting harm.</p>' +
+      '<h2 class="h3">Questions to ask before treatment</h2>' +
+      '<p>Ask the clinician for the exact product name, whether it is approved for breast use in your country, what evidence supports its use, how much would be injected, and what would happen if a complication occurred. Ask for this information in writing and take time to consider it.</p>'
     }
   ],
-  ctaHeading: 'Prefer an evidence-based conversation?'
+  includeCta: false
 }));
 
 pages.push(treatmentPage({
@@ -527,7 +520,7 @@ pages.push({
   schema: [{ '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: 'Surgical Breast Enhancement', url: site.url + '/surgical-breast-enhancement/' }],
   blocks: [
     { type: 'split', id: 'surgical-augmentation-overview', alt: true,
-      eyebrow: 'Surgical breast enlargement',
+       eyebrow: 'Start with the basics',
       heading: 'A personal decision that needs careful planning',
       body: '<p>Breast augmentation is a surgical option for increasing breast volume or changing breast shape. It may involve implants or, for selected people, their own fat.</p>' +
         '<p>People may consider it for greater fullness, a change in proportions, or restoration of volume after pregnancy or weight change.</p>' +
@@ -1206,7 +1199,7 @@ pages.push({
   url: '/meet-doctors/', slug: 'meet-doctors',
   h1: 'Meet Doctors',
   seoTitle: 'Meet Doctors | Breast Enlargement Guide',
-  seoDescription: 'Learn about this independent educational website on breast-enlargement options, evidence, limitations, and safety.',
+   seoDescription: 'Learn about this patient-education website on breast-enlargement options, evidence, limitations, and safety.',
   blocks: []
 });
 

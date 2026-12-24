@@ -46,10 +46,10 @@ const surgical = [
   ['/surgical/mastectomy-chest-surgery/', 'Mastectomy & Chest Contouring Surgery: Patient Information']
 ];
 const nonsurgical = [
-  ['/non-surgical/trending-options/', 'Trending Options: Fillers, Sculptra, Threads, PRP and Stem Cells'],
+  ['/non-surgical/trending-options/', 'Commonly Marketed Non-Surgical Treatments: Evidence and Safety'],
   ['/breast-enlargement-without-surgery/', 'Breast Enlargement Without Surgery: What Works — Evidence Guide'],
   ['/non-surgical/', 'Non-Surgical Breast Enhancement: Options & Safety'],
-  ['/non-surgical/dermal-fillers/', 'Breast Fillers: Safety, Evidence & Alternatives'],
+  ['/non-surgical/dermal-fillers/', 'Breast fillers: understand the risks'],
   ['/non-surgical/breast-threads/', 'Breast Thread Procedures: Uses & Limitations'],
   ['/non-surgical/mono-threads/', 'Mono Threads: Uses and Limitations'],
   ['/non-surgical/prp/', 'PRP and Breast Enhancement: Evidence Explained'],
@@ -134,7 +134,6 @@ append('/breast-enhancement-comparison/', articleSections('surgical-vs-non-surgi
 append('/non-surgical/prp/', articleSections('prp-and-breast-enhancement-what-the-evidence-says', [1, 2]));
 append('/breast-enlargement-safety/', articleSections('ten-questions-to-ask-at-a-breast-enhancement-consultation'));
 append('/breast-implants/', articleSections('before-choosing-breast-implants', [0, 1]));
-append('/non-surgical/dermal-fillers/', articleSections('breast-fillers-sculptra-and-biostimulators-safety-questions', [2]));
 const blogTargets = [
   '/breast-enhancement-comparison/', '/breast-implants/', '/non-surgical/prp/',
   '/breast-enlargement-safety/', '/non-surgical/dermal-fillers/', '/breast-enlargement-without-surgery/'
@@ -143,8 +142,10 @@ articles.forEach((a, i) => {
   redirects.push({ from: '/blogs/' + a.slug + '/', to: blogTargets[i] });
   // Preserve the original reference wording and attribution, even where an
   // article only supplied a publisher name rather than an actual link.
-  append(blogTargets[i], { type: 'notice', icon: 'evidence', title: 'Further reading from the consolidated article',
-    text: '<ul>' + a.references.map((r) => '<li>' + r + '</li>').join('') + '</ul>' });
+  if (blogTargets[i] !== '/non-surgical/dermal-fillers/') {
+    append(blogTargets[i], { type: 'notice', icon: 'evidence', title: 'Further reading from the consolidated article',
+      text: '<ul>' + a.references.map((r) => '<li>' + r + '</li>').join('') + '</ul>' });
+  }
 });
 const safety = byUrl.get('/breast-enlargement-safety/');
 const surgeonGuide = contentBlocks(get('/choosing-a-surgeon/'));
@@ -230,7 +231,47 @@ function cards(entries, heading, lead) {
     '/surgical/early-implant-complications/',
     '/surgical/who-should-delay-implants/'
   ]);
-  return { type: 'cards', cols: 3, heading, lead, items: entries.map(([href, title]) => {
+  const conciseCopy = {
+    '/surgical/breast-augmentation/': ['Breast augmentation', 'Compare implant-based augmentation with using your own fat, including planning, recovery and risks.'],
+    '/breast-implants/': ['Breast implants', 'Learn how saline and silicone-gel implants differ, and what long-term follow-up involves.'],
+    '/breast-implant-safety/': ['Implant safety and monitoring', 'Review rupture, screening, BIA-ALCL and capsular contracture — tight scar tissue around an implant.'],
+    '/surgical/fat-transfer-breast-augmentation/': ['Fat transfer breast augmentation', 'Using your own fat can add volume, but the amount that remains varies from person to person.'],
+    '/surgical/fat-transfer-survival/': ['How much transferred fat remains', 'Understand why fat retention varies and why a fixed result or number of sessions cannot be promised.'],
+    '/surgical/breast-augmentation-candidacy/': ['Candidacy', 'What a surgeon considers about health, anatomy, expectations and reasons to wait.'],
+    '/surgical/breast-augmentation-procedure/': ['Consultation and procedure', 'A plain-language guide to planning, anaesthesia, surgery, recovery and follow-up.'],
+    '/surgical/breast-augmentation-incisions/': ['Incision options', 'Compare common incision routes and the trade-offs involving scar position, access and sensation.'],
+    '/surgical/preparing-for-breast-augmentation/': ['Preparing for surgery', 'Questions and practical steps about health checks, medicines, nicotine, support and aftercare.'],
+    '/surgical/breast-augmentation-results/': ['Recovery and results', 'How swelling, healing, scars, ageing and weight change can affect results over time.'],
+    '/surgical/silicone-vs-saline-implants/': ['Silicone gel vs saline', 'Compare filling, feel, rupture signs and monitoring without assuming one is right for everyone.'],
+    '/surgical/round-vs-anatomical-implants/': ['Round vs anatomical implants', 'How shape affects appearance and rotation, and why implant surface is also a safety question.'],
+    '/surgical/implant-size/': ['Choosing implant size', 'Why cup size is not a reliable measure and how width, tissue and expectations guide planning.'],
+    '/surgical/implant-placement/': ['Implant placement', 'Where an implant sits can affect appearance, movement, recovery and some complications.'],
+    '/surgical/implant-longevity/': ['How long implants last', 'Implants are not lifetime devices; learn why future assessment or surgery may be needed.'],
+    '/surgical/implant-profile-width-volume/': ['Profile, width and volume', 'Understand the measurements used to match an implant to your chest and existing tissue.'],
+    '/surgical/implant-rippling/': ['Rippling and visibility', 'Why an implant edge or wave may be seen or felt, and which factors can influence it.'],
+    '/surgical/implant-surface-texture/': ['Smooth vs textured surfaces', 'Compare implant surfaces and understand why texture is relevant to BIA-ALCL risk.'],
+    '/surgical/how-breast-implants-are-made/': ['How implants are made', 'What the shell and filling are, how devices are tracked and what to record.'],
+    '/surgical/implant-records-warranties/': ['Implant records and warranties', 'Keep the implant card and learn what records, recalls and warranties can and cannot do.'],
+    '/surgical/mammograms-with-implants/': ['Implants and mammograms', 'Screening still matters; learn what to tell the imaging team and why extra views may be used.'],
+    '/surgical/pregnancy-breastfeeding-implants/': ['Pregnancy and breastfeeding', 'Discuss timing, possible changes to breast shape and the fact that breastfeeding is not guaranteed.'],
+    '/surgical/capsular-contracture/': ['Capsular contracture', 'Scar tissue can tighten around an implant, making the breast firm, painful or distorted.'],
+    '/surgical/bia-alcl-implant-illness/': ['BIA-ALCL and implant illness', 'BIA-ALCL is a rare implant-associated lymphoma; this guide separates it from symptoms some people attribute to implants.'],
+    '/surgical/breast-implant-risks/': ['Risks overview', 'A balanced overview of surgical, implant-related and long-term risks — without predicting what will happen to you.'],
+    '/surgical/implant-rupture/': ['Implant rupture', 'How saline and silicone-gel ruptures can differ, including rupture that causes no obvious symptoms.'],
+    '/surgical/breast-sensation-changes/': ['Sensation changes', 'Numbness, increased sensitivity or other changes may occur after surgery and can sometimes persist.'],
+    '/surgical/early-implant-complications/': ['Early complications', 'Recognise infection, bleeding (haematoma) and fluid collection (seroma) after surgery.'],
+    '/surgical/who-should-delay-implants/': ['Who may need to wait', 'Health, nicotine, pregnancy, screening and expectation factors may make timing or suitability different.'],
+    '/surgical/breast-lift/': ['Breast lift', 'A lift (mastopexy) reshapes and raises sagging tissue; it does not add volume on its own.'],
+    '/surgical/breast-lift-vs-augmentation/': ['Lift vs augmentation', 'A lift changes position and shape; augmentation adds volume. Some people may discuss combining them.'],
+    '/surgical/breast-revision/': ['Breast revision', 'Why implant exchange, removal or repair may be considered after a previous operation.'],
+    '/surgical/breast-reduction/': ['Breast reduction', 'A related procedure that reduces size and weight; it is not a breast-enlargement operation.'],
+    '/surgical/mastectomy-chest-surgery/': ['Mastectomy and chest contouring', 'Related procedures with different goals, including disease treatment, risk reduction and chest contouring.'],
+    '/surgical/breast-filler-removal/': ['Filler removal and corrective surgery', 'Injected fillers or liquid silicone are not implants; complications may need specialist assessment and staged treatment.'],
+    '/surgical/breast-asymmetry/': ['Breast asymmetry', 'Small differences are common; a new or rapidly changing difference needs medical assessment.'],
+    '/surgical/breast-surgery-warning-signs/': ['Warning signs', 'Know when pain, swelling, fever, wound changes, breathing problems or other symptoms need urgent care.']
+  };
+  const id = 'pathway-' + heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return { type: 'cards', id, cols: 3, heading, lead, items: entries.map(([href, title, summary]) => {
     const p = byUrl.get(href);
     const imageKey = {
       '/breast-enlargement-without-surgery/': 'withoutSurgery',
@@ -277,12 +318,13 @@ function cards(entries, heading, lead) {
     let media;
     if (imageKey) media = topicImage(imageKey);
     else if (groupImageKey) media = require('./images').picture(groupImageKey, { variant: 'card', alt: 'Educational illustration: ' + title.toLowerCase() });
-     return { title, href, text: p.seoDescription, slot: title, media, ratio: fourThreeCardUrls.has(href) ? 'ratio-4-3' : undefined };
+     const copy = conciseCopy[href];
+     return { title: copy ? copy[0] : title, href, text: copy ? copy[1] : (summary || p.seoDescription), slot: title, media, ratio: fourThreeCardUrls.has(href) ? 'ratio-4-3' : undefined };
   }) };
 }
 function landing(section, title, lead, blocks, slug) {
   return { url: section.href, slug, h1: title, seoTitle: title + ' | Quantum Health',
-    seoDescription: lead, bannerLead: lead, bannerEyebrow: 'Independent patient education',
+    seoDescription: lead, bannerLead: lead, bannerEyebrow: 'Patient education',
     breadcrumb: [{ label: title }], blocks,
     schema: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url: site.url + section.href }] };
 }
@@ -292,17 +334,63 @@ const surgicalGuidance = contentBlocks(oldSurgical).filter((b) => b.type !== 'ca
 const landings = [
   landing(sections[0], sections[0].label, oldSurgical.bannerLead, [
     ...surgicalIntro,
-    cards(surgical.slice(0, 4), 'Breast enlargement: implants and fat transfer'),
-    cards(surgical.slice(4), 'Related surgery: shape, correction, reduction and chest contouring'),
-    cards(expandedSurgicalAugmentation, 'Augmentation: candidacy, planning and recovery'),
-    cards(expandedSurgicalImplants, 'Implant choices, placement and safety'),
-    cards(expandedSurgicalSafety, 'Implant safety: risks, rupture and complications'),
-    cards(expandedSurgicalProcedures, 'Fat transfer, lift, asymmetry and urgent care'),
+    { type: 'prose', html: '<nav class="source-index" aria-label="Surgical breast enlargement pathways"><strong>Choose a starting point:</strong> <a href="#pathway-breast-augmentation-options">Breast augmentation options</a> · <a href="#pathway-planning-and-recovery">Planning and recovery</a> · <a href="#pathway-implant-choices-and-long-term-care">Implant choices and long-term care</a> · <a href="#pathway-other-breast-and-chest-procedures">Other breast and chest procedures</a> · <a href="#pathway-safety-and-urgent-concerns">Safety and urgent concerns</a></nav>' },
+    cards([
+      surgical[0], surgical[1], surgical[3], ['/surgical/fat-transfer-survival/', 'How much fat survives']
+    ], 'Breast augmentation options', 'Start here if your goal is more breast volume. Implants and fat transfer are different operations with different limits, risks and follow-up needs.'),
+    cards(expandedSurgicalAugmentation, 'Planning and recovery', 'Use these guides to think through suitability, consultation, incision choices, preparation, healing and results.'),
+    cards(expandedSurgicalImplants, 'Implant choices and long-term care', 'Compare implant design and placement, then learn what monitoring, records and future care involve.'),
+    cards([
+      ['/surgical/breast-lift/', 'Breast lift'],
+      ['/surgical/breast-lift-vs-augmentation/', 'Lift vs augmentation'],
+      ['/surgical/breast-revision/', 'Breast revision'],
+      ['/surgical/breast-reduction/', 'Breast reduction'],
+      ['/surgical/mastectomy-chest-surgery/', 'Mastectomy and chest contouring']
+    ], 'Other breast and chest procedures', 'These related procedures may change shape, reduce volume, correct an earlier operation or contour the chest; they are not all enlargement procedures.'),
+    cards([
+      ['/surgical/breast-filler-removal/', 'Filler removal'],
+      ...expandedSurgicalSafety,
+      ['/surgical/breast-asymmetry/', 'Breast asymmetry'],
+      ['/surgical/breast-surgery-warning-signs/', 'Breast surgery warning signs']
+    ], 'Safety and urgent concerns', 'Read this section for complications, symptoms that need prompt care and the limits of filler removal. Seek urgent help for severe or rapidly worsening symptoms.'),
+    { type: 'notice', icon: 'evidence', title: 'Sources and limits', text: 'This is general education, not an individual recommendation. Compare it with current guidance from the <a href="https://www.fda.gov/medical-devices/implants-and-prosthetics/breast-implants" target="_blank" rel="noopener">U.S. FDA breast implant information</a>, the <a href="https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/breast-enlargement/" target="_blank" rel="noopener">NHS breast enlargement guidance</a> and <a href="/research/">the research library</a>. Suitability, screening and follow-up depend on the person, implant and jurisdiction.'},
     ...surgicalGuidance
   ], 'surgical-breast-enhancement'),
   landing(sections[1], sections[1].label, 'Understand what changes appearance, what has evidence for lasting volume, and which breast-enlargement claims are unsupported or unsafe.', [
-    cards(nonsurgical, 'Non-surgical options: evidence, limitations and safety'),
-    cards(expandedNonsurgicalEntries, 'Evidence and safety guides')
+    {
+      type: 'prose',
+      html: '<p class="lead">“Non-surgical breast enlargement” is not one treatment category. Some approaches may briefly change shape, skin feel or the way the breasts look; that does not necessarily mean added or lasting breast volume. Evidence, risks and regulatory status depend on the exact product, procedure, body area and country.</p>' +
+        '<p>Use the sections below to find one main guide for each topic. No option on this page should be assumed to be effective, safe, permanent or suitable for you without an individual assessment.</p>'
+    },
+    {
+      type: 'notice',
+      icon: 'evidence',
+      title: 'Appearance is not the same as volume',
+      text: 'A visible change can come from posture, clothing, swelling, skin quality or temporary support. A claim of lasting enlargement needs reliable evidence that measures breast volume for the exact product and procedure. Approval for a different body area does not establish breast use.'
+    },
+    cards([
+      ['/non-surgical/dermal-fillers/', 'Injected fillers', 'What breast filler claims mean, why facial filler evidence does not transfer automatically, and the safety and imaging concerns.'],
+      ['/non-surgical/sculptra-plla/', 'Sculptra and other biostimulators', 'What poly-L-lactic acid and similar collagen-stimulating products do, and why a collagen claim is not proof of breast-volume increase.']
+    ], '1. Injected fillers and injectable products', 'Start with the exact product and its approved or registered use.'),
+    cards([
+      ['/non-surgical/breast-threads/', 'Thread procedures', 'What PDO and cog threads are intended to do, what “lift” means, and the limitations and complications to discuss.'],
+      ['/non-surgical/mono-threads/', 'Mono threads', 'How smooth threads differ from barbed threads, and why collagen stimulation is not the same as added breast tissue.']
+    ], '2. Threads and thread-based procedures', 'These guides explain the relationship between the main thread guide and the more specific mono-thread guide.'),
+    cards([
+      ['/non-surgical/prp/', 'PRP (platelet-rich plasma)', 'How PRP is prepared, what breast research has and has not shown, and why using your own blood does not prove effectiveness.'],
+      ['/non-surgical/regenerative-medicine/', 'Regenerative treatments and cell products', 'How to distinguish research terms, clinic marketing and the regulatory status of the exact product and indication.']
+    ], '3. PRP and regenerative treatments', '“Regenerative” describes a broad area of research, not a guarantee of tissue growth or approval.'),
+    cards([
+      ['/breast-enlargement-without-surgery/', 'What works: the evidence guide', 'A method-by-method scorecard covering appearance options, creams, pills, massage, exercise, suction devices and procedures.'],
+      ['/non-surgical/creams-pills-massage/', 'Creams, pills and massage', 'What topical products, supplements and massage can and cannot show, including questions about ingredients and safety.']
+    ], '4. Creams, pills, massage, exercise and suction devices', 'Most of these options change neither breast tissue nor lasting volume; the evidence guide explains the differences.'),
+    cards([
+      ['/non-surgical/', 'Non-surgical options and safety', 'A concise overview of intended effects, limitations, safety questions and alternatives across non-surgical approaches.'],
+      ['/non-surgical/unsafe-breast-injections/', 'Unsafe injections and warning signs', 'Why unknown or unapproved injections can cause serious harm, and when an existing symptom needs prompt care.'],
+      ['/non-surgical/breast-enlargement-myths/', 'Common myths and unsupported claims', 'How to spot promises about cup sizes, permanence, “natural” growth and risk-free treatment.'],
+      ['/non-surgical/reading-the-evidence/', 'How to read the evidence', 'A practical way to check whether a study measures appearance, skin quality or actual lasting breast volume.'],
+      ['/breast-enhancement-comparison/', 'Evidence summaries and comparisons', 'A side-by-side view of intended effects, evidence limits, risks and the difference between surgical and non-surgical options.']
+    ], '5. Safety concerns, unsupported claims and evidence comparisons', 'Use these guides before booking or relying on an advertisement.')
   ], 'non-surgical'),
   landing(sections[2], 'General Education & Research', 'Shared information on anatomy, comparisons, candidacy, warning signs and the external evidence behind surgical and non-surgical options.', [
     cards(education, 'Learn, compare and read the evidence'),
@@ -344,7 +432,9 @@ topicPages.forEach((p) => {
     { title: 'External research and sources', href: '/research/', text: 'Study findings, limitations and original publications.' },
     ...(p.related || []).map(([href, title, text]) => ({ href, title, text }))
   ].filter((item, index, all) => item.href !== p.url && all.findIndex((other) => other.href === item.href) === index);
-  p.blocks.push({ type: 'cards', cols: 3, eyebrow: 'Continue reading', heading: 'Related education', items: relatedItems });
+  if (p.url !== '/non-surgical/dermal-fillers/') {
+    p.blocks.push({ type: 'cards', cols: 3, eyebrow: 'Continue reading', heading: 'Related education', items: relatedItems });
+  }
   const medicalSchema = { '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: p.h1, url: site.url + p.url, isPartOf: { '@type': 'CollectionPage', url: site.url + section.href } };
   const existingSchema = Array.isArray(p.schema) ? p.schema : p.schema ? [p.schema] : [];
   p.schema = [medicalSchema, ...existingSchema]
@@ -390,6 +480,7 @@ nonsurgicalSubpages.forEach((p) => {
   nonsurgicalSubpagesByParent.get(p.parentUrl).push([p.url, p.cardTitle]);
 });
 nonsurgicalSubpagesByParent.forEach((entries, url) => {
+  if (url === '/non-surgical/dermal-fillers/') return;
   const parent = byUrl.get(url);
   if (!parent) throw new Error('Missing non-surgical sub-page parent: ' + url);
   const related = parent.blocks.pop();
@@ -437,28 +528,18 @@ const quantumHealth = require('./quantum-health');
 const escapeAboutText = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const aboutDoctorCards = quantumHealth.doctors.map((doctor) => {
   const initials = doctor.name.replace(/^Dr\.\s*/i, '').split(/\s+/).filter(Boolean).slice(0, 2).map((part) => part[0]).join('').toUpperCase();
-  const expertise = (doctor.specialisations && doctor.specialisations.length ? doctor.specialisations : [doctor.designation])
-    .flatMap((item) => String(item || '').split('|'))
-    .map((item) => item.trim())
-    .filter((item) => item && !/\bexpert\b/i.test(item));
-  const qualifications = doctor.qualifications.length ? doctor.qualifications : (doctor.suppliedQualifications || []);
-  const expertiseList = `<ul>${expertise.map((item) => `<li>${escapeAboutText(item)}</li>`).join('')}</ul>`;
-  const qualificationList = qualifications.length
-    ? `<ul>${qualifications.map((item) => `<li>${escapeAboutText(item)}</li>`).join('')}</ul>`
-    : '<p class="qh-doctor-card__empty">No qualifications are listed in the supplied profile.</p>';
   const portrait = doctor.portrait
-    ? `<img class="qh-portrait-image qh-doctor-card__image" src="${escapeAboutText(doctor.portrait.src)}" alt="Portrait of ${escapeAboutText(doctor.name)}" width="${doctor.portrait.width}" height="${doctor.portrait.height}" loading="lazy" decoding="async">`
-    : `<div class="qh-portrait" aria-hidden="true"><span>${escapeAboutText(initials)}</span></div>`;
-  return `<article class="qh-card qh-doctor-card">${portrait}<h3>${escapeAboutText(doctor.name)}</h3><div class="qh-doctor-card__details"><div><h4>Profile-listed expertise</h4>${expertiseList}</div><div><h4>Profile-listed qualifications</h4>${qualificationList}</div></div><div class="qh-actions"><a class="qh-btn" href="${escapeAboutText(doctor.profileUrl)}">View profile</a></div></article>`;
+    ? `<img class="qh-portrait-image qh-doctor-card__image" src="${escapeAboutText(doctor.portrait.src)}" alt="${escapeAboutText(doctor.name)}" width="${doctor.portrait.width}" height="${doctor.portrait.height}" loading="lazy" decoding="async">`
+    : `<div class="qh-portrait qh-portrait--initials qh-doctor-card__image" role="img" aria-label="Portrait not available for ${escapeAboutText(doctor.name)}"><span aria-hidden="true">${escapeAboutText(initials)}</span></div>`;
+  return `<article class="qh-card qh-doctor-card">${portrait}<h3>${escapeAboutText(doctor.name)}</h3><p class="qh-doctor-card__status">Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed for this directory.</p><div class="qh-actions"><a class="qh-btn" href="${escapeAboutText(doctor.profileUrl)}" aria-label="${escapeAboutText(`View ${doctor.name}'s profile`)}">View profile</a></div></article>`;
 }).join('');
 const aboutBody = `
   <section id="our-doctors" aria-labelledby="our-doctors-heading">
-    <div class="qh-about-section-head"><div><p class="eyebrow">Reference profiles</p><h2 id="our-doctors-heading">Our Doctors</h2></div></div>
+    <div class="qh-about-section-head"><div><p class="eyebrow">Educational directory</p><h2 id="our-doctors-heading">Our Doctors</h2></div><p class="qh-about-note">This is an educational directory, not a list of doctors currently available for consultation. The names and profile links are provided for information; current specialties, qualifications, affiliations, locations and availability must be confirmed with the clinic team.</p></div>
     <div class="qh-grid">${aboutDoctorCards}</div>
-    <p class="qh-about-note">Media coverage: award-event video supplied by the Quantum Health team, credited by them to Zee Business and Times Magazine, is published on <a href="/doctors/dr-vikas-singh/#media">Dr. Vikas Singh's profile page</a>. It is an awards appearance rather than an interview, and this website does not verify the original broadcast or the statements made in it.</p>
   </section>
   <section id="leadership" class="qh-about-leadership" aria-labelledby="leadership-heading">
-    <p class="eyebrow">Leadership reference</p>${quantumHealth.doctorPortraits.sunitha ? `<img class="qh-portrait-image" src="${escapeAboutText(quantumHealth.doctorPortraits.sunitha.src)}" alt="Portrait of Dr. Sunitha Devaraj" width="${quantumHealth.doctorPortraits.sunitha.width}" height="${quantumHealth.doctorPortraits.sunitha.height}" loading="lazy" decoding="async">` : `<div class="qh-portrait" aria-hidden="true"><span>SD</span></div>`}<div><h2 id="leadership-heading">Dr. Sunitha Devaraj</h2><p class="qh-about-note">The supplied material includes a leadership profile under this name. This educational website does not verify a current role, professional affiliation, or credentials.</p></div>
+    <p class="eyebrow">Profile note</p>${quantumHealth.doctorPortraits.sunitha ? `<img class="qh-portrait-image" src="${escapeAboutText(quantumHealth.doctorPortraits.sunitha.src)}" alt="Dr. Sunitha Devaraj" width="${quantumHealth.doctorPortraits.sunitha.width}" height="${quantumHealth.doctorPortraits.sunitha.height}" loading="lazy" decoding="async">` : `<div class="qh-portrait qh-portrait--initials" role="img" aria-label="Portrait not available for Dr. Sunitha Devaraj"><span aria-hidden="true">SD</span></div>`}<div><h2 id="leadership-heading">Dr. Sunitha Devaraj</h2><p class="qh-about-note">This listing is retained as an informational profile only. A current role, credentials, professional affiliation and appointment availability have not been confirmed.</p></div>
   </section>
   <section id="contact" class="qh-about-contact" aria-labelledby="about-contact-heading">
     <div><p class="eyebrow">Stay in touch</p><h2 id="about-contact-heading">Questions or corrections?</h2><p class="qh-about-note">Contact us about website content, sources, or accessibility.</p></div><a class="qh-btn" href="/contact/">Contact us</a>
@@ -468,37 +549,40 @@ const about = {
   slug: 'meet-doctors',
   h1: 'Meet Doctors',
   seoTitle: 'Meet Doctors | Breast Enlargement Guide',
-  seoDescription: 'Learn about this independent educational website on breast-enlargement options, evidence, limitations, and safety.',
+  seoDescription: 'Learn about this patient-education website on breast-enlargement options, evidence, limitations, and safety.',
   bannerEyebrow: 'Independent education',
   bannerLead: 'An evidence-aware guide to breast-enlargement options, limitations, and safety.',
   bannerImage: '/images/home/breast-health-education-workspace.png',
   bannerWidth: 1991,
   bannerHeight: 790,
-  bannerAlt: 'Breast health education workspace: an open notebook, anatomical study materials and reference texts arranged on a quiet desk for independent patient education',
+  bannerAlt: 'Breast health education workspace: an open notebook, anatomical study materials and reference texts arranged on a quiet desk for patient education',
   showBanner: true,
   schema: [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Meet Doctors', url: site.url + '/meet-doctors/' }],
   blocks: [{ type: 'prose', wide: true, html: '<div class="qh qh-about"><div class="qh-wrap">' + aboutBody + '</div></div>' }]
 };
 const doctorProfiles = quantumHealth.pages.filter((p) => p.url.startsWith('/doctors/'));
-const blogCards = publishedBlogs.articles.map((a) => `<article class="blog-card" data-category="${a.category}" data-search="${(a.title+' '+a.category+' '+a.description+' '+a.keyword).toLowerCase()}"><a class="blog-card__image" href="/blogs/${a.slug}/" aria-label="${escapeAboutText('Read ' + a.title)}"><img src="${a.image}" alt="${escapeAboutText('Editorial illustration for the article ' + a.title)}" width="${a.imageWidth}" height="${a.imageHeight}" loading="lazy" decoding="async"></a><div><p class="eyebrow">${a.category}</p><h2><a href="/blogs/${a.slug}/">${a.title}</a></h2><p>${a.description}</p><p class="blog-meta">${a.date} · ${a.readingMinutes} min read</p><a class="text-link" href="/blogs/${a.slug}/">Read article</a></div></article>`).join('');
+const blogCards = publishedBlogs.articles.map((a) => `<article class="blog-card" data-category="${a.category}" data-search="${(a.title+' '+a.category+' '+a.description+' '+a.keyword).toLowerCase()}"><a class="blog-card__image" href="/blogs/${a.slug}/" aria-label="${escapeAboutText('Read ' + a.title)}"><img src="${a.image}" alt="${escapeAboutText('Editorial illustration for the article ' + a.title)}" width="${a.imageWidth}" height="${a.imageHeight}" loading="lazy" decoding="async"></a><div><p class="eyebrow">${a.category}</p>${a.perspective ? '<p class="blog-card__disclosure"><strong>Fictional educational scenario — not a real patient testimonial.</strong></p>' : ''}<h2><a href="/blogs/${a.slug}/">${a.title}</a></h2><p>${a.description}</p><p class="blog-meta">${a.date} · ${a.readingMinutes} min read</p><a class="text-link" href="/blogs/${a.slug}/">Read article</a></div></article>`).join('');
 const blogsIndex = { url: '/blogs/', slug: 'blogs', h1: 'Breast Enlargement Blogs', showBanner: false, seoTitle: 'Breast Enlargement Blogs | Quantum Health', seoDescription: 'Evidence-aware breast enlargement education and illustrative patient-perspective articles.', breadcrumb: [{ label: 'Blogs' }], schema: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Breast Enlargement Blogs', url: site.url + '/blogs/' }], blocks: [{ type: 'prose', wide: true, html: '' }] };
 finalHome.schema[0].name = site.name;
 // Keep the interactive listing semantic and theme-neutral. Styling is shared in
 // components.css so this page cannot introduce a light-card colour scheme.
 function blogIndexMarkup() {
   return `<div class="blog-hub">
-    <p class="eyebrow">Independent patient education</p>
+    <p class="eyebrow">Patient education</p>
     <h1>Breast Enlargement Blogs</h1>
     <p class="lead">Clear, evidence-aware articles about options, safety, recovery and decision-making. Patient-perspective pieces are fictional educational scenarios, never testimonials.</p>
-    <div class="blog-tools">
-      <div class="blog-tabs" role="group" aria-label="Filter articles by category">
-        <button type="button" data-blog-filter="All Articles" aria-controls="blog-grid" aria-pressed="true">All Articles</button>
-        <button type="button" data-blog-filter="Breast Enlargement Education" aria-controls="blog-grid" aria-pressed="false">Breast Enlargement Education</button>
-        <button type="button" data-blog-filter="Patient Perspectives" aria-controls="blog-grid" aria-pressed="false">Patient Perspectives</button>
+     <div class="blog-tools">
+       <label for="blog-search">Search articles</label>
+       <input id="blog-search" type="search" placeholder="Search by topic or keyword" autocomplete="off">
+       <div class="blog-tabs" role="tablist" aria-label="Filter articles by category">
+        <button type="button" role="tab" data-blog-filter="All Articles" aria-controls="blog-grid" aria-selected="true" tabindex="0">All Articles</button>
+        <button type="button" role="tab" data-blog-filter="Breast Enlargement Education" aria-controls="blog-grid" aria-selected="false" tabindex="-1">Breast Enlargement Education</button>
+        <button type="button" role="tab" data-blog-filter="Patient Perspectives" aria-controls="blog-grid" aria-selected="false" tabindex="-1">Patient Perspectives</button>
       </div>
     </div>
     <p id="blog-results" class="blog-meta" role="status" aria-live="polite">${publishedBlogs.articles.length} articles</p>
     <div class="blog-grid" id="blog-grid">${blogCards}</div>
+    <p id="blog-empty" class="blog-empty" role="status" hidden>No articles match this category.</p>
   </div>`;
 }
 blogsIndex.blocks[0].html = blogIndexMarkup();
@@ -527,6 +611,8 @@ const clinicGalleryLabels = [
   'Reception areas'
 ];
 const clinicGalleryItemsWithLabels = clinicGalleryItems.map((name, index) => ({
+    kind: 'image',
+    category: 'Clinic Gallery',
     label: clinicGalleryLabels[index] || 'Clinic gallery',
     src: '/gallery/' + encodeURIComponent(name),
     title: clinicGalleryLabels[index] || 'Clinic gallery',
@@ -534,37 +620,32 @@ const clinicGalleryItemsWithLabels = clinicGalleryItems.map((name, index) => ({
     caption: clinicGalleryLabels[index] || 'Clinic gallery'
   }));
 const clinicGalleryVideos = [
-  '01_exterior_day_to_twilight.mp4',
-  '02_entrance_and_reception.mp4',
-  '03_reception_and_lounge.mp4',
-  '04_corridor_and_office.mp4',
-  '05_interior_design.mp4'
-].map((name) => ({
+  ['01_exterior_day_to_twilight.mp4', 'Clinic exterior at dusk', 'A view of the clinic exterior as daylight changes to evening.'],
+  ['02_entrance_and_reception.mp4', 'Clinic entrance and reception', 'A walk-through from the entrance into the reception area.'],
+  ['03_reception_and_lounge.mp4', 'Reception and lounge', 'A view of the reception desk and adjoining lounge.'],
+  ['04_corridor_and_office.mp4', 'Corridor and office', 'A view along a clinic corridor and into an office.'],
+  ['05_interior_design.mp4', 'Clinic interior', 'A tour of selected interior design details and shared spaces.'],
+  ['/assets/video/dr-vikas-singh-zee-business-times.mp4', 'Award-event coverage', 'Award-event coverage from the International Glory Awards, credited to Zee Business and Times Magazine. This is an awards appearance, not an interview.']
+].map(([name, title, caption]) => ({
   kind: 'video',
-  src: '/gallery/' + encodeURIComponent(name),
-  title: name.replace(/\.[^.]+$/, ''),
-  alt: name.replace(/\.[^.]+$/, ''),
-  caption: name.replace(/\.[^.]+$/, '')
+  category: name.startsWith('/') ? 'Awards and Recognition' : 'Clinic Gallery',
+  src: name.startsWith('/') ? name : '/gallery/' + encodeURIComponent(name),
+  title,
+  alt: title,
+  caption
 }));
-clinicGalleryVideos.push({
-  kind: 'video',
-  src: '/assets/video/dr-vikas-singh-zee-business-times.mp4',
-  title: 'Award-event coverage from the International Glory Awards, credited to Zee Business and Times Magazine. This is an awards appearance, not an interview.',
-  alt: 'Award-event coverage from the International Glory Awards, credited to Zee Business and Times Magazine. This is an awards appearance, not an interview.',
-  caption: 'Award-event coverage from the International Glory Awards, credited to Zee Business and Times Magazine. This is an awards appearance, not an interview.'
-});
 const galleryPage = {
   url: '/gallery/', slug: 'gallery', h1: 'Quantum Health Gallery',
   seoTitle: 'Quantum Health Gallery',
-  seoDescription: 'Browse the approved Quantum Health clinic gallery.',
-  bannerEyebrow: 'Approved media',
-  bannerLead: 'A curated gallery of Quantum Health clinic views.',
+  seoDescription: 'View Quantum Health clinic spaces and public gallery media, including images and videos of shared areas.',
+  bannerEyebrow: 'Public gallery',
+  bannerLead: 'A visual tour of clinic spaces and public media.',
   bannerImage: siteImages.nonSurgicalEnhancement.src,
   bannerWidth: siteImages.nonSurgicalEnhancement.width,
   bannerHeight: siteImages.nonSurgicalEnhancement.height,
   bannerAlt: siteImages.nonSurgicalEnhancement.alt,
   showBanner: true,
-  blocks: [{ type: 'media-gallery', id: 'approved-media', heading: 'Clinic Gallery', lead: 'Browse approved interior and exterior views of Quantum Health.', items: clinicGalleryItemsWithLabels.concat(clinicGalleryVideos) }]
+  blocks: [{ type: 'media-gallery', id: 'public-media', heading: 'Clinic spaces and media', lead: 'View exterior, reception, hallway, treatment-room and consultation-room images, plus clinic videos.', items: clinicGalleryItemsWithLabels.concat(clinicGalleryVideos) }]
 };
 const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, galleryPage, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
 const finalSite = clone(site);
@@ -585,9 +666,6 @@ finalSite.nav = [
     href: '/doctors/dr-vikas-singh/',
     shortLabel: 'Dr. Vikas',
     children: [
-      { href: '/doctors/dr-vikas-singh/#professional-journey', label: 'Professional Journey' },
-      { href: '/doctors/dr-vikas-singh/#ventures', label: 'Ventures & Institutions' },
-      { href: '/doctors/dr-vikas-singh/#contributions', label: 'Contributions' },
     ]
   },
   { label: 'Meet Doctors', href: '/meet-doctors/' },
@@ -596,8 +674,27 @@ finalSite.nav = [
   { label: 'Locations', href: '/locations/' },
   { label: 'Contact us', href: '/contact/' }
 ];
-finalSite.footerPatient = education.filter(([u]) => ['/breast-enlargement-safety/', '/research/', '/references/', '/glossary/', '/faqs/'].includes(u)).map(([href, label]) => ({ href, label }));
-finalSite.footerExplore = sections.concat([{ label: 'Dr. Vikas Singh', href: '/doctors/dr-vikas-singh/' }, { label: 'Meet Doctors', href: '/meet-doctors/' }], finalSite.footerPatient);
+finalSite.footerExplore = [
+  { label: 'Surgical Breast Enlargement', href: '/surgical-breast-enlargement/' },
+  { label: 'Non-Surgical Breast Enlargement', href: '/non-surgical-breast-enlargement/' },
+  { label: 'Education & Research', href: '/education-research/' },
+  { label: 'Meet Doctors', href: '/meet-doctors/' },
+  { label: 'Dr. Vikas Singh', href: '/doctors/dr-vikas-singh/' },
+  { label: 'Blogs', href: '/blogs/' },
+  { label: 'Gallery', href: '/gallery/' }
+];
+finalSite.footerPatient = [
+  { label: 'Understanding breast enlargement', href: '/understanding-breast-enlargement/' },
+  { label: 'Safety & candidacy', href: '/breast-enlargement-safety/' },
+  { label: 'Research & sources', href: '/research/' },
+  { label: 'References', href: '/references/' },
+  { label: 'Glossary', href: '/glossary/' },
+  { label: 'FAQs', href: '/faqs/' }
+];
+finalSite.footerContact = [
+  { label: 'Contact & appointment enquiry', href: '/contact/' },
+  { label: 'Our global locations', href: '/locations/' }
+];
 finalSite.medicalDisclaimerShort = '';
 
 // Apply canonical replacements to every nested content field (including authored

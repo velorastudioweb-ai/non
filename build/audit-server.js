@@ -35,6 +35,41 @@ async function startAuditServer(base) {
       res.writeHead(200, { 'Content-Type': 'application/json' });
       return res.end(JSON.stringify({ overlay: {}, site: {} }));
     }
+    if (pathname === '/api/qh/gallery' || pathname === '/api/qh/gallery/') {
+      // The browser audit must be deterministic and must not depend on the
+      // production-only private Blob store. Serve the approved local catalog
+      // through the same public response shape as the serverless endpoint.
+      const { catalog } = require('./media-catalog');
+      const seen = new Set();
+      const items = catalog
+        .filter((item) => item.visible !== false && item.published !== false && item.publicApproved === true)
+        .filter((item) => (item.kind === 'image' || item.kind === 'video')
+          && (/^\/gallery\//.test(item.src || '') || item.src === '/assets/video/dr-vikas-singh-zee-business-times.mp4'))
+        .sort((a, b) => (Number(a.order) || 0) - (Number(b.order) || 0))
+        .filter((item) => {
+          const key = item.src || item.id;
+          if (seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        })
+        .map((item) => ({
+          id: item.id,
+          alt: item.alt || item.title,
+          title: item.title || 'Gallery item',
+          category: item.category || 'Gallery',
+          caption: item.caption || item.title,
+          description: item.description,
+          kind: item.kind === 'video' ? 'video' : 'image',
+          thumbnail: item.thumbnail || item.src || '',
+          featured: item.featured === true,
+          src: item.src || '',
+          poster: item.poster || '',
+          before: item.before || null,
+          after: item.after || null
+        }));
+      res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
+      return res.end(JSON.stringify({ items, updatedAt: null }));
+    }
     const requested = path.resolve(snapshot, '.' + pathname);
     let file = requested;
     if (!file.startsWith(snapshot + path.sep) && file !== snapshot) { res.writeHead(400); return res.end(); }

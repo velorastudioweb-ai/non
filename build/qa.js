@@ -136,7 +136,7 @@ files.forEach((f) => {
   // content-completeness checks for them.
   const isRedirectStub = noindex && /http-equiv="refresh"/.test(html);
   const inlineExecutableScripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)]
-    .filter((match) => !/\bsrc\s*=|\btype\s*=\s*["']application\/ld\+json["']/i.test(match[1]))
+     .filter((match) => !/\bsrc\s*=|\btype\s*=\s*["'](?:application\/ld\+json|application\/json)["']/i.test(match[1]))
     .map((match) => match[2]);
   if (isRedirectStub) {
     if (inlineExecutableScripts.length) errors.push(rel + ': redirect stub must rely on meta refresh, not inline JavaScript');

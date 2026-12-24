@@ -1,7 +1,7 @@
 'use strict';
 
 /* Contact page + legal/policy pages.
-   This website is an independent educational resource, not a clinic. The
+   This website is a patient-education resource, not a clinic. The
    contact form therefore collects only what is needed to reply to a general
    question, and the legal pages are written for a website publisher rather
    than for a treating clinic. */
@@ -31,7 +31,7 @@ const contact = {
   url: '/contact/', slug: 'contact',
   h1: 'Contact Us',
   seoTitle: 'Contact Us & Appointment Enquiries | Quantum Health',
-  seoDescription: 'Contact Quantum Health about breast enlargement: Hong Kong head office, La Crown and Ritz in Bengaluru, Badr Al Samaa Medical Center in Dubai, click-to-call numbers and a secure appointment enquiry form.',
+  seoDescription: 'Contact Quantum Health about breast enlargement: Hong Kong head office, La Crown and Ritz in Bengaluru, Badr Al Samaa Medical Center in Dubai, click-to-call numbers and an appointment enquiry form.',
   bannerEyebrow: 'Contact & appointments',
   bannerLead: 'Reach the Quantum Health team in Hong Kong, Bengaluru or Dubai, or send an appointment enquiry. This is an enquiry service — no appointment is confirmed until the team replies.',
   bannerImage: '/images/home/maroon-medical-booking-service-scene.png',
@@ -49,7 +49,7 @@ const contact = {
       wide: true,
       html:
         '<div class="contact-intro">' +
-          '<p class="lead">Choose a location for directions and local telephone numbers, or send one appointment enquiry and the team will route it to the right branch. WhatsApp enquiries are available on the central India number.</p>' +
+         '<p class="lead">Choose a location for directions and local telephone numbers, or send one appointment enquiry. The Quantum Health team will route your request to the appropriate contact.</p>' +
           '<div class="contact-intro__actions">' +
             '<a class="btn btn--primary" href="#appointment">Appointment enquiry ' + arrow + '</a>' +
             '<a class="btn btn--outline" href="mailto:' + site.contact.email + '">' + mailIcon + ' Email the team</a>' +
@@ -66,9 +66,9 @@ const contact = {
       lead: 'Share your preferred country, branch, topic and timing. The team will review your enquiry and contact you to confirm what is available. Please do not book travel until you receive confirmation.',
       endpoint: site.contact.formEndpoint,
       points: [
-        'Your enquiry is sent to the Quantum Health appointment team and stored securely.',
+         'Your enquiry is sent to the Quantum Health appointment team when the delivery service is available.',
         'The team will reply using the phone number or email address you provide.',
-        'Preferred dates and times are requests, not confirmed appointments.',
+         'Preferred dates and times are optional requests, not confirmed appointments.',
         'Please do not include sensitive medical records, symptoms or images in this form.'
       ]
     },
@@ -94,15 +94,15 @@ const locationsPage = {
     {
       type: 'locations',
       eyebrow: 'Where to reach us',
-      heading: 'Four points of contact',
-      lead: 'Hong Kong is the head office. Bengaluru has two branch locations, La Crown in Jayanagar and Ritz. Dubai consultations are held at Badr Al Samaa Medical Center in Mankhool, Bur Dubai. No opening hours or treatment availability are implied.',
+      heading: 'Our locations',
+      lead: 'Hong Kong is the head office. Bengaluru has two branches: La Crown in Jayanagar and Ritz. Dubai consultations are held at Badr Al Samaa Medical Center in Mankhool, Bur Dubai.',
       locations: site.contact.locations
     },
     {
       type: 'notice',
       icon: 'pin',
-      title: 'Before travelling to any location',
-      text: 'Please confirm your appointment and the exact meeting point with the team before travelling. In Dubai the address is Badr Al Samaa Medical Center in Mankhool, Bur Dubai: confirm the floor and suite with the team before setting out. Map links open Google Maps in a new tab; check the pin and the destination before setting out.'
+      title: 'Before travelling',
+      text: 'Please confirm your appointment and exact meeting point with the team before travelling. For Dubai, confirm the floor and suite at Badr Al Samaa Medical Center. Map and directions links open Google Maps in a new tab.'
     },
     {
       type: 'icon-grid',
@@ -136,7 +136,7 @@ const legal = [
     html:
       '<h2 class="h3">Who we are</h2><p>This website is published by Quantum Health as an educational resource about breast enlargement and as a route for appointment enquiries. This policy explains how the personal information collected through this website is handled.</p>' +
       '<h2 class="h3">Information we collect</h2><p>If you use the appointment enquiry form, we collect your name, email address, phone country code and number, preferred country and branch, treatment or consultation topic, preferred date and time window, any additional message, and your privacy consent. Please do not submit detailed medical information, symptoms, test results or images; the form is not designed to receive them and the team cannot act on them.</p>' +
-      '<h2 class="h3">How we use it</h2><p>Your details are used only to review and respond to your appointment enquiry, to confirm whether a preferred location and time are available, and to route the enquiry to the relevant Quantum Health contact. The contact-form endpoint validates the submission, sends it to the configured business inbox through Resend, and — where secure storage is configured for the deployment — stores a record so the enquiry is not lost if email delivery is delayed. If delivery is not configured, the site tells you that the enquiry was not sent. Information is not sold or used for advertising or marketing.</p>' +
+       '<h2 class="h3">How we use it</h2><p>Your details are used to review and respond to your appointment enquiry, to check whether a preferred location and time are available, and to route the enquiry to the relevant Quantum Health contact. The contact-form endpoint validates the submission and attempts delivery through the configured service. If delivery is not configured or fails, the site tells you that the enquiry was not sent. Information is not sold or used for advertising or marketing.</p>' +
       '<h2 class="h3">Retention and legal basis</h2><p>Enquiry records may remain in the business inbox and, where storage is configured, in the secure enquiry store for as long as needed to handle the enquiry, meet legal obligations or resolve a dispute. Where a privacy law requires a legal basis, processing is based on your request to receive a reply and the consent you provide by submitting the form. This general notice does not replace jurisdiction-specific legal advice.</p>' +
       '<h2 class="h3">Your choices</h2><p>You may ask for access to, correction of, or deletion of information you submitted by emailing <a href="mailto:' + site.contact.email + '">' + site.contact.email + '</a>. We may need enough information to identify the enquiry, and legal or technical limits can affect what can be deleted.</p>' +
       '<h2 class="h3">Cookies and analytics</h2><p>The published site does not intentionally set analytics, advertising or marketing cookies. Google Maps is not loaded until you choose to show a map; if you open a map or directions link, Google’s own terms and privacy policy apply. If analytics, advertising pixels or other embedded third-party media are added later, this policy and any required consent controls must be updated before they are activated.</p>'

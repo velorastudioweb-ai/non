@@ -1,5 +1,6 @@
 'use strict';
-/* Public gallery catalog. Only the approved media in public/gallery are shown. */
+/* Public gallery catalog. Only media marked public, visible and published in
+ * the gallery data is shown. This status is not a clinical endorsement. */
 const fs = require('fs');
 const path = require('path');
 const { getAudit } = require('./media-audit');
@@ -23,22 +24,29 @@ const galleryLabels = [
   'Consultation rooms',
   'Reception areas'
 ];
+const videoLabels = {
+  '01_exterior_day_to_twilight.mp4': ['Clinic exterior at dusk', 'A view of the clinic exterior as daylight changes to evening.'],
+  '02_entrance_and_reception.mp4': ['Clinic entrance and reception', 'A walk-through from the entrance into the reception area.'],
+  '03_reception_and_lounge.mp4': ['Reception and lounge', 'A view of the reception desk and adjoining lounge.'],
+  '04_corridor_and_office.mp4': ['Corridor and office', 'A view along a clinic corridor and into an office.'],
+  '05_interior_design.mp4': ['Clinic interior', 'A tour of selected interior design details and shared spaces.']
+};
 
 const catalog = galleryFiles.map((name, index) => {
   const src = '/gallery/' + encodeURIComponent(name);
   const isVideo = /\.(mp4|webm|mov|m4v)$/i.test(name);
   const imageIndex = galleryFiles.slice(0, index).filter((file) => /\.png$/i.test(file)).length;
   const label = isVideo
-    ? name.replace(/\.[^.]+$/, '')
+    ? (videoLabels[name] || [name.replace(/\.[^.]+$/, ''), 'Clinic video'])
     : (galleryLabels[imageIndex] || 'Clinic gallery');
   return {
     id: 'gallery-' + (index + 1),
     kind: isVideo ? 'video' : 'image',
     src,
     thumbnail: src,
-    title: label,
-    alt: label,
-    caption: label,
+    title: Array.isArray(label) ? label[0] : label,
+    alt: Array.isArray(label) ? label[0] : label,
+    caption: Array.isArray(label) ? label[1] : label,
     description: isVideo ? 'Quantum Health clinic video.' : 'Quantum Health clinic interior and exterior photography.',
     category: 'Clinic Gallery',
     publicApproved: true,
@@ -59,7 +67,7 @@ catalog.push({
   src: '/assets/video/dr-vikas-singh-zee-business-times.mp4',
   thumbnail: '/images/doctors/dr-vikas-singh-media-poster.webp',
   poster: '/images/doctors/dr-vikas-singh-media-poster.webp',
-  title: awardVideoCaption,
+  title: 'Award-event coverage',
   alt: awardVideoCaption,
   caption: awardVideoCaption,
   description: awardVideoCaption,

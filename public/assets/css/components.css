@@ -1697,7 +1697,7 @@ button.gallery-item .gallery-item__cap {
   }
   .nav__list {
     display: flex; align-items: center;
-    gap: clamp(.3rem, .65vw, .55rem);
+    gap: clamp(.18rem, .42vw, .4rem);
     list-style: none; margin: 0; padding: 0;
   }
   .nav__item { position: relative; }
@@ -1743,9 +1743,9 @@ button.gallery-item .gallery-item__cap {
     min-height: var(--tap);
     padding: .55em .05em;
     white-space: nowrap;
-     font-size: clamp(.68rem, .74vw, .78rem);
+     font-size: clamp(.64rem, .68vw, .74rem);
      font-weight: var(--w-body-mid);
-     letter-spacing: .045em;
+     letter-spacing: .035em;
     text-transform: uppercase;
     color: var(--ivory-soft);
     transition: color var(--dur-fast) var(--ease);
@@ -1783,7 +1783,7 @@ button.gallery-item .gallery-item__cap {
   }
   .hero__credit { left: 14px; }
   .feature-strip__inner { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--sp-3); }
-  .footer-top { grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: var(--sp-5); }
+  .footer-top { grid-template-columns: 1.3fr repeat(4, minmax(0, 1fr)); gap: var(--sp-4); }
   .page-banner__figure {
     display: block;
     position: absolute; right: -4%; bottom: -12%;
@@ -2445,8 +2445,8 @@ body.nav-open .mobile-quickbar { display: none; }
   transition: border-color var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
 }
 .blog-tabs button:hover,
-.blog-tabs button[aria-pressed="true"] { border-color: var(--gold); background: var(--rose); color: var(--ivory); }
-.blog-tabs button[aria-pressed="true"] { box-shadow: 0 8px 22px -14px rgba(255, 22, 138, .72); }
+.blog-tabs button[aria-selected="true"] { border-color: var(--gold); background: var(--rose); color: var(--ivory); }
+.blog-tabs button[aria-selected="true"] { box-shadow: 0 8px 22px -14px rgba(255, 22, 138, .72); }
 .blog-tabs button:active { transform: scale(.97); }
 .blog-tools input:focus-visible,
 .blog-tabs button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
@@ -2484,7 +2484,22 @@ body.nav-open .mobile-quickbar { display: none; }
 .blog-card h2 a { color: var(--ivory); text-decoration: none; }
 .blog-card h2 a:hover { color: var(--rose-light); }
 .blog-card .text-link { margin-top: auto; padding-top: var(--sp-3); color: var(--gold-light); }
+.blog-card__disclosure {
+  margin: .65rem 0 .2rem;
+  color: var(--gold-light);
+  font-size: var(--fs-small);
+  line-height: 1.45;
+}
+.blog-card__disclosure strong { font-weight: var(--w-label); }
 .blog-meta { color: var(--muted); font-size: var(--fs-small); }
+.blog-empty {
+  margin: var(--sp-5) 0;
+  padding: var(--sp-4);
+  border: var(--hairline) solid var(--border-soft);
+  border-radius: var(--radius);
+  color: var(--ivory-soft);
+  background: var(--glass);
+}
 .blog-disclosure,
 .blog-toc {
   margin: var(--sp-4) 0;
@@ -2647,6 +2662,14 @@ body .qh .qh-note { padding: .8rem 1rem; border-left: 3px solid var(--gold); bor
 body .qh .qh-quote { color: var(--gold-light) !important; font: italic clamp(1.25rem, 2vw, 1.4rem)/1.4 var(--font-heading); }
 body .qh .qh-tags { display: flex; flex-wrap: wrap; gap: .6rem; }
 body .qh .qh-tags span { padding: .4rem .7rem; border: var(--hairline) solid var(--border-soft); border-color: var(--border-soft) !important; color: var(--gold-light) !important; }
+body .qh .qh-credential-list {
+  display: grid;
+  gap: .75rem;
+  max-width: 78ch;
+  margin-top: 1rem;
+  padding-left: 1.2rem;
+}
+body .qh .qh-credential-list li { padding-left: 1.15rem; overflow-wrap: anywhere; }
 body .qh .qh-table-wrap { overflow-x: auto; }
 body .qh .qh-table { width: 100%; border-collapse: collapse; border: var(--hairline) solid var(--border-soft); border-color: var(--border-soft) !important; }
 body .qh .qh-table th,
@@ -2790,14 +2813,20 @@ body .qh .qh-breadcrumb a { color: var(--gold-light) !important; }
 body .page-about-us .qh-about .qh-about-hero,
 body .page-about-us .qh-about .qh-about-leadership,
 body .page-about-us .qh-about .qh-about-contact { border-color: var(--border-soft) !important; background: var(--ruby-aurora-soft), var(--panel-gradient-alt) !important; }
-/* Doctor portraits arrive at slightly different aspect ratios. Let each one keep
-   its own proportions instead of forcing a 4:5 crop, which used to letterbox the
-   wider photographs inside a fixed 220px frame. */
+/* Keep every portrait slot intentional and consistent. */
 body.page-about-us .qh-about .qh-doctor-card__image {
   width: 100%;
-  height: auto;
-  aspect-ratio: auto;
-  object-fit: contain !important;
+  height: 180px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover !important;
+  object-position: center top;
+}
+body.page-about-us .qh-about .qh-doctor-card__status {
+  flex: 1;
+  margin: .5rem 0 0;
+  color: #E9CBD3;
+  font-size: .9rem;
+  line-height: 1.6;
 }
 @media (max-width: 900px) {
   body .qh .qh-vikas-hero:not(.qh-vikas-hero--banner) { grid-template-columns: minmax(0, 1fr) minmax(250px, 320px); }
@@ -3009,6 +3038,10 @@ body.page-about-us .qh-about .qh-doctor-card__image {
   background: #EBD79E;
   color: #1F0307 !important;
 }
+.page-about-us .qh-about a:focus-visible {
+  outline: 2px solid #EBD79E;
+  outline-offset: 4px;
+}
 .page-about-us .qh-about .qh-about-note {
   max-width: 75ch;
   color: #E9CBD3;
@@ -3065,6 +3098,11 @@ body.page-about-us .qh-about .qh-doctor-card__image {
   .page-about-us .qh-about .qh-about-leadership { grid-template-columns: 1fr; }
   .page-about-us .qh-about .qh-about-leadership > .eyebrow { grid-column: auto; }
   .page-about-us .qh-about .qh-about-leadership .qh-portrait { width: 6rem; }
+}
+@media (min-width: 1100px) and (max-width: 1350px) {
+  .nav { gap: .5rem; }
+  .nav__list { gap: .2rem; }
+  .nav__link { font-size: .64rem; letter-spacing: .02em; }
 }
 /* ========== end profile styles ========== *//* ========== Dubai and Bengaluru consultation panels ==========
    The supplied artwork already draws its own neon frame, title rule and
@@ -3187,6 +3225,18 @@ body.page-about-us .qh-about .qh-doctor-card__image {
 @media (min-width: 1024px) {
   .nav__link { white-space: normal; max-width: 16rem; text-align: center; line-height: 1.4; }
   .header-cta { display: none; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .header-inner { gap: .65rem; }
+  .brand__tag { display: none; }
+  .nav { gap: .35rem; min-width: 0; }
+  .nav__list { gap: .08rem; }
+  .nav__link {
+    max-width: none;
+    padding-inline: .22rem;
+    font-size: clamp(.57rem, .68vw, .68rem);
+    letter-spacing: .015em;
+  }
 }
 
 /* ============================ gold navbar effects =========================

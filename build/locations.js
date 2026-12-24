@@ -68,7 +68,7 @@ const rawLocations = [
       { display: '+852 4464 4381', tel: '+85244644381', whatsapp: '85244644381' }
     ],
     whatsapp: '85244608658',
-    note: 'Head office address supplied by Quantum Health. Both head-office numbers receive WhatsApp enquiries. Please confirm appointment availability with the team before travelling.'
+    note: 'Head office. Confirm the appointment and meeting point before travelling.'
   },
   {
     id: 'la-crown',
@@ -96,7 +96,7 @@ const rawLocations = [
       { display: '+91 74061 10611', tel: '+917406110611', whatsapp: '917406110611' }
     ],
     whatsapp: WHATSAPP.number,
-    note: 'Central India enquiry numbers. All three numbers receive WhatsApp enquiries.'
+    note: 'All three India enquiry numbers support WhatsApp.'
   },
   {
     id: 'ritz',
@@ -124,7 +124,7 @@ const rawLocations = [
       { display: '+91 74061 10611', tel: '+917406110611', whatsapp: '917406110611' }
     ],
     whatsapp: WHATSAPP.number,
-    note: 'Uses the same central India enquiry numbers as the La Crown branch unless branch-specific numbers are supplied.'
+    note: 'Uses the same India enquiry numbers as La Crown; all support WhatsApp.'
   },
   {
     id: 'dubai',
@@ -151,7 +151,7 @@ const rawLocations = [
       { display: '+971 50 128 9115', tel: '+971501289115' }
     ],
     whatsapp: '',
-    note: 'Consultations in Dubai are held at Badr Al Samaa Medical Center in Mankhool, Bur Dubai. Confirm the appointment, the exact floor and the meeting point with the team before travelling.'
+    note: 'Confirm the appointment, floor and meeting point before travelling.'
   }
 ];
 
@@ -167,9 +167,9 @@ const locations = rawLocations.map((location) => Object.assign({}, location, {
 }));
 
 const appointmentTopics = [
-  'General breast-enlargement information',
-  'Surgical breast enlargement',
-  'Breast augmentation',
+  'General questions about breast enlargement',
+  'Surgical breast enlargement — overview',
+  'Breast augmentation — implants or fat transfer',
   'Breast implants',
   'Breast implant safety',
   'Fat transfer breast augmentation',
@@ -178,7 +178,7 @@ const appointmentTopics = [
   'Breast filler removal',
   'Breast reduction surgery',
   'Mastectomy and chest contouring surgery',
-  'Non-surgical breast enhancement',
+  'Non-surgical breast options — overview',
   'Breast fillers',
   'Thread procedures',
   'Mono threads',

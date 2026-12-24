@@ -21,11 +21,11 @@
 const crypto = require('crypto');
 
 const TOPICS = [
-  'General breast-enlargement information',
-  'Surgical breast enlargement',
-  'Breast implants',
+  'General questions about breast enlargement',
+  'Surgical breast enlargement — overview',
+  'Breast augmentation — implants or fat transfer',
   'Fat transfer breast augmentation',
-  'Non-surgical breast enhancement',
+  'Non-surgical breast options — overview',
   'Breast fillers',
   'PRP and regenerative treatments',
   'Thread procedures',
@@ -36,6 +36,13 @@ const TOPICS = [
 ];
 const COUNTRIES = ['Hong Kong', 'India', 'United Arab Emirates', 'Other / not sure'];
 const BRANCHES = ['hong-kong', 'la-crown', 'ritz', 'dubai', 'no-preference'];
+const BRANCH_COUNTRIES = {
+  'hong-kong': 'Hong Kong',
+  'la-crown': 'India',
+  ritz: 'India',
+  dubai: 'United Arab Emirates',
+  'no-preference': 'Other / not sure'
+};
 const TIME_WINDOWS = ['Morning (10:00–13:00)', 'Afternoon (14:00–17:00)', 'Evening (17:00–19:00)', 'Any time'];
 const CONTACT_METHODS = ['Phone', 'Email'];
 const INTERESTS = TOPICS; // Backwards-compatible alias for older callers/tests.
@@ -139,9 +146,12 @@ function validate(input) {
   }
   if (!COUNTRIES.includes(preferredCountry)) errors.preferred_country = 'Please choose your preferred country.';
   if (!BRANCHES.includes(preferredBranch)) errors.preferred_branch = 'Please choose your preferred branch.';
+  if (BRANCHES.includes(preferredBranch) && preferredBranch !== 'no-preference' && preferredCountry !== BRANCH_COUNTRIES[preferredBranch]) {
+    errors.preferred_branch = 'Please choose a branch in your preferred country, or choose no preference.';
+  }
   if (!TOPICS.includes(topic)) errors.topic = 'Please choose a treatment or consultation topic.';
-  if (!isFutureOrToday(preferredDate)) errors.preferred_date = 'Please choose a preferred date from today onwards.';
-  if (!TIME_WINDOWS.includes(preferredTime)) errors.preferred_time = 'Please choose a preferred time.';
+  if (preferredDate && !isFutureOrToday(preferredDate)) errors.preferred_date = 'Please choose a preferred date from today onwards.';
+  if (preferredTime && !TIME_WINDOWS.includes(preferredTime)) errors.preferred_time = 'Please choose a preferred time.';
   if (!consent) errors.consent = 'Please confirm you agree to be contacted.';
 
   return {

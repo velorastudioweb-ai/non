@@ -23,7 +23,6 @@ const record = (id, data) => Object.assign({
 const professionalProfile = record('professional-profile', {
   title: 'Dr. Vikas Singh — professional identity',
   name: 'Dr. Vikas Singh',
-  alias: 'Doctor Transform',
   tagline: 'Clinical Expertise. Ethical Practice. Healthcare Innovation.',
   positioning: [
     'Healthcare entrepreneur',

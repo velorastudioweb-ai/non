@@ -1,5 +1,5 @@
 {
-  "base": "http://127.0.0.1:64100",
+  "base": "http://127.0.0.1:56593",
   "note": "Lab Event Timing observations, not field INP.",
   "results": [
     {
@@ -10,43 +10,43 @@
       "contact": "pass",
       "research": "pass",
       "motion": "pass",
-      "maxObservedEventMs": 96,
+      "maxObservedEventMs": 56,
       "events": [
         {
           "name": "pointerdown",
-          "duration": 56
+          "duration": 24
         },
         {
           "name": "pointerup",
-          "duration": 56
+          "duration": 16
         },
         {
           "name": "click",
-          "duration": 56
+          "duration": 16
         },
         {
           "name": "pointerdown",
-          "duration": 96
+          "duration": 24
         },
         {
           "name": "pointerup",
-          "duration": 96
+          "duration": 24
         },
         {
           "name": "click",
-          "duration": 96
+          "duration": 24
         },
         {
           "name": "pointerdown",
-          "duration": 32
+          "duration": 24
         },
         {
           "name": "pointerup",
-          "duration": 32
+          "duration": 24
         },
         {
           "name": "click",
-          "duration": 32
+          "duration": 24
         },
         {
           "name": "keydown",
@@ -54,7 +54,7 @@
         },
         {
           "name": "keydown",
-          "duration": 32
+          "duration": 40
         },
         {
           "name": "keyup",
@@ -62,19 +62,7 @@
         },
         {
           "name": "pointerdown",
-          "duration": 48
-        },
-        {
-          "name": "pointerup",
-          "duration": 40
-        },
-        {
-          "name": "click",
-          "duration": 40
-        },
-        {
-          "name": "pointerdown",
-          "duration": 24
+          "duration": 32
         },
         {
           "name": "pointerup",
@@ -90,7 +78,7 @@
         },
         {
           "name": "keyup",
-          "duration": 64
+          "duration": 24
         },
         {
           "name": "pointerdown",
@@ -114,19 +102,19 @@
       "contact": "pass",
       "research": "pass",
       "motion": "pass",
-      "maxObservedEventMs": 80,
+      "maxObservedEventMs": 56,
       "events": [
         {
           "name": "pointerdown",
-          "duration": 48
+          "duration": 40
         },
         {
           "name": "pointerup",
-          "duration": 48
+          "duration": 40
         },
         {
           "name": "click",
-          "duration": 48
+          "duration": 40
         },
         {
           "name": "pointerdown",
@@ -139,6 +127,22 @@
         {
           "name": "click",
           "duration": 32
+        },
+        {
+          "name": "keydown",
+          "duration": 16
+        },
+        {
+          "name": "pointerdown",
+          "duration": 16
+        },
+        {
+          "name": "pointerup",
+          "duration": 16
+        },
+        {
+          "name": "click",
+          "duration": 16
         },
         {
           "name": "pointerdown",
@@ -157,52 +161,16 @@
           "duration": 24
         },
         {
-          "name": "keyup",
-          "duration": 24
-        },
-        {
           "name": "pointerdown",
-          "duration": 72
+          "duration": 56
         },
         {
           "name": "pointerup",
-          "duration": 72
+          "duration": 56
         },
         {
           "name": "click",
-          "duration": 72
-        },
-        {
-          "name": "pointerdown",
-          "duration": 24
-        },
-        {
-          "name": "pointerup",
-          "duration": 24
-        },
-        {
-          "name": "click",
-          "duration": 24
-        },
-        {
-          "name": "keydown",
-          "duration": 32
-        },
-        {
-          "name": "keyup",
-          "duration": 80
-        },
-        {
-          "name": "pointerdown",
-          "duration": 72
-        },
-        {
-          "name": "pointerup",
-          "duration": 72
-        },
-        {
-          "name": "click",
-          "duration": 72
+          "duration": 56
         }
       ]
     },
@@ -214,31 +182,19 @@
       "contact": "pass",
       "research": "pass",
       "motion": "pass",
-      "maxObservedEventMs": 88,
+      "maxObservedEventMs": 48,
       "events": [
         {
           "name": "pointerdown",
-          "duration": 32
+          "duration": 24
         },
         {
           "name": "pointerup",
-          "duration": 32
+          "duration": 24
         },
         {
           "name": "click",
-          "duration": 32
-        },
-        {
-          "name": "pointerdown",
-          "duration": 56
-        },
-        {
-          "name": "pointerup",
-          "duration": 56
-        },
-        {
-          "name": "click",
-          "duration": 56
+          "duration": 24
         },
         {
           "name": "pointerdown",
@@ -254,59 +210,51 @@
         },
         {
           "name": "keydown",
+          "duration": 32
+        },
+        {
+          "name": "keyup",
+          "duration": 16
+        },
+        {
+          "name": "pointerdown",
+          "duration": 32
+        },
+        {
+          "name": "pointerup",
+          "duration": 32
+        },
+        {
+          "name": "click",
+          "duration": 32
+        },
+        {
+          "name": "pointerdown",
+          "duration": 16
+        },
+        {
+          "name": "pointerup",
+          "duration": 16
+        },
+        {
+          "name": "click",
           "duration": 16
         },
         {
           "name": "keydown",
+          "duration": 24
+        },
+        {
+          "name": "pointerdown",
           "duration": 48
         },
         {
-          "name": "keyup",
+          "name": "pointerup",
           "duration": 48
         },
         {
-          "name": "pointerdown",
-          "duration": 56
-        },
-        {
-          "name": "pointerup",
-          "duration": 56
-        },
-        {
           "name": "click",
-          "duration": 56
-        },
-        {
-          "name": "pointerdown",
-          "duration": 24
-        },
-        {
-          "name": "pointerup",
-          "duration": 24
-        },
-        {
-          "name": "click",
-          "duration": 24
-        },
-        {
-          "name": "keydown",
-          "duration": 32
-        },
-        {
-          "name": "keyup",
-          "duration": 88
-        },
-        {
-          "name": "pointerdown",
-          "duration": 72
-        },
-        {
-          "name": "pointerup",
-          "duration": 72
-        },
-        {
-          "name": "click",
-          "duration": 72
+          "duration": 48
         }
       ]
     },
@@ -322,27 +270,15 @@
       "events": [
         {
           "name": "pointerdown",
-          "duration": 48
+          "duration": 40
         },
         {
           "name": "pointerup",
-          "duration": 48
+          "duration": 40
         },
         {
           "name": "click",
-          "duration": 48
-        },
-        {
-          "name": "pointerdown",
-          "duration": 56
-        },
-        {
-          "name": "pointerup",
-          "duration": 56
-        },
-        {
-          "name": "click",
-          "duration": 56
+          "duration": 40
         },
         {
           "name": "pointerdown",
@@ -355,18 +291,26 @@
         {
           "name": "click",
           "duration": 32
+        },
+        {
+          "name": "pointerdown",
+          "duration": 16
+        },
+        {
+          "name": "pointerup",
+          "duration": 16
+        },
+        {
+          "name": "click",
+          "duration": 16
         },
         {
           "name": "keydown",
           "duration": 24
-        },
-        {
-          "name": "keydown",
-          "duration": 32
         },
         {
           "name": "keyup",
-          "duration": 40
+          "duration": 24
         },
         {
           "name": "pointerdown",
@@ -379,26 +323,10 @@
         {
           "name": "click",
           "duration": 40
-        },
-        {
-          "name": "pointerdown",
-          "duration": 24
-        },
-        {
-          "name": "pointerup",
-          "duration": 24
-        },
-        {
-          "name": "click",
-          "duration": 24
         },
         {
           "name": "keydown",
-          "duration": 32
-        },
-        {
-          "name": "keyup",
-          "duration": 72
+          "duration": 24
         },
         {
           "name": "pointerdown",
@@ -411,18 +339,6 @@
         {
           "name": "click",
           "duration": 72
-        },
-        {
-          "name": "pointerdown",
-          "duration": 48
-        },
-        {
-          "name": "pointerup",
-          "duration": 48
-        },
-        {
-          "name": "click",
-          "duration": 48
         }
       ]
     },
@@ -434,31 +350,19 @@
       "contact": "pass",
       "research": "pass",
       "motion": "pass",
-      "maxObservedEventMs": 112,
+      "maxObservedEventMs": 48,
       "events": [
         {
           "name": "pointerdown",
-          "duration": 64
+          "duration": 16
         },
         {
           "name": "pointerup",
-          "duration": 64
+          "duration": 16
         },
         {
           "name": "click",
-          "duration": 64
-        },
-        {
-          "name": "pointerdown",
-          "duration": 96
-        },
-        {
-          "name": "pointerup",
-          "duration": 96
-        },
-        {
-          "name": "click",
-          "duration": 96
+          "duration": 16
         },
         {
           "name": "pointerdown",
@@ -473,16 +377,20 @@
           "duration": 24
         },
         {
-          "name": "keydown",
-          "duration": 24
+          "name": "pointerup",
+          "duration": 16
+        },
+        {
+          "name": "click",
+          "duration": 16
         },
         {
           "name": "keydown",
-          "duration": 56
+          "duration": 32
         },
         {
           "name": "keyup",
-          "duration": 48
+          "duration": 24
         },
         {
           "name": "pointerdown",
@@ -514,27 +422,15 @@
         },
         {
           "name": "pointerdown",
-          "duration": 112
+          "duration": 48
         },
         {
           "name": "pointerup",
-          "duration": 112
+          "duration": 48
         },
         {
           "name": "click",
-          "duration": 112
-        },
-        {
-          "name": "pointerdown",
-          "duration": 96
-        },
-        {
-          "name": "pointerup",
-          "duration": 96
-        },
-        {
-          "name": "click",
-          "duration": 96
+          "duration": 48
         }
       ]
     },
@@ -546,95 +442,111 @@
       "contact": "pass",
       "research": "pass",
       "motion": "pass",
-      "maxObservedEventMs": 104,
+      "maxObservedEventMs": 200,
       "events": [
         {
           "name": "pointerdown",
-          "duration": 56
+          "duration": 96
         },
         {
           "name": "pointerup",
-          "duration": 56
+          "duration": 88
         },
         {
           "name": "click",
-          "duration": 56
+          "duration": 88
         },
         {
           "name": "pointerdown",
-          "duration": 72
+          "duration": 168
         },
         {
           "name": "pointerup",
-          "duration": 64
+          "duration": 160
         },
         {
           "name": "click",
-          "duration": 64
+          "duration": 160
         },
         {
           "name": "keydown",
-          "duration": 64
+          "duration": 200
         },
         {
           "name": "keyup",
-          "duration": 64
+          "duration": 192
         },
         {
           "name": "pointerdown",
-          "duration": 104
+          "duration": 128
         },
         {
           "name": "pointerup",
-          "duration": 104
+          "duration": 128
         },
         {
           "name": "click",
-          "duration": 104
-        },
-        {
-          "name": "pointerdown",
-          "duration": 32
-        },
-        {
-          "name": "pointerup",
-          "duration": 32
-        },
-        {
-          "name": "click",
-          "duration": 32
-        },
-        {
-          "name": "pointerdown",
-          "duration": 32
-        },
-        {
-          "name": "pointerup",
-          "duration": 32
-        },
-        {
-          "name": "click",
-          "duration": 32
+          "duration": 128
         },
         {
           "name": "keydown",
+          "duration": 56
+        },
+        {
+          "name": "keyup",
+          "duration": 56
+        },
+        {
+          "name": "pointerdown",
+          "duration": 48
+        },
+        {
+          "name": "pointerup",
+          "duration": 48
+        },
+        {
+          "name": "click",
+          "duration": 48
+        },
+        {
+          "name": "pointerdown",
+          "duration": 32
+        },
+        {
+          "name": "pointerup",
+          "duration": 32
+        },
+        {
+          "name": "click",
           "duration": 32
         },
         {
           "name": "pointerdown",
-          "duration": 72
+          "duration": 24
         },
         {
           "name": "pointerup",
-          "duration": 72
+          "duration": 24
         },
         {
           "name": "click",
-          "duration": 72
+          "duration": 24
+        },
+        {
+          "name": "keydown",
+          "duration": 40
         },
         {
           "name": "pointerdown",
-          "duration": 40
+          "duration": 96
+        },
+        {
+          "name": "pointerup",
+          "duration": 96
+        },
+        {
+          "name": "click",
+          "duration": 96
         }
       ]
     },
@@ -646,38 +558,186 @@
       "contact": "pass",
       "research": "pass",
       "motion": "pass",
-      "maxObservedEventMs": 128,
+      "maxObservedEventMs": 120,
       "events": [
         {
           "name": "pointerdown",
-          "duration": 56
+          "duration": 96
         },
         {
           "name": "pointerup",
-          "duration": 56
+          "duration": 96
         },
         {
           "name": "click",
+          "duration": 96
+        },
+        {
+          "name": "pointerdown",
+          "duration": 120
+        },
+        {
+          "name": "pointerup",
+          "duration": 120
+        },
+        {
+          "name": "click",
+          "duration": 120
+        },
+        {
+          "name": "keydown",
+          "duration": 104
+        },
+        {
+          "name": "keyup",
+          "duration": 96
+        },
+        {
+          "name": "pointerdown",
+          "duration": 112
+        },
+        {
+          "name": "pointerup",
+          "duration": 112
+        },
+        {
+          "name": "click",
+          "duration": 112
+        },
+        {
+          "name": "keydown",
+          "duration": 64
+        },
+        {
+          "name": "keyup",
           "duration": 56
         },
         {
           "name": "pointerdown",
-          "duration": 128
+          "duration": 72
         },
         {
           "name": "pointerup",
-          "duration": 128
+          "duration": 72
         },
         {
           "name": "click",
-          "duration": 128
+          "duration": 72
+        },
+        {
+          "name": "pointerdown",
+          "duration": 48
+        },
+        {
+          "name": "pointerup",
+          "duration": 48
+        },
+        {
+          "name": "click",
+          "duration": 48
+        },
+        {
+          "name": "pointerdown",
+          "duration": 32
+        },
+        {
+          "name": "pointerup",
+          "duration": 32
+        },
+        {
+          "name": "click",
+          "duration": 32
         },
         {
           "name": "keydown",
           "duration": 56
         },
         {
+          "name": "pointerdown",
+          "duration": 88
+        },
+        {
+          "name": "pointerup",
+          "duration": 88
+        },
+        {
+          "name": "click",
+          "duration": 88
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "navigation": "pass",
+      "faq": "pass",
+      "blogs": "pass",
+      "contact": "pass",
+      "research": "pass",
+      "motion": "pass",
+      "maxObservedEventMs": 136,
+      "events": [
+        {
+          "name": "pointerdown",
+          "duration": 72
+        },
+        {
+          "name": "pointerup",
+          "duration": 72
+        },
+        {
+          "name": "click",
+          "duration": 72
+        },
+        {
+          "name": "pointerdown",
+          "duration": 136
+        },
+        {
+          "name": "pointerup",
+          "duration": 136
+        },
+        {
+          "name": "click",
+          "duration": 136
+        },
+        {
+          "name": "keydown",
+          "duration": 96
+        },
+        {
           "name": "keyup",
+          "duration": 96
+        },
+        {
+          "name": "pointerdown",
+          "duration": 112
+        },
+        {
+          "name": "pointerup",
+          "duration": 112
+        },
+        {
+          "name": "click",
+          "duration": 112
+        },
+        {
+          "name": "keydown",
+          "duration": 88
+        },
+        {
+          "name": "keyup",
+          "duration": 88
+        },
+        {
+          "name": "pointerdown",
+          "duration": 80
+        },
+        {
+          "name": "pointerup",
+          "duration": 80
+        },
+        {
+          "name": "click",
           "duration": 80
         },
         {
@@ -705,56 +765,8 @@
           "duration": 24
         },
         {
-          "name": "pointerdown",
-          "duration": 24
-        },
-        {
-          "name": "pointerup",
-          "duration": 24
-        },
-        {
-          "name": "click",
-          "duration": 24
-        },
-        {
           "name": "keydown",
-          "duration": 32
-        },
-        {
-          "name": "pointerdown",
           "duration": 48
-        },
-        {
-          "name": "pointerup",
-          "duration": 48
-        },
-        {
-          "name": "click",
-          "duration": 48
-        }
-      ]
-    },
-    {
-      "width": 1920,
-      "navigation": "pass",
-      "faq": "pass",
-      "blogs": "pass",
-      "contact": "pass",
-      "research": "pass",
-      "motion": "pass",
-      "maxObservedEventMs": 112,
-      "events": [
-        {
-          "name": "pointerdown",
-          "duration": 56
-        },
-        {
-          "name": "pointerup",
-          "duration": 56
-        },
-        {
-          "name": "click",
-          "duration": 56
         },
         {
           "name": "pointerdown",
@@ -762,83 +774,11 @@
         },
         {
           "name": "pointerup",
-          "duration": 112
+          "duration": 104
         },
         {
           "name": "click",
-          "duration": 112
-        },
-        {
-          "name": "keydown",
-          "duration": 96
-        },
-        {
-          "name": "keyup",
-          "duration": 96
-        },
-        {
-          "name": "pointerdown",
-          "duration": 96
-        },
-        {
-          "name": "pointerup",
-          "duration": 96
-        },
-        {
-          "name": "click",
-          "duration": 96
-        },
-        {
-          "name": "pointerdown",
-          "duration": 32
-        },
-        {
-          "name": "pointerup",
-          "duration": 32
-        },
-        {
-          "name": "click",
-          "duration": 32
-        },
-        {
-          "name": "pointerdown",
-          "duration": 32
-        },
-        {
-          "name": "pointerup",
-          "duration": 32
-        },
-        {
-          "name": "click",
-          "duration": 32
-        },
-        {
-          "name": "keydown",
-          "duration": 40
-        },
-        {
-          "name": "pointerdown",
-          "duration": 96
-        },
-        {
-          "name": "pointerup",
-          "duration": 96
-        },
-        {
-          "name": "click",
-          "duration": 96
-        },
-        {
-          "name": "pointerdown",
-          "duration": 72
-        },
-        {
-          "name": "pointerup",
-          "duration": 72
-        },
-        {
-          "name": "click",
-          "duration": 72
+          "duration": 104
         }
       ]
     }

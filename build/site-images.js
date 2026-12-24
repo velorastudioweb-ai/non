@@ -95,7 +95,6 @@ const doctorPortraits = Object.freeze({
   sekhar: { src: '/images/doctors/dr-sekhar.png', width: 382, height: 372 },
   alisha: { src: '/images/doctors/dr-alisha-khan.png', width: 208, height: 246 },
   subramini: { src: '/images/doctors/dr-subramini.png', width: 376, height: 362 },
-  nandita: { src: '/images/doctors/dr-nandita.png', width: 377, height: 370 },
   sunitha: { src: '/images/doctors/dr-sunitha-devaraj.png', width: 426, height: 452 }
 });
 

@@ -5,10 +5,31 @@ const { locations: globalLocations } = require('./locations');
 const { site } = require('./content');
 const vikasData = require('./vikas-profile-data');
 
+const vikasEducation = [
+  'MBBS, AIIMS (Bangalore Medical College and Research Centre)',
+  'Clinical Dermatology — Cardiff University, Wales, U.K.'
+];
+const vikasMembershipList = [
+  'American Academy of Aesthetic Medicine (U.S.A.)',
+  'International Academy Adistem for Stem Cell Therapy (Australia)',
+  'International Society of Hair Restoration Surgery (ISHRS)',
+  'American Board of Hair Restoration & Surgery'
+];
+const vikasCertificationList = [
+  'Botox — Allergan, U.S.A.',
+  'Restylene Fillers — Sweden',
+  'Juviderm — U.S.A.',
+  'Laser Hair Reduction — Miles Man, Spain',
+  'Alma Laser, Soprano Titanium — Israel',
+  'Ultra Former HIFU — U.K.',
+  'Micro Bio FUE Hair Transplant — ISHRS',
+  'Sculptra — Galderma (Switzerland)'
+];
+
 // Structured Quantum Health content. Portraits intentionally remain pending until
 // approved, original clinician photographs are supplied.
 const doctors = [
-  { id:'vikas', name:'Dr. Vikas Singh', designation:'Founder & CEO', specialisations:['Cosmetic Dermatologist | Hair Transplant Surgeon','Longevity & Regenerative Medicine Expert'], qualifications:['MBBS, MD (Dermatology)','Fellowships in Aesthetic Medicine','AAAM (USA) | ISHRS'], slug:'dr-vikas-singh' },
+  { id:'vikas', name:'Dr. Vikas Singh', designation:'Professional profile', specialisations:[], qualifications:[], slug:'dr-vikas-singh' },
   { id:'surindher', name:'Dr. Surindher D.S.A', designation:'Plastic Surgeon', qualifications:['MBBS','MS (General Surgery)','MCh (Plastic Surgery)'], slug:'dr-surindher-dsa' },
   { id:'amod', name:'Dr. Amod Rao', designation:'Consultant — Cosmetic Surgery', qualifications:['MBBS','MS (General Surgery)','Fellowship in Aesthetic Surgery (Brazil)'], slug:'dr-amod-rao' },
   { id:'arivazhagan', name:'Dr. Arivazhagan', designation:'Cardiologist, Cardiothoracic & Vascular Surgeon', qualifications:['MBBS','MCh (Cardio Thoracic & Vascular Surgery)','MS (General Surgery)'], experience:'38 Years Experience', slug:'dr-arivazhagan' },
@@ -31,63 +52,14 @@ const sunitha = {
   services:[['Nutrition Solutions','Healthy from within.'],['Aesthetic Treatments','Enhance natural beauty.'],['Anti-Ageing & Longevity Care','Live younger, longer.'],['Regenerative Wellness Programs','Renew. Restore. Rejuvenate.'],['Personalised Diet & Lifestyle Plans','Sustainable healthy living.']]
 };
 const vikasProfile = {
-  title:'International Celebrity Hair Transplant Surgeon | Cosmetic Dermatologist | Regenerative Medicine Expert',
-  supportingHeading:'Hong Kong-Based International Aesthetic & Hair Restoration Specialist',
-  experience:'Over 20 Years of Experience in Aesthetic Dermatology, Hair Restoration, Regenerative Medicine and Advanced Cosmetic Treatments',
+  professionalTitle:'Professional profile',
+  title:'Aesthetic medicine and hair restoration',
   biography:[
-    'Dr. Vikas Singh is an internationally oriented hair restoration surgeon and cosmetic dermatologist, recognised for his expertise in advanced hair transplantation, aesthetic dermatology, regenerative medicine and anti-ageing treatments. With over two decades of professional experience, he brings together clinical knowledge, aesthetic precision and a personalised approach to patient care.',
-    'Based in Hong Kong at Santunman Center, Dr. Singh maintains an international professional presence through visiting consultancy engagements and associations across the Middle East, Asia and India. His professional interests encompass advanced hair restoration, minimally invasive aesthetic procedures, regenerative treatment approaches and comprehensive hair and skin rejuvenation.',
-    'With a commitment to innovation, refined clinical techniques and individualised treatment planning, Dr. Singh aims to deliver natural-looking aesthetic outcomes while maintaining a strong focus on patient assessment, safety and professional standards.'
+    'This page provides a concise reference profile for Dr. Vikas Singh. It is published by Quantum Health and is not a substitute for a clinical consultation.',
+    'The clinic website identifies Dr. Singh as the founder of Kosmedixx Clinics, established in 2005. This profile does not add a biography, experience statement or leadership claim beyond that source.',
+    'The clinic website lists hair restoration and aesthetic skin treatments among its services. Treatment suitability, practitioner involvement and clinical availability must be confirmed directly with the Quantum Health team.'
   ],
-  glance:[
-    ['Professional identity','Dr. Vikas Singh'],
-    ['Primary positioning','International Celebrity Hair Transplant Surgeon'],
-    ['Core disciplines','Hair restoration, cosmetic dermatology, aesthetic and regenerative medicine'],
-    ['Experience','Over two decades of professional experience'],
-    ['International base','Hong Kong — Santunman Center, as specified'],
-    ['International consulting','Dubai, Bahrain, Thailand, Qatar and other destinations'],
-    ['Indian base','Bengaluru, Karnataka'],
-    ['Bengaluru locations','Jayanagar, Koramangala, Swiss Town, HSR Layout and HRBR Layout'],
-    ['Other Indian cities','Hyderabad, Pune, Mumbai and Chennai'],
-    ['Hair restoration expertise','FUE, Micro Bio-FUE, precision grafting and hair restoration planning'],
-    ['Aesthetic expertise','Skin rejuvenation, anti-ageing, injectables and minimally invasive procedures'],
-    ['Regenerative interests','PRP-based treatments and regenerative aesthetic approaches'],
-    ['Leadership','Clinic development, aesthetic medicine education and professional training']
-  ],
-  international:[
-    ['Hong Kong','Primary international base at Santunman Center.'],
-    ['United Arab Emirates','Visiting consultancy in Dubai.'],
-    ['Bahrain','International visiting consultancy.'],
-    ['Thailand','Visiting professional engagements.'],
-    ['Qatar','International visiting consultancy.'],
-    ['India','Established professional presence in Bengaluru, with a broader network of visiting and consulting engagements in major Indian cities.'],
-    ['Other International Destinations','Additional locations through professional collaborations and visiting consultations, subject to confirmed schedules.']
-  ],
-  bengaluru:['Jayanagar','Koramangala','Swiss Town','HSR Layout','HRBR Layout'],
-  indianCities:['Hyderabad','Pune','Mumbai','Chennai'],
-  specialisations:[
-    'Advanced hair transplantation and hair restoration',
-    'FUE (Follicular Unit Extraction)',
-    'Micro Bio FUE and precision grafting techniques',
-    'Hair loss assessment and treatment planning',
-    'Cosmetic dermatology and skin rejuvenation',
-    'Regenerative aesthetic medicine',
-    'PRP-based hair restoration treatments',
-    'Anti-ageing and minimally invasive aesthetic procedures',
-    'Individualised hair, skin and aesthetic treatment programmes'
-  ],
-  credentials:[
-    ['Awards and recognition','Cosmetic medicine, aesthetic practice, clinical excellence and leadership awards'],
-    ['Media presence','Verified features in beauty, fashion, health and business publications'],
-    ['Professional memberships','Relevant hair restoration, aesthetic medicine and laser medicine associations'],
-    ['Education and training','Medical qualifications, dermatology training and hair restoration certifications'],
-    ['Clinical innovation','Micro Bio-FUE, precision grafting and advanced aesthetic treatment approaches'],
-    ['Academic contributions','Verified publications, conference presentations, workshops and professional teaching'],
-    ['Leadership','Clinic development, practitioner training and aesthetic medicine initiatives']
-  ],
-  philosophy:"Dr. Vikas Singh believes that exceptional aesthetic medicine combines scientific understanding, technical precision, ethical practice and an appreciation of each patient's individual goals. His approach prioritises personalised assessment, realistic expectations, natural-looking results and continuity of care.",
-  reference:'https://drvikassingh.co.in',
-  credentialsNote:'The categories above are a credentials-content framework, not proof of specific achievements. Exact award titles, dates, issuing organisations, association memberships, degrees, certifications, registrations, media features, publications and participation must be verified against original records before publication. No specific award, membership or achievement is asserted here.'
+  reference:'https://drvikassingh.co.in'
 };
 const alisha = {
   about:'Dr. Alisha Khan is an Aesthetic Healer & Cosmetologist with over 10 years of experience in aesthetic treatments, cosmetology, skin, hair, laser and wellness. She specialises in advanced aesthetic procedures, holistic beauty care and professional training, empowering individuals to look better, feel healthier and more confident.',
@@ -99,6 +71,7 @@ const alisha = {
 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const list=items=>`<ul>${items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+const credentialList=items=>`<ul class="qh-credential-list">${items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
 const cards=items=>`<div class="qh-grid">${items.map(([a,b,...rest])=>`<article class="qh-card"><h3>${esc(a)}</h3><p>${esc(b)}</p>${rest.length?list(rest):''}</article>`).join('')}</div>`;
 const section=(title,body,id)=>`<section${id?` id="${id}"`:''}><h2>${title}</h2>${body}</section>`;
 function initialsFor(name) {
@@ -107,14 +80,14 @@ function initialsFor(name) {
 function portrait(d, hero) {
   if (!d.portrait) {
     const initials = initialsFor(d.name);
-    return `<div class="qh-portrait qh-portrait--initials" role="img" aria-label="${esc(initials)} monogram — a verified professional portrait of ${esc(d.name)} has not yet been supplied"><span aria-hidden="true">${esc(initials)}</span></div>`;
+    return `<div class="qh-portrait qh-portrait--initials" role="img" aria-label="Portrait not available for ${esc(d.name)}"><span aria-hidden="true">${esc(initials)}</span></div>`;
   }
   const image = d.portrait;
   const heroClass = hero ? ' qh-portrait-image--hero' : '';
   const priority = hero ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"';
-  return `<img class="qh-portrait-image${heroClass}" src="${esc(image.src)}" alt="Portrait of ${esc(d.name)}" width="${image.width}" height="${image.height}"${priority} decoding="async">`;
+  return `<img class="qh-portrait-image${heroClass}" src="${esc(image.src)}" alt="${esc(d.name)}" width="${image.width}" height="${image.height}"${priority} decoding="async">`;
 }
-function profileCard(d){return `<article class="qh-card">${portrait(d)}<h3><a href="${d.profileUrl}">${esc(d.name)}</a></h3><p>${esc(d.designation)}</p>${d.specialisations?list(d.specialisations):''}${d.qualifications.length?`<h4>Qualifications</h4>${list(d.qualifications)}`:''}${d.suppliedQualifications?`<h4>Qualifications listed in promotional material</h4>${list(d.suppliedQualifications)}`:''}${d.experience?`<p class="pink">${esc(d.experience)}</p>`:''}<div class="qh-actions"><a class="qh-btn" href="${d.profileUrl}">View Profile</a><a class="qh-btn secondary" href="/contact/">Book Consultation</a></div></article>`;}
+function profileCard(d){return `<article class="qh-card">${portrait(d)}<h3><a href="${d.profileUrl}">${esc(d.name)}</a></h3><p>Current profile details require confirmation with the clinic team.</p><div class="qh-actions"><a class="qh-btn" href="${d.profileUrl}" aria-label="View ${esc(d.name)}'s profile">View profile</a></div></article>`;}
 function page(url, title, description, body) {
   return {
     url,
@@ -201,29 +174,20 @@ function vApprovedInstitutionalContributions() {
   return section('Institutional Contributions', `<div class="qh-grid">${items.map((m) => `<article class="qh-card qh-enhanced-card"><p>${esc(m.title)}</p></article>`).join('')}</div>`, 'institutional-media');
 }
 
-const vEnhancedSections = [
-  section('Professional Journey', vTimeline(), 'professional-journey'),
-  section('Entrepreneurial Ventures & Institutions', vVentures(), 'ventures'),
-  section('Contributions to Healthcare', vContributions(), 'contributions'),
-  section('Clinical Information Architecture', vClinical(), 'clinical-information'),
-  vApprovedGallery(),
-  vApprovedRecognition(),
-  vApprovedMediaCoverage(),
-  vApprovedInstitutionalContributions()
-].filter(Boolean).join('');
+// The current profile intentionally publishes only the concise sections
+// assembled in vikasBody(). Do not evaluate legacy unpublished records during
+// a production build.
+const vEnhancedSections = '';
 
 function vikasBody(){
-  const table=`<div class="qh-table-wrap"><table class="qh-table"><thead><tr><th scope="col">Category</th><th scope="col">Details</th></tr></thead><tbody>${vikasProfile.glance.map(([a,b])=>`<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>`;
-  const intl=`<div class="qh-grid">${vikasProfile.international.map(([a,b])=>`<article class="qh-card"><h3>${esc(a)}</h3><p>${esc(b)}</p></article>`).join('')}</div>`;
-  const locations=`<h3>Bengaluru locations</h3><div class="qh-grid qh-locations">${vikasProfile.bengaluru.map((x,i)=>`<article class="qh-card"><span class="qh-location-number">0${i+1}</span><h3>${esc(x)}</h3></article>`).join('')}</div><h3>Other Indian cities</h3><div class="qh-tags">${vikasProfile.indianCities.map(x=>`<span>${esc(x)}</span>`).join('')}</div><p>His wider Indian consulting footprint includes Hyderabad, Pune, Mumbai and Chennai, alongside Bengaluru.</p>`;
-  const specialties=`<div class="qh-grid">${vikasProfile.specialisations.map((x,i)=>`<article class="qh-card qh-specialty"><span class="qh-location-number">0${i+1}</span><p>${esc(x)}</p></article>`).join('')}</div>`;
-  const credentialFramework=`<p>Dr. Singh's professional profile covers cosmetic medicine, aesthetic injectables and professional leadership. Formal awards, memberships and registration details are published only where documentary evidence is available.</p>`;
-  const consultationLocations=`<div class="qh-grid">${globalLocations.map((location)=>`<article class="qh-card"><h3>${esc(location.name)}</h3><p>${location.addressLines.length ? esc(location.addressLines.join(', ')) : 'Telephone contact only'}</p><p>${location.phones.map((phone)=>`<a href="tel:${esc(phone.tel)}">${esc(phone.display)}</a>`).join(' · ')}</p>${location.whatsappUrl ? `<p><a class="qh-btn secondary" href="${esc(location.whatsappUrl)}" target="_blank" rel="noopener">WhatsApp enquiry</a></p>` : ''}<div class="qh-actions"><a class="qh-btn" href="/contact/?branch=${esc(location.id)}#appointment">Appointment enquiry</a></div><p class="qh-note">${esc(location.note)}</p></article>`).join('')}</div>`;
-  const internalLinks=`<|end|><div class="qh-grid"><article class="qh-card"><h3>Regenerative Medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Explore regenerative medicine education</a></p></article><article class="qh-card"><h3>PRP-Based Treatments</h3><p><a href="/non-surgical/prp/">Explore PRP education</a></p></article><article class="qh-card"><h3>Education & Research</h3><p><a href="/education-research/">Browse education and research</a></p></article></div>`;
-  const contact=section('Contact & Enquiries',`<p>This website publishes Dr. Singh's professional profile for reference and does not arrange appointments or provide medical consultations. For general enquiries about this educational resource, use the <a href="/contact/">contact page</a> or email <a href="mailto:${esc(site.contact.email)}">${esc(site.contact.email)}</a>.</p><p>Professional, media and international enquiry routes are listed on Dr. Singh's published reference website: <a href="${vikasProfile.reference}" target="_blank" rel="noopener noreferrer">${esc(vikasProfile.reference)}</a>.</p><div class="qh-actions"><a class="qh-btn" href="/contact/">Contact us</a><a class="qh-btn secondary" href="${vikasProfile.reference}" target="_blank" rel="noopener noreferrer">Reference website</a></div>`);
-  return `<nav class="qh-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Dr. Vikas Singh</span></nav><header class="qh-hero qh-vikas-hero qh-vikas-hero--banner"><div class="qh-vikas-hero__copy"><p class="eyebrow">QUANTUM HEALTH · AESTHETICS | REGENERATIVE | WELLNESS</p><h1>DR. VIKAS SINGH</h1><p>Founder &amp; CEO</p><p class="qh-note">Reported professional alias: Doctor Transform - pending confirmation</p><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.supportingHeading)}</p><p class="pink">${esc(vikasProfile.experience)}</p><div class="qh-actions"><a class="qh-btn" href="/contact/">Request a Consultation</a></div></div><div class="qh-portrait" role="img" aria-label="Approved professional portrait of Dr. Vikas Singh pending">Approved professional portrait pending — provide an authentic, approved image</div></header>${section('ABOUT DR. VIKAS SINGH',vikasProfile.biography.map(p=>`<p>${esc(p)}</p>`).join(''))}${section('Previously Supplied Professional Specialisations',list(doctors[0].specialisations))}${section('Previously Supplied Qualifications',list(doctors[0].qualifications))}${section('Professional Profile at a Glance',`${table}`)}${section('An International Medical Presence',`<p>Dr. Singh's stated professional network spans several international destinations.</p>${intl}`)}${section('Indian Clinical Network',`<p>Dr. Singh's stated Indian professional presence includes the following Bengaluru locations.</p>${locations}`)}${vEnhancedSections}${contact}${section('Areas of Specialisation',specialties)}${section('Awards, Achievements and Professional Affiliations',credentialFramework)}${section('Professional Philosophy',`<p>${esc(vikasProfile.philosophy)}</p>`)}${section('Related Educational Resources',internalLinks)}${section('Dr. Vikas Singh — International Experience. Advanced Aesthetic Expertise. Personalised Care.',`<div class="qh-actions"><a class="qh-btn" href="/contact/">Enquire About a Consultation</a></div>`)}`;
+  const contact=section('Contact and enquiries',`<p>This profile is published by Quantum Health. The <a href="/contact/#appointment">appointment enquiry form</a> sends your request to the Quantum Health appointment team; it is an enquiry, not a confirmed appointment. The team replies to confirm what is available before any appointment or travel is arranged.</p><p>Official email: <a href="mailto:${esc(site.contact.email)}">${esc(site.contact.email)}</a>. You can also review <a href="${vikasProfile.reference}" target="_blank" rel="noopener noreferrer">Dr. Singh's reference website</a>.</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a><a class="qh-btn secondary" href="${vikasProfile.reference}" target="_blank" rel="noopener noreferrer">Dr. Singh's website</a></div>`);
+  const availability=section('Locations and availability',`<p>Quantum Health lists contact points in Hong Kong, Bengaluru and Dubai on its <a href="/locations/">locations page</a>. This profile does not state that Dr. Singh practices, consults or accepts patients at any of those locations. Ask the Quantum Health team to confirm the practitioner, location and availability for your enquiry.</p>`);
+  const qualifications=section('Qualifications and affiliations',`<p>Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here. Contact the team to confirm current information. This profile does not list degrees, fellowships, memberships, registrations or awards because exact documentary wording and issuing organisations were not available in the approved sources reviewed for this page.</p>`);
+  const practice=section('Areas of practice',`<p>The clinic website lists hair restoration and aesthetic skin treatments among its services. This is a description of the source website, not a recommendation, outcome claim or confirmation that Dr. Singh will provide a particular treatment.</p>`);
+  const internalLinks=section('Related educational resources',`<div class="qh-grid"><article class="qh-card"><h3>Regenerative medicine</h3><p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p></article><article class="qh-card"><h3>PRP</h3><p><a href="/non-surgical/prp/">Read the evidence overview</a></p></article><article class="qh-card"><h3>Education and research</h3><p><a href="/education-research/">Browse the resource library</a></p></article></div>`);
+  return `<nav class="qh-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Dr. Vikas Singh</span></nav><header class="qh-hero qh-vikas-hero qh-vikas-hero--banner"><div class="qh-vikas-hero__copy"><p class="eyebrow">QUANTUM HEALTH · AESTHETICS | REGENERATIVE | WELLNESS</p><h1>DR. VIKAS SINGH</h1><h2>${esc(vikasProfile.title)}</h2><p class="pink">${esc(vikasProfile.professionalTitle)}</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div><img class="qh-vikas-banner" src="${esc(siteImages.vikasBanner.src)}" alt="" aria-hidden="true" width="${siteImages.vikasBanner.width}" height="${siteImages.vikasBanner.height}" loading="eager" fetchpriority="high" decoding="async"></header>${section('About Dr. Vikas Singh',vikasProfile.biography.map(p=>`<p>${esc(p)}</p>`).join(''))}${qualifications}${availability}${practice}${contact}${internalLinks}`;
 }
-const profilePages=doctors.map(d=>{let body=d.id==='vikas'?vikasBody():d.profile?alishaBody:`<header class="qh-hero"><p class="eyebrow">AESTHETICS | REGENERATIVE | WELLNESS</p>${portrait(d,true)}<h1>${esc(d.name)}</h1><h2>${esc(d.designation)}</h2>${d.specialisations?d.specialisations.map(x=>`<p>${esc(x)}</p>`).join(''):''}${d.experience?`<p class="pink">${esc(d.experience)}</p>`:''}</header>${d.qualifications.length?section('Qualifications',list(d.qualifications)):''}${d.suppliedQualifications?section('Qualifications listed in promotional material',`${list(d.suppliedQualifications)}`):''}<div class="qh-actions"><a class="qh-btn" href="/contact/">Book Consultation</a></div>`;const description=d.id==='vikas'?'Dr. Vikas Singh — international hair restoration surgeon, cosmetic dermatologist and regenerative medicine expert. Profile and stated professional locations.':'Professional profile and supplied qualifications for '+d.name+'.';return page(d.profileUrl, d.name+' — '+(d.id==='vikas'?vikasProfile.title:d.designation),description,body);});
+const profilePages=doctors.map(d=>{const body=`<header class="qh-hero">${portrait(d,true)}<h1>${esc(d.name)}</h1><p>This profile is part of an educational directory. Current specialty, qualifications, affiliations, location and appointment availability have not been confirmed here.</p></header><div class="qh-actions"><a class="qh-btn" href="/contact/">Contact the team to confirm current information</a></div>`;return page(d.profileUrl, d.name, 'Educational directory profile for '+d.name+'. Current details require confirmation with the clinic team.',body);});
 const alishaPage = profilePages.find(p => p.url === '/doctors/dr-alisha-khan/');
 if (alishaPage) alishaPage.blocks[0].html = alishaPage.blocks[0].html.replace('<header class="qh-hero">', `<header class="qh-hero">${portrait(doctors.find(d => d.id === 'alisha'), true)}`);
 const surindherPage = profilePages.find(p => p.url === '/doctors/dr-surindher-dsa/');
@@ -240,7 +204,7 @@ if (vikasPage) {
   ];
 }
 const vikas = doctors.find(d => d.id === 'vikas');
-const vikasCredentials = section('Degrees & Qualifications', `${list(vikas.qualifications)}`);
+const vikasCredentials = '';
 const vikasMemberships = '';
 const vikasCertifications = '';
 const vikasAwards = '';
@@ -250,7 +214,7 @@ const vikasMediaVideo = {
   width: 1280,
   height: 720
 };
-const vikasMedia = section('Media', `<p>The video below is award-event coverage supplied by the Quantum Health team, who credit it to Zee Business and Times Magazine. It was recorded at the International Glory Awards and shows Dr. Vikas Singh attending the event.</p><figure class="qh-video" id="media"><video class="qh-video__player" controls playsinline preload="none" poster="${vikasMediaVideo.poster}" width="${vikasMediaVideo.width}" height="${vikasMediaVideo.height}"><source src="${vikasMediaVideo.src}" type="video/mp4"></video><figcaption>Award-event coverage from the International Glory Awards, credited to Zee Business and Times Magazine. This is an awards appearance, not an interview.</figcaption></figure><p><a href="https://drvikassingh.co.in/our-gallery/" target="_blank" rel="noopener noreferrer">View the published media gallery</a></p>`);
+const vikasMedia = '';
 const vikasBlogs = section('Blogs', '<p><a href="https://drvikassingh.co.in/blog/" target="_blank" rel="noopener noreferrer">Read published blog articles</a></p>');
 if (vikasPage) {
   vikasPage.blocks[0].html = vikasPage.blocks[0].html

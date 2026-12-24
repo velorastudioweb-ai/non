@@ -249,7 +249,7 @@ def social_cover():
     draw.text((68, 225), "A More Informed", font=title, fill=IVORY)
     draw.text((68, 297), "Approach to", font=title, fill=IVORY)
     draw.text((68, 369), "Breast Enhancement", font=title, fill=PINK)
-    draw.text((72, 480), "Independent, evidence-based patient education", font=tagline, fill=IVORY)
+    draw.text((72, 480), "Patient education with Quantum Health enquiry information", font=tagline, fill=IVORY)
     return img
 
 
