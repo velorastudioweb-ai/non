@@ -123,8 +123,16 @@
 .page-banner .container { position: relative; z-index: 2; }
 .page-banner__inner {
   padding-block: clamp(4rem, 9vw, 7.25rem);
-  max-width: 68ch;
+  /*
+     Keep the page title on the site's primary grid. The copy itself remains
+     readable through the narrower child measure below, rather than shifting
+     the whole banner inward by its max-width.
+  */
+  max-width: var(--container);
 }
+.page-banner__inner > .page-banner__title,
+.page-banner__inner > p:not(.eyebrow),
+.page-banner__inner > .breadcrumbs { max-width: 68ch; }
 .page-banner h1 {
   font-weight: 600;
   text-wrap: balance;

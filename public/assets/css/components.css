@@ -2406,7 +2406,7 @@ body.nav-open .mobile-quickbar { display: none; }
 /* ========== blog styles ========== */
 /* Blog hub and article reading experience. These use the shared ruby / gold
    surfaces rather than page-local light-card overrides. */
-.blog-hub { max-width: 1180px; margin-inline: auto; }
+.blog-hub { width: 100%; max-width: none; margin-inline: 0; }
 .blog-hub > .lead { max-width: 72ch; }
 .blog-tools {
   display: grid;
@@ -2534,7 +2534,8 @@ body.nav-open .mobile-quickbar { display: none; }
 body .qh {
   background: var(--bg-alt) !important;
   color: var(--ivory) !important;
-  padding: clamp(1.2rem, 4vw, 4rem);
+  padding-block: clamp(1.2rem, 4vw, 4rem);
+  padding-inline: 0;
   font: var(--fs-body)/var(--lh-body) var(--font-body) !important;
 }
 body .qh h1,
@@ -2546,7 +2547,7 @@ body .qh h3 { font-size: 1.55rem; line-height: 1.2; }
 body .qh h3,
 body .qh .pink { color: var(--rose-light) !important; }
 body .qh a { color: var(--gold-light); }
-body .qh .qh-wrap { width: min(100%, 1180px); margin-inline: auto; }
+body .qh .qh-wrap { width: 100%; max-width: none; margin-inline: auto; }
 body .qh .eyebrow,
 body .qh .pink { letter-spacing: .12em; text-transform: uppercase; }
 body .qh section { padding: clamp(2rem, 5vw, 3rem) 0; border-bottom: var(--hairline) solid var(--border-soft); }
@@ -2724,8 +2725,8 @@ body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy h2 {
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy p { margin: .35em 0 !important; }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-note { font-size: .8rem !important; }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-actions { margin-top: .8rem !important; }
-body.page-doctors-dr-vikas-singh .qh-breadcrumb { max-width: 1180px; margin-inline: auto; }
-body.page-doctors-dr-vikas-singh .qh-wrap > section { max-width: 1180px; margin-inline: auto; }
+body.page-doctors-dr-vikas-singh .qh-breadcrumb,
+body.page-doctors-dr-vikas-singh .qh-wrap > section { max-width: none; margin-inline: 0; }
 @media (max-width: 760px) {
   body.page-doctors-dr-vikas-singh .qh-vikas-hero {
     grid-template-columns: 1fr;
