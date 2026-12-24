@@ -70,7 +70,7 @@ for (const category of ['All Articles', 'Breast Enlargement Education', 'Patient
   assert(blogIndexHtml.includes('data-blog-filter="' + category + '"'), 'Blog category filter missing: ' + category);
 }
 const vikasHtml = html('/doctors/dr-vikas-singh/');
-for (const phrase of ['Dr. Vikas Singh', 'About Dr. Vikas Singh', 'Services']) {
+for (const phrase of ['Dr. Vikas Singh', 'About Dr. Vikas Singh', 'Certifications and participation']) {
   assert(vikasHtml.includes(phrase), 'Dr. Vikas Singh profile missing: ' + phrase);
 }
 for (const article of articles) {
@@ -121,3 +121,4 @@ assert(csp.includes("script-src 'self' 'sha256-0J0RsGwLZayEXDRx+sgvWKXPOoYRvfRKO
 assert(!csp.includes("script-src 'self' 'unsafe-inline'"), 'CSP must not broadly allow inline scripts');
 assert.deepEqual(vercel.redirects, redirects.map((r) => ({ source: r.from, destination: r.to, permanent: true })), 'Run node build/sync-redirects.js');
 console.log('Canonical migration QA: ' + allPages.length + ' retained routes, ' + redirects.length + ' redirects; titles, content, topic membership, direct internal links, anchors and sitemap verified.');
+
