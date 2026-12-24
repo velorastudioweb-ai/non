@@ -3331,3 +3331,61 @@ body.page-about-us .qh-about .qh-doctor-card__status {
   .site-header .nav__list { gap: .25rem; }
   .site-header .nav__link { font-size: .72rem; padding-inline: .1rem; }
 }
+
+/* Responsive doctor profile and phone controls. */
+body.page-doctors-dr-vikas-singh .qh { padding-inline: 0 !important; }
+body.page-doctors-dr-vikas-singh .qh .qh-wrap {
+  width: min(100%, 1180px);
+  padding-inline: clamp(1rem, 3vw, 2rem);
+}
+body.page-doctors-dr-vikas-singh .qh .qh-vikas-hero {
+  display: grid;
+  grid-template-areas: "copy portrait";
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  padding: clamp(1.25rem, 4vw, 3.5rem);
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy { grid-area: copy; min-width: 0; }
+body.page-doctors-dr-vikas-singh .qh .qh-vikas-profile-image {
+  grid-area: portrait;
+  display: block;
+  width: min(100%, 360px);
+  height: auto;
+  aspect-ratio: auto;
+  justify-self: center;
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+  background: transparent;
+}
+body.page-doctors-dr-vikas-singh .qh-profile-nav { gap: .4rem .9rem; }
+body.page-doctors-dr-vikas-singh .qh-profile-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+body.page-doctors-dr-vikas-singh .qh-wrap > section { scroll-margin-top: calc(var(--header-h) + 1rem); }
+@media (max-width: 760px) {
+  body.page-doctors-dr-vikas-singh .qh .qh-vikas-hero {
+    grid-template-areas: "copy" "portrait";
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    padding: clamp(1rem, 4vw, 1.75rem);
+  }
+  body.page-doctors-dr-vikas-singh .qh .qh-vikas-profile-image {
+    width: min(100%, 340px);
+  }
+  body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy h1 {
+    font-size: clamp(2rem, 8vw, 3rem) !important;
+    overflow-wrap: anywhere;
+  }
+  body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-actions { margin-top: 1rem !important; }
+  body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-btn { max-width: 100%; text-align: center; }
+}
+@media (max-width: 479px) {
+  .mobile-quickbar a span { display: block; font-size: .65rem; letter-spacing: .03em; }
+  .mobile-quickbar a { gap: .1rem; min-height: 56px; }
+  body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
+  input, select, textarea { font-size: max(16px, 1rem); }
+}
