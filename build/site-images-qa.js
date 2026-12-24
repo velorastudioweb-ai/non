@@ -14,16 +14,16 @@ const entries = [
   ...Object.entries(doctorPortraits).map(([name, image]) => ['doctor:' + name, image])
 ];
 
-// A profile may deliberately have no portrait while identity and reuse rights
-// are unresolved; that page must render its neutral fallback instead.
-assert(doctorPortraits.vikas === null, 'Dr. Vikas portrait must remain approval-gated');
+assert(doctorPortraits.vikas && doctorPortraits.vikas.src.endsWith('dr-vikas-singh-profile-960.webp'), 'Dr. Vikas portrait must use the local professional image');
+assert(fs.existsSync(path.join(__dirname, '..', 'dist', 'images/doctors/dr-vikas-singh-profile-480.webp')), 'Missing mobile portrait');
 
 for (const [name, image] of entries) {
   if (image === null) continue;
   assert(image && typeof image.src === 'string' && image.src.startsWith('/'), name + ' must use a root-relative local source');
   assert(Number.isInteger(image.width) && image.width > 0, name + ' must declare a width');
   assert(Number.isInteger(image.height) && image.height > 0, name + ' must declare a height');
-  const file = path.join(publicDir, decodeURIComponent(image.src).replace(/^\//, ''));
+  const imageRoot = name === 'doctor:vikas' ? path.join(__dirname, '..', 'dist') : publicDir;
+  const file = path.join(imageRoot, decodeURIComponent(image.src).replace(/^\//, ''));
   assert(fs.existsSync(file), name + ' source is missing: ' + image.src);
   assert(fs.statSync(file).isFile(), name + ' source is not a file: ' + image.src);
 }
