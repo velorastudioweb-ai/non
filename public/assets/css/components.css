@@ -3390,7 +3390,7 @@ body.page-doctors-dr-vikas-singh .qh-wrap > section { scroll-margin-top: calc(va
     max-width: 420px;
     margin: 0 auto;
   }
-  body.page-doctors-dr-vikas-singh .qh .qh-vikas-hero { 
+  body.page-doctors-dr-vikas-singh .qh .qh-vikas-hero {
     grid-template-areas: "portrait" "copy";
     grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
