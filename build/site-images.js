@@ -88,7 +88,7 @@ const siteImages = Object.freeze({
 });
 
 const doctorPortraits = Object.freeze({
-  vikas: { src: '/images/doctors/luxury-burgundy-suit-editorial-portrait-960.webp', width: 960, height: 1431 },
+  vikas: { src: '/images/doctors/dr-vikas-singh-cutout-960.webp', width: 960, height: 970 },
   surindher: { src: '/images/doctors/dr-surindher-dsa.png', width: 353, height: 317 },
   amod: { src: '/images/doctors/dr-amod-rao.png', width: 268, height: 342 },
   arivazhagan: { src: '/images/doctors/dr-arivazhagan.png', width: 367, height: 348 },

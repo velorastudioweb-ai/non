@@ -107,7 +107,7 @@ function portrait(d, hero) {
   const image = d.portrait;
   const heroClass = hero ? ' qh-portrait-image--hero' : '';
   const priority = hero ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"';
-  const responsive = d.id === 'vikas' ? ' srcset="/images/doctors/luxury-burgundy-suit-editorial-portrait-480.webp 480w, /images/doctors/luxury-burgundy-suit-editorial-portrait-960.webp 960w" sizes="(max-width: 650px) 85vw, 320px"' : '';
+  const responsive = d.id === 'vikas' ? ' srcset="/images/doctors/dr-vikas-singh-cutout-480.webp 480w, /images/doctors/dr-vikas-singh-cutout-960.webp 960w" sizes="(max-width: 650px) 85vw, 320px"' : '';
   return `<img class="qh-portrait-image${heroClass}" src="${esc(image.src)}"${responsive} alt="${esc(d.name)}" width="${image.width}" height="${image.height}"${priority} decoding="async">`;
 }
 function profileCard(d){return `<article class="qh-card">${portrait(d)}<h3><a href="${d.profileUrl}">${esc(d.name)}</a></h3><p>Current profile details require confirmation with the clinic team.</p><div class="qh-actions"><a class="qh-btn" href="${d.profileUrl}" aria-label="View ${esc(d.name)}'s profile">View profile</a></div></article>`;}
@@ -216,8 +216,9 @@ const vEnhancedSections = '';
 
 function vikasBody(){
   const about = section('About Dr. Vikas Singh',
-    '<p>Dr. Vikas Singh is a cosmetic physician and hair transplant surgeon based in Bengaluru, India. He is the Founder and CEO of Kosmedixx Clinics and the Founder of the Kosmedixx Global Aesthetic Institute.</p>' +
-    '<p>With over two decades of experience in aesthetic medicine and hair restoration, his areas of clinical interest include Micro Bio FUE hair transplantation, PRP and GFC hair therapies, cosmetic injectables, facial aesthetics and laser-based skin treatments.</p>' +
+    '<p>Dr. Vikas Singh is a cosmetic physician and hair transplant surgeon based in Bengaluru, India. Supplied professional material describes him as a globally recognized celebrity hair-transplant surgeon and cosmetic dermatologist, and identifies him as the Founder and CEO of Kosmedixx Clinics, a chain of skin, hair and aesthetic wellness centres in India.</p>' +
+    '<p>Known in the supplied biography as “Doctor Transform”, Dr. Singh is described as combining scientific expertise with artistic precision for a high-profile clientele that includes celebrities, industrialists, senior executives and international patients. These descriptions are supplied profile claims and are not independently verified here.</p>' +
+    '<p>With over two decades of experience, the listed areas of clinical expertise include Micro Bio-FUE Hair Transplant, PRP and stem-cell therapies, Vampire Facelifts, HIFU, MNRF, Botox and fillers, and PDO thread lifts.</p>' +
     '<p>His approach focuses on personalised consultations, patient education and treatment planning based on individual needs.</p>', 'profile-about');
   const career = section('Career and organizations',
     '<ul class="qh-credential-list"><li>Kosmedixx Clinics — Founder &amp; CEO</li><li>Kosmedixx Global Aesthetic Institute — Founder</li><li>Bodyline Clinic — Founder</li><li>Ree Age Clinic — Founder</li><li>European Federation of Aesthetic Medicine and Surgery (EFAMS) — co-founder or unspecified role in supplied material</li><li>La Crown Aesthetic — co-founder in supplied material</li></ul>', 'profile-career');
@@ -244,7 +245,7 @@ function vikasBody(){
     vCard('Regenerative medicine', '<p><a href="/non-surgical/regenerative-medicine/">Read the educational overview</a></p>') +
     vCard('PRP', '<p><a href="/non-surgical/prp/">Read the evidence overview</a></p>') +
     '</div><p>Reference source: <a href="https://drvikassingh.co.in/" rel="noopener">Dr. Vikas Singh’s professional website</a>.</p>', 'profile-resources');
-  const heroPortrait = '<img class="qh-vikas-profile-image" src="/images/doctors/luxury-burgundy-suit-editorial-portrait-480.webp" srcset="/images/doctors/luxury-burgundy-suit-editorial-portrait-480.webp 480w, /images/doctors/luxury-burgundy-suit-editorial-portrait-960.webp 960w" sizes="(max-width: 760px) calc(100vw - 64px), 360px" width="960" height="1431" alt="Dr. Vikas Singh" loading="eager" fetchpriority="high" decoding="async">';
+  const heroPortrait = '<img class="qh-vikas-profile-image" src="/images/doctors/dr-vikas-singh-cutout-480.webp" srcset="/images/doctors/dr-vikas-singh-cutout-480.webp 480w, /images/doctors/dr-vikas-singh-cutout-960.webp 960w" sizes="(max-width: 760px) calc(100vw - 64px), 360px" width="960" height="970" alt="Dr. Vikas Singh at an award event" loading="eager" fetchpriority="high" decoding="async">';
   const contents = '<nav aria-label="On this profile" class="qh-actions qh-profile-nav"><a href="#profile-about">About</a><a href="#profile-career">Career</a><a href="#profile-focus">Focus areas</a><a href="#profile-education">Education</a><a href="#profile-memberships">Memberships</a><a href="#profile-training">Training</a><a href="#profile-recognition">Recognition</a><a href="#profile-services">Services</a></nav>';
   return `<header class="qh-hero qh-vikas-hero"><div class="qh-vikas-hero__copy"><h1>DR. VIKAS SINGH</h1><h2>Cosmetic Physician &amp; Hair Transplant Surgeon</h2><p class="qh-vikas-hero__intro">Doctor Transform · Aesthetic medicine, hair restoration and cosmetic dermatology</p><div class="qh-actions"><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></div></div>${heroPortrait}</header>${contents}${about}${career}${focus}${education}${memberships}${certifications}${awards}${services}${resources}`;
 }

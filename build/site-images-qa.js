@@ -14,8 +14,8 @@ const entries = [
   ...Object.entries(doctorPortraits).map(([name, image]) => ['doctor:' + name, image])
 ];
 
-assert(doctorPortraits.vikas && doctorPortraits.vikas.src.endsWith('luxury-burgundy-suit-editorial-portrait-960.webp'), 'Dr. Vikas portrait must use the approved local image');
-assert(fs.existsSync(path.join(__dirname, '..', 'public', 'images', 'doctors', 'luxury-burgundy-suit-editorial-portrait-480.webp')), 'Missing mobile portrait');
+assert(doctorPortraits.vikas && doctorPortraits.vikas.src.endsWith('dr-vikas-singh-cutout-960.webp'), 'Dr. Vikas portrait must use the approved local image');
+assert(fs.existsSync(path.join(__dirname, '..', 'public', 'images', 'doctors', 'dr-vikas-singh-cutout-480.webp')), 'Missing mobile portrait');
 
 for (const [name, image] of entries) {
   if (image === null) continue;
