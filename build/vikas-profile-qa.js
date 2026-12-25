@@ -8,11 +8,13 @@ const html = fs.readFileSync(path.join(__dirname, '..', 'dist', 'doctors', 'dr-v
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 for (const heading of ['About Dr. Vikas Singh', 'Career and organizations', 'Areas of professional focus',
   'Education and qualifications', 'Memberships and affiliations', 'Certifications and participation',
-  'Awards and recognition', 'Services', 'Related educational resources']) {
+  'Awards and recognition', 'Services', 'Supplied treatment and pricing information',
+  'Related educational resources']) {
   assert(headings.includes(heading), 'Missing profile heading: ' + heading);
 }
 for (const id of ['profile-about', 'profile-career', 'profile-focus', 'profile-education',
-  'profile-memberships', 'profile-training', 'profile-recognition', 'profile-services']) {
+  'profile-memberships', 'profile-training', 'profile-recognition', 'profile-services',
+  'profile-treatment-data']) {
   assert(html.includes('id="' + id + '"') && html.includes('href="#' + id + '"'), 'Broken profile navigation: ' + id);
 }
 assert(html.includes('require confirmation'), 'Profile must qualify source-reported details');
@@ -26,6 +28,10 @@ assert(html.includes('Consultant at Apollo Hospital'), 'Apollo role missing');
 assert(html.includes('AIIMS (Bangalore Medical College and Research Centre)'), 'Updated education missing');
 assert(html.includes('American Board of Hair Restoration'), 'Updated membership missing');
 assert(html.includes('Restylane Fillers'), 'Updated training missing');
+assert(html.includes('Body filler and breast enhancement'), 'Treatment pricing section missing');
+assert(html.includes('₹50,000'), 'Treatment price missing');
+assert(html.includes('price and content flags'), 'Treatment conflict audit missing');
+assert(!html.includes('+91') && !html.includes('drvikas090909@gmail.com'), 'Contact information must not be added from supplied treatment assets');
 assert(html.includes('Doctor Transform'), 'Biography known-as detail missing');
 assert(html.includes('Vampire Facelifts'), 'Biography expertise detail missing');
 assert(html.includes('Kosmedixx Global Aesthetic Institute'), 'Organization missing');
