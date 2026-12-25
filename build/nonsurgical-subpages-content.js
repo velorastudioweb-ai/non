@@ -256,14 +256,6 @@ const enhancement = [
       prose(
         '<p class="lead">This page summarises the treatments discussed on our site. Details are on each dedicated page. It is part of our guide to <a href="/non-surgical/">non-surgical breast enhancement</a>.</p>'
       ),
-      prose(
-        '<h2>Cosmetic Physician &amp; Hair Transplant Surgeon</h2>' +
-        '<p><strong>Doctor Transform · Aesthetic medicine, hair restoration and cosmetic dermatology</strong></p>' +
-        '<p>Dr. Vikas Singh is described in supplied professional material as a globally recognized celebrity hair transplant surgeon and cosmetic dermatologist, and as the Founder &amp; CEO of Kosmedixx Clinics, a chain of advanced skin, hair and aesthetic wellness centres in India.</p>' +
-        '<p>Known as “Doctor Transform”, he is described as combining scientific expertise with artistic precision for celebrities, industrialists, senior executives and international patients.</p>' +
-        '<p>With over two decades of experience, his listed clinical expertise includes Micro Bio-FUE Hair Transplant, PRP and stem-cell therapies, Vampire Facelifts, HIFU, MNRF, Botox and fillers, and PDO thread lifts.</p>' +
-        '<p><a class="qh-btn" href="/contact/#appointment">Send an appointment enquiry</a></p>'
-      ),
       comparison({
         eyebrow: 'At a glance',
         heading: 'What each treatment is intended to do',

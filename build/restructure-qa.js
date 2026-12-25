@@ -92,7 +92,7 @@ for (const p of allPages) {
   const doc = html(p.url);
   const main = doc.match(/<main[^>]*>([\s\S]*?)<\/main>/)[1];
   if (!p.url.startsWith('/doctors/') && p.url !== '/meet-doctors/') assert(main.replace(/<[^>]+>/g, '').trim().length > 100, 'Empty page: ' + p.url);
-  if (p.url !== '/meet-doctors/' && !p.url.startsWith('/doctors/') && p.url !== '/non-surgical/treatments-at-a-glance/') {
+  if (p.url !== '/meet-doctors/' && !p.url.startsWith('/doctors/')) {
     assert(!/MedicHorizon|Dr\.\s*Vikas|\bour clinic\b|editorial draft/i.test(main), 'Unrelated branding or placeholder: ' + p.url);
   }
   const ids = [...doc.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
