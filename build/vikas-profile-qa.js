@@ -40,8 +40,9 @@ assert(html.includes('European Federation of Aesthetic Medicine and Surgery'), '
 assert(html.includes('Kosmedixx Global Aesthetic Institute'), 'Organization detail missing');
 assert(html.includes('Clinical Dermatology'), 'Education detail missing');
 assert(html.includes('Botox'), 'Services detail missing');
-assert(html.includes('Cosmetic Physician &amp; Hair Transplant Surgeon'), 'Professional title missing');
-assert(html.includes('Doctor Transform'), 'Known-as detail missing');
+assert(!html.includes('Cosmetic Physician &amp; Hair Transplant Surgeon'), 'Removed hero title remains');
+assert(!html.includes('qh-vikas-hero__bio'), 'Removed hero biography remains');
+assert(!html.includes('Send an appointment enquiry'), 'Removed hero appointment CTA remains');
 assert(html.includes('English and Hindi'), 'Language detail missing');
 assert(html.includes('Aesthetic Physician Fellowship'), 'Fellowship detail missing');
 assert(!html.includes('Reported languages are English and Hindi'), 'Removed language notice remains');
