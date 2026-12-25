@@ -19,9 +19,9 @@ assert(html.includes('require confirmation'), 'Profile must qualify source-repor
 assert(html.includes('reported'), 'Profile must identify reported claims');
 assert(html.includes('over 20 years'), 'Reported experience missing');
 assert(html.includes('Bengaluru'), 'Reported base missing');
-assert(html.includes('more than two decades of experience'), 'Biography experience detail missing');
-assert(html.includes('professional biographies'), 'Biography source wording missing');
-assert(html.includes('Micro Bio FUE and DHI hair transplantation'), 'Biography practice detail missing');
+assert(html.includes('over two decades of experience'), 'Biography experience detail missing');
+assert(html.includes('Founder and CEO of Kosmedixx Clinics'), 'Biography leadership detail missing');
+assert(html.includes('personalised consultations'), 'Biography approach detail missing');
 assert(html.includes('Kosmedixx Global Aesthetic Institute'), 'Organization missing');
 assert(html.includes('Micro Bio FUE'), 'Service/training detail missing');
 assert(html.includes('KMC 71830'), 'Registration detail missing');

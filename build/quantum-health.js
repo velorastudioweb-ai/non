@@ -216,9 +216,9 @@ const vEnhancedSections = '';
 
 function vikasBody(){
   const about = section('About Dr. Vikas Singh',
-    '<p>Based in Bengaluru, Dr. Vikas Singh is presented in professional biographies as a cosmetic physician and hair-transplant specialist with more than two decades of experience across aesthetic medicine, hair restoration and cosmetic dermatology.</p>' +
-    '<p>His listed academic and professional background includes an MBBS completed in Bengaluru, clinical dermatology training associated with Cardiff University in Wales, and hair-transplant surgery training at ILAMED in Germany.</p>' +
-    '<p>The areas connected with his practice include Micro Bio FUE and DHI hair transplantation, PRP and GFC therapies, facial aesthetic procedures, injectables and laser-focused skin care. He is also linked in the supplied professional material with Kosmedixx Clinics and the Kosmedixx Global Aesthetic Institute.</p>', 'profile-about');
+    '<p>Dr. Vikas Singh is a cosmetic physician and hair transplant surgeon based in Bengaluru, India. He is the Founder and CEO of Kosmedixx Clinics and the Founder of the Kosmedixx Global Aesthetic Institute.</p>' +
+    '<p>With over two decades of experience in aesthetic medicine and hair restoration, his areas of clinical interest include Micro Bio FUE hair transplantation, PRP and GFC hair therapies, cosmetic injectables, facial aesthetics and laser-based skin treatments.</p>' +
+    '<p>His approach focuses on personalised consultations, patient education and treatment planning based on individual needs.</p>', 'profile-about');
   const career = section('Career and organizations',
     '<ul class="qh-credential-list"><li>Kosmedixx Clinics — Founder &amp; CEO</li><li>Kosmedixx Global Aesthetic Institute — Founder</li><li>Bodyline Clinic — Founder</li><li>Ree Age Clinic — Founder</li><li>European Federation of Aesthetic Medicine and Surgery (EFAMS) — co-founder or unspecified role in supplied material</li><li>La Crown Aesthetic — co-founder in supplied material</li></ul>', 'profile-career');
   const focus = section('Areas of professional focus',
