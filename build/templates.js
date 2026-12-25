@@ -173,6 +173,7 @@ ${esc(site.medicalDisclaimerShort)}
 </div>` : ''}
 <div class="footer-bottom">
 <p>&copy; <span data-year>2026</span> ${esc(site.name)}. All rights reserved.</p>
+<p class="footer-credit">Designed and developed by <a href="https://www.akradhii.com/" target="_blank" rel="noopener">Akradhii</a></p>
 <div class="footer-legal">
 ${site.footerLegal.map((i) => `<a href="${i.href}">${esc(i.label)}</a>`).join('\n        ')}
 </div>
