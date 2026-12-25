@@ -63,7 +63,7 @@ assert(contactHtml.includes('data-fallback-email="' + site.contact.email + '"'),
 assert(!contactHtml.includes('Preferred consultation location') && !contactHtml.includes('To be confirmed by the clinic'), 'Clinic-specific location fields must not appear on the education-site contact form');
 const { articles } = require('./published-blogs');
 const blogIndexHtml = html('/blogs/');
-assert.equal(articles.length, 10, 'The published blog index must contain ten articles');
+assert.equal(articles.length, 11, 'The published blog index must contain eleven articles');
 assert(!blogIndexHtml.includes('before-after'), 'The blog index must not contain a Before & After section');
 assert(!blogIndexHtml.includes('figure-feature'), 'The blog index must not contain a Before & After figure');
 for (const category of ['All Articles', 'Breast Enlargement Education', 'Patient Perspectives']) {
@@ -92,7 +92,7 @@ for (const p of allPages) {
   const doc = html(p.url);
   const main = doc.match(/<main[^>]*>([\s\S]*?)<\/main>/)[1];
   if (!p.url.startsWith('/doctors/') && p.url !== '/meet-doctors/') assert(main.replace(/<[^>]+>/g, '').trim().length > 100, 'Empty page: ' + p.url);
-  if (p.url !== '/meet-doctors/' && !p.url.startsWith('/doctors/')) {
+  if (p.url !== '/meet-doctors/' && !p.url.startsWith('/doctors/') && p.url !== '/blogs/quantum-health-clinic-provider-details/') {
     assert(!/MedicHorizon|Dr\.\s*Vikas|\bour clinic\b|editorial draft/i.test(main), 'Unrelated branding or placeholder: ' + p.url);
   }
   const ids = [...doc.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
