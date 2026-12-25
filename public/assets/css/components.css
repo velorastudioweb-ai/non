@@ -3338,6 +3338,37 @@ body.page-doctors-dr-vikas-singh .qh .qh-wrap {
   width: min(100%, 1180px);
   padding-inline: clamp(1rem, 3vw, 2rem);
 }
+body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading {
+  display: grid;
+  grid-template-areas: "portrait title";
+  grid-template-columns: minmax(260px, .72fr) minmax(0, 1.28fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+  width: min(100%, 1180px);
+  margin: 0 auto clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1.25rem, 4vw, 3rem);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, var(--burgundy), #2a111b 68%, #171016);
+  box-shadow: 0 1.5rem 3rem rgba(20, 8, 14, .18);
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading .qh-vikas-profile-image {
+  grid-area: portrait;
+  width: min(100%, 360px);
+  margin: 0 auto;
+  border: 0;
+  border-radius: .85rem;
+  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, .28);
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading h1 {
+  grid-area: title;
+  margin: 0;
+  color: var(--ivory);
+  font-size: clamp(2.5rem, 6vw, 5.25rem);
+  line-height: .98;
+  letter-spacing: -.035em;
+}
 body.page-doctors-dr-vikas-singh .qh .qh-vikas-hero {
   display: grid;
   grid-template-areas: "portrait copy";
@@ -3382,6 +3413,20 @@ body.page-doctors-dr-vikas-singh .qh-profile-nav a {
 }
 body.page-doctors-dr-vikas-singh .qh-wrap > section { scroll-margin-top: calc(var(--header-h) + 1rem); }
 @media (max-width: 760px) {
+  body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading {
+    grid-template-areas: "portrait" "title";
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1rem;
+    border-radius: 1rem;
+  }
+  body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading .qh-vikas-profile-image {
+    width: min(100%, 320px);
+  }
+  body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading h1 {
+    text-align: center;
+    font-size: clamp(2.25rem, 11vw, 3.5rem);
+  }
   body.page-doctors-dr-vikas-singh .qh-vikas-award-feature {
     grid-template-columns: 1fr;
     gap: 1rem;
