@@ -8,13 +8,13 @@ const html = fs.readFileSync(path.join(__dirname, '..', 'dist', 'doctors', 'dr-v
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 for (const heading of ['About Dr. Vikas Singh', 'Career and organizations', 'Areas of professional focus',
   'Education and qualifications', 'Memberships and affiliations', 'Certifications and participation',
-  'Awards and recognition', 'Services', 'Supplied treatment and pricing information',
-  'Zee Business award video', 'Related educational resources']) {
+   'Awards and recognition', 'Services', 'Zee Business award video',
+   'Related educational resources']) {
   assert(headings.includes(heading), 'Missing profile heading: ' + heading);
 }
 for (const id of ['profile-about', 'profile-career', 'profile-focus', 'profile-education',
   'profile-memberships', 'profile-training', 'profile-recognition', 'profile-services',
-  'profile-treatment-data', 'profile-award-video']) {
+   'profile-award-video']) {
   assert(html.includes('id="' + id + '"') && html.includes('href="#' + id + '"'), 'Broken profile navigation: ' + id);
 }
 assert(html.includes('require confirmation'), 'Profile must qualify source-reported details');
@@ -28,9 +28,6 @@ assert(html.includes('Consultant at Apollo Hospital'), 'Apollo role missing');
 assert(html.includes('AIIMS (Bangalore Medical College and Research Centre)'), 'Updated education missing');
 assert(html.includes('American Board of Hair Restoration'), 'Updated membership missing');
 assert(html.includes('Restylane Fillers'), 'Updated training missing');
-assert(html.includes('Body filler and breast enhancement'), 'Treatment pricing section missing');
-assert(html.includes('₹50,000'), 'Treatment price missing');
-assert(html.includes('price and content flags'), 'Treatment conflict audit missing');
 assert(!html.includes('+91') && !html.includes('drvikas090909@gmail.com'), 'Contact information must not be added from supplied treatment assets');
 assert(html.includes('/assets/video/dr-vikas-singh-zee-business-times.mp4'), 'Zee award video missing');
 assert(html.includes('dr-vikas-singh-media-poster.webp'), 'Zee award video poster missing');

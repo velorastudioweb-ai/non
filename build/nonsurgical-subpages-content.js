@@ -278,6 +278,18 @@ const enhancement = [
         '<h2>What to ask</h2>' +
         '<ul><li>What is this specific treatment intended to do?</li><li>Is it approved for this area and use?</li><li>What does the research show?</li><li>What are the risks?</li></ul>'
       ),
+      prose(
+        '<h2>Supplied treatment and pricing information</h2>' +
+        '<p>The following details are transcribed from supplied promotional assets. They are not treatment recommendations, verified prices, proof of regulatory approval or confirmation that Dr. Singh personally provides each procedure. Prices and package calculations conflict between the supplied assets and must be confirmed before publication or patient use.</p>' +
+        '<h3>Body filler and breast enhancement</h3>' +
+        '<ul><li>20 ml — subtle enhancement and cleavage; ₹50,000; 10 EMI payments of ₹5,000/month</li><li>40 ml — natural enhancement and contour; ₹80,000; 10 EMI payments of ₹8,000/month</li><li>60 ml — moderate enhancement and balanced shape; ₹1,00,000; 10 EMI payments of ₹10,000/month</li><li>80 ml — fuller enhancement and projection; ₹1,40,000; 10 EMI payments of ₹14,000/month</li></ul>' +
+        '<h3>Reported treatment protocols</h3>' +
+        '<ul><li>Non-surgical breast enhancement — listed options include dermal fillers, Sculptra/PLLA, PRP and stem-cell therapy, and PDO threads</li><li>Vampire breast lift / PRP — four listed steps: blood collection, PRP preparation, PRP injection and natural rejuvenation; supplied rate: ₹10,000 per session or ₹50,000 for six sessions</li><li>Non-surgical breast lift — listed steps include consultation, marking, numbing, filler injection, layered technique, moulding, immediate result and 3D explanation</li><li>PDO thread breast packages — size 32: 8 threads / ₹48,000; size 34: 12 threads / ₹72,000; size 36: 16 threads / ₹96,000, based on a supplied ₹6,000/thread rate</li><li>Sculptra breast protocol — supplied rate ₹20,000 per bottle, two bottles per session, with a two-week gap; listed totals range from ₹2,40,000 to ₹4,00,000</li></ul>' +
+        '<h3>Other supplied rate cards</h3>' +
+        '<ul><li>Facial Botox — ₹500/unit</li><li>Facial dermal filler — ₹25,000/ml</li><li>Cog threads — ₹6,000/thread</li><li>Mono threads — ₹1,000/thread</li><li>Sculptra — ₹15,000/vial</li><li>Hair transplant — FUE ₹15/graft; Bio-FUE ₹20/graft; Micro-FUE ₹25/graft; Micro Bio-FUE ₹40/graft</li><li>Scalp micropigmentation — ₹20,000/session</li><li>Breast filler card — 40 ml/breast (80 ml total): ₹60,000; 60 ml/breast (120 ml total): ₹80,000; 80 ml/breast (160 ml total): ₹90,000; 100 ml/breast (200 ml total): ₹1,00,000; 120 ml/breast (240 ml total): ₹1,30,000</li></ul>' +
+        '<h3>Supplied price and content flags</h3>' +
+        '<ul><li>Body filler prices conflict with the breast filler and rate-card assets.</li><li>PDO thread counts and prices conflict between the breast and facial thread assets; one printed facial calculation does not match the stated ₹6,000/thread rate.</li><li>Sculptra assets contain a bra-size/bottle-order inconsistency, although the arithmetic totals match the stated bottle price.</li><li>The supplied “FDA approved” and “safe” marketing wording is not reproduced as a verified claim.</li><li>Before/after results, immediate-result statements, long-lasting-result statements and “natural” or “real results” claims require clinical and regulatory review.</li></ul>'
+      ),
       takeaway('Each non-surgical option has a different purpose. See <a href="/breast-enhancement-comparison/">breast enhancement options compared</a>.')
     ]
   }),
