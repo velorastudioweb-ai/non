@@ -9,7 +9,7 @@
  * article rather than the treatment itself.
  */
 const siteImages = Object.freeze({
-  ourApproach: { src: '/images/home/quantum-health-consultation-scene.webp', width: 1536, height: 969, alt: 'Illustrative consultation scene: a clinician talks a patient through non-surgical breast enhancement options' },
+  ourApproach: { src: '/images/banners/qh-our-approach-supplied-1600.webp', width: 1456, height: 904, alt: 'Our approach: clear information, honest limits and no promotion' },
   'consultation-illustrative': { src: '/images/home/consultation-illustrative-1600.webp', width: 1600, height: 1200, alt: 'Illustrative scene of a patient and healthcare professional discussing breast enhancement options in a calm consultation setting' },
   'recovery-illustrative': { src: '/images/home/recovery-illustrative-1600.webp', width: 1600, height: 1200, alt: 'Illustrative respectful scene of an adult woman resting comfortably, representing recovery education' },
   surgicalOverview: { src: '/images/surgical/breast-augmentation-consultation-illustration.webp', width: 1600, height: 600, alt: 'Surgical breast augmentation consultation' },
