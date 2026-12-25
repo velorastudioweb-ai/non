@@ -53,9 +53,11 @@ assert(!html.includes('The following education and qualification records are rep
 assert(!html.includes('Clinic locations'), 'Removed clinic locations section remains');
 assert(!html.includes('Appointment and contact'), 'Removed appointment section remains');
 assert(!html.includes('Sources and verification note'), 'Removed sources section remains');
-assert(html.includes('luxury-burgundy-suit-editorial-portrait-480.webp') && html.includes('luxury-burgundy-suit-editorial-portrait-960.webp'), 'Replacement Vikas portrait is missing');
-assert(fs.statSync(path.join(__dirname, '..', 'public', 'images', 'doctors', 'luxury-burgundy-suit-editorial-portrait-480.webp')).size > 1000, 'Mobile portrait file is empty');
-assert(fs.statSync(path.join(__dirname, '..', 'public', 'images', 'doctors', 'luxury-burgundy-suit-editorial-portrait-960.webp')).size > 1000, 'Desktop portrait file is empty');
+assert(html.includes('dr-vikas-singh-award-480.webp') && html.includes('dr-vikas-singh-award-960.webp'), 'Replacement Vikas portrait is missing');
+assert(fs.statSync(path.join(__dirname, '..', 'public', 'images', 'doctors', 'dr-vikas-singh-award-480.webp')).size > 1000, 'Mobile portrait file is empty');
+assert(fs.statSync(path.join(__dirname, '..', 'public', 'images', 'doctors', 'dr-vikas-singh-award-960.webp')).size > 1000, 'Desktop portrait file is empty');
+assert(html.includes('globally recognized celebrity hair transplant surgeon'), 'Hero biography missing');
+assert(html.includes('qh-vikas-hero__bio'), 'Hero biography layout missing');
 assert.equal((html.match(/<main\b/gi) || []).length, 1, 'Expected one main landmark');
 assert.equal((html.match(/<h1\b/gi) || []).length, 1, 'Expected one H1');
 console.log(JSON.stringify({ headings: headings.length, responsivePortrait: true, result: 'PASS' }, null, 2));
