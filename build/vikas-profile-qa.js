@@ -37,6 +37,9 @@ assert(html.includes('Kosmedixx Global Aesthetic Institute'), 'Organization miss
 assert(html.includes('Micro Bio FUE'), 'Service/training detail missing');
 assert(html.includes('KMC 71830'), 'Registration detail missing');
 assert(html.includes('European Federation of Aesthetic Medicine and Surgery'), 'EFAMS detail missing');
+assert(html.includes('qh-vikas-award-feature'), 'Awards feature layout missing');
+assert(html.includes('dr-vikas-singh-award-480.webp'), 'Awards image missing');
+assert(html.includes('globally recognized Celebrity Hair Transplant Surgeon'), 'Awards biography missing');
 assert(html.includes('Kosmedixx Global Aesthetic Institute'), 'Organization detail missing');
 assert(html.includes('Clinical Dermatology'), 'Education detail missing');
 assert(html.includes('Botox'), 'Services detail missing');

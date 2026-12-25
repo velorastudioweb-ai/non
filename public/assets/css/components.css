@@ -3348,6 +3348,20 @@ body.page-doctors-dr-vikas-singh .qh .qh-vikas-hero {
 }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy { grid-area: copy; min-width: 0; }
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__bio { max-width: 58rem; margin: .65rem 0 0; }
+body.page-doctors-dr-vikas-singh .qh-vikas-award-feature {
+  display: grid;
+  grid-template-columns: minmax(220px, .8fr) minmax(0, 1.2fr);
+  gap: clamp(1.25rem, 4vw, 2.5rem);
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-award-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-award-feature p { margin: 0 0 .8rem; }
 body.page-doctors-dr-vikas-singh .qh .qh-vikas-profile-image {
   grid-area: portrait;
   display: block;
@@ -3368,7 +3382,15 @@ body.page-doctors-dr-vikas-singh .qh-profile-nav a {
 }
 body.page-doctors-dr-vikas-singh .qh-wrap > section { scroll-margin-top: calc(var(--header-h) + 1rem); }
 @media (max-width: 760px) {
-  body.page-doctors-dr-vikas-singh .qh .qh-vikas-hero {
+  body.page-doctors-dr-vikas-singh .qh-vikas-award-feature {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  body.page-doctors-dr-vikas-singh .qh-vikas-award-feature img {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+  body.page-doctors-dr-vikas-singh .qh .qh-vikas-hero { 
     grid-template-areas: "portrait" "copy";
     grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
