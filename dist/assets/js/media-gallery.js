@@ -36,7 +36,8 @@
   lightbox.addEventListener('touchstart', function (event) { touchStart = event.changedTouches[0].screenX; }, { passive: true });
   lightbox.addEventListener('touchend', function (event) { var delta = event.changedTouches[0].screenX - touchStart; if (Math.abs(delta) > 45) showImage(lightboxIndex + (delta < 0 ? 1 : -1)); }, { passive: true });
   function bindVideoStates() {
-    root.querySelectorAll('.media-gallery__video video').forEach(function (video) {
+    var videos = Array.prototype.slice.call(root.querySelectorAll('.media-gallery__video video'));
+    videos.forEach(function (video) {
       var message = video.parentNode.querySelector('.media-gallery__video-error');
       var retry = message && message.querySelector('[data-video-retry]');
       video.addEventListener('error', function () { if (message) message.hidden = false; });
@@ -44,6 +45,14 @@
         if (message) message.hidden = true;
         video.load();
       });
+      if (!video.dataset.pauseOthersBound) {
+        video.addEventListener('play', function () {
+          videos.forEach(function (otherVideo) {
+            if (otherVideo !== video) otherVideo.pause();
+          });
+        });
+        video.dataset.pauseOthersBound = 'true';
+      }
     });
   }
   function render(reset) {

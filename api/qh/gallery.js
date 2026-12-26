@@ -36,6 +36,7 @@ module.exports = async function handler(req, res) {
         id: item.id, alt: item.alt || item.title,
         title: item.title || (item.kind === 'video' ? 'Professional video' : 'Doctor Profile'),
         category: item.category || 'Awards and Recognition',
+        treatment: item.treatment || null,
         caption: item.caption || item.title,
         description: item.description, kind: item.kind === 'video' ? 'video' : 'image',
         thumbnail: item.thumbnail || item.src || '',

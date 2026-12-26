@@ -124,7 +124,7 @@ const healthdirectPage = {
       icon: 'info',
       title: 'What this library does and does not mean',
       text:
-        '<p>healthdirect is a free Australian Government health information service, not a regulator or a clinic. Its pages describe breast augmentation as it is practised and paid for in Australia, what the operation involves and what can go wrong. Nothing here is a recommendation to have a procedure, and healthdirect does not endorse any clinic, surgeon or treatment package.</p>' +
+        '<p>Healthdirect is a free Australian Government health information service, not a regulator or a clinic. Its pages describe breast augmentation as it is practised and paid for in Australia, what the operation involves and what can go wrong. Nothing here is a recommendation to have a procedure, and Healthdirect does not endorse any clinic, surgeon or treatment package.</p>' +
         '<p>Summaries and key points are condensed from the healthdirect page for readability. They are not a substitute for the original document, which was last reviewed in ' + esc(data.reviewed || 'the published review date') + ' and may have been updated since this library was compiled on ' + esc(data.generated || 'the latest update') + '. Always read the current version on healthdirect.gov.au and discuss it with a qualified clinician.</p>'
     },
     {
@@ -165,7 +165,7 @@ const healthdirectPage = {
       icon: 'evidence',
       title: 'Jurisdiction and copyright',
       text:
-        '<p>healthdirect pages describe practice, costs and regulation in Australia. Medicare, private insurance, GP referral rules, AHPRA registration and TGA device decisions are Australian arrangements; standards differ between countries and local rules still apply wherever a procedure is performed.</p>' +
+        '<p>Healthdirect pages describe practice, costs and regulation in Australia. Medicare, private insurance, GP referral rules, AHPRA registration and TGA device decisions are Australian arrangements; standards differ between countries and local rules still apply wherever a procedure is performed.</p>' +
         '<p>Summaries and facts on this page are paraphrased from healthdirect patient information published by the Australian Government. This library stores only summaries, extracted facts and links; refer to <a href="https://www.healthdirect.gov.au/about-our-content" rel="noopener">healthdirect\u2019s content policy</a> for the original terms.</p>' +
         '<p>For UK patient information, see the <a href="/research/nhs-breast-enlargement/">NHS information library</a>. For US regulator guidance, see the <a href="/research/fda-breast-enlargement/">FDA information library</a>. For professional-society patient information on breast augmentation, see the <a href="/research/asps-breast-enlargement/">ASPS information library</a>. For published research, see the <a href="/research/breast-enlargement/">PMC research library</a>.</p>'
     },
@@ -174,7 +174,7 @@ const healthdirectPage = {
       cols: references.length >= 3 ? 3 : Math.max(references.length, 1),
       eyebrow: 'Evidence base',
       heading: 'Sources cited by the healthdirect page',
-      lead: 'healthdirect lists these publications and regulator pages behind its breast augmentation article.',
+      lead: 'Healthdirect lists these publications and regulator pages behind its breast augmentation article.',
       items: references.map((r) => ({ title: r.title, text: 'Linked from the healthdirect breast augmentation page.', href: r.url }))
     },
     {

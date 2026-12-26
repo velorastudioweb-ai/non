@@ -4,14 +4,21 @@
 const fs = require('fs');
 const path = require('path');
 const { getAudit } = require('./media-audit');
+const { treatmentByRelativePath } = require('./treatment-media');
 const audit = getAudit();
 
 const galleryDir = path.join(__dirname, '..', 'public', 'gallery');
-const galleryFiles = fs.existsSync(galleryDir)
-  ? fs.readdirSync(galleryDir)
-    .filter((name) => /\.(png|mp4|webm|mov|m4v)$/i.test(name))
-    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
-  : [];
+function collectGalleryFiles(directory, prefix = '') {
+  if (!fs.existsSync(directory)) return [];
+  return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const relative = prefix ? prefix + '/' + entry.name : entry.name;
+    const fullPath = path.join(directory, entry.name);
+    if (entry.isDirectory()) return collectGalleryFiles(fullPath, relative);
+    return /\.(png|mp4|webm|mov|m4v)$/i.test(entry.name) ? [relative] : [];
+  });
+}
+const galleryFiles = collectGalleryFiles(galleryDir)
+  .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
 const galleryLabels = [
   'Reception areas',
   'Entrance/facade',
@@ -33,22 +40,28 @@ const videoLabels = {
 };
 
 const catalog = galleryFiles.map((name, index) => {
-  const src = '/gallery/' + encodeURIComponent(name);
+  const src = '/gallery/' + name.split('/').map(encodeURIComponent).join('/');
   const isVideo = /\.(mp4|webm|mov|m4v)$/i.test(name);
-  const imageIndex = galleryFiles.slice(0, index).filter((file) => /\.png$/i.test(file)).length;
-  const label = isVideo
+  const imageIndex = galleryFiles
+    .slice(0, index)
+    .filter((file) => !file.includes('/') && /\.png$/i.test(file))
+    .length;
+  const treatment = treatmentByRelativePath.get(name);
+  const label = treatment || (isVideo
     ? (videoLabels[name] || [name.replace(/\.[^.]+$/, ''), 'Clinic video'])
-    : (galleryLabels[imageIndex] || 'Clinic gallery');
+    : (galleryLabels[imageIndex] || 'Clinic gallery'));
+  const filePath = path.join(galleryDir, ...name.split('/'));
   return {
-    id: 'gallery-' + (index + 1),
-    kind: isVideo ? 'video' : 'image',
-    src,
-    thumbnail: src,
-    title: Array.isArray(label) ? label[0] : label,
-    alt: Array.isArray(label) ? label[0] : label,
-    caption: Array.isArray(label) ? label[1] : label,
-    description: isVideo ? 'Quantum Health clinic video.' : 'Quantum Health clinic interior and exterior photography.',
-    category: 'Clinic Gallery',
+    id: treatment ? treatment.id : 'gallery-' + (index + 1),
+    kind: treatment ? treatment.kind : (isVideo ? 'video' : 'image'),
+    src: treatment ? treatment.src : src,
+    thumbnail: treatment ? treatment.thumbnail : src,
+    title: treatment ? treatment.title : (Array.isArray(label) ? label[0] : label),
+    alt: treatment ? treatment.alt : (Array.isArray(label) ? label[0] : label),
+    caption: treatment ? treatment.caption : (Array.isArray(label) ? label[1] : label),
+    description: treatment ? treatment.description : (isVideo ? 'Quantum Health clinic video.' : 'Quantum Health clinic interior and exterior photography.'),
+    category: treatment ? treatment.category : 'Clinic Gallery',
+    ...(treatment ? { treatment: treatment.treatment } : {}),
     publicApproved: true,
     published: true,
     visible: true,
@@ -56,8 +69,8 @@ const catalog = galleryFiles.map((name, index) => {
     featured: index === 0,
     order: index,
     source: 'public/gallery',
-    path: path.join('public', 'gallery', name).replace(/\\/g, '/'),
-    size: fs.statSync(path.join(galleryDir, name)).size
+    path: path.join('public', 'gallery', ...name.split('/')).replace(/\\/g, '/'),
+    size: fs.statSync(filePath).size
   };
 });
 const awardVideoCaption = 'Award-event coverage from the International Glory Awards, credited to Zee Business and Times Magazine. This is an awards appearance, not an interview.';

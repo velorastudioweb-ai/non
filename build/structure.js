@@ -16,6 +16,7 @@ const surgicalSubpages = batchTwoSurgicalSubpages.concat(batchFourSurgicalSubpag
 const nonsurgicalSubpages = batchThreeNonsurgicalSubpages.concat(batchFourNonsurgicalSubpages);
 const expandedPages = batchOnePages.concat(surgicalSubpages);
 const { siteImages, topicImage } = require('./site-images');
+const { treatmentCases } = require('./treatment-media');
 const clone = (value) => JSON.parse(JSON.stringify(value));
 const source = new Map(pages.concat(libraryPages).map((p) => [p.url, p]));
 // New editorial pages are assembled through this registry as well, so route
@@ -640,7 +641,7 @@ const galleryPage = {
   bannerHeight: siteImages.nonSurgicalEnhancement.height,
   bannerAlt: siteImages.nonSurgicalEnhancement.alt,
   showBanner: true,
-  blocks: [{ type: 'media-gallery', id: 'public-media', heading: 'Clinic spaces and media', lead: 'View exterior, reception, hallway, treatment-room and consultation-room images, plus clinic videos.', items: clinicGalleryItemsWithLabels.concat(clinicGalleryVideos) }]
+  blocks: [{ type: 'media-gallery', id: 'public-media', heading: 'Treatment before-and-after gallery', lead: 'Browse Quantum Health clinic media and the complete before-and-after treatment diagram collection. Use Surgical and Non-Surgical filters, then select any diagram for a full-size lightbox preview.', items: clinicGalleryItemsWithLabels.concat(clinicGalleryVideos, treatmentCases) }]
 };
 const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, galleryPage, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
 const finalSite = clone(site);
