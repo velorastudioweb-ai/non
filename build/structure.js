@@ -645,6 +645,13 @@ const galleryPage = {
 };
 const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, galleryPage, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
 const treatmentMediaRoutes = {
+  'Breast Augmentation / Implants': '/surgical/breast-augmentation/',
+  'Breast Filler Removal': '/surgical/breast-filler-removal/',
+  'Breast Lift / Mastopexy': '/surgical/breast-lift/',
+  'Breast Reduction': '/surgical/breast-reduction/',
+  'Breast Revision / Asymmetry & Revision': '/surgical/breast-revision/',
+  'Fat-Transfer Breast Augmentation': '/surgical/fat-transfer-breast-augmentation/',
+  'Mastectomy & Reconstruction': '/surgical/mastectomy-chest-surgery/',
   'Biostimulators / CaHA / PCL': '/non-surgical/biostimulators/',
   'Breast Dermal Fillers': '/non-surgical/dermal-fillers/',
   'Evidence Review of Non-Surgical Methods': '/non-surgical/reading-the-evidence/',

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T16:13:03.817Z",
+ "generatedAt": "2026-12-26T16:13:59.695Z",
  "findings": [
   {
    "page": "/blogs/",
@@ -63,6 +63,41 @@
   },
   {
    "page": "/research/",
+   "pattern": "placeholder-token",
+   "count": 1
+  },
+  {
+   "page": "/surgical/breast-augmentation/",
+   "pattern": "placeholder-token",
+   "count": 1
+  },
+  {
+   "page": "/surgical/breast-filler-removal/",
+   "pattern": "placeholder-token",
+   "count": 1
+  },
+  {
+   "page": "/surgical/breast-lift/",
+   "pattern": "placeholder-token",
+   "count": 1
+  },
+  {
+   "page": "/surgical/breast-reduction/",
+   "pattern": "placeholder-token",
+   "count": 1
+  },
+  {
+   "page": "/surgical/breast-revision/",
+   "pattern": "placeholder-token",
+   "count": 1
+  },
+  {
+   "page": "/surgical/fat-transfer-breast-augmentation/",
+   "pattern": "placeholder-token",
+   "count": 1
+  },
+  {
+   "page": "/surgical/mastectomy-chest-surgery/",
    "pattern": "placeholder-token",
    "count": 1
   }

@@ -55,7 +55,7 @@ const treatmentCases = [
     publicApproved: true,
     published: true,
     visible: true,
-     galleryVisible: category !== 'Non-Surgical',
+     galleryVisible: false,
     featured: false,
     order: index,
     source: 'public/gallery/' + relativePath,
