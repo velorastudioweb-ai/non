@@ -690,9 +690,7 @@ finalSite.nav = [
   {
     label: 'Dr. Vikas Singh',
     href: '/doctors/dr-vikas-singh/',
-    shortLabel: 'Dr. Vikas',
-    children: [
-    ]
+    shortLabel: 'Dr. Vikas'
   },
   { label: 'Meet Doctors', href: '/meet-doctors/' },
   { label: 'Blogs', href: '/blogs/' },
