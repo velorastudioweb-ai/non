@@ -75,7 +75,7 @@
         ? '<div class="media-gallery__video"><span class="media-gallery__play" aria-hidden="true">▶</span><video controls preload="none" data-video-src="' + esc(x.src) + '"' + (x.poster ? ' poster="' + esc(x.poster) + '"' : '') + ' aria-label="Play video: ' + esc(x.title) + '" title="' + esc(x.title) + '" aria-describedby="media-caption-' + i + '"></video><p class="media-gallery__video-error" role="alert" hidden>Video could not be loaded. <button type="button" data-video-retry>Retry</button></p></div>'
         : '<button type="button" data-gallery-open="' + imageIndex + '" aria-label="Open ' + esc(x.title) + '"><img loading="lazy" decoding="async" src="' + esc(x.thumbnail || x.src) + '"' + (x.thumbnailSrcset ? ' srcset="' + esc(x.thumbnailSrcset) + '"' : '') + (x.thumbnailWidth ? ' width="' + x.thumbnailWidth + '"' : '') + (x.thumbnailHeight ? ' height="' + x.thumbnailHeight + '"' : '') + ' sizes="(max-width: 767px) 92vw, (max-width: 1200px) 45vw, 360px" data-full="' + esc(x.src) + '" alt="' + esc(x.alt || x.title || x.caption || '') + '"></button>';
       var caption = x.caption || x.description || x.category || '';
-       var treatmentClass = x.treatment || x.category === 'Surgical' || x.category === 'Non-Surgical' ? ' is-before-after' : '';
+       var treatmentClass = x.treatment || x.category === 'Surgical' || x.category === 'Non-Surgical' || x.category === 'India Branch' ? ' is-before-after' : '';
        return '<article class="media-gallery__card' + treatmentClass + (x.featured ? ' is-featured' : '') + '">' + media + '<div class="media-gallery__caption" id="media-caption-' + i + '"><strong>' + esc(x.title) + '</strong>' + (caption && caption !== x.title ? '<span>' + esc(caption) + '</span>' : '') + (x.featured ? '<em>Featured</em>' : '') + '</div></article>';
     }).join('');
      if (status) status.textContent = list.length + ' ' + (list.length === 1 ? 'media item' : 'media items') + ' shown';
@@ -110,5 +110,6 @@
   } catch (e) {
     items = [];
   }
-  fetch('/api/qh/gallery/').then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); }).then(function (data) { items = Array.isArray(data.items) ? data.items : []; categories(); render(true); }).catch(function () { if (status) status.textContent = items.length ? 'Showing the public gallery from the local page catalog.' : 'Gallery media is temporarily unavailable. Please try again later.'; });
+   if (root.hasAttribute('data-media-static')) return;
+   fetch('/api/qh/gallery/').then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); }).then(function (data) { items = Array.isArray(data.items) ? data.items : []; categories(); render(true); }).catch(function () { if (status) status.textContent = items.length ? 'Showing the public gallery from the local page catalog.' : 'Gallery media is temporarily unavailable. Please try again later.'; });
 }());

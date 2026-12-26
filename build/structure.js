@@ -627,6 +627,14 @@ const indiaBranchGalleryItems = [
   alt: label,
   caption: label
 }));
+finalHome.blocks.splice(Math.max(0, finalHome.blocks.length - 1), 0, {
+  type: 'media-gallery',
+  id: 'india-branch-gallery',
+  static: true,
+  heading: 'India Branch',
+  lead: 'Explore the Quantum Health India branch spaces.',
+  items: indiaBranchGalleryItems
+});
 const clinicGalleryVideos = [
   ['01_exterior_day_to_twilight.mp4', 'Clinic exterior at dusk', 'A view of the clinic exterior as daylight changes to evening.'],
   ['02_entrance_and_reception.mp4', 'Clinic entrance and reception', 'A walk-through from the entrance into the reception area.'],

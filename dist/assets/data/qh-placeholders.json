@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T16:58:43.822Z",
+ "generatedAt": "2026-12-26T17:14:51.613Z",
  "findings": [
   {
    "page": "/blogs/",
@@ -13,6 +13,11 @@
   },
   {
    "page": "/gallery/",
+   "pattern": "placeholder-token",
+   "count": 1
+  },
+  {
+   "page": "/",
    "pattern": "placeholder-token",
    "count": 1
   },
