@@ -535,9 +535,7 @@ const aboutBody = `
      <div class="qh-grid">${aboutDoctorCards}</div>
   </section>
    <span id="leadership" aria-hidden="true"></span>
-  <section id="contact" class="qh-about-contact" aria-labelledby="about-contact-heading">
-    <div><p class="eyebrow">Stay in touch</p><h2 id="about-contact-heading">Questions or corrections?</h2><p class="qh-about-note">Contact us about website content, sources, or accessibility.</p></div><a class="qh-btn" href="/contact/">Contact us</a>
-  </section>`;
+   `;
 const about = {
   url: '/meet-doctors/',
   slug: 'meet-doctors',
