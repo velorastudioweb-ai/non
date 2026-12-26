@@ -4,6 +4,7 @@
  * never returned to anonymous callers. */
 const L = require('../_qh/lib');
 const { catalog } = require('../../build/media-catalog');
+const { imageInfo } = require('../../build/responsive-images');
 function inGalleryScope(item) {
   return (item.kind === 'image' || item.kind === 'video')
     && (/^\/gallery\//.test(item.src || '') || item.src === '/assets/video/dr-vikas-singh-zee-business-times.mp4');
@@ -32,18 +33,25 @@ module.exports = async function handler(req, res) {
         seen.add(key);
         return true;
       })
-      .map((item) => ({
+      .map((item) => {
+        const thumbnail = item.thumbnail || (item.kind === 'video' ? '' : item.src || '');
+        const thumbnailInfo = thumbnail && imageInfo(thumbnail);
+        return {
         id: item.id, alt: item.alt || item.title,
         title: item.title || (item.kind === 'video' ? 'Professional video' : 'Doctor Profile'),
         category: item.category || 'Awards and Recognition',
         treatment: item.treatment || null,
         caption: item.caption || item.title,
         description: item.description, kind: item.kind === 'video' ? 'video' : 'image',
-        thumbnail: item.thumbnail || item.src || '',
+        thumbnail: thumbnailInfo ? thumbnailInfo.src : thumbnail,
+        thumbnailSrcset: thumbnailInfo ? thumbnailInfo.srcset : '',
+        thumbnailWidth: thumbnailInfo ? thumbnailInfo.width : 0,
+        thumbnailHeight: thumbnailInfo ? thumbnailInfo.height : 0,
         featured: item.featured === true,
         src: item.src || (item.mediaId ? '/api/qh/file/media/gallery/' + encodeURIComponent(item.mediaId) : ''),
         poster: item.poster || '', before: item.before || null, after: item.after || null
-      }));
+        };
+      });
     res.statusCode = 200;
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
     res.setHeader('Cache-Control', 'public, s-maxage=30, stale-while-revalidate=120');

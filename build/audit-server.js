@@ -3,6 +3,7 @@
 // in the middle of a browser run. Each run owns its own temporary snapshot.
 const fs = require('fs');
 const path = require('path');
+const { imageInfo } = require('./responsive-images');
 const os = require('os');
 const http = require('http');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'application/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.ico': 'image/x-icon', '.woff2': 'font/woff2' };
@@ -52,7 +53,10 @@ async function startAuditServer(base) {
           seen.add(key);
           return true;
         })
-        .map((item) => ({
+        .map((item) => {
+          const thumbnail = item.thumbnail || (item.kind === 'video' ? '' : item.src || '');
+          const thumbnailInfo = thumbnail && imageInfo(thumbnail);
+          return {
           id: item.id,
           alt: item.alt || item.title,
           title: item.title || 'Gallery item',
@@ -60,13 +64,17 @@ async function startAuditServer(base) {
           caption: item.caption || item.title,
           description: item.description,
           kind: item.kind === 'video' ? 'video' : 'image',
-          thumbnail: item.thumbnail || item.src || '',
+          thumbnail: thumbnailInfo ? thumbnailInfo.src : thumbnail,
+          thumbnailSrcset: thumbnailInfo ? thumbnailInfo.srcset : '',
+          thumbnailWidth: thumbnailInfo ? thumbnailInfo.width : 0,
+          thumbnailHeight: thumbnailInfo ? thumbnailInfo.height : 0,
           featured: item.featured === true,
           src: item.src || '',
           poster: item.poster || '',
           before: item.before || null,
           after: item.after || null
-        }));
+          };
+        });
       res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
       return res.end(JSON.stringify({ items, updatedAt: null }));
     }

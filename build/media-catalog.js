@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const { getAudit } = require('./media-audit');
 const { treatmentByRelativePath } = require('./treatment-media');
+const { imageInfo } = require('./responsive-images');
 const audit = getAudit();
 
 const galleryDir = path.join(__dirname, '..', 'public', 'gallery');
@@ -51,11 +52,16 @@ const catalog = galleryFiles.map((name, index) => {
     ? (videoLabels[name] || [name.replace(/\.[^.]+$/, ''), 'Clinic video'])
     : (galleryLabels[imageIndex] || 'Clinic gallery'));
   const filePath = path.join(galleryDir, ...name.split('/'));
+  const thumbnail = treatment ? treatment.thumbnail : (isVideo ? '' : src);
+  const thumbnailInfo = thumbnail && imageInfo(thumbnail);
   return {
     id: treatment ? treatment.id : 'gallery-' + (index + 1),
     kind: treatment ? treatment.kind : (isVideo ? 'video' : 'image'),
     src: treatment ? treatment.src : src,
-    thumbnail: treatment ? treatment.thumbnail : src,
+    thumbnail: thumbnailInfo ? thumbnailInfo.src : thumbnail,
+    thumbnailSrcset: thumbnailInfo ? thumbnailInfo.srcset : '',
+    thumbnailWidth: thumbnailInfo ? thumbnailInfo.width : 0,
+    thumbnailHeight: thumbnailInfo ? thumbnailInfo.height : 0,
     title: treatment ? treatment.title : (Array.isArray(label) ? label[0] : label),
     alt: treatment ? treatment.alt : (Array.isArray(label) ? label[0] : label),
     caption: treatment ? treatment.caption : (Array.isArray(label) ? label[1] : label),

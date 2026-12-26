@@ -225,14 +225,29 @@ function vikasBody(){
     vCard('Ree Age Clinic', '<p>The biography identifies Dr. Singh as a founder of this clinic.</p>') +
     vCard('Kosmedixx Global Aesthetic Institute', '<p>The biography names this institute among the organizations he established. Its current programs and accreditation require confirmation.</p>') +
     '</div>', 'profile-career');
-  const focus = section('Areas of professional focus',
-    '<p>The professional website describes the following areas. Its treatment listings do not establish that Dr. Singh personally performs every procedure or that a service is available at every location.</p>' +
-    '<div class="qh-grid">' +
-    vCard('Hair restoration', '<p>The site lists Micro Bio FUE and DHI hair transplantation, alongside PRP and GFC hair therapy.</p>') +
-    vCard('Skin care and lasers', '<p>Its treatment directory includes acne, pigmentation and scar care, skin laser treatments, and laser hair reduction.</p>') +
-    vCard('Injectables and facial procedures', '<p>The directory lists botulinum toxin and fillers, PDO threads, and microneedling radiofrequency treatments.</p>') +
-    vCard('Body and breast procedures', '<p>The site lists body contouring, double-chin reduction, cosmetic surgery and non-surgical breast lift. Suitability and risks need individual clinical assessment.</p>') +
-    '</div>', 'profile-focus');
+  const focus = section('Areas of Professional Focus',
+    '<p><strong>Dr. Vikas Singh | Advanced Aesthetic Medicine, Regenerative Treatments &amp; Non-Surgical Body Transformation</strong></p>' +
+    '<h3>1. Non-Surgical Breast Enhancement &amp; Liquid Breast Lift</h3>' +
+    '<p>Dr. Vikas Singh is a specialist in advanced non-surgical breast enhancement and is among the few practitioners internationally focusing on combination-based breast rejuvenation and contouring techniques. He has developed a distinctive concept of Non-Surgical Liquid Breast Lift, integrating advanced aesthetic and regenerative approaches.</p>' +
+    '<p>His treatment approach combines dermal fillers, biostimulators, stem-cell-based therapies, GFC (Growth Factor Concentrate) and PDO threads, with carefully planned combination protocols to address breast volume, contour, skin quality and support.</p>' +
+    '<p>His signature approach focuses on achieving a naturally enhanced appearance, improved contour and breast rejuvenation without conventional surgery, subject to individual suitability and clinical assessment.</p>' +
+    '<h3>2. Non-Surgical Tummy Tuck &amp; Abdominal Contouring</h3>' +
+    '<p>Dr. Vikas Singh specialises in advanced non-surgical abdominal contouring, combining multiple aesthetic modalities to address skin laxity, abdominal definition and stubborn fat deposits.</p>' +
+    '<p>His comprehensive treatment approach integrates PDO cog threads, mono threads, Sculptra biostimulation, lipodissolve treatments and personalised diet counselling. By combining these modalities into an individualised treatment plan, he aims to improve abdominal firmness, contour and overall body proportions without conventional tummy-tuck surgery.</p>' +
+    '<p>His approach focuses on comprehensive abdominal rejuvenation, skin tightening and body shaping with minimal downtime where clinically appropriate.</p>' +
+    '<h3>3. Micro Bio FUE Hair Transplantation</h3>' +
+    '<p>Dr. Vikas Singh is known for his specialised Micro Bio FUE Hair Transplantation technique, a distinctive approach developed around precision graft extraction, meticulous implantation and natural-looking hair restoration.</p>' +
+    '<p>His technique focuses on micro-level graft handling, attention to hairline design, graft distribution and natural hair direction to achieve aesthetically balanced results.</p>' +
+    '<p>His hair restoration expertise also encompasses DHI hair transplantation, PRP, GFC and regenerative hair therapies, with treatment protocols tailored to individual hair-loss patterns and donor-area characteristics.</p>' +
+    '<h3>4. Liquid Facelift, Non-Surgical Facelift &amp; Anti-Ageing</h3>' +
+    '<p>Dr. Vikas Singh specialises in advanced facial rejuvenation and non-surgical facelift procedures, focusing on restoring youthful facial contours, improving skin quality and addressing visible signs of ageing.</p>' +
+    '<p>His treatment philosophy combines dermal fillers, biostimulators, PDO threads, skin boosters and regenerative aesthetic treatments to address facial volume loss, skin laxity, wrinkles and age-related changes.</p>' +
+    '<p>Through personalised combination treatments, he aims to achieve natural-looking facial rejuvenation while preserving individual facial expressions, proportions and identity.</p>' +
+    '<h3>5. Image Makeover, Body Transformation &amp; Non-Surgical Mommy Makeover</h3>' +
+    '<p>Dr. Vikas Singh is also recognised for his comprehensive approach to aesthetic image makeovers and non-surgical body transformation.</p>' +
+    '<p>His approach combines facial rejuvenation, breast enhancement, abdominal contouring, skin tightening, body sculpting and regenerative aesthetic procedures to create a more harmonious overall appearance.</p>' +
+    '<p>His non-surgical mommy makeover concept focuses on addressing common post-pregnancy aesthetic concerns, including abdominal laxity, changes in breast contour, stubborn fat deposits and skin-quality changes.</p>' +
+    '<p>Each transformation is planned individually, with the objective of enhancing natural proportions, restoring confidence and achieving balanced aesthetic outcomes without necessarily undergoing conventional surgery.</p>', 'profile-focus');
   const education = section('Education',
     '<p>Degree titles and awarding institutions are being confirmed. Contact the clinic for current qualifications and registration details.</p>', 'profile-education');
   const memberships = section('Memberships and affiliations',

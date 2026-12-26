@@ -8,14 +8,16 @@ const html = fs.readFileSync(path.join(__dirname, '..', 'dist', 'doctors', 'dr-v
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 for (const heading of ['About Dr. Vikas Singh', 'Education', 'Memberships and affiliations',
   'Certifications and participation', 'Career and organizations', 'Awards and recognition',
-  'Services', 'Related educational resources', 'Areas of professional focus']) {
+  'Services', 'Related educational resources', 'Areas of Professional Focus']) {
   assert(headings.includes(heading), 'Missing profile heading: ' + heading);
 }
 assert(html.includes('https://drvikassingh.co.in/about-us/'), 'Missing source attribution');
 assert(html.includes('require confirmation'), 'Missing qualification of reported details');
 for (const title of ['Kosmedixx Clinics', 'Bodyline Clinic', 'Ree Age Clinic',
-  'Kosmedixx Global Aesthetic Institute', 'Hair restoration', 'Skin care and lasers',
-  'Injectables and facial procedures', 'Body and breast procedures']) {
+  'Kosmedixx Global Aesthetic Institute', 'Non-Surgical Breast Enhancement &amp; Liquid Breast Lift',
+  'Non-Surgical Tummy Tuck &amp; Abdominal Contouring', 'Micro Bio FUE Hair Transplantation',
+  'Liquid Facelift, Non-Surgical Facelift &amp; Anti-Ageing',
+  'Image Makeover, Body Transformation &amp; Non-Surgical Mommy Makeover']) {
   assert(html.includes(title), 'Missing sourced profile detail: ' + title);
 }
 for (const id of ['profile-about', 'profile-career', 'profile-focus', 'profile-training', 'profile-recognition']) {

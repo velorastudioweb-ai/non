@@ -40,9 +40,20 @@
     videos.forEach(function (video) {
       var message = video.parentNode.querySelector('.media-gallery__video-error');
       var retry = message && message.querySelector('[data-video-retry]');
+      function prepareVideo() {
+        var source = video.getAttribute('data-video-src');
+        if (source && !video.getAttribute('src')) {
+          video.setAttribute('src', source);
+          video.load();
+        }
+      }
+      video.addEventListener('pointerdown', prepareVideo, { once: true });
+      video.addEventListener('touchstart', prepareVideo, { once: true, passive: true });
+      video.addEventListener('play', prepareVideo);
       video.addEventListener('error', function () { if (message) message.hidden = false; });
       if (retry) retry.addEventListener('click', function () {
         if (message) message.hidden = true;
+        prepareVideo();
         video.load();
       });
       if (!video.dataset.pauseOthersBound) {
@@ -61,8 +72,8 @@
     grid.innerHTML = visible.map(function (x, i) {
       var imageIndex = x.kind === 'image' ? imageItems().indexOf(x) : i;
       var media = x.kind === 'video'
-        ? '<div class="media-gallery__video"><span class="media-gallery__play" aria-hidden="true">▶</span><video controls preload="metadata" poster="' + esc(x.poster || x.thumbnail || '') + '" src="' + esc(x.src) + '" aria-label="Play video: ' + esc(x.title) + '" title="' + esc(x.title) + '" aria-describedby="media-caption-' + i + '"></video><p class="media-gallery__video-error" role="alert" hidden>Video could not be loaded. <button type="button" data-video-retry>Retry</button></p></div>'
-        : '<button type="button" data-gallery-open="' + imageIndex + '" aria-label="Open ' + esc(x.title) + '"><img loading="lazy" decoding="async" src="' + esc(x.thumbnail || x.src) + '" data-full="' + esc(x.src) + '" alt="' + esc(x.alt || x.title || x.caption || '') + '"></button>';
+        ? '<div class="media-gallery__video"><span class="media-gallery__play" aria-hidden="true">▶</span><video controls preload="none" data-video-src="' + esc(x.src) + '"' + (x.poster ? ' poster="' + esc(x.poster) + '"' : '') + ' aria-label="Play video: ' + esc(x.title) + '" title="' + esc(x.title) + '" aria-describedby="media-caption-' + i + '"></video><p class="media-gallery__video-error" role="alert" hidden>Video could not be loaded. <button type="button" data-video-retry>Retry</button></p></div>'
+        : '<button type="button" data-gallery-open="' + imageIndex + '" aria-label="Open ' + esc(x.title) + '"><img loading="lazy" decoding="async" src="' + esc(x.thumbnail || x.src) + '"' + (x.thumbnailSrcset ? ' srcset="' + esc(x.thumbnailSrcset) + '"' : '') + (x.thumbnailWidth ? ' width="' + x.thumbnailWidth + '"' : '') + (x.thumbnailHeight ? ' height="' + x.thumbnailHeight + '"' : '') + ' sizes="(max-width: 767px) 92vw, (max-width: 1200px) 45vw, 360px" data-full="' + esc(x.src) + '" alt="' + esc(x.alt || x.title || x.caption || '') + '"></button>';
       var caption = x.caption || x.description || x.category || '';
       return '<article class="media-gallery__card' + (x.featured ? ' is-featured' : '') + '">' + media + '<div class="media-gallery__caption" id="media-caption-' + i + '"><strong>' + esc(x.title) + '</strong>' + (caption && caption !== x.title ? '<span>' + esc(caption) + '</span>' : '') + (x.featured ? '<em>Featured</em>' : '') + '</div></article>';
     }).join('');

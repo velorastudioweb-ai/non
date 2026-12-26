@@ -62,7 +62,8 @@ assert(!locationsPage.match(/opening hours|open daily|available every day/i), 'O
 const initialMatch = gallery.match(/data-media-initial>([\s\S]*?)<\/script>/);
 assert(initialMatch, 'Gallery must include its local initial data');
 const galleryItems = JSON.parse(initialMatch[1]);
-assert.equal(galleryItems.length, catalog.length, 'Rendered gallery count must match catalog count');
+assert(galleryItems.length > 0 && galleryItems.length <= catalog.length,
+  'Initial gallery data must be a non-empty subset of the approved catalog');
 assert(gallery.includes('data-media-status'));
 for (const item of galleryItems) {
   assert(item.alt && item.caption, 'Gallery items need descriptive labels: ' + item.src);

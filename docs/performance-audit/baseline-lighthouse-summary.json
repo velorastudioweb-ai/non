@@ -1,113 +1,44 @@
 [
   {
-    "url": "http://localhost:8099/",
+    "url": "http://localhost:8100/",
     "lighthouseVersion": "13.5.0",
-    "time": "2026-11-05T01:33:22.898Z",
+    "time": "2026-12-26T14:13:02.030Z",
     "mode": "mobile",
     "scores": {
-      "performance": 78,
+      "performance": 82,
       "accessibility": 96,
       "best-practices": 100,
       "seo": 100
     },
-    "lcp": 2967.0422959041643,
-    "cls": 0.01896611865794321,
-    "tbt": 487.00528698802054,
-    "fcp": 1941.0211479520822,
-    "bytes": 572671,
+    "lcp": 4522.112196722055,
+    "cls": 0.01853797885460633,
+    "tbt": 0,
+    "fcp": 2122.1121967220547,
+    "bytes": 1973989,
     "findings": [
       {
         "id": "first-contentful-paint",
-        "score": 0.86,
+        "score": 0.8,
         "title": "First Contentful Paint",
-        "value": "1.9 s"
+        "value": "2.1 s"
       },
       {
         "id": "largest-contentful-paint",
-        "score": 0.79,
+        "score": 0.36,
         "title": "Largest Contentful Paint",
-        "value": "3.0 s"
+        "value": "4.5 s"
       },
       {
         "id": "speed-index",
-        "score": 0.74,
+        "score": 0.99,
         "title": "Speed Index",
-        "value": "4.4 s"
-      },
-      {
-        "id": "total-blocking-time",
-        "score": 0.59,
-        "title": "Total Blocking Time",
-        "value": "490 ms"
-      },
-      {
-        "id": "max-potential-fid",
-        "score": 0.1,
-        "title": "Max Potential First Input Delay",
-        "value": "470 ms"
+        "value": "2.1 s"
       },
       {
         "id": "interactive",
-        "score": 0.95,
+        "score": 0.81,
         "title": "Time to Interactive",
-        "value": "3.2 s"
-      },
-      {
-        "id": "mainthread-work-breakdown",
-        "score": 0,
-        "title": "Minimize main-thread work",
-        "value": "5.3 s",
-        "details": {
-          "type": "table",
-          "headings": [
-            {
-              "key": "groupLabel",
-              "valueType": "text",
-              "label": "Category"
-            },
-            {
-              "key": "duration",
-              "valueType": "ms",
-              "granularity": 1,
-              "label": "Time Spent"
-            }
-          ],
-          "items": [
-            {
-              "group": "styleLayout",
-              "groupLabel": "Style & Layout",
-              "duration": 2490.3959999999997
-            },
-            {
-              "group": "other",
-              "groupLabel": "Other",
-              "duration": 2000.6919999999932
-            },
-            {
-              "group": "paintCompositeRender",
-              "groupLabel": "Rendering",
-              "duration": 525.4720000000028
-            },
-            {
-              "group": "scriptEvaluation",
-              "groupLabel": "Script Evaluation",
-              "duration": 182.98400000000007
-            },
-            {
-              "group": "parseHTML",
-              "groupLabel": "Parse HTML & CSS",
-              "duration": 56.284
-            },
-            {
-              "group": "scriptParseCompile",
-              "groupLabel": "Script Parsing & Compilation",
-              "duration": 12.244
-            }
-          ],
-          "sortedBy": [
-            "duration"
-          ]
-        }
+        "value": "4.6 s"
       },
       {
         "id": "link-name",
@@ -228,9 +159,9 @@
       },
       {
         "id": "unused-css-rules",
-        "score": 0.5,
+        "score": 0,
         "title": "Reduce unused CSS",
-        "value": "Est savings of 60 KiB",
+        "value": "Est savings of 70 KiB",
         "details": {
           "type": "opportunity",
           "headings": [
@@ -252,22 +183,22 @@
           ],
           "items": [
             {
-              "url": "http://localhost:8099/assets/built/site-6ec77c5c9a33.css",
-              "wastedBytes": 61521,
-              "wastedPercent": 63.436136975283816,
-              "totalBytes": 96981
+              "url": "http://localhost:8100/assets/built/site-e9e812abf63c.css",
+              "wastedBytes": 71386,
+              "wastedPercent": 71.97983362742627,
+              "totalBytes": 99175
             }
           ],
-          "overallSavingsMs": 0,
-          "overallSavingsBytes": 61521,
+          "overallSavingsMs": 590,
+          "overallSavingsBytes": 71386,
           "sortedBy": [
             "wastedBytes"
           ],
           "debugData": {
             "type": "debugdata",
             "metricSavings": {
-              "FCP": 0,
-              "LCP": 0
+              "FCP": 450,
+              "LCP": 590
             }
           }
         }
@@ -276,7 +207,7 @@
         "id": "document-latency-insight",
         "score": 0.5,
         "title": "Document request latency",
-        "value": "Est savings of 40 KiB",
+        "value": "Est savings of 38 KiB",
         "details": {
           "type": "checklist",
           "items": {
@@ -285,7 +216,7 @@
               "value": true
             },
             "serverResponseIsFast": {
-              "label": "Server responds quickly (observed 5 ms)",
+              "label": "Server responds quickly (observed 12 ms)",
               "value": true
             },
             "usesCompression": {
@@ -296,90 +227,17 @@
           "debugData": {
             "type": "debugdata",
             "redirectDuration": 0,
-            "serverResponseTime": 5,
-            "uncompressedResponseBytes": 41076,
-            "wastedBytes": 41076
+            "serverResponseTime": 12,
+            "uncompressedResponseBytes": 38672,
+            "wastedBytes": 38672
           }
-        }
-      },
-      {
-        "id": "forced-reflow-insight",
-        "score": 0,
-        "title": "Forced reflow",
-        "details": {
-          "type": "list",
-          "items": [
-            {
-              "type": "table",
-              "headings": [
-                {
-                  "key": "source",
-                  "valueType": "source-location",
-                  "label": "Top function call"
-                },
-                {
-                  "key": "reflowTime",
-                  "valueType": "ms",
-                  "granularity": 1,
-                  "label": "Total reflow time"
-                }
-              ],
-              "items": [
-                {
-                  "source": {
-                    "type": "source-location",
-                    "url": "http://localhost:8099/assets/built/motion-42c4bdee3ebf.js",
-                    "urlProvider": "network",
-                    "line": 1,
-                    "column": 386
-                  },
-                  "reflowTime": 149.852
-                }
-              ]
-            },
-            {
-              "type": "table",
-              "headings": [
-                {
-                  "key": "source",
-                  "valueType": "source-location",
-                  "label": "Source"
-                },
-                {
-                  "key": "reflowTime",
-                  "valueType": "ms",
-                  "granularity": 1,
-                  "label": "Total reflow time"
-                }
-              ],
-              "items": [
-                {
-                  "source": {
-                    "type": "text",
-                    "value": "[unattributed]"
-                  },
-                  "reflowTime": 472.747
-                },
-                {
-                  "source": {
-                    "type": "source-location",
-                    "url": "http://localhost:8099/assets/built/motion-42c4bdee3ebf.js",
-                    "urlProvider": "network",
-                    "line": 0,
-                    "column": 3406
-                  },
-                  "reflowTime": 149.852
-                }
-              ]
-            }
-          ]
         }
       },
       {
         "id": "image-delivery-insight",
         "score": 0,
         "title": "Improve image delivery",
-        "value": "Est savings of 93 KiB",
+        "value": "Est savings of 1,357 KiB",
         "details": {
           "type": "table",
           "headings": [
@@ -417,28 +275,32 @@
               "node": {
                 "type": "node",
                 "lhId": "page-0-IMG",
-                "path": "1,HTML,1,BODY,5,MAIN,1,SECTION,0,DIV,1,DIV,1,ARTICLE,0,DIV,0,IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,0,DIV,1,DIV,1,ARTICLE,0,DIV,0,IMG",
                 "selector": "div.grid > article.card > div.card__media > img",
                 "boundingRect": {
-                  "top": 1689,
-                  "bottom": 1949,
-                  "left": 17,
-                  "right": 395,
-                  "width": 378,
-                  "height": 260
+                  "top": 1516,
+                  "bottom": 1765,
+                  "left": 25,
+                  "right": 387,
+                  "width": 362,
+                  "height": 249
                 },
-                "snippet": "<img alt=\"Non-Surgical Breast Enlargement\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8099/assets/responsive/non-surgical-bf9edbf01ebb-768.webp\" width=\"1254\" height=\"1254\" srcset=\"/assets/responsive/non-surgical-bf9edbf01ebb-320.webp 320w, /assets/respon…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f7\">",
+                "snippet": "<img src=\"/png/non-surgical-breast-enlargement-overview.png\" alt=\"Non-Surgical Breast Enlargement\" width=\"1440\" height=\"810\" loading=\"lazy\" decoding=\"async\" data-qh-f=\"s1.f7\">",
                 "nodeLabel": "Non-Surgical Breast Enlargement"
               },
-              "url": "http://localhost:8099/assets/responsive/non-surgical-bf9edbf01ebb-768.webp",
-              "totalBytes": 61400,
-              "wastedBytes": 41654,
+              "url": "http://localhost:8100/png/non-surgical-breast-enlargement-overview.png",
+              "totalBytes": 1305875,
+              "wastedBytes": 1268251,
               "subItems": {
                 "type": "subitems",
                 "items": [
                   {
-                    "reason": "This image file is larger than it needs to be (768x768) for its displayed dimensions (436x436). Use responsive images to reduce the image download size.",
-                    "wastedBytes": 41654
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.",
+                    "wastedBytes": 1111475
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (1440x810) for its displayed dimensions (634x356). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 1053137
                   }
                 ]
               }
@@ -447,6 +309,100 @@
               "node": {
                 "type": "node",
                 "lhId": "page-1-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,0,SECTION,3,DIV,0,IMG",
+                "selector": "main#main > section.hero > div.hero__bg > img.hero__image",
+                "boundingRect": {
+                  "top": 71,
+                  "bottom": 730,
+                  "left": 0,
+                  "right": 412,
+                  "width": 412,
+                  "height": 658
+                },
+                "snippet": "<img class=\"hero__image\" alt=\"\" loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" style=\"position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover;\" src=\"http://localhost:8100/assets/responsive/hero-banner-7879e6996dde-768.webp\" width=\"1599\" height=\"893\" srcset=\"/assets/responsive/hero-banner-7879e6996dde-320.webp 320w, /assets/respons…\" sizes=\"100vw\" data-qh-f=\"s0.f0\">",
+                "nodeLabel": "main#main > section.hero > div.hero__bg > img.hero__image"
+              },
+              "url": "http://localhost:8100/assets/responsive/hero-banner-7879e6996dde-768.webp",
+              "totalBytes": 59356,
+              "wastedBytes": 40167,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image's download size.",
+                    "wastedBytes": 40167
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-2-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,0,DIV,1,DIV,2,ARTICLE,0,DIV,0,IMG",
+                "selector": "div.grid > article.card > div.card__media > img",
+                "boundingRect": {
+                  "top": 2075,
+                  "bottom": 2324,
+                  "left": 25,
+                  "right": 387,
+                  "width": 362,
+                  "height": 249
+                },
+                "snippet": "<img alt=\"Education and Research\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8100/assets/responsive/education-research-49452734319e-76…\" width=\"1536\" height=\"1024\" srcset=\"/assets/responsive/education-research-49452734319e-320.webp 320w, /assets/…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f11\">",
+                "nodeLabel": "Education and Research"
+              },
+              "url": "http://localhost:8100/assets/responsive/education-research-49452734319e-768.webp",
+              "totalBytes": 79102,
+              "wastedBytes": 34512,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image's download size.",
+                    "wastedBytes": 13566
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (768x512) for its displayed dimensions (634x422). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 25281
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-3-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,0,DIV,1,DIV,0,ARTICLE,0,DIV,0,IMG",
+                "selector": "div.grid > article.card > div.card__media > img",
+                "boundingRect": {
+                  "top": 986,
+                  "bottom": 1235,
+                  "left": 25,
+                  "right": 387,
+                  "width": 362,
+                  "height": 249
+                },
+                "snippet": "<img alt=\"Surgical Breast Enlargement\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8100/assets/responsive/surgical-e0e94529e38c-768.webp\" width=\"1254\" height=\"1254\" srcset=\"/assets/responsive/surgical-e0e94529e38c-320.webp 320w, /assets/responsive…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f3\">",
+                "nodeLabel": "Surgical Breast Enlargement"
+              },
+              "url": "http://localhost:8100/assets/responsive/surgical-e0e94529e38c-768.webp",
+              "totalBytes": 38756,
+              "wastedBytes": 26292,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (768x768) for its displayed dimensions (436x436). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 26292
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-4-IMG",
                 "path": "1,HTML,1,BODY,1,HEADER,0,DIV,0,A,0,SPAN,0,IMG",
                 "selector": "div.container > a.brand > span.brand__ico > img.brand__logo",
                 "boundingRect": {
@@ -460,7 +416,7 @@
                 "snippet": "<img class=\"brand__logo\" src=\"/images/home/quantum-health-logo-mark.webp\" width=\"320\" height=\"320\" alt=\"\" loading=\"eager\" decoding=\"async\">",
                 "nodeLabel": "div.container > a.brand > span.brand__ico > img.brand__logo"
               },
-              "url": "http://localhost:8099/images/home/quantum-health-logo-mark.webp",
+              "url": "http://localhost:8100/images/home/quantum-health-logo-mark.webp",
               "totalBytes": 21330,
               "wastedBytes": 20430,
               "subItems": {
@@ -476,71 +432,11 @@
                   }
                 ]
               }
-            },
-            {
-              "node": {
-                "type": "node",
-                "lhId": "page-2-IMG",
-                "path": "1,HTML,1,BODY,5,MAIN,1,SECTION,0,DIV,1,DIV,2,ARTICLE,0,DIV,0,IMG",
-                "selector": "div.grid > article.card > div.card__media > img",
-                "boundingRect": {
-                  "top": 2248,
-                  "bottom": 2508,
-                  "left": 17,
-                  "right": 395,
-                  "width": 378,
-                  "height": 260
-                },
-                "snippet": "<img alt=\"Education and Research\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8099/assets/responsive/education-research-49452734319e-76…\" width=\"1536\" height=\"1024\" srcset=\"/assets/responsive/education-research-49452734319e-320.webp 320w, /assets/…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f11\">",
-                "nodeLabel": "Education and Research"
-              },
-              "url": "http://localhost:8099/assets/responsive/education-research-49452734319e-768.webp",
-              "totalBytes": 53642,
-              "wastedBytes": 17144,
-              "subItems": {
-                "type": "subitems",
-                "items": [
-                  {
-                    "reason": "This image file is larger than it needs to be (768x512) for its displayed dimensions (634x422). Use responsive images to reduce the image download size.",
-                    "wastedBytes": 17144
-                  }
-                ]
-              }
-            },
-            {
-              "node": {
-                "type": "node",
-                "lhId": "page-3-IMG",
-                "path": "1,HTML,1,BODY,5,MAIN,1,SECTION,0,DIV,1,DIV,0,ARTICLE,0,DIV,0,IMG",
-                "selector": "div.grid > article.card > div.card__media > img",
-                "boundingRect": {
-                  "top": 1159,
-                  "bottom": 1419,
-                  "left": 17,
-                  "right": 395,
-                  "width": 378,
-                  "height": 260
-                },
-                "snippet": "<img alt=\"Surgical Breast Enlargement\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8099/assets/responsive/surgical-e0e94529e38c-768.webp\" width=\"1254\" height=\"1254\" srcset=\"/assets/responsive/surgical-e0e94529e38c-320.webp 320w, /assets/responsive…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f3\">",
-                "nodeLabel": "Surgical Breast Enlargement"
-              },
-              "url": "http://localhost:8099/assets/responsive/surgical-e0e94529e38c-768.webp",
-              "totalBytes": 24080,
-              "wastedBytes": 16336,
-              "subItems": {
-                "type": "subitems",
-                "items": [
-                  {
-                    "reason": "This image file is larger than it needs to be (768x768) for its displayed dimensions (436x436). Use responsive images to reduce the image download size.",
-                    "wastedBytes": 16336
-                  }
-                ]
-              }
             }
           ],
           "debugData": {
             "type": "debugdata",
-            "wastedBytes": 95564
+            "wastedBytes": 1389652
           }
         }
       },
@@ -556,29 +452,29 @@
               "value": {
                 "type": "network-tree",
                 "chains": {
-                  "6C16FF4CFAEB254BB384D45236A6E534": {
-                    "url": "http://localhost:8099/",
+                  "FBEDC378E61D448F3CF0F2BF0F770503": {
+                    "url": "http://localhost:8100/",
                     "navStartToEndTime": 39,
-                    "transferSize": 61517,
+                    "transferSize": 57932,
                     "isLongest": true,
                     "children": {
-                      "26916.5": {
-                        "url": "http://localhost:8099/assets/built/site-6ec77c5c9a33.css",
-                        "navStartToEndTime": 83,
-                        "transferSize": 97198,
+                      "31484.5": {
+                        "url": "http://localhost:8100/assets/built/site-e9e812abf63c.css",
+                        "navStartToEndTime": 55,
+                        "transferSize": 99387,
                         "isLongest": true,
                         "children": {
-                          "26916.60": {
-                            "url": "http://localhost:8099/assets/fonts/pinyon-script-v24-normal-latin.woff2",
-                            "navStartToEndTime": 3503,
-                            "transferSize": 39239,
+                          "31484.59": {
+                            "url": "http://localhost:8100/assets/fonts/pinyon-script-v24-normal-latin.woff2",
+                            "navStartToEndTime": 197,
+                            "transferSize": 39243,
                             "isLongest": true,
                             "children": {}
                           },
-                          "26916.47": {
-                            "url": "http://localhost:8099/assets/fonts/cormorant-garamond-v21-italic-latin.woff2",
-                            "navStartToEndTime": 3461,
-                            "transferSize": 39455,
+                          "31484.46": {
+                            "url": "http://localhost:8100/assets/fonts/cormorant-garamond-v21-italic-latin.woff2",
+                            "navStartToEndTime": 179,
+                            "transferSize": 39459,
                             "children": {}
                           }
                         }
@@ -587,7 +483,7 @@
                   }
                 },
                 "longestChain": {
-                  "duration": 3503
+                  "duration": 197
                 }
               }
             },
@@ -616,7 +512,7 @@
         "id": "render-blocking-insight",
         "score": 0,
         "title": "Render-blocking requests",
-        "value": "Est savings of 150 ms",
+        "value": "Est savings of 990 ms",
         "details": {
           "type": "table",
           "headings": [
@@ -638,9 +534,9 @@
           ],
           "items": [
             {
-              "url": "http://localhost:8099/assets/built/site-6ec77c5c9a33.css",
-              "totalBytes": 97198,
-              "wastedMs": 932
+              "url": "http://localhost:8100/assets/built/site-e9e812abf63c.css",
+              "totalBytes": 99387,
+              "wastedMs": 607
             }
           ]
         }
@@ -648,51 +544,33 @@
     ]
   },
   {
-    "url": "http://localhost:8099/",
+    "url": "http://localhost:8100/",
     "lighthouseVersion": "13.5.0",
-    "time": "2026-11-05T01:33:49.648Z",
+    "time": "2026-12-26T14:13:15.374Z",
     "mode": "desktop",
     "scores": {
-      "performance": 98,
+      "performance": 99,
       "accessibility": 100,
       "best-practices": 100,
       "seo": 100
     },
-    "lcp": 878.8043281303851,
-    "cls": 0.00467577349241408,
-    "tbt": 47.500000000000114,
-    "fcp": 594.2028854202567,
-    "bytes": 597509,
+    "lcp": 917.9959028420699,
+    "cls": 0.027468744334555387,
+    "tbt": 0,
+    "fcp": 461.5950834104839,
+    "bytes": 1982306,
     "findings": [
       {
-        "id": "first-contentful-paint",
-        "score": 0.99,
-        "title": "First Contentful Paint",
-        "value": "0.6 s"
-      },
-      {
         "id": "largest-contentful-paint",
-        "score": 0.97,
+        "score": 0.96,
         "title": "Largest Contentful Paint",
         "value": "0.9 s"
       },
       {
-        "id": "speed-index",
-        "score": 0.89,
-        "title": "Speed Index",
-        "value": "1.3 s"
-      },
-      {
-        "id": "max-potential-fid",
-        "score": 0.88,
-        "title": "Max Potential First Input Delay",
-        "value": "130 ms"
-      },
-      {
         "id": "unused-css-rules",
-        "score": 0.5,
+        "score": 0,
         "title": "Reduce unused CSS",
-        "value": "Est savings of 54 KiB",
+        "value": "Est savings of 60 KiB",
         "details": {
           "type": "opportunity",
           "headings": [
@@ -714,22 +592,22 @@
           ],
           "items": [
             {
-              "url": "http://localhost:8099/assets/built/site-6ec77c5c9a33.css",
-              "wastedBytes": 55427,
-              "wastedPercent": 57.15243191965437,
-              "totalBytes": 96981
+              "url": "http://localhost:8100/assets/built/site-e9e812abf63c.css",
+              "wastedBytes": 61379,
+              "wastedPercent": 61.8895891101588,
+              "totalBytes": 99175
             }
           ],
-          "overallSavingsMs": 0,
-          "overallSavingsBytes": 55427,
+          "overallSavingsMs": 50,
+          "overallSavingsBytes": 61379,
           "sortedBy": [
             "wastedBytes"
           ],
           "debugData": {
             "type": "debugdata",
             "metricSavings": {
-              "FCP": 0,
-              "LCP": 0
+              "FCP": 40,
+              "LCP": 50
             }
           }
         }
@@ -738,7 +616,7 @@
         "id": "document-latency-insight",
         "score": 0.5,
         "title": "Document request latency",
-        "value": "Est savings of 40 KiB",
+        "value": "Est savings of 38 KiB",
         "details": {
           "type": "checklist",
           "items": {
@@ -747,7 +625,7 @@
               "value": true
             },
             "serverResponseIsFast": {
-              "label": "Server responds quickly (observed 7 ms)",
+              "label": "Server responds quickly (observed 3 ms)",
               "value": true
             },
             "usesCompression": {
@@ -758,9 +636,9 @@
           "debugData": {
             "type": "debugdata",
             "redirectDuration": 0,
-            "serverResponseTime": 7,
-            "uncompressedResponseBytes": 41076,
-            "wastedBytes": 41076
+            "serverResponseTime": 3,
+            "uncompressedResponseBytes": 38672,
+            "wastedBytes": 38672
           }
         }
       },
@@ -790,12 +668,12 @@
                 {
                   "source": {
                     "type": "source-location",
-                    "url": "http://localhost:8099/assets/built/motion-42c4bdee3ebf.js",
+                    "url": "http://localhost:8100/assets/built/motion-860271a88114.js",
                     "urlProvider": "network",
                     "line": 1,
                     "column": 386
                   },
-                  "reflowTime": 24.858
+                  "reflowTime": 16.511
                 }
               ]
             },
@@ -817,33 +695,40 @@
               "items": [
                 {
                   "source": {
-                    "type": "source-location",
-                    "url": "http://localhost:8099/assets/built/motion-42c4bdee3ebf.js",
-                    "urlProvider": "network",
-                    "line": 0,
-                    "column": 2476
+                    "type": "text",
+                    "value": "[unattributed]"
                   },
-                  "reflowTime": 255.614
+                  "reflowTime": 18.008
                 },
                 {
                   "source": {
                     "type": "source-location",
-                    "url": "http://localhost:8099/assets/built/motion-42c4bdee3ebf.js",
+                    "url": "http://localhost:8100/assets/built/main-145a8154ad6c.js",
                     "urlProvider": "network",
                     "line": 0,
-                    "column": 3790
+                    "column": 2644
                   },
-                  "reflowTime": 13.374
+                  "reflowTime": 12.132
                 },
                 {
                   "source": {
                     "type": "source-location",
-                    "url": "http://localhost:8099/assets/built/motion-42c4bdee3ebf.js",
+                    "url": "http://localhost:8100/assets/built/motion-860271a88114.js",
                     "urlProvider": "network",
                     "line": 0,
                     "column": 3406
                   },
-                  "reflowTime": 11.484
+                  "reflowTime": 10.537
+                },
+                {
+                  "source": {
+                    "type": "source-location",
+                    "url": "http://localhost:8100/assets/built/motion-860271a88114.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 3790
+                  },
+                  "reflowTime": 5.974
                 }
               ]
             }
@@ -852,9 +737,9 @@
       },
       {
         "id": "image-delivery-insight",
-        "score": 0.5,
+        "score": 0,
         "title": "Improve image delivery",
-        "value": "Est savings of 42 KiB",
+        "value": "Est savings of 1,381 KiB",
         "details": {
           "type": "table",
           "headings": [
@@ -891,29 +776,33 @@
             {
               "node": {
                 "type": "node",
-                "lhId": "page-7-IMG",
-                "path": "1,HTML,1,BODY,5,MAIN,1,SECTION,0,DIV,1,DIV,1,ARTICLE,0,DIV,0,IMG",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,0,DIV,1,DIV,1,ARTICLE,0,DIV,0,IMG",
                 "selector": "div.grid > article.card > div.card__media > img",
                 "boundingRect": {
-                  "top": 1109,
-                  "bottom": 1379,
+                  "top": 1181,
+                  "bottom": 1451,
                   "left": 474,
                   "right": 866,
                   "width": 392,
                   "height": 270
                 },
-                "snippet": "<img alt=\"Non-Surgical Breast Enlargement\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8099/assets/responsive/non-surgical-bf9edbf01ebb-480.webp\" width=\"1254\" height=\"1254\" srcset=\"/assets/responsive/non-surgical-bf9edbf01ebb-320.webp 320w, /assets/respon…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f7\">",
+                "snippet": "<img src=\"/png/non-surgical-breast-enlargement-overview.png\" alt=\"Non-Surgical Breast Enlargement\" width=\"1440\" height=\"810\" loading=\"lazy\" decoding=\"async\" data-qh-f=\"s1.f7\">",
                 "nodeLabel": "Non-Surgical Breast Enlargement"
               },
-              "url": "http://localhost:8099/assets/responsive/non-surgical-bf9edbf01ebb-480.webp",
-              "totalBytes": 31730,
-              "wastedBytes": 22231,
+              "url": "http://localhost:8100/png/non-surgical-breast-enlargement-overview.png",
+              "totalBytes": 1305875,
+              "wastedBytes": 1292195,
               "subItems": {
                 "type": "subitems",
                 "items": [
                   {
-                    "reason": "This image file is larger than it needs to be (480x480) for its displayed dimensions (263x263). Use responsive images to reduce the image download size.",
-                    "wastedBytes": 22231
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.",
+                    "wastedBytes": 1111475
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (1440x810) for its displayed dimensions (382x215). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 1213978
                   }
                 ]
               }
@@ -921,7 +810,105 @@
             {
               "node": {
                 "type": "node",
-                "lhId": "page-8-IMG",
+                "lhId": "page-1-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,2,SECTION,0,DIV,0,DIV,1,DIV,0,DIV,0,IMG",
+                "selector": "div.split > div.split__media > div.media-frame > img",
+                "boundingRect": {
+                  "top": 2030,
+                  "bottom": 2469,
+                  "left": 715,
+                  "right": 1302,
+                  "width": 586,
+                  "height": 439
+                },
+                "snippet": "<img alt=\"Illustrative consultation scene: a clinician talks a patient through non-s…\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8100/assets/responsive/quantum-health-consultation-scene-…\" width=\"1536\" height=\"969\" srcset=\"/assets/responsive/quantum-health-consultation-scene-3f7cb71138db-320.webp…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1300px) 46vw, 580px\" data-qh-f=\"s2.f8\">",
+                "nodeLabel": "Illustrative consultation scene: a clinician talks a patient through non-surgic…"
+              },
+              "url": "http://localhost:8100/assets/responsive/quantum-health-consultation-scene-3f7cb71138db-640.webp",
+              "totalBytes": 67024,
+              "wastedBytes": 33529,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image's download size.",
+                    "wastedBytes": 23931
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (640x404) for its displayed dimensions (564x356). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 14929
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-2-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,0,SECTION,3,DIV,0,IMG",
+                "selector": "main#main > section.hero > div.hero__bg > img.hero__image",
+                "boundingRect": {
+                  "top": 78,
+                  "bottom": 830,
+                  "left": 0,
+                  "right": 1340,
+                  "width": 1340,
+                  "height": 752
+                },
+                "snippet": "<img class=\"hero__image\" alt=\"\" loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" style=\"position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover;\" src=\"http://localhost:8100/assets/responsive/hero-banner-7879e6996dde-1536.webp\" width=\"1599\" height=\"893\" srcset=\"/assets/responsive/hero-banner-7879e6996dde-320.webp 320w, /assets/respons…\" sizes=\"100vw\" data-qh-f=\"s0.f0\">",
+                "nodeLabel": "main#main > section.hero > div.hero__bg > img.hero__image"
+              },
+              "url": "http://localhost:8100/assets/responsive/hero-banner-7879e6996dde-1536.webp",
+              "totalBytes": 145722,
+              "wastedBytes": 30015,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (1515x858) for its displayed dimensions (1359x759). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 30015
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-3-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,0,DIV,1,DIV,2,ARTICLE,0,DIV,0,IMG",
+                "selector": "div.grid > article.card > div.card__media > img",
+                "boundingRect": {
+                  "top": 1181,
+                  "bottom": 1451,
+                  "left": 882,
+                  "right": 1274,
+                  "width": 392,
+                  "height": 270
+                },
+                "snippet": "<img alt=\"Education and Research\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8100/assets/responsive/education-research-49452734319e-48…\" width=\"1536\" height=\"1024\" srcset=\"/assets/responsive/education-research-49452734319e-320.webp 320w, /assets/…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f11\">",
+                "nodeLabel": "Education and Research"
+              },
+              "url": "http://localhost:8100/assets/responsive/education-research-49452734319e-480.webp",
+              "totalBytes": 38790,
+              "wastedBytes": 22577,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image's download size.",
+                    "wastedBytes": 13190
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (480x320) for its displayed dimensions (382x255). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 14223
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-4-IMG",
                 "path": "1,HTML,1,BODY,1,HEADER,0,DIV,0,A,0,SPAN,0,IMG",
                 "selector": "div.container > a.brand > span.brand__ico > img.brand__logo",
                 "boundingRect": {
@@ -935,7 +922,7 @@
                 "snippet": "<img class=\"brand__logo\" src=\"/images/home/quantum-health-logo-mark.webp\" width=\"320\" height=\"320\" alt=\"\" loading=\"eager\" decoding=\"async\">",
                 "nodeLabel": "div.container > a.brand > span.brand__ico > img.brand__logo"
               },
-              "url": "http://localhost:8099/images/home/quantum-health-logo-mark.webp",
+              "url": "http://localhost:8100/images/home/quantum-health-logo-mark.webp",
               "totalBytes": 21330,
               "wastedBytes": 21036,
               "subItems": {
@@ -951,11 +938,41 @@
                   }
                 ]
               }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-5-IMG",
+                "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,0,DIV,1,DIV,0,ARTICLE,0,DIV,0,IMG",
+                "selector": "div.grid > article.card > div.card__media > img",
+                "boundingRect": {
+                  "top": 1181,
+                  "bottom": 1451,
+                  "left": 66,
+                  "right": 458,
+                  "width": 392,
+                  "height": 270
+                },
+                "snippet": "<img alt=\"Surgical Breast Enlargement\" loading=\"lazy\" decoding=\"async\" src=\"http://localhost:8100/assets/responsive/surgical-e0e94529e38c-480.webp\" width=\"1254\" height=\"1254\" srcset=\"/assets/responsive/surgical-e0e94529e38c-320.webp 320w, /assets/responsive…\" sizes=\"(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 46vw, (max-widt…\" data-qh-f=\"s1.f3\">",
+                "nodeLabel": "Surgical Breast Enlargement"
+              },
+              "url": "http://localhost:8100/assets/responsive/surgical-e0e94529e38c-480.webp",
+              "totalBytes": 20540,
+              "wastedBytes": 14391,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (480x480) for its displayed dimensions (263x263). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 14391
+                  }
+                ]
+              }
             }
           ],
           "debugData": {
             "type": "debugdata",
-            "wastedBytes": 43267
+            "wastedBytes": 1413743
           }
         }
       },
@@ -971,29 +988,29 @@
               "value": {
                 "type": "network-tree",
                 "chains": {
-                  "773A6B120F30FAD589F1C15D343F45FB": {
-                    "url": "http://localhost:8099/",
-                    "navStartToEndTime": 57,
-                    "transferSize": 61517,
+                  "DC8F36EACFFC5AD0C6E18B20A4D460FF": {
+                    "url": "http://localhost:8100/",
+                    "navStartToEndTime": 31,
+                    "transferSize": 57932,
                     "isLongest": true,
                     "children": {
-                      "10424.5": {
-                        "url": "http://localhost:8099/assets/built/site-6ec77c5c9a33.css",
-                        "navStartToEndTime": 104,
-                        "transferSize": 97198,
+                      "28480.5": {
+                        "url": "http://localhost:8100/assets/built/site-e9e812abf63c.css",
+                        "navStartToEndTime": 45,
+                        "transferSize": 99387,
                         "isLongest": true,
                         "children": {
-                          "10424.59": {
-                            "url": "http://localhost:8099/assets/fonts/pinyon-script-v24-normal-latin.woff2",
-                            "navStartToEndTime": 884,
-                            "transferSize": 39239,
+                          "28480.59": {
+                            "url": "http://localhost:8100/assets/fonts/pinyon-script-v24-normal-latin.woff2",
+                            "navStartToEndTime": 179,
+                            "transferSize": 39243,
                             "isLongest": true,
                             "children": {}
                           },
-                          "10424.46": {
-                            "url": "http://localhost:8099/assets/fonts/cormorant-garamond-v21-italic-latin.woff2",
-                            "navStartToEndTime": 510,
-                            "transferSize": 39455,
+                          "28480.46": {
+                            "url": "http://localhost:8100/assets/fonts/cormorant-garamond-v21-italic-latin.woff2",
+                            "navStartToEndTime": 171,
+                            "transferSize": 39459,
                             "children": {}
                           }
                         }
@@ -1002,7 +1019,7 @@
                   }
                 },
                 "longestChain": {
-                  "duration": 884
+                  "duration": 179
                 }
               }
             },
@@ -1031,7 +1048,7 @@
         "id": "render-blocking-insight",
         "score": 0,
         "title": "Render-blocking requests",
-        "value": "Est savings of 40 ms",
+        "value": "Est savings of 160 ms",
         "details": {
           "type": "table",
           "headings": [
@@ -1053,9 +1070,9 @@
           ],
           "items": [
             {
-              "url": "http://localhost:8099/assets/built/site-6ec77c5c9a33.css",
-              "totalBytes": 97198,
-              "wastedMs": 180
+              "url": "http://localhost:8100/assets/built/site-e9e812abf63c.css",
+              "totalBytes": 99387,
+              "wastedMs": 87
             }
           ]
         }

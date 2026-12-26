@@ -383,12 +383,16 @@ ${(b.caption || b.note || b.src) ? `<figcaption>${b.caption ? `<span class="figu
 </div>`;
 }
 function renderStaticMediaGalleryItems(items) {
-  return (Array.isArray(items) ? items : []).map((it, i) => `<article class="media-gallery__card${i === 0 ? ' is-featured' : ''}">
+  return (Array.isArray(items) ? items : []).map((it, i) => {
+    const thumbnail = it.thumbnail || it.src || '';
+    const thumbnailMarkup = responsiveMarkup(`<img loading="lazy" decoding="async" src="${esc(thumbnail)}" data-full="${esc(it.src || '')}" alt="${esc(it.alt || it.title || '')}">`, '(max-width: 767px) 92vw, (max-width: 1200px) 45vw, 360px');
+    return `<article class="media-gallery__card${i === 0 ? ' is-featured' : ''}">
 ${it.kind === 'video'
-  ? `<div class="media-gallery__video"><span class="media-gallery__play" aria-hidden="true">▶</span><video controls preload="metadata" src="${esc(it.src)}" aria-label="${esc('Play video: ' + (it.title || 'gallery video'))}" title="${esc(it.title || 'Gallery video')}" aria-describedby="media-caption-${i}"></video><p class="media-gallery__video-error" role="alert" hidden>Video could not be loaded. <button type="button" data-video-retry>Retry</button></p></div>`
-  : `<button type="button" data-gallery-open="${i}" aria-label="${esc('Open ' + (it.title || 'gallery image'))}"><img loading="lazy" decoding="async" src="${esc(it.src)}" data-full="${esc(it.src)}" alt="${esc(it.alt || it.title || '')}"></button>`}
+  ? `<div class="media-gallery__video"><span class="media-gallery__play" aria-hidden="true">▶</span><video controls preload="none" data-video-src="${esc(it.src)}" aria-label="${esc('Play video: ' + (it.title || 'gallery video'))}" title="${esc(it.title || 'Gallery video')}" aria-describedby="media-caption-${i}"></video><p class="media-gallery__video-error" role="alert" hidden>Video could not be loaded. <button type="button" data-video-retry>Retry</button></p></div>`
+  : `<button type="button" data-gallery-open="${i}" aria-label="${esc('Open ' + (it.title || 'gallery image'))}">${thumbnailMarkup}</button>`}
 <div class="media-gallery__caption" id="media-caption-${i}"><strong>${esc(it.title || 'Quantum Health clinic')}</strong>${it.caption && it.caption !== it.title ? `<span>${esc(it.caption)}</span>` : ''}</div>
-</article>`).join('');
+</article>`;
+  }).join('');
 }
 function renderCta(b) {
   return `<div class="container">
