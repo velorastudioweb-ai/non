@@ -224,29 +224,23 @@ function vikasBody(){
     '<h3>A Pioneer in Advanced Aesthetic Medicine</h3>' +
     '<p>Dr. Vikas Singh is described in the supplied profile as being among the select group of aesthetic specialists with expertise in advanced, non-surgical body and facial rejuvenation procedures. His specialised areas include:</p>' +
     '<ul><li><strong>Non-Surgical Breast Lift</strong> — Advanced aesthetic techniques designed to enhance breast contour, firmness and appearance.</li><li><strong>Non-Surgical Tummy Tuck</strong> — Innovative non-surgical body contouring and abdominal rejuvenation.</li><li><strong>Liquid Facelift</strong> — Advanced facial rejuvenation techniques to restore youthful contours, balance and definition.</li><li><strong>Advanced Cosmetic Dermatology</strong> — Comprehensive skin rejuvenation and aesthetic enhancement.</li><li><strong>Anti-Aging Medicine</strong> — Modern approaches to healthy ageing and aesthetic longevity.</li><li><strong>Regenerative Medicine</strong> — Advanced regenerative approaches focused on tissue rejuvenation and restoration.</li></ul>' +
-    '<p>His stated philosophy combines medical precision, artistic vision and advanced aesthetic science to pursue natural-looking, harmonious results.</p>' +
     '<h3>Excellence in Hair Restoration</h3>' +
     '<h4>Is a Hair Transplant Worth It?</h4>' +
     '<p>One of Dr. Vikas Singh’s listed areas of specialisation is Micro Bio FUE Hair Transplantation, an advanced approach to hair restoration. The supplied profile describes a focus on:</p>' +
     '<ul><li>Micro Bio FUE Hair Transplantation</li><li>Advanced follicular unit extraction techniques</li><li>Precision graft handling and placement</li><li>Natural hairline design</li><li>Personalised hair restoration strategies</li></ul>' +
-    '<p>His approach is described as centred on natural hair density, refined hairline aesthetics and long-term patient satisfaction.</p>' +
     '<h3>International Education &amp; Professional Credentials</h3>' +
     '<p>Dr. Vikas Singh is described as having graduated from Bangalore Medical College and Research Centre (BMCRI), one of India’s renowned medical institutions.</p>' +
     '<p>His listed international education, professional training and certifications include:</p>' +
     '<ul><li>American Academy of Aesthetic Medicine (AAAM), USA</li><li>International Society of Hair Restoration Surgery (ISHRS)</li><li>International Academy of Adistem, Australia, with specialised training in stem cell therapy and regenerative medicine</li></ul>' +
-    '<p>He is described as having participated in international workshops, advanced training programmes, medical conferences and scientific seminars, with an ongoing interest in emerging technologies, innovative techniques and advancements in aesthetic science.</p>' +
     '<h3>A Specialist in Regenerative &amp; Longevity Medicine</h3>' +
     '<p>Beyond conventional cosmetic procedures, the supplied profile describes a professional focus on Regenerative Medicine, Stem Cell Therapy and Anti-Aging Medicine, including specialised stem cell therapy training through Adistem, Australia.</p>' +
     '<p>Listed areas of interest include:</p>' +
     '<ul><li>Stem Cell and Regenerative Therapies</li><li>Advanced Skin and Hair Rejuvenation</li><li>Cellular Health and Anti-Aging Medicine</li><li>Longevity and Preventive Aesthetic Medicine</li><li>Innovative Regenerative Treatment Approaches</li></ul>' +
-    '<p>His stated vision is to move beyond enhancing appearance towards a comprehensive approach to rejuvenation, wellness and healthy ageing.</p>' +
     '<h3>International Glory Award – Best Cosmetic Doctor, 2019</h3>' +
     '<p>The supplied profile states that Dr. Vikas Singh was honoured with the International Glory Award in 2019, presented by Zee Business and Times Magazine, in recognition of his contribution to cosmetic and aesthetic medicine. This is a supplied profile claim and is not independently verified here.</p>' +
     '<h3>Founder, Visionary &amp; Healthcare Entrepreneur</h3>' +
     '<p>Dr. Vikas Singh is described as the founder and driving force behind several healthcare and aesthetic ventures, including:</p>' +
     '<ul><li><strong>The Bodyline</strong> — Aesthetic and cosmetic healthcare</li><li><strong>Ree Age</strong> — Beauty, rejuvenation and wellness</li><li><strong>Kosmedixx and KO Clinics</strong> — Advanced aesthetic treatment facilities</li><li><strong>Quantum Health Clinics</strong> — An integrated healthcare, wellness and regenerative medicine initiative</li></ul>' +
-    '<p>He is also described as having served as a visiting consultant to healthcare organisations and as having held senior consulting responsibilities, including an association as Chief Consultant with Apollo Hospital.</p>' +
-    '<p>His stated vision is to create a global ecosystem where advanced medical technology, aesthetic excellence, regenerative science and personalised patient care come together.</p>' +
     '<h3>The Vision Behind the Expertise</h3>' +
     '<blockquote>“Beauty is not merely about looking younger. It is about restoring confidence, enhancing individuality and achieving harmony between health, science and aesthetics.”</blockquote>' +
     '<p>For Dr. Vikas Singh, every patient represents a unique journey. His stated approach is guided by three principles:</p>' +
