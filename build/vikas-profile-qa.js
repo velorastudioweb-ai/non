@@ -51,6 +51,8 @@ assert(html.includes('INTERNATIONAL AESTHETIC TRAINER'), 'Trainer title missing'
 assert(html.includes('Kosmedix Global Aesthetic Institute (KGAI)'), 'Trainer institute missing');
 assert(html.includes('DR. INJECTOR'), 'Trainer identity missing');
 assert(html.includes('Complication Management'), 'Trainer methodology missing');
+assert(html.includes('qh-vikas-training-gallery'), 'Trainer image gallery missing');
+assert.equal((html.match(/\/images\/vikas-training\//g) || []).length, 5, 'Five trainer images missing');
 for (const role of ['Kosmedixx Clinics — Founder &amp; CEO', 'Kosmedixx Global Aesthetic Institute — Founder', 'Bodyline Clinic — Founder', 'Ree Age Clinic — Founder', 'European Federation of Aesthetic Medicine and Surgery (EFAMS) — co-founder or unspecified role in supplied material', 'La Crown Aesthetic — co-founder in supplied material']) {
   assert(html.includes('<strong>' + role + '</strong>'), 'Career role is not bold: ' + role);
 }

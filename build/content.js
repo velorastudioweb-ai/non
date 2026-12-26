@@ -289,6 +289,24 @@ pages.push({
         { title: 'What works: the evidence verdict', text: 'A scorecard of more than 20 popular methods — bras and fat transfer to creams, cups and fillers — with the evidence, the risks and the red flags behind each.', href: '/breast-enlargement-without-surgery/', slot: 'Evidence guide imagery' }
       ]
     },
+    { type: 'media-gallery', id: 'non-surgical-treatment-cases', heading: 'Non-surgical treatment case illustrations', lead: 'Supplied educational case diagrams grouped by non-surgical treatment. These are illustrative materials, not verified patient results.', items: [
+      { kind: 'image', src: '/gallery/Non-Surgical/biostimulators_caha_pcl_case1.png', title: 'Biostimulators CaHA/PCL — Case 1', alt: 'Illustrative biostimulators CaHA PCL case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/biostimulators_caha_pcl_case2.png', title: 'Biostimulators CaHA/PCL — Case 2', alt: 'Illustrative biostimulators CaHA PCL case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/breast_dermal_fillers_case1.png', title: 'Breast dermal fillers — Case 1', alt: 'Illustrative breast dermal fillers case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/breast_dermal_fillers_case2.png', title: 'Breast dermal fillers — Case 2', alt: 'Illustrative breast dermal fillers case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/evidence_review_non_surgical_methods_case2.png', title: 'Evidence review of non-surgical methods — Case 2', alt: 'Illustrative evidence review of non-surgical methods case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/home_care_skin_quality_support_case1.png', title: 'Home care and skin-quality support — Case 1', alt: 'Illustrative home care and skin quality support case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/mono_threads_case1.png', title: 'Mono threads — Case 1', alt: 'Illustrative mono threads case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/mono_threads_case2.png', title: 'Mono threads — Case 2', alt: 'Illustrative mono threads case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/pdo_thread_procedure_case1.png', title: 'PDO thread procedure — Case 1', alt: 'Illustrative PDO thread procedure case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/pdo_thread_procedure_case2.png', title: 'PDO thread procedure — Case 2', alt: 'Illustrative PDO thread procedure case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/prp_rejuvenation_case1.png', title: 'PRP rejuvenation — Case 1', alt: 'Illustrative PRP rejuvenation case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/prp_rejuvenation_case2.png', title: 'PRP rejuvenation — Case 2', alt: 'Illustrative PRP rejuvenation case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/sculptra_plla_biostimulator_case1.png', title: 'Sculptra/PLLA biostimulator — Case 1', alt: 'Illustrative Sculptra PLLA biostimulator case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/sculptra_plla_biostimulator_case2.png', title: 'Sculptra/PLLA biostimulator — Case 2', alt: 'Illustrative Sculptra PLLA biostimulator case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/stem_cell_regenerative_therapy_case1.png', title: 'Stem-cell regenerative therapy — Case 1', alt: 'Illustrative stem cell regenerative therapy case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Non-Surgical/stem_cell_regenerative_therapy_case2.png', title: 'Stem-cell regenerative therapy — Case 2', alt: 'Illustrative stem cell regenerative therapy case 2', caption: 'Supplied illustrative case diagram.' }
+    ] },
     { type: 'steps', eyebrow: 'Assessing any non-surgical claim', heading: 'Six questions worth asking',
       lead: 'Any advertised non-surgical breast treatment should withstand these questions before you consider it.',
       items: [
@@ -543,6 +561,24 @@ pages.push({
         { title: 'Breast filler removal', text: 'Corrective surgery for injected fillers and liquid silicone that have caused problems.', href: '/surgical/breast-filler-removal/', slot: 'Corrective surgery imagery' }
       ]
     },
+    { type: 'media-gallery', id: 'surgical-treatment-cases', heading: 'Surgical treatment case illustrations', lead: 'Supplied educational case diagrams grouped by surgical treatment. These are illustrative materials, not verified patient results.', items: [
+      { kind: 'image', src: '/gallery/Surgical/breast_augmentation_implants_case1.png', title: 'Breast augmentation with implants — Case 1', alt: 'Illustrative breast augmentation with implants case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/breast_augmentation_implants_case2.png', title: 'Breast augmentation with implants — Case 2', alt: 'Illustrative breast augmentation with implants case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/breast_filler_removal_case1.png', title: 'Breast filler removal — Case 1', alt: 'Illustrative breast filler removal case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/breast_filler_removal_case2.png', title: 'Breast filler removal — Case 2', alt: 'Illustrative breast filler removal case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/breast_lift_mastopexy_case1.png', title: 'Breast lift mastopexy — Case 1', alt: 'Illustrative breast lift mastopexy case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/breast_lift_mastopexy_case2.png', title: 'Breast lift mastopexy — Case 2', alt: 'Illustrative breast lift mastopexy case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/breast_reduction_case1.png', title: 'Breast reduction — Case 1', alt: 'Illustrative breast reduction case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/breast_reduction_case2.png', title: 'Breast reduction — Case 2', alt: 'Illustrative breast reduction case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/breast_revision_case1.png', title: 'Breast revision — Case 1', alt: 'Illustrative breast revision case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/breast_revision_case2.png', title: 'Breast revision — Case 2', alt: 'Illustrative breast revision case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/fat_transfer_breast_augmentation_case1.png', title: 'Fat-transfer breast augmentation — Case 1', alt: 'Illustrative fat-transfer breast augmentation case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/fat_transfer_breast_augmentation_case2.png', title: 'Fat-transfer breast augmentation — Case 2', alt: 'Illustrative fat-transfer breast augmentation case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/mastectomy_and_reconstruction_case1.png', title: 'Mastectomy and reconstruction — Case 1', alt: 'Illustrative mastectomy and reconstruction case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/mastectomy_and_reconstruction_case2.png', title: 'Mastectomy and reconstruction — Case 2', alt: 'Illustrative mastectomy and reconstruction case 2', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/revision_surgery_asymmetry_correction_case1.png', title: 'Revision surgery and asymmetry correction — Case 1', alt: 'Illustrative revision surgery and asymmetry correction case 1', caption: 'Supplied illustrative case diagram.' },
+      { kind: 'image', src: '/gallery/Surgical/surgical_revision_case2.png', title: 'Surgical revision — Case 2', alt: 'Illustrative surgical revision case 2', caption: 'Supplied illustrative case diagram.' }
+    ] },
     { type: 'icon-grid', eyebrow: 'What patients should understand', heading: 'Key considerations before surgery', cols: 3,
       items: [
         { icon: 'scale', title: 'Implant vs. fat transfer', text: 'The difference between implant-based augmentation and autologous fat transfer.' },

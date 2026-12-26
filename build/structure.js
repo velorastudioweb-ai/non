@@ -625,6 +625,17 @@ const clinicGalleryVideos = [
   alt: title,
   caption
 }));
+const beforeAfterVideos = [
+  'video-01.mp4', 'video-02.mp4', 'video-03.mp4', 'video-04.mp4', 'video-05.mp4',
+  'video-06.mp4', 'video-07.mp4', 'video-08.mp4', 'video-10.mp4', 'video-11.mp4', 'video-15.mp4'
+].map((name, index) => ({
+  kind: 'video',
+  category: 'Before and After',
+  src: '/gallery/before-and-after/' + name,
+  title: 'Before and after video ' + String(index + 1).padStart(2, '0'),
+  alt: 'Supplied before and after treatment video ' + String(index + 1).padStart(2, '0'),
+  caption: 'Supplied before and after media. Individual results and treatment details require clinical confirmation.'
+}));
 const galleryPage = {
   url: '/gallery/', slug: 'gallery', h1: 'Quantum Health Gallery',
   seoTitle: 'Quantum Health Gallery',
@@ -636,7 +647,10 @@ const galleryPage = {
   bannerHeight: siteImages.nonSurgicalEnhancement.height,
   bannerAlt: siteImages.nonSurgicalEnhancement.alt,
   showBanner: true,
-  blocks: [{ type: 'media-gallery', id: 'public-media', heading: 'Clinic spaces and media', lead: 'View exterior, reception, hallway, treatment-room and consultation-room images, plus clinic videos.', items: clinicGalleryItemsWithLabels.concat(clinicGalleryVideos) }]
+  blocks: [
+    { type: 'media-gallery', id: 'public-media', heading: 'Clinic spaces and media', lead: 'View exterior, reception, hallway, treatment-room and consultation-room images, plus clinic videos.', items: clinicGalleryItemsWithLabels.concat(clinicGalleryVideos) },
+    { type: 'media-gallery', id: 'before-after-media', heading: 'Before & After Videos', lead: 'Supplied before and after videos. They are not verified patient results or treatment guarantees.', items: beforeAfterVideos }
+  ]
 };
 const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, galleryPage, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
 const finalSite = clone(site);
