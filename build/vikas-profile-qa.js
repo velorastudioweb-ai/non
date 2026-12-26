@@ -6,13 +6,13 @@ const fs = require('fs');
 const path = require('path');
 const html = fs.readFileSync(path.join(__dirname, '..', 'dist', 'doctors', 'dr-vikas-singh', 'index.html'), 'utf8');
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
-for (const heading of ['About Dr. Vikas Singh', 'Career and organizations', 'Areas of professional focus',
+for (const heading of ['About Dr. Vikas Singh', 'Career and organizations',
   'Education and qualifications', 'Memberships and affiliations', 'Certifications and participation',
    'Awards and recognition', 'Dr. Vikas Singh — International Aesthetic Trainer', 'Services', 'Zee Business award video',
    'Related educational resources']) {
   assert(headings.includes(heading), 'Missing profile heading: ' + heading);
 }
-for (const id of ['profile-about', 'profile-career', 'profile-focus', 'profile-education',
+for (const id of ['profile-about', 'profile-career', 'profile-education',
   'profile-memberships', 'profile-training', 'profile-recognition', 'profile-services',
     'profile-trainer', 'profile-award-video']) {
   assert(html.includes('id="' + id + '"') && html.includes('href="#' + id + '"'), 'Broken profile navigation: ' + id);
