@@ -2737,6 +2737,12 @@ body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-note { font-size: .8re
 body.page-doctors-dr-vikas-singh .qh-vikas-hero__copy .qh-actions { margin-top: .8rem !important; }
 body.page-doctors-dr-vikas-singh .qh-breadcrumb,
 body.page-doctors-dr-vikas-singh .qh-wrap > section { max-width: none; margin-inline: 0; }
+body.page-doctors-dr-vikas-singh .qh-vikas-award-feature > img {
+  display: block;
+  width: 50%;
+  max-width: 480px;
+  height: auto;
+}
 @media (max-width: 760px) {
   .site-header .brand { min-width: 0; }
   .site-header .brand__name { font-size: clamp(.95rem, 4vw, 1.1rem); }
