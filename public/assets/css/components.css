@@ -3361,13 +3361,119 @@ body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading .qh-vikas-profile-ima
   border-radius: .85rem;
   box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, .28);
 }
-body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading h1 {
+body.page-doctors-dr-vikas-singh .qh-vikas-profile-title {
   grid-area: title;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading h1 {
   margin: 0;
   color: var(--ivory);
   font-size: clamp(2.5rem, 6vw, 5.25rem);
   line-height: .98;
   letter-spacing: -.035em;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-profile-title p {
+  max-width: 28rem;
+  margin: 1.25rem 0 0;
+  color: var(--gold-light);
+  font-family: var(--font-heading);
+  font-size: clamp(1.05rem, 2vw, 1.55rem);
+  line-height: 1.3;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-about-profile {
+  max-width: 78ch;
+  margin-inline: auto;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-about-profile > p,
+body.page-doctors-dr-vikas-singh .qh-vikas-about-profile > ul,
+body.page-doctors-dr-vikas-singh .qh-vikas-about-profile > blockquote {
+  margin-block: 1.1rem;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-about-profile .qh-vikas-about-title {
+  margin-top: 0;
+  color: var(--burgundy);
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  line-height: 1.35;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-about-profile .qh-vikas-about-lede {
+  margin-block: 2rem 1.75rem;
+  color: var(--burgundy);
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.6;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-about-profile h3 {
+  margin: 2.4rem 0 .8rem;
+  color: var(--burgundy);
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-about-profile h4 {
+  margin: 1.25rem 0 .6rem;
+  color: var(--burgundy);
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-about-profile blockquote {
+  padding: 1.25rem 1.5rem;
+  border-left: 4px solid var(--gold-light);
+  background: rgba(119, 28, 52, .06);
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-about-profile .qh-vikas-principles {
+  color: var(--burgundy);
+  font-size: 1.1rem;
+  letter-spacing: .14em;
+  text-align: center;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer {
+  max-width: 78ch;
+  margin-inline: auto;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer > p,
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer > ul,
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer > ol,
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer > blockquote {
+  margin-block: 1.1rem;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer__title {
+  color: var(--burgundy);
+  font-size: clamp(1rem, 1.8vw, 1.3rem);
+  line-height: 1.45;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer__lede {
+  margin-block: 2rem 1.75rem;
+  color: var(--burgundy);
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.6;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer h3 {
+  margin: 2.4rem 0 .8rem;
+  color: var(--burgundy);
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer ol > li {
+  margin-block: 1.25rem;
+  padding-left: .35rem;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer ol > li > p {
+  margin: .55rem 0 0;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer blockquote {
+  padding: 1.25rem 1.5rem;
+  border-left: 4px solid var(--gold-light);
+  background: rgba(119, 28, 52, .06);
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer__signature {
+  color: var(--burgundy);
+  line-height: 1.7;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-trainer__motto {
+  color: var(--burgundy);
+  letter-spacing: .12em;
+  text-align: center;
 }
 body.page-doctors-dr-vikas-singh .qh .qh-vikas-hero {
   display: grid;
@@ -3426,6 +3532,11 @@ body.page-doctors-dr-vikas-singh .qh-wrap > section { scroll-margin-top: calc(va
   body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading h1 {
     text-align: center;
     font-size: clamp(2.25rem, 11vw, 3.5rem);
+  }
+  body.page-doctors-dr-vikas-singh .qh-vikas-profile-title p {
+    max-width: none;
+    margin-top: .85rem;
+    text-align: center;
   }
   body.page-doctors-dr-vikas-singh .qh-vikas-award-feature {
     grid-template-columns: 1fr;
