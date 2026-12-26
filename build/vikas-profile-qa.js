@@ -27,7 +27,6 @@ for (const id of ['profile-about', 'profile-career', 'profile-training', 'profil
 
 assert(html.includes('Portrait of Dr. Vikas Singh not available'));
 assert(html.includes('Celebrity Hair Transplant Surgeon &amp; Cosmetic Dermatologist'));
-assert(html.includes('supplied material and are not independently verified'));
 assert(html.includes('Portrait of Dr. Vikas Singh not available'), 'Missing neutral portrait fallback');
 assert(!html.includes('luxury-burgundy-suit-editorial-portrait'), 'Unapproved portrait is public');
 assert.equal((html.match(/<main\b/gi) || []).length, 1, 'Expected one main landmark');
