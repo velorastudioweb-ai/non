@@ -55,7 +55,7 @@ const treatmentCases = [
     publicApproved: true,
     published: true,
     visible: true,
-     galleryVisible: false,
+    galleryVisible: true,
     featured: false,
     order: index,
     source: 'public/gallery/' + relativePath,
