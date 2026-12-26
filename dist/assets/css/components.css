@@ -2754,9 +2754,18 @@ body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading > .qh-vikas-profile-i
 }
 body.page-doctors-dr-vikas-singh .qh-vikas-award-feature > img {
   display: block;
-  width: 50%;
+  width: 100%;
   max-width: 480px;
   height: auto;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-award-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: start;
+}
+body.page-doctors-dr-vikas-singh .qh-vikas-award-feature > img {
+  justify-self: start;
 }
 @media (max-width: 760px) {
   .site-header .brand { min-width: 0; }
@@ -2769,6 +2778,9 @@ body.page-doctors-dr-vikas-singh .qh-vikas-award-feature > img {
   body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+  body.page-doctors-dr-vikas-singh .qh-vikas-award-feature {
+    grid-template-columns: 1fr;
   }
   body.page-doctors-dr-vikas-singh .qh-vikas-profile-placeholder {
     order: -1;
