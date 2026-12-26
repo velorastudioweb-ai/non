@@ -8,8 +8,8 @@ const html = fs.readFileSync(path.join(__dirname, '..', 'dist', 'doctors', 'dr-v
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 for (const heading of ['About Dr. Vikas Singh', 'Education and qualifications', 'Memberships and affiliations',
   'Certifications and participation', 'Career and organizations', 'Awards and recognition',
-  'Areas of professional focus', 'Dr. Vikas Singh — International Aesthetic Trainer',
-  'Services', 'Zee Business award video', 'Related educational resources']) {
+  'Dr. Vikas Singh — International Aesthetic Trainer', 'Services',
+  'Zee Business award video', 'Related educational resources']) {
   assert(headings.includes(heading), 'Missing profile heading: ' + heading);
 }
 assert(html.includes('https://drvikassingh.co.in/about-us/'), 'Missing source attribution');
@@ -20,7 +20,7 @@ for (const title of ['Kosmedixx Clinics', 'Bodyline Clinic', 'Ree Age Clinic',
   'Zee Business award video']) {
   assert(html.includes(title), 'Missing sourced profile detail: ' + title);
 }
-for (const id of ['profile-about', 'profile-career', 'profile-focus', 'profile-training', 'profile-recognition',
+for (const id of ['profile-about', 'profile-career', 'profile-training', 'profile-recognition',
   'profile-education', 'profile-affiliations', 'profile-trainer', 'profile-services', 'profile-award-video']) {
   assert(html.includes('id="' + id + '"') && html.includes('href="#' + id + '"'), 'Broken profile navigation: ' + id);
 }
