@@ -641,9 +641,32 @@ const galleryPage = {
   bannerHeight: siteImages.nonSurgicalEnhancement.height,
   bannerAlt: siteImages.nonSurgicalEnhancement.alt,
   showBanner: true,
-  blocks: [{ type: 'media-gallery', id: 'public-media', heading: 'Treatment before-and-after gallery', lead: 'Browse Quantum Health clinic media and the complete before-and-after treatment diagram collection. Use Surgical and Non-Surgical filters, then select any diagram for a full-size lightbox preview.', items: clinicGalleryItemsWithLabels.concat(clinicGalleryVideos, treatmentCases) }]
+  blocks: [{ type: 'media-gallery', id: 'public-media', heading: 'Treatment before-and-after gallery', lead: 'Browse Quantum Health clinic media and the complete before-and-after treatment diagram collection. Use Surgical and Non-Surgical filters, then select any diagram for a full-size lightbox preview.', items: clinicGalleryItemsWithLabels.concat(clinicGalleryVideos, treatmentCases.filter((item) => item.galleryVisible)) }]
 };
 const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, galleryPage, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
+const treatmentMediaRoutes = {
+  'Biostimulators / CaHA / PCL': '/non-surgical/biostimulators/',
+  'Breast Dermal Fillers': '/non-surgical/dermal-fillers/',
+  'Evidence Review of Non-Surgical Methods': '/non-surgical/reading-the-evidence/',
+  'Home Care & Skin-Quality Support': '/non-surgical/creams-pills-massage/',
+  'Mono Threads': '/non-surgical/mono-threads/',
+  'PDO Thread Procedures': '/non-surgical/breast-threads/',
+  'PRP Rejuvenation': '/non-surgical/prp/',
+  'Sculptra / PLLA Biostimulator': '/non-surgical/sculptra-plla/',
+  'Stem-Cell Regenerative Therapy': '/non-surgical/regenerative-medicine/'
+};
+for (const [treatment, route] of Object.entries(treatmentMediaRoutes)) {
+  const page = allPages.find((item) => item.url === route);
+  if (!page) throw new Error('Missing non-surgical treatment route for media: ' + route);
+  const items = treatmentCases.filter((item) => item.treatment === treatment);
+  page.blocks.push({
+    type: 'media-gallery',
+    id: 'treatment-media-' + treatment.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+    heading: treatment + ' treatment images',
+    lead: 'Educational treatment images for this non-surgical topic.',
+    items
+  });
+}
 const finalSite = clone(site);
 const menuLabel = (title) => title.split(':')[0];
 // The main navigation promotes the clinician profile in the position formerly

@@ -19,6 +19,7 @@ function collectGalleryFiles(directory, prefix = '') {
   });
 }
 const galleryFiles = collectGalleryFiles(galleryDir)
+  .filter((name) => treatmentByRelativePath.get(name)?.galleryVisible !== false)
   .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
 const galleryLabels = [
   'Reception areas',
