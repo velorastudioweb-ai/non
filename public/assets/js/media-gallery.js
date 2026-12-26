@@ -3,7 +3,7 @@
   var root = document.querySelector('[data-media-gallery]');
   if (!root) return;
   var grid = root.querySelector('[data-media-grid]'), status = root.querySelector('[data-media-status]');
-  var load = root.querySelector('[data-media-load]'), search = root.querySelector('[data-media-search]'), currentType = 'all', currentCategory = 'all', query = '', page = 0, pageSize = 12, items = [];
+  var search = root.querySelector('[data-media-search]'), currentType = 'all', currentCategory = 'all', query = '', items = [];
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' })[c]; }); }
   function filtered() { return items.filter(function (x) { var text = [x.title, x.caption, x.description, x.category].join(' ').toLowerCase(); return (currentType === 'all' || x.kind === currentType) && (currentCategory === 'all' || x.category === currentCategory) && (!query || text.indexOf(query) >= 0); }); }
   var lightbox = document.createElement('div');
@@ -67,7 +67,7 @@
     });
   }
   function render(reset) {
-    var list = filtered(), visible = list.slice(0, (page + 1) * pageSize);
+    var list = filtered(), visible = list;
     if (reset) grid.innerHTML = '';
     grid.innerHTML = visible.map(function (x, i) {
       var imageIndex = x.kind === 'image' ? imageItems().indexOf(x) : i;
@@ -77,8 +77,7 @@
       var caption = x.caption || x.description || x.category || '';
       return '<article class="media-gallery__card' + (x.featured ? ' is-featured' : '') + '">' + media + '<div class="media-gallery__caption" id="media-caption-' + i + '"><strong>' + esc(x.title) + '</strong>' + (caption && caption !== x.title ? '<span>' + esc(caption) + '</span>' : '') + (x.featured ? '<em>Featured</em>' : '') + '</div></article>';
     }).join('');
-   load.hidden = visible.length >= list.length;
-    if (status) status.textContent = list.length + ' ' + (list.length === 1 ? 'media item' : 'media items') + ' shown';
+     if (status) status.textContent = list.length + ' ' + (list.length === 1 ? 'media item' : 'media items') + ' shown';
     bindVideoStates();
   }
   function categories() {
@@ -87,8 +86,8 @@
   }
   root.addEventListener('click', function (event) {
     var tab = event.target.closest('[data-media-filter]'), cat = event.target.closest('[data-media-category]');
-    if (tab) { currentType = tab.getAttribute('data-media-filter'); root.querySelectorAll('[data-media-filter]').forEach(function (b) { var on = b === tab; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); }); page = 0; render(true); }
-    if (cat) { currentCategory = cat.getAttribute('data-media-category'); root.querySelectorAll('[data-media-category]').forEach(function (b) { var on = b === cat; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); b.setAttribute('tabindex', on ? '0' : '-1'); }); page = 0; render(true); }
+     if (tab) { currentType = tab.getAttribute('data-media-filter'); root.querySelectorAll('[data-media-filter]').forEach(function (b) { var on = b === tab; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); }); render(true); }
+     if (cat) { currentCategory = cat.getAttribute('data-media-category'); root.querySelectorAll('[data-media-category]').forEach(function (b) { var on = b === cat; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); b.setAttribute('tabindex', on ? '0' : '-1'); }); render(true); }
     var imageButton = event.target.closest('[data-gallery-open]');
     if (imageButton) openImage(Number(imageButton.getAttribute('data-gallery-open')), imageButton);
   });
@@ -101,8 +100,7 @@
     tabs[next].focus();
     tabs[next].click();
   });
-  load.addEventListener('click', function () { page += 1; render(false); });
-  if (search) search.addEventListener('input', function () { query = search.value.trim().toLowerCase(); page = 0; render(true); });
+   if (search) search.addEventListener('input', function () { query = search.value.trim().toLowerCase(); render(true); });
   var initial = root.querySelector('[data-media-initial]');
   try {
     items = initial ? JSON.parse(initial.textContent || '[]') : [];
