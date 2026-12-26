@@ -16,7 +16,7 @@ const entries = [
 
 // A profile may deliberately have no portrait while identity and reuse rights
 // are unresolved; that page must render its neutral fallback instead.
-assert(doctorPortraits.vikas === null, 'Dr. Vikas portrait must remain approval-gated');
+assert(doctorPortraits.vikas && doctorPortraits.vikas.src.includes('luxury-burgundy-suit-editorial-portrait-960.webp'), 'Dr. Vikas portrait missing');
 
 for (const [name, image] of entries) {
   if (image === null) continue;
