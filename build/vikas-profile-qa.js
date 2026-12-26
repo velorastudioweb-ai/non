@@ -48,6 +48,9 @@ assert(!html.includes('qh-vikas-hero__bio'), 'Removed hero biography remains');
 assert(!html.includes('Send an appointment enquiry'), 'Removed hero appointment CTA remains');
 assert(html.includes('English and Hindi'), 'Language detail missing');
 assert(html.includes('Aesthetic Physician Fellowship'), 'Fellowship detail missing');
+for (const role of ['Kosmedixx Clinics — Founder &amp; CEO', 'Kosmedixx Global Aesthetic Institute — Founder', 'Bodyline Clinic — Founder', 'Ree Age Clinic — Founder', 'European Federation of Aesthetic Medicine and Surgery (EFAMS) — co-founder or unspecified role in supplied material', 'La Crown Aesthetic — co-founder in supplied material']) {
+  assert(html.includes('<strong>' + role + '</strong>'), 'Career role is not bold: ' + role);
+}
 assert(!html.includes('Reported languages are English and Hindi'), 'Removed language notice remains');
 assert(!html.includes('Medical registration is reported as KMC 71830'), 'Removed registration notice remains');
 assert(!html.includes('The following education and qualification records are reported'), 'Removed education notice remains');

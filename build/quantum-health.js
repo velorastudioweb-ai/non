@@ -221,7 +221,7 @@ function vikasBody(){
     '<p>With over two decades of experience, the listed areas of clinical expertise include Micro Bio-FUE Hair Transplant, PRP and stem-cell therapies, Vampire Facelifts, HIFU, MNRF, Botox and fillers, and PDO thread lifts. His profile also lists participation in training for laser hair reduction, HIFU, dermal fillers and Sculptra.</p>' +
     '<p>His approach focuses on personalised consultations, patient education and treatment planning based on individual needs.</p>', 'profile-about');
   const career = section('Career and organizations',
-    '<ul class="qh-credential-list"><li>Kosmedixx Clinics — Founder &amp; CEO</li><li>Kosmedixx Global Aesthetic Institute — Founder</li><li>Bodyline Clinic — Founder</li><li>Ree Age Clinic — Founder</li><li>European Federation of Aesthetic Medicine and Surgery (EFAMS) — co-founder or unspecified role in supplied material</li><li>La Crown Aesthetic — co-founder in supplied material</li></ul>', 'profile-career');
+    '<ul class="qh-credential-list"><li><strong>Kosmedixx Clinics — Founder &amp; CEO</strong></li><li><strong>Kosmedixx Global Aesthetic Institute — Founder</strong></li><li><strong>Bodyline Clinic — Founder</strong></li><li><strong>Ree Age Clinic — Founder</strong></li><li><strong>European Federation of Aesthetic Medicine and Surgery (EFAMS) — co-founder or unspecified role in supplied material</strong></li><li><strong>La Crown Aesthetic — co-founder in supplied material</strong></li></ul>', 'profile-career');
   const focus = section('Areas of professional focus',
     '<div class="qh-grid">' +
     vCard('Hair restoration', '<p>The site lists Micro Bio FUE and DHI hair transplantation, alongside PRP and GFC hair therapy.</p>') +
