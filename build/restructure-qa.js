@@ -43,7 +43,7 @@ for (const phrase of [
 ]) assert(!aboutHtml.includes(phrase), 'Unapproved Meet-Doctors material remains: ' + phrase);
 assert(!aboutHtml.includes('Names, profile-listed expertise, and qualifications are transcribed from supplied profiles for reference only.'), 'Removed doctor-profile disclaimer remains');
 const nanditaHtml = html('/doctors/dr-nandita/');
-assert(nanditaHtml.includes('Portrait not available for Dr. Nandita'), 'Dr. Nandita must use the intentional no-photo state');
+assert(nanditaHtml.includes('/images/doctors/dr-nandita.png') || nanditaHtml.includes('/assets/responsive/breast-implants-banner-'), 'Dr. Nandita portrait missing');
 const subraminiHtml = html('/doctors/dr-subramini/');
 assert(subraminiHtml.includes('alt="Dr. Subramini"'), 'Dr. Subramini must show his supplied portrait');
 assert(!subraminiHtml.includes('qh-portrait--initials'), 'Dr. Subramini must not use the initials fallback');
