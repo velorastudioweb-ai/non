@@ -72,6 +72,7 @@ for (const item of galleryItems) {
 const categories = new Set(galleryItems.map((item) => item.category));
 assert(categories.has('Clinic Gallery') && categories.has('Awards and Recognition'));
 assert(categories.has('Surgical') && categories.has('Non-Surgical'));
+assert(categories.has('India Branch'));
 for (const category of categories) {
   assert(galleryItems.some((item) => item.category === category), 'Gallery category has no source item: ' + category);
 }

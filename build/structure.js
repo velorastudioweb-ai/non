@@ -611,6 +611,22 @@ const clinicGalleryItemsWithLabels = clinicGalleryItems.map((name, index) => ({
     alt: clinicGalleryLabels[index] || 'Clinic gallery',
     caption: clinicGalleryLabels[index] || 'Clinic gallery'
   }));
+const indiaBranchGalleryItems = [
+  ['01_reception_lounge.jpg', 'India branch reception lounge'],
+  ['02_front_desk.jpg', 'India branch front desk'],
+  ['03_corridor.jpg', 'India branch corridor'],
+  ['04_salon_floor.jpg', 'India branch salon floor'],
+  ['05_reception.jpg', 'India branch reception'],
+  ['06_corridor_warm.jpg', 'India branch warm corridor'],
+  ['07_sofa.jpg', 'India branch lounge sofa']
+].map(([name, label]) => ({
+  kind: 'image',
+  category: 'India Branch',
+  src: '/gallery/india/' + encodeURIComponent(name),
+  title: label,
+  alt: label,
+  caption: label
+}));
 const clinicGalleryVideos = [
   ['01_exterior_day_to_twilight.mp4', 'Clinic exterior at dusk', 'A view of the clinic exterior as daylight changes to evening.'],
   ['02_entrance_and_reception.mp4', 'Clinic entrance and reception', 'A walk-through from the entrance into the reception area.'],
@@ -637,7 +653,7 @@ const galleryPage = {
   bannerHeight: siteImages.nonSurgicalEnhancement.height,
   bannerAlt: siteImages.nonSurgicalEnhancement.alt,
   showBanner: true,
-  blocks: [{ type: 'media-gallery', id: 'public-media', heading: 'Treatment before-and-after gallery', lead: 'Browse Quantum Health clinic media and the complete before-and-after treatment diagram collection. Use Surgical and Non-Surgical filters, then select any diagram for a full-size lightbox preview.', items: clinicGalleryItemsWithLabels.concat(clinicGalleryVideos, treatmentCases.filter((item) => item.galleryVisible)) }]
+  blocks: [{ type: 'media-gallery', id: 'public-media', heading: 'Treatment before-and-after gallery', lead: 'Browse Quantum Health clinic media and the complete before-and-after treatment diagram collection. Use the branch and treatment filters, then select any diagram for a full-size lightbox preview.', items: clinicGalleryItemsWithLabels.concat(indiaBranchGalleryItems, clinicGalleryVideos, treatmentCases.filter((item) => item.galleryVisible)) }]
 };
 const allPages = [finalHome, ...landings, ...topicPages, blogsIndex, galleryPage, ...publishedBlogs.pages, about, clone(contact), clone(locationsPage), ...clone(legal), ...doctorProfiles];
 const treatmentMediaRoutes = {

@@ -15,7 +15,7 @@ function collectGalleryFiles(directory, prefix = '') {
     const relative = prefix ? prefix + '/' + entry.name : entry.name;
     const fullPath = path.join(directory, entry.name);
     if (entry.isDirectory()) return collectGalleryFiles(fullPath, relative);
-    return /\.(png|mp4|webm|mov|m4v)$/i.test(entry.name) ? [relative] : [];
+    return /\.(png|jpe?g|mp4|webm|mov|m4v)$/i.test(entry.name) ? [relative] : [];
   });
 }
 const galleryFiles = collectGalleryFiles(galleryDir)
@@ -40,6 +40,15 @@ const videoLabels = {
   '04_corridor_and_office.mp4': ['Corridor and office', 'A view along a clinic corridor and into an office.'],
   '05_interior_design.mp4': ['Clinic interior', 'A tour of selected interior design details and shared spaces.']
 };
+const indiaBranchLabels = {
+  '01_reception_lounge.jpg': ['India branch reception lounge', 'India branch reception lounge'],
+  '02_front_desk.jpg': ['India branch front desk', 'India branch front desk'],
+  '03_corridor.jpg': ['India branch corridor', 'India branch corridor'],
+  '04_salon_floor.jpg': ['India branch salon floor', 'India branch salon floor'],
+  '05_reception.jpg': ['India branch reception', 'India branch reception'],
+  '06_corridor_warm.jpg': ['India branch warm corridor', 'India branch warm corridor'],
+  '07_sofa.jpg': ['India branch lounge sofa', 'India branch lounge sofa']
+};
 
 const catalog = galleryFiles.map((name, index) => {
   const src = '/gallery/' + name.split('/').map(encodeURIComponent).join('/');
@@ -49,7 +58,8 @@ const catalog = galleryFiles.map((name, index) => {
     .filter((file) => !file.includes('/') && /\.png$/i.test(file))
     .length;
   const treatment = treatmentByRelativePath.get(name);
-  const label = treatment || (isVideo
+  const indiaLabel = name.startsWith('india/') ? indiaBranchLabels[name.split('/').pop()] : null;
+  const label = treatment || indiaLabel || (isVideo
     ? (videoLabels[name] || [name.replace(/\.[^.]+$/, ''), 'Clinic video'])
     : (galleryLabels[imageIndex] || 'Clinic gallery'));
   const filePath = path.join(galleryDir, ...name.split('/'));
@@ -67,7 +77,7 @@ const catalog = galleryFiles.map((name, index) => {
     alt: treatment ? treatment.alt : (Array.isArray(label) ? label[0] : label),
     caption: treatment ? treatment.caption : (Array.isArray(label) ? label[1] : label),
     description: treatment ? treatment.description : (isVideo ? 'Quantum Health clinic video.' : 'Quantum Health clinic interior and exterior photography.'),
-    category: treatment ? treatment.category : 'Clinic Gallery',
+    category: treatment ? treatment.category : (indiaLabel ? 'India Branch' : 'Clinic Gallery'),
     ...(treatment ? { treatment: treatment.treatment } : {}),
     publicApproved: true,
     published: true,
