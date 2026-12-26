@@ -1860,25 +1860,49 @@
       }
     ]
   },
-  "/images/doctors/dr-sunitha-devaraj.png": {
-    "width": 426,
-    "height": 452,
-    "sha256": "ef08d3625cc26d47f3e02ae23a5be1c349de114bb2b1aabe85edeb01277963ba",
-    "bytes": 283932,
+  "/images/doctors/dr-sunitha-devaraj.jpeg": {
+    "width": 1252,
+    "height": 1262,
+    "sha256": "8d4ba380775cae6ce790a91c96d8d121691fc709c7f052a70cefc7bb7a777ef4",
+    "bytes": 189992,
     "format": "webp",
-    "src": "/assets/responsive/dr-sunitha-devaraj-ef08d3625cc2-426.webp",
+    "src": "/assets/responsive/dr-sunitha-devaraj-8d4ba380775c-1252.webp",
     "variants": [
       {
-        "src": "/assets/responsive/dr-sunitha-devaraj-ef08d3625cc2-320.webp",
+        "src": "/assets/responsive/dr-sunitha-devaraj-8d4ba380775c-320.webp",
         "width": 320,
-        "height": 340,
-        "bytes": 20060
+        "height": 323,
+        "bytes": 20514
       },
       {
-        "src": "/assets/responsive/dr-sunitha-devaraj-ef08d3625cc2-426.webp",
-        "width": 426,
-        "height": 452,
-        "bytes": 27704
+        "src": "/assets/responsive/dr-sunitha-devaraj-8d4ba380775c-480.webp",
+        "width": 480,
+        "height": 484,
+        "bytes": 33568
+      },
+      {
+        "src": "/assets/responsive/dr-sunitha-devaraj-8d4ba380775c-640.webp",
+        "width": 640,
+        "height": 645,
+        "bytes": 46950
+      },
+      {
+        "src": "/assets/responsive/dr-sunitha-devaraj-8d4ba380775c-768.webp",
+        "width": 768,
+        "height": 774,
+        "bytes": 59474
+      },
+      {
+        "src": "/assets/responsive/dr-sunitha-devaraj-8d4ba380775c-1024.webp",
+        "width": 1024,
+        "height": 1032,
+        "bytes": 83320
+      },
+      {
+        "src": "/assets/responsive/dr-sunitha-devaraj-8d4ba380775c-1252.webp",
+        "width": 1252,
+        "height": 1262,
+        "bytes": 109940
       }
     ]
   },

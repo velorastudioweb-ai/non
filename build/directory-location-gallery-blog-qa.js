@@ -22,14 +22,14 @@ const locationsPage = html('/locations/');
 const gallery = html('/gallery/');
 const blogs = html('/blogs/');
 
-assert.equal(doctors.length, 10, 'Directory must contain ten doctor cards');
+assert.equal(doctors.length, 11, 'Directory must contain eleven doctor cards');
 for (const doctor of doctors) {
   assert(pageRoutes.has(doctor.profileUrl), 'Missing doctor profile route: ' + doctor.profileUrl);
   assert(directory.includes(`href="${doctor.profileUrl}"`), 'Directory card missing profile link: ' + doctor.name);
 }
 assert(directory.includes('Dr. Sunitha Devaraj'));
-assert(directory.includes('There is no separate public profile route for this listing.'));
-assert(!directory.includes('href="/leadership/dr-sunitha-devaraj/"'), 'Sunitha must retain the honest no-separate-route label');
+assert(directory.includes('href="/doctors/dr-sunitha-devaraj/"'), 'Sunitha must use the standard doctor profile route');
+assert(!directory.includes('There is no separate public profile route for this listing.'));
 assert(directory.includes('This educational directory does not confirm current specialty'));
 assert(!directory.includes('qh-doctor-card__status'), 'Repeated directory notice should be replaced by one introduction');
 assert(directory.includes('href="/contact/"'));
