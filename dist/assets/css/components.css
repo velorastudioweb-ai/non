@@ -2744,6 +2744,11 @@ body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading {
   align-items: center;
 }
 body.page-doctors-dr-vikas-singh .qh-vikas-profile-title { order: 1; }
+body.page-doctors-dr-vikas-singh .qh-vikas-profile-title > p {
+  font-size: 2em;
+  font-weight: 700;
+  line-height: 1.15;
+}
 body.page-doctors-dr-vikas-singh .qh-vikas-profile-heading > .qh-vikas-profile-image {
   order: 2;
 }
